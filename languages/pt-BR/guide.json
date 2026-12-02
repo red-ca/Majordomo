@@ -26,7 +26,7 @@
   },
   "opening_and_closing_the_app": {
     "title": "Abrir e fechar o aplicativo",
-    "p01": "Pressione Ctrl+M para abrir o aplicativo. Ele abre sozinho ao carregar um save e só funciona durante o jogo. Para mantê-lo oculto na inicialização, oculte-o pela janela “Mod controls” do jogo.",
+    "p01": "Pressione Ctrl+M para abrir o aplicativo. Ele abre sozinho ao carregar um save e só funciona durante o jogo. Para mantê-lo oculto na inicialização, oculte-o pela janela “Mod controls” do jogo. Fechá-lo com o botão X ou com Ctrl+M não muda isso: se você o abriu, oculte-o de novo com o olho, ou ele abrirá outra vez na próxima vez que você carregar um save.",
     "p02": "O botão X o fecha. A janela fica oculta enquanto você está no menu de pausa, nas configurações ou em uma tela de carregamento. Arraste a barra de título para mover a janela."
   },
   "how_do_i_hire_a_butler": {

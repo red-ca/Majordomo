@@ -26,7 +26,7 @@
   },
   "opening_and_closing_the_app": {
     "title": "Ouvrir et fermer l'application",
-    "p01": "Appuyez sur Ctrl+M pour ouvrir l'application. Elle s'ouvre toute seule au chargement d'une sauvegarde et ne fonctionne que pendant le jeu. Pour la garder masquée au démarrage, masquez-la depuis la fenêtre « Mod controls » du jeu.",
+    "p01": "Appuyez sur Ctrl+M pour ouvrir l'application. Elle s'ouvre toute seule au chargement d'une sauvegarde et ne fonctionne que pendant le jeu. Pour la garder masquée au démarrage, masquez-la depuis la fenêtre « Mod controls » du jeu. La fermer avec le bouton X ou Ctrl+M n'y change rien : si vous l'avez ouverte, masquez-la de nouveau avec l'œil, sinon elle s'ouvrira encore au prochain chargement d'une sauvegarde.",
     "p02": "Le bouton X la ferme. La fenêtre se masque tant que vous êtes dans le menu pause, les paramètres ou un écran de chargement. Faites glisser la barre de titre pour déplacer la fenêtre."
   },
   "how_do_i_hire_a_butler": {

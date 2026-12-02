@@ -26,7 +26,7 @@
   },
   "opening_and_closing_the_app": {
     "title": "Uygulamayı açma ve kapatma",
-    "p01": "Uygulamayı açmak için Ctrl+M tuşlarına bas. Bir kayıt yüklediğinde kendiliğinden açılır ve yalnızca oyun sırasında çalışır. Başlangıçta gizli kalmasını istiyorsan oyunun “Mod controls” penceresinden gizle.",
+    "p01": "Uygulamayı açmak için Ctrl+M tuşlarına bas. Bir kayıt yüklediğinde kendiliğinden açılır ve yalnızca oyun sırasında çalışır. Başlangıçta gizli kalmasını istiyorsan oyunun “Mod controls” penceresinden gizle. X düğmesi veya Ctrl+M ile kapatmak bunu değiştirmez: uygulamayı açtıysan göz simgesiyle yeniden gizle, yoksa bir sonraki kayıt yüklemende yine açılır.",
     "p02": "X düğmesi uygulamayı kapatır. Duraklatma menüsünde, ayarlarda veya yükleme ekranındayken pencere gizlenir. Pencereyi taşımak için başlık çubuğunu sürükle."
   },
   "how_do_i_hire_a_butler": {

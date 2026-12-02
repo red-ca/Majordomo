@@ -26,7 +26,7 @@
   },
   "opening_and_closing_the_app": {
     "title": "Aprire e chiudere l'app",
-    "p01": "Premi Ctrl+M per aprire l'app. Si apre da sola quando carichi un salvataggio e funziona solo durante il gioco. Per tenerla nascosta all'avvio, nascondila dalla finestra “Mod controls” del gioco.",
+    "p01": "Premi Ctrl+M per aprire l'app. Si apre da sola quando carichi un salvataggio e funziona solo durante il gioco. Per tenerla nascosta all'avvio, nascondila dalla finestra “Mod controls” del gioco. Chiuderla con il pulsante X o con Ctrl+M non cambia questo: se l'hai aperta, nascondila di nuovo con l'occhio, altrimenti si aprirà ancora al prossimo caricamento di un salvataggio.",
     "p02": "Il pulsante X la chiude. La finestra si nasconde mentre sei nel menu di pausa, nelle impostazioni o in una schermata di caricamento. Trascina la barra del titolo per spostare la finestra."
   },
   "how_do_i_hire_a_butler": {
