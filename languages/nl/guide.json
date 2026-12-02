@@ -26,7 +26,7 @@
   },
   "opening_and_closing_the_app": {
     "title": "De app openen en sluiten",
-    "p01": "Druk op Ctrl+M om de app te openen. Hij opent nooit uit zichzelf en werkt alleen tijdens het spelen.",
+    "p01": "Druk op Ctrl+M om de app te openen. Hij opent uit zichzelf als je een savegame laadt en werkt alleen tijdens het spelen. Om hem bij het opstarten verborgen te houden, verberg je hem via het spelvenster “Mod controls”.",
     "p02": "De X-knop sluit hem. Het venster verbergt zich terwijl je in het pauzemenu, de instellingen of een laadscherm zit. Sleep de titelbalk om het venster te verplaatsen."
   },
   "how_do_i_hire_a_butler": {

@@ -26,7 +26,7 @@
   },
   "opening_and_closing_the_app": {
     "title": "Abrir e fechar a aplicação",
-    "p01": "Prima Ctrl+M para abrir a aplicação. Nunca abre sozinha e só funciona durante o jogo.",
+    "p01": "Prima Ctrl+M para abrir a aplicação. Abre sozinha ao carregar um jogo guardado e só funciona durante o jogo. Para a manter oculta no arranque, oculte-a na janela “Mod controls” do jogo.",
     "p02": "O botão X fecha-a. A janela fica oculta enquanto estiver no menu de pausa, nas definições ou num ecrã de carregamento. Arraste a barra de título para mover a janela."
   },
   "how_do_i_hire_a_butler": {

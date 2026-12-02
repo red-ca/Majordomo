@@ -26,7 +26,7 @@
   },
   "opening_and_closing_the_app": {
     "title": "Opening and closing the app",
-    "p01": "Press Ctrl+M to open the app. It never opens by itself and only works during gameplay.",
+    "p01": "Press Ctrl+M to open the app. It opens by itself when you load a save, and it only works during gameplay. To keep it hidden on startup, hide it from the game's “Mod controls” window.",
     "p02": "The X button closes it. The window hides while you are in the pause menu, settings or a loading screen. Drag the title bar to move the window."
   },
   "how_do_i_hire_a_butler": {

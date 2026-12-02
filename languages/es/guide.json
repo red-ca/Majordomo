@@ -26,7 +26,7 @@
   },
   "opening_and_closing_the_app": {
     "title": "Abrir y cerrar la aplicación",
-    "p01": "Pulsa Ctrl+M para abrir la aplicación. Nunca se abre sola y solo funciona durante la partida.",
+    "p01": "Pulsa Ctrl+M para abrir la aplicación. Se abre sola al cargar una partida y solo funciona durante la partida. Para mantenerla oculta al iniciar, ocúltala desde la ventana “Mod controls” del juego.",
     "p02": "El botón X la cierra. La ventana se oculta mientras estás en el menú de pausa, en los ajustes o en una pantalla de carga. Arrastra la barra de título para mover la ventana."
   },
   "how_do_i_hire_a_butler": {

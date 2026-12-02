@@ -26,7 +26,7 @@
   },
   "opening_and_closing_the_app": {
     "title": "Die App öffnen und schließen",
-    "p01": "Drücke Ctrl+M, um die App zu öffnen. Sie öffnet sich nie von selbst und funktioniert nur während des Spiels.",
+    "p01": "Drücke Ctrl+M, um die App zu öffnen. Sie öffnet sich von selbst, wenn du einen Spielstand lädst, und funktioniert nur während des Spiels. Damit sie beim Start versteckt bleibt, blende sie im Spielfenster „Mod controls“ aus.",
     "p02": "Mit der X-Schaltfläche schließt du sie. Das Fenster wird ausgeblendet, solange du im Pausenmenü, in den Einstellungen oder auf einem Ladebildschirm bist. Ziehe die Titelleiste, um das Fenster zu verschieben."
   },
   "how_do_i_hire_a_butler": {

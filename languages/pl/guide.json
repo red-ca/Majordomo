@@ -26,7 +26,7 @@
   },
   "opening_and_closing_the_app": {
     "title": "Otwieranie i zamykanie aplikacji",
-    "p01": "Naciśnij Ctrl+M, aby otworzyć aplikację. Nigdy nie otwiera się sama i działa tylko podczas rozgrywki.",
+    "p01": "Naciśnij Ctrl+M, aby otworzyć aplikację. Otwiera się sama po wczytaniu zapisu i działa tylko podczas rozgrywki. Aby pozostała ukryta przy starcie, ukryj ją w oknie gry „Mod controls”.",
     "p02": "Przycisk X ją zamyka. Okno chowa się, gdy jesteś w menu pauzy, ustawieniach lub na ekranie ładowania. Przeciągnij pasek tytułu, aby przesunąć okno."
   },
   "how_do_i_hire_a_butler": {
