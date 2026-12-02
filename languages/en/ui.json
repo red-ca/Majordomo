@@ -222,7 +222,7 @@
   "dbg_time": "Debug time",
   "dbg_time_note": "Debug only: jump the game clock",
   "fx_debug": "Debug Hold",
-  "fx_debug_note": "Test mode: the brain leaves him alone, nothing is started or cancelled.",
+  "fx_debug_note": "Test mode: the brain leaves them alone, nothing is started or cancelled.",
   "t_debug": "Debug Hold",
   "fx_count": "On this lot:",
   "fx_locked": "Another one is on",
