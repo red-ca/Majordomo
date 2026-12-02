@@ -1,0 +1,92 @@
+[
+  {
+    "code": "en",
+    "name": "English",
+    "english_name": "English",
+    "mod_l10n_folder": "en_mod"
+  },
+  {
+    "code": "ko",
+    "name": "한국어",
+    "english_name": "Korean",
+    "mod_l10n_folder": "ko-KR_mod"
+  },
+  {
+    "code": "zh-CN",
+    "name": "简体中文",
+    "english_name": "Chinese (Simplified)",
+    "mod_l10n_folder": "zh-CN_mod"
+  },
+  {
+    "code": "zh-TW",
+    "name": "繁體中文",
+    "english_name": "Chinese (Traditional)",
+    "mod_l10n_folder": "zh-TW_mod"
+  },
+  {
+    "code": "ja",
+    "name": "日本語",
+    "english_name": "Japanese",
+    "mod_l10n_folder": "ja-JP_mod"
+  },
+  {
+    "code": "ru",
+    "name": "Русский",
+    "english_name": "Russian",
+    "mod_l10n_folder": "ru-RU_mod"
+  },
+  {
+    "code": "es",
+    "name": "Español",
+    "english_name": "Spanish",
+    "mod_l10n_folder": "es-ES_mod"
+  },
+  {
+    "code": "pt-BR",
+    "name": "Português (Brasil)",
+    "english_name": "Portuguese (Brazil)",
+    "mod_l10n_folder": "pt-BR_mod"
+  },
+  {
+    "code": "pt-PT",
+    "name": "Português (Portugal)",
+    "english_name": "Portuguese (Portugal)",
+    "mod_l10n_folder": "pt-PT_mod"
+  },
+  {
+    "code": "de",
+    "name": "Deutsch",
+    "english_name": "German",
+    "mod_l10n_folder": "de-DE_mod"
+  },
+  {
+    "code": "fr",
+    "name": "Français",
+    "english_name": "French",
+    "mod_l10n_folder": "fr-FR_mod"
+  },
+  {
+    "code": "it",
+    "name": "Italiano",
+    "english_name": "Italian",
+    "mod_l10n_folder": "it-IT_mod"
+  },
+  {
+    "code": "pl",
+    "name": "Polski",
+    "english_name": "Polish",
+    "mod_l10n_folder": "pl-PL_mod"
+  },
+  {
+    "code": "tr",
+    "name": "Türkçe",
+    "english_name": "Turkish",
+    "mod_l10n_folder": "tr-TR_mod"
+  },
+  {
+    "code": "nl",
+    "name": "Nederlands",
+    "english_name": "Dutch",
+    "mod_l10n_folder": "nl-NL_mod"
+  }
+]

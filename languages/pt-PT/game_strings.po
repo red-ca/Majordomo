@@ -1,0 +1,48 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Majordomo_Data\n"
+"Language: pt-PT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "ST_InteractionBag_031DBC17,mod_InteractionBag_DisplayInfo_Majordomo_Assign_DisplayTextId"
+msgid "Butler Anchor: Assign / Unassign"
+msgstr "Âncora do mordomo: Atribuir / Remover"
+
+msgctxt "ST_InteractionBag_031DBC17,mod_InteractionBag_DisplayInfo_Majordomo_AssignTable_DisplayTextId"
+msgid "Butler Table: Assign / Unassign"
+msgstr "Mesa do mordomo: Atribuir / Remover"
+
+msgctxt "ST_InteractionBag_031DBC17,mod_InteractionBag_DisplayInfo_Majordomo_AssignBed_DisplayTextId"
+msgid "Butler Bed: Assign / Unassign"
+msgstr "Cama do mordomo: Atribuir / Remover"
+
+msgctxt "ST_InteractionBag_031DBC17,mod_InteractionBag_DisplayInfo_Majordomo_HouseTable_DisplayTextId"
+msgid "Household Table: Set / Unset"
+msgstr "Mesa da casa: Definir / Remover"
+
+
+msgctxt "ST_InteractionBag_031DBC17,mod_InteractionBag_DisplayInfo_Majordomo_ToolTable_DisplayTextId"
+msgid "Tool Table: Assign / Unassign"
+msgstr "Mesa de ferramentas: Atribuir / Remover"
+msgctxt "ST_InteractionBag_031DBC17,mod_InteractionBag_DisplayInfo_Majordomo_Perform_DisplayTextId"
+msgid "Fixed Assignment: Perform On/Off"
+msgstr "Posto fixo: Atuar Ligado/Desligado"
+
+msgctxt "ST_InteractionBag_031DBC17,mod_InteractionBag_DisplayInfo_Majordomo_TendBar_DisplayTextId"
+msgid "Fixed Assignment: Tend Bar On/Off"
+msgstr "Posto fixo: Servir no bar Ligado/Desligado"
+
+msgctxt "ST_Buff_031DBC17,mod_Buff_BuffDisplayInfo_Majordomo_Buff_DisplayTextId"
+msgid "Household Staff"
+msgstr "Pessoal doméstico"
+
+msgctxt "ST_Buff_031DBC17,mod_Buff_BuffDisplayInfo_Majordomo_Buff_ReasonTextId"
+msgid "Works for your household as staff."
+msgstr "Trabalha para o seu agregado como funcionário."
+
+msgctxt "ST_Timeline_031DBC17,mod_Timeline_Majordomo_Stay_Butler_NameTextId"
+msgid "Butler"
+msgstr "Mordomo"
+

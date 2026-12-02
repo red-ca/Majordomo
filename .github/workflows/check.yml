@@ -1,0 +1,16 @@
+name: Check translations
+on:
+  pull_request:
+    paths: ["languages/**", "languages.json", "tools/**"]
+  push:
+    branches: [main]
+    paths: ["languages/**", "languages.json", "tools/**"]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python tools/check.py

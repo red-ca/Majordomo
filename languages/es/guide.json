@@ -1,0 +1,212 @@
+{
+  "what_is_majordomo": {
+    "title": "¿Qué es Majordomo?",
+    "p01": "Majordomo te permite contratar personal doméstico desde una aplicación con aspecto de teléfono. Tanto los hombres como las mujeres aparecen con el título de mayordomo.",
+    "p02": "El personal son NPC, no miembros de la familia. Se quedan en la casa donde fueron contratados, llevan un código de vestimenta por defecto, tienen necesidades como cualquier otro Zoi y nunca interrumpen a otros Zoi con conversaciones."
+  },
+  "first_steps": {
+    "title": "Primeros pasos",
+    "p01": "Te damos la bienvenida a Majordomo. Este mod te permite tener mayordomos en casa. Ellos se encargan del trabajo duro de la gestión del hogar, desde cocinar y limpiar hasta la colada y el entretenimiento en tus eventos. Los mayordomos tienen necesidades, igual que los miembros de tu hogar, así que prepara tu casa para recibirlos.",
+    "p02": "Lo que necesita tu parcela: una cama por mayordomo; una mesa con una silla por mayordomo para sus propias comidas (una sala de personal pequeña es ideal); la mesa donde come tu familia; una cocina con fogones, nevera y fregadero; un baño con inodoro y ducha; y dinero, porque cada mayordomo cobra 1.000 $ cada día a las 00:00. Si el hogar no puede pagar, ese mayordomo y todos los contratados después se marchan.",
+    "p03": "Paso 1. Contrata mayordomos. Pulsa Ctrl+M y luego Contratar. Solo se puede contratar a Jóvenes adultos y Adultos sin trabajo y sin pareja, y un hogar puede tener hasta 4 mayordomos.",
+    "p04": "Paso 2. Dales una cama. Abre el menú de una cama y elige “Cama del mayordomo: Asignar / Desasignar”. Sin cama asignada usan una libre: primero la suya, luego una cama individual sin dueño, luego una doble sin dueño y, como último recurso, una cama compartida con otro mayordomo.",
+    "p05": "Paso 3. Dales una mesa. Abre el menú de una mesa y elige “Mesa del mayordomo: Asignar / Desasignar”. Añade una silla por mayordomo (4 mayordomos caben en una mesa pequeña). Los mayordomos comen aquí. Si no hay mesa asignada, usan cualquier mesa de comedor de tu parcela.",
+    "p06": "Paso 4. Elige la mesa de la familia. Abre el menú de la mesa donde quieres que se sirvan la comida y las bebidas del hogar y elige “Mesa del hogar: Establecer / Quitar”. Puedes establecer más de una mesa. Los platos y bebidas del hogar van solo allí. Deja espacio suficiente alrededor de la mesa para los mayordomos (de 3 a 4 casillas hasta otros muebles) y no coloques cerca otras superficies que puedan recibir comida o bebidas.",
+    "p07": "Paso 5. Fija las reglas. En la app, marca los platos y bebidas en la página Recetas, fija los horarios de comida en la página Horario y revisa las tareas de cada mayordomo en su página Gestionar (cocina, bar, limpieza, colada, reparaciones, jardinería, cuidado de niños).",
+    "p08": "Tipos de asignación. “Cama del mayordomo: Asignar / Desasignar” y “Mesa del mayordomo: Asignar / Desasignar” son la cama y la mesa propias de los mayordomos (pasos 2 y 3). “Mesa del hogar: Establecer / Quitar” es la mesa de la familia (paso 4). “Ancla del mayordomo: Asignar / Desasignar” se usa en asientos, estanterías, duchas, bañeras, inodoros y equipamiento de gimnasio: en su tiempo libre los mayordomos también usan los demás objetos de esa habitación, como la tele, los altavoces o un ordenador. “Puesto fijo: Actuar Sí/No” y “Puesto fijo: Atender el bar Sí/No” dan al mayordomo un puesto (instrumentos, micrófonos, mesas de DJ, el dispensador de bebidas mezcladas): quien tiene un puesto se queda allí y solo se va por necesidades personales. “Mesa de herramientas: Asignar / Desasignar” fija la mesa de las herramientas de cultivo.",
+    "p09": "Sueño. Los mayordomos duermen en la cama asignada o, si no hay, en una libre. Se acuestan cuando duerme tu hogar (no antes de las 22:00) y se levantan 2 horas antes del desayuno, nunca más tarde de las 05:00 (lo más pronto, las 03:00). Al despertar se duchan y se ponen la ropa de trabajo.",
+    "p10": "Comer. Los mayordomos con hambre paran y comen, así que dales una mesa con sillas (paso 3). Cuando un miembro del hogar tiene hambre (60% o menos), un mayordomo le cocina una ración individual de algo que le guste.",
+    "p11": "Entretenimiento. Asigna como anclas equipamiento de gimnasio, estanterías y asientos. Sin nada que hacer, los mayordomos pasan un rato libre en esas habitaciones y usan los demás objetos de allí, como la tele, los altavoces o un ordenador. Sin nada asignado, solo usan los asientos, estanterías y teles más cercanos.",
+    "p12": "Los más pequeños. Con el cuidado de niños activado, los mayordomos dan de comer a bebés y niños pequeños, les cambian los pañales y recogen tras ellos. Si hay una niñera en casa, los mayordomos le dejan el cuidado de los niños.",
+    "p13": "Cultivos. Con la jardinería activada, los mayordomos cuidan las parcelas de cultivo. Asigna una mesa de herramientas cerca de ellas (“Mesa de herramientas: Asignar / Desasignar”) para que dejen allí sus herramientas. Mantén otras superficies lejos de ella para que no dejen las herramientas en un sitio equivocado.",
+    "p14": "Los mayordomos saben lo que te gusta. En el desayuno, el almuerzo y la cena cocinan uno de los platos que marcaste en la página Recetas y lo sirven en la mesa del hogar. Cuando un miembro del hogar tiene hambre, le cocinan algo que le guste.",
+    "p15": "¿Por qué mi mayordomo no hace algo? Comprueba esto: el interruptor de la tarea en su página Gestionar está desactivado; no hay ningún objeto asignado en esa habitación; la mesa del hogar no tiene sitio libre o hay otras superficies cerca que estorban (paso 4); el mayordomo tiene un puesto de “Puesto fijo” (mientras hay un puesto activo, las tareas normales están desactivadas). Si de verdad está atascado, pulsa Reparar en su página Gestionar. Es un rescate de emergencia: detiene lo que hacía y restablece su posición, beneficios, horario y atuendo, y conserva sus camas, objetos y ajustes.",
+    "p16": "Pedidos para eventos. ¿Organizas una fiesta? Pulsa Pedido en la parte superior de la página de mayordomos. Usa “Limpiar la casa” antes de que lleguen los invitados y “Actuación personal” para que un mayordomo cante, baile o toque para un Zoi. No se pueden hacer pedidos 2 horas antes del desayuno ni 1 hora antes del almuerzo y la cena.",
+    "p17": "¿Tienes una agenda apretada que no te deja parar? ¡Deja que los mayordomos cuiden de ti y de tu familia!"
+  },
+  "opening_and_closing_the_app": {
+    "title": "Abrir y cerrar la aplicación",
+    "p01": "Pulsa Ctrl+M para abrir la aplicación. Nunca se abre sola y solo funciona durante la partida.",
+    "p02": "El botón X la cierra. La ventana se oculta mientras estás en el menú de pausa, en los ajustes o en una pantalla de carga. Arrastra la barra de título para mover la ventana."
+  },
+  "how_do_i_hire_a_butler": {
+    "title": "¿Cómo contrato a un mayordomo?",
+    "p01": "Abre la página Mayordomos y pulsa Contratar. La lista muestra todos los Zoi que se pueden contratar: jóvenes adultos y adultos sin trabajo y sin pareja. La lista se lee página a página y sigue funcionando aunque el nombre de un lugar contenga un apóstrofo.",
+    "p02": "Usa las etiquetas Todos, Hombres y Mujeres para filtrar la lista y luego pulsa Contratar junto al Zoi que quieras."
+  },
+  "how_many_butlers_can_i_have": {
+    "title": "¿Cuántos mayordomos puedo tener?",
+    "p01": "Un hogar puede tener hasta 4 mayordomos. El contador junto a Mayordomos muestra cuántos tienes, por ejemplo 2 / 4.",
+    "p02": "Cuando llegas a 4, el botón Contratar se vuelve gris. Despide a un mayordomo para liberar un puesto."
+  },
+  "limits_and_safeguards": {
+    "title": "Límites y salvaguardas",
+    "p01": "Quién puede ser contratado: solo jóvenes adultos y adultos sin trabajo y sin pareja. Los niños, adolescentes y ancianos no aparecen en la lista de contratación. Un hogar puede tener como máximo 4 mayordomos, y los mayordomos solo trabajan para el hogar y el solar que estás jugando.",
+    "p02": "El personal trabaja para el hogar, así que no tiene trabajo ni escuela: cualquier trabajo o escuela que tenga un Zoi se abandona en el momento de contratarlo, y el mod lo mantiene así.",
+    "p03": "Salvaguarda de edad: si un adolescente o alguien más joven acaba en el personal (alguien rejuvenecido, o contratado antes de que existiera esta comprobación), el mod lo envejece a joven adulto en unos 30 segundos. Los adolescentes tienen estado de estudiante, y el juego invita a los estudiantes a eventos escolares como el baile de graduación. Esos eventos tienen prioridad sobre el horario del mayordomo y lo sacan del solar, lo que rompe su trabajo.",
+    "p04": "Salvaguarda de estado perdido: cada 30 segundos, y en cuanto se carga una partida, el mod revisa al personal. Un mayordomo que perdió el efecto de mayordomo lo recupera. A uno al que le falta el horario de permanencia se le detiene la acción, se le devuelve al solar y se le dan de nuevo los efectos. Los mayordomos que conservan el efecto pero desaparecieron de la lista de la aplicación se registran de nuevo, en silencio.",
+    "p05": "Eventos del juego: si el juego retiene a un mayordomo en un evento (por ejemplo, un baile de graduación), el mod no puede cancelarlo. Espera a que termine y después el mayordomo vuelve solo al trabajo.",
+    "p06": "Velocidad del juego: los mayordomos siguen la velocidad del juego y esperan mientras está en pausa. Sus temporizadores acompañan hasta x6; por encima ya no se aceleran, así que a las velocidades más altas un mayordomo puede reaccionar a una acción terminada un poco más tarde que el propio juego.",
+    "p07": "Botón Reparar: en la página de gestión de un mayordomo, Reparar es un rescate de emergencia para un mayordomo atascado. Detiene lo que hace, restablece su posición (en el sitio si está en el solar, y de vuelta al solar solo si no lo está), abandona cualquier trabajo o escuela, lo envejece si hace falta, devuelve los efectos de mayordomo, vuelve a asignar el horario de permanencia y le pone de nuevo la ropa de trabajo. Se conservan sus camas, objetos y ajustes."
+  },
+  "how_do_i_fire_a_butler": {
+    "title": "¿Cómo despido a un mayordomo?",
+    "p01": "Abre Gestionar en el mayordomo, pulsa Despedir y confirma con Sí. El mayordomo se elimina limpiamente y deja de trabajar para tu hogar.",
+    "p02": "Un mayordomo que muere o desaparece del mundo de cualquier otra forma se elimina de tu personal automáticamente (no cuenta como una renuncia): el puesto queda libre, ya no se paga más sueldo y un mensaje te lo comunica. El cerebro espera unos 90 segundos con el mayordomo desaparecido antes de hacerlo, así que un reinicio o una pantalla de carga nunca eliminan a nadie."
+  },
+  "daily_wage": {
+    "title": "Sueldo diario",
+    "p01": "Cada mayordomo cobra $1,000 cada día a las 00:00. El dinero sale del hogar con el que estás jugando y pasa a los fondos propios del mayordomo, para que pueda pagar lo que fabrica.",
+    "p02": "Los mayordomos cobran en el orden en que fueron contratados. Si el hogar no puede pagar el sueldo completo de un mayordomo, ese mayordomo y todos los que vienen después se van esa noche: un mensaje dice quién se fue y por qué (falta de fondos), y el mayordomo dice «No pay, no work!» sobre su cabeza y se marcha del solar.",
+    "p03": "Un mayordomo contratado durante el día cobra por primera vez a las siguientes 00:00. Solo cobran los mayordomos del solar con el que estás jugando. Si se salta el tiempo por varias medianoches, se cobra el sueldo de un solo día."
+  },
+  "duties_and_switches": {
+    "title": "Tareas e interruptores",
+    "p01": "Gestionar, pestaña Tareas, columna izquierda: Cocinar, Coctelería, Limpieza, Colada. Columna derecha: Llamar a comer (junto a Cocinar), Reparaciones, Jardinería y Cuidado de bebés. Cada mayordomo sigue sus propios interruptores, así que uno puede cocinar mientras otro solo limpia.",
+    "p02": "Una tarea en Inactivo es ignorada por completo por ese mayordomo. Los interruptores se guardan por mayordomo y conservan sus valores cuando cambia el diseño.",
+    "p03": "Los puestos fijos siguen tus cambios al instante: cuando activas o desactivas una acción fija, cambias las actividades que puede usar (por ejemplo, cantar) o marcas un objeto para ella, el mayordomo deja lo que esté haciendo, incluso en mitad de una canción o de una tarea, y va directo al nuevo ajuste. El sueño y las necesidades urgentes (hambre, baño, ducha) no se interrumpen: el cambio se aplica en cuanto terminan. Los ajustes de otro mayordomo nunca lo mueven."
+  },
+  "fixed_assignment": {
+    "title": "Puesto fijo",
+    "p01": "Gestionar, Puesto fijo: cada mayordomo puede tener un puesto: Cantar canciones, Actuar como DJ, Atender el bar, Tocar Guitarra, Tocar Guitarra eléctrica, Tocar Piano de cola, Tocar Sintetizador, Tocar Batería. Todos están desactivados por defecto. Un mayordomo con puesto se queda allí y solo se va por necesidades personales (hambre, baño, sueño, ducha, enfermedad), y luego vuelve. Las tareas habituales se desactivan mientras haya un puesto activo.",
+    "p02": "Elige los objetos desde el menú de un objeto: Puesto fijo: Actuar Sí/No (micrófono, mesa de DJ, instrumentos) o Puesto fijo: Atender el bar Sí/No (Dispensador de bebidas mixtas). Se puede marcar cualquier número de objetos. El mayordomo va al objeto marcado libre más cercano para su puesto. Si se desmarca o se elimina, busca otro, y si no queda ninguno vuelve a sus tareas habituales.",
+    "p03": "Atender el bar: el camarero mantiene una bebida mixta para cada joven adulto o mayor en el solar y un agua para todos los más jóvenes. El solar son los miembros del hogar que están en casa más los visitantes; los bebés y el personal no cuentan. Cuenta las bebidas que ya hay en cualquier mesa y solo prepara las que faltan, y si hay suficientes espera en el bar.",
+    "p04": "Las bebidas mixtas y las aguas se colocan en la encimera donde está el Dispensador de bebidas mixtas. El agua sale del Dispensador de bebidas más cercano al Dispensador de bebidas mixtas, luego de las neveras y luego de los fregaderos. Mientras un camarero está en el bar, el Dispensador de bebidas mixtas queda cerrado para los demás mayordomos."
+  },
+  "cooking_and_meals": {
+    "title": "Cocinar y comidas",
+    "p01": "A la hora del Desayuno, el Almuerzo y la Cena (que se fija en la página Horario), un mayordomo elige uno de los platos que marcaste en la página Recetas, cocina un plato familiar para los miembros del hogar que están en el solar y lo sirve en la mesa del comedor del hogar. Un mayordomo también cocina una ración individual, según lo que le gusta a cada persona, para un miembro del hogar cuyo hambre está al 60% o por debajo.",
+    "p02": "No se cocina nada hasta que la mesa está lista: primero la revisión de la mesa (véase Preparar la mesa) y después la comida. Las bebidas esperan a que la comida esté en la mesa, así nadie compite por un asiento. Un mayordomo solo usa una nevera que nadie más esté usando.",
+    "p03": "Con Llamar a comer en Activo, el mayordomo que hizo un plato llama a esa persona para que lo coma, pero solo cuando está despierta y en el solar. Los platos solo se ofrecen a la persona para la que se hicieron. La comida estropeada y los platos usados se recogen, y la comida que se estropea rápido va a la nevera.",
+    "p04": "Todo lo que hace un mayordomo (platos, café, zumo, agua y bebidas mezcladas, incluidas las que prepara la cocina propia del juego) se establece en calidad Soberbia cuando se pone en la mesa.",
+    "p05": "Si el juego rechaza iniciar un plato, el mayordomo va a la cocina con la bandeja y pone en la mesa raciones individuales de ese plato. No se tira nada."
+  },
+  "drinks": {
+    "title": "Bebidas",
+    "p01": "Cada comida viene con bebidas: café para los amantes del café, zumo para los vegetarianos y agua para todos los demás. La bebida se elige al azar entre las marcadas en su menú de la página Recetas.",
+    "p02": "Las bebidas se preparan de una en una, cuando la comida ya está en la mesa, y se llevan en una bandeja a la mesa del comedor del hogar. Cada mayordomo anuncia la silla a la que va para que los demás usen otra, y un vaso que cae junto a la mesa se recoge y se vuelve a colocar.",
+    "p03": "Servir bebidas es una ronda aparte a la Hora de servir: todos los jóvenes adultos o mayores reciben una bebida mezclada y todos los demás reciben agua. Los mayordomos cuentan primero las aguas y bebidas mezcladas que ya hay y solo preparan las que faltan. Si hay un mayordomo asignado a atender el bar, la ronda se omite: el camarero mantiene el bar surtido.",
+    "p04": "Cuando un mayordomo va a por agua y nadie atiende el bar, la toma del Dispensador de bebidas más cercano a él. Si no hay ninguno disponible, busca neveras y después fregaderos.",
+    "p05": "Con Llamar a comer en Activo, el mayordomo que preparó las bebidas también llama a la gente para que las beba: cuando se dejan bebidas mezcladas o aguas, se pide a cada miembro del hogar y visitante del solar que esté despierto (bebidas mezcladas para jóvenes adultos y mayores, agua para los más jóvenes) que beba la bebida más cercana. Al Zoi con el que juegas nunca se le llama, y a la misma persona se la llama para el mismo tipo de bebida como máximo una vez cada 2 horas del juego, de modo que un bar reabastecido no la hace beber todo el día."
+  },
+  "cleaning_laundry_and_repairs": {
+    "title": "Limpieza, colada y reparaciones",
+    "p01": "Los mayordomos limpian primero el punto sucio más cercano, yendo habitación por habitación y planta por planta. Barren, friegan, limpian, lavan los platos, hacen la colada y sacan la comida estropeada.",
+    "p02": "También reparan los objetos rotos y reacondicionan los desgastados, empezando por el más cercano. La casa se revisa de nuevo cada dos minutos aproximadamente, así que un objeto recién roto se detecta rápido y el mayordomo libre más cercano lo arregla.",
+    "p03": "Comida y bebidas viejas: se trata cada plato, vaso, zumo, café y bebida que lleve más de 2 horas del juego en una mesa, encimera o en el bar. Los estropeados o a medio comer se tiran; uno lleno que no esté estropeado va a la nevera cuando el juego lo permite (una bebida se tira). El tiempo cuenta desde que el mayordomo lo vio por primera vez allí y vuelve a empezar tras recargar el juego o el mod.",
+    "p04": "Un mayordomo nunca come comida estropeada: si lleva un plato estropeado, se tira, y si el juego inicia una cadena de comer sobre un plato estropeado, el mayordomo la detiene y tira el plato.",
+    "p05": "Una nevera con comida estropeada se limpia primero, antes de que nadie cocine o saque comida de ella. Si una nevera sigue mostrando el olor a comida estropeada aunque no le quede nada que limpiar, los mayordomos la reinician por sí mismos.",
+    "p06": "Los mayordomos también revisan los cubos de basura llenos y sacan la basura. Ten fuera un cubo de basura grande donde puedan dejar las bolsas.",
+    "p07": "Los mayordomos nunca eliminan objetos. Solo limpian lo que el mod colocó él mismo y los restos cotidianos, como libros y basura, usando las acciones de limpieza del propio juego."
+  },
+  "gardening": {
+    "title": "Jardinería",
+    "p01": "Con Jardinería en Activo, los mayordomos cuidan las parcelas de cultivo del solar con el que estás jugando. En este orden: arrancar las malas hierbas (varias parcelas con hierbas se hacen de una vez), recoger los cultivos maduros, plantar las parcelas vacías, abonar y regar las secas. El mayordomo guarda la cosecha en su propio bolsillo (consulta Inventario).",
+    "p02": "Plantar: una parcela vaciada recibe el mismo cultivo que tenía antes; una parcela sin registro recibe una verdura al azar (tomate, zanahoria, patata, boniato o maíz). El mayordomo hace una bolsa de semillas, la recoge y la planta enseguida. Una parcela solo se planta cuando sus cuatro lugares están realmente vacíos, y una parcela se reserva para el mayordomo que está haciendo su bolsa, así que dos mayordomos nunca plantan la misma. Una bolsa de semillas nunca se queda tirada: si no hay parcela libre, se tira.",
+    "p03": "Abonar se hace una vez por cultivo, una parcela cada vez, y le cuesta al mayordomo 3 Mew. Regar se hace en todas las parcelas a la vez, con una regadera que el mayordomo recoge o fabrica. La jardinería tiene su propio ritmo rápido: el siguiente paso del jardín empieza aproximadamente medio segundo después del anterior.",
+    "p04": "La siembra está protegida: un mayordomo solo planta con la acción de siembra por área, y solo en una parcela cuyos cuatro lugares estén vacíos. Si el juego inicia cualquier otra siembra en un mayordomo (la acción de semilla única, que también rellena el lugar central de una parcela, o la siembra en una parcela que ya tiene cultivos), se cancela de inmediato, de modo que los cultivos nunca se plantan unos encima de otros."
+  },
+  "inventory": {
+    "title": "Inventario",
+    "p01": "En la lista de Mayordomos, un mayordomo cuyo bolsillo tiene objetos muestra un botón Inventario junto a Gestionar (se oculta cuando el bolsillo está vacío). Enumera lo que lleva el mayordomo, por ejemplo la cosecha, con los nombres en el idioma de tu juego.",
+    "p02": "Recuperar mueve un objeto, o Recuperar todo todos los objetos, al bolsillo del Zoi con el que juegas en ese momento, y lo quita del mayordomo. Descartar y Descartar todo eliminan los objetos. No se hace trampa: los objetos se mueven de verdad entre los dos inventarios."
+  },
+  "schedule": {
+    "title": "Horario",
+    "p01": "La página Horario fija las horas de Desayuno, Almuerzo y Cena de todo el hogar. Todos los mayordomos la siguen para las tareas que tienen activadas.",
+    "p02": "El Desayuno, el Almuerzo y la Cena tienen cada uno un interruptor Activo/Inactivo. Una comida en Inactivo no se prepara en absoluto (las bebidas de la mañana que acompañan al desayuno también se omiten), pero los mayordomos siguen cocinando para cualquiera que tenga hambre. La preparación del desayuno empieza 2 horas antes de la hora fijada, y la del almuerzo y la cena, 1 hora antes. Servir bebidas tiene su propia Hora de servir y no empieza antes de tiempo.",
+    "p03": "El Desayuno se puede fijar de 05:00 a 11:00, el Almuerzo de 12:00 a 15:00, la Cena de 18:00 a 23:00 y la Hora de servir de 12:00 a 23:00. Si el desayuno es temprano, la rutina de la mañana (despertarse, ducharse, ropa de trabajo) empieza 2 horas antes, así que el despertar más temprano es a las 03:00.",
+    "p04": "Los platos de cada comida se eligen en la página Recetas."
+  },
+  "recipes_page": {
+    "title": "Página Recetas",
+    "p01": "El botón Recetas de la página principal abre los platos y bebidas que preparan los mayordomos. Para el Desayuno, el Almuerzo y la Cena, marca los platos familiares que pueden cocinar: a la hora de la comida se elige uno de los marcados al azar, se cocina para los miembros del hogar que están en el solar y se sirve en la mesa del comedor del hogar. Si no hay ninguno marcado, los mayordomos cocinan como antes. Los platos que necesitan ingredientes del inventario no se ofrecen.",
+    "p02": "Debajo de los platos hay tres menús: Café, Zumo y Bebidas mixtas. Todas las bebidas que preparan los mayordomos salen de ellos. Pulsa + para abrir un menú y - para cerrarlo. Un punto encendido significa que los mayordomos pueden preparar esa bebida; apagado, que nunca la preparan. Se elige una de las bebidas encendidas al azar.",
+    "p03": "Los nombres de las bebidas se muestran en el idioma de tu juego."
+  },
+  "orders": {
+    "title": "Pedidos",
+    "p01": "Pulsa el botón “Pedido” en la parte superior de la página de mayordomos, junto a “Contratar”, “Horario”, “Recetas” y “Objetos”. Los pedidos son tareas puntuales que das a tus mayordomos en el momento. Solo puede haber un pedido en marcha a la vez. La página tiene tres secciones: “Limpiar”, “Actuación personal” y “Comida y bebidas”.",
+    "p02": "“Limpiar la casa”: todos los mayordomos disponibles participan y se revisa todo el terreno en busca de polvo. Nunca se envía a dos mayordomos a limpiar el mismo polvo. “Limpiar mi habitación”: un mayordomo disponible limpia la habitación de la cama asignada al Zoi que estás jugando. Si ese Zoi no tiene cama asignada, el pedido se rechaza y aparece un mensaje. Si no se puede quitar parte del polvo, el pedido termina como “Completado (algo de polvo no se pudo quitar)”. Un pedido que tarda más de una hora de juego se detiene por tiempo agotado.",
+    "p03": "“Actuación personal”: elige un mayordomo (o “Cualquier mayordomo disponible”), un atuendo, el Zoi para quien actuar (por defecto, el Zoi que juegas) y una actividad: “Música callejera”, “Baile” o “Serenata”. Los instrumentos y otros objetos activados con “Puesto fijo” (por ejemplo, tocar la guitarra o cantar) se añaden a las actividades cuando están disponibles: el mayordomo camina hasta el objeto y lo usa. “Música callejera” es un estilo a la vez (“Canción” por defecto, además de rap, R&B, jazz, rock y guitarra). En “Baile” y “Serenata” puedes elegir varios: cada vez se toma uno al azar, y si no eliges ninguno, valen todos. Termina con “Empezar la actuación”.",
+    "p04": "El mayordomo va hacia el Zoi, se coloca delante y actúa. No se libera antes de haber llegado al Zoi. Al llegar se queda donde está y ya no lo sigue. La actuación termina cuando el Zoi cambia de planta, pasa del interior al exterior (o al revés) o cuando pulsas “Terminar la actuación”. Mientras dura, puedes cambiar la actividad y el estilo, y se aplica al instante. El mayordomo mantiene el atuendo elegido hasta que termina la actuación.",
+    "p05": "No se pueden hacer pedidos poco antes de una comida programada: 2 horas antes del desayuno y 1 hora antes del almuerzo y la cena, para que los mayordomos puedan cocinar. Entonces aparece un aviso. El pedido actual muestra su estado (“Esperando a un mayordomo libre”, “En curso”), quién participa y quién lo hizo, y se detiene con “Cancelar pedido”. Los pedidos terminados pasan a “Historial”: “Eliminar” quita uno y “Eliminar todo” vacía la lista."
+  },
+  "food_and_drinks_orders": {
+    "title": "Pedidos de comida y bebidas",
+    "p01": "Los pedidos de comida y bebidas te permiten pedir un plato, bebidas y un postre para cualquier Zoi de tu hogar o para un visitante del terreno. Pulsa “Pedido” en la parte superior de la página de mayordomos y despliega “Comida y bebidas”. Como los demás pedidos, no se puede enviar uno nuevo mientras haya otro en marcha ni poco antes de una comida programada.",
+    "p02": "Cómo hacer un pedido. Elige un Zoi en “Añadir un Zoi...” o pulsa “Añadir a todos”. Cada Zoi tiene su propia tarjeta, y “Quitar” lo saca de la lista. En cada tarjeta elige “Plato”, “Bebida 1”, “Bebida 2” y “Postre”; cualquiera de ellos puede quedarse en “Sin selección”. Los desplegables tienen un cuadro de búsqueda para filtrar categorías, bebidas y platos, y las tartas, bandejas y pasteles enteros se marcan con “entero”. “Según preferencias” deja que los mayordomos elijan algo que le guste al Zoi, a partir de sus propias preferencias (el café va antes que las verduras, porque las verduras también incluyen platos veganos). Pulsa “Enviar pedido” para enviarlo o “Vaciar lista” para vaciar las tarjetas.",
+    "p03": "Los pedidos se envían en cuanto están listos, al lugar donde está el Zoi. Si un Zoi sale del terreno, el pedido de ese Zoi se cancela.",
+    "p04": "Quién lo prepara. Cada artículo de un pedido lo prepara un mayordomo distinto, todos a la vez. Los platos se cocinan, las bebidas se preparan y los artículos ya hechos (como refrescos, tartas sencillas y pasteles) se toman directamente de la encimera, tal como se pidieron. Un artículo pedido nunca se cambia por otro plato. Los mayordomos necesitan tener activadas las tareas correspondientes: Cocinar para platos y postres, y Coctelería para bebidas. También se usa la máquina de palomitas: pide palomitas y un mayordomo las saca de la máquina y te las lleva. Si no hay máquina de palomitas, se toman directamente de la encimera.",
+    "p05": "Dónde se entrega. Cada pedido tiene un número y la mesa se elige para cada Zoi: todos los artículos de un mismo Zoi en un pedido van a la misma mesa. El mayordomo lo intenta en este orden: 1) una mesa o encimera lo bastante cerca del Zoi con un sitio libre, en la misma planta y del mismo lado (interior o exterior); las barras y las mesas de bar cuentan como mesas. 2) Una mesa pequeña o auxiliar junto al Zoi con huecos libres en la superficie; pasa a ser la mesa de ese Zoi durante el pedido y nunca se retira. 3) Una mesa que el mayordomo coloca cerca: una mesa baja pequeña si solo hay bebidas y una mesa baja grande si hay comida. Se coloca en la propia habitación del Zoi, nunca detrás de una pared, en el agua ni encima de otros objetos, y desaparece sola cuando no queda nada encima. 4) Si no cabe ninguna mesa por falta de espacio, la comida y las bebidas van al inventario (bolsa) del Zoi. Si el Zoi está en el agua, los mayordomos nunca entran: esperan en tierra firme cerca.",
+    "p06": "¿Una mesa te estorba? Una mesa colocada en un espacio reducido puede bloquear el paso. Desaparece sola cuando no queda comida ni bebida encima. También puedes atravesarla: haz clic en el suelo y elige “Mover aquí”. La mesa es un objeto generado, así que esta acción ignora su colisión, algo que no hace moverse con WASD.",
+    "p07": "Estado. La página muestra “Pedidos actuales” y “Historial”. Cada artículo indica En espera, Preparando, En camino, Entregado o Cancelado, y los mayordomos implicados muestran “Cumpliendo pedido” como tarea. Un pedido se puede cancelar en cualquier momento. El mayordomo cancela un artículo si no se pudo preparar o entregar, y se muestra el motivo (“cancelado por ti”, “cancelado: el Zoi salió del terreno”, “cancelado por el mayordomo: nadie pudo prepararlo”). “Eliminar” quita una entrada del historial y “Borrar historial” lo vacía.",
+    "p08": "Protección. Los platos y bebidas de la mesa de un Zoi se conservan durante 2 horas. En ese tiempo nadie los recoge, guarda ni tira, salvo la comida estropeada y los platos vacíos. Los mayordomos nunca limpian ni quitan el polvo de una mesa hecha para un pedido.",
+    "p09": "Menores y alcohol. Las bebidas alcohólicas (en “Más bebidas”) se cambian por Agua cuando el Zoi no es adulto; los Jóvenes adultos y mayores cuentan como adultos. El alcohol solo está en la lista del pedido, no en los menús de la página de Recetas.",
+    "p10": "Solución de problemas. No apareció ninguna mesa: puede que no hubiera un sitio libre en la habitación del Zoi, así que revisa su inventario, porque la comida y las bebidas pueden estar en la bolsa. Falta un artículo: mira en “Historial”, se cancela si ningún mayordomo pudo prepararlo o entregarlo, y se muestra el motivo. Una bebida es Agua en vez de la que elegiste: el Zoi no es adulto. No se prepara nada: comprueba que los mayordomos tengan activadas las tareas Cocinar y Coctelería. El pedido se canceló: el historial indica si lo hiciste tú, si el Zoi salió del terreno o si no se pudo preparar ni entregar.",
+    "p11": "Las recetas de los pedidos de comida y bebidas aún no se han probado del todo. Si una bebida o un plato no funciona, infórmalo como se describe en la página “Novedades”."
+  },
+  "skills_tab": {
+    "title": "Pestaña Habilidades",
+    "p01": "Gestionar, pestaña Habilidades muestra las habilidades que el mayordomo ha entrenado, con una barra de nivel y el nivel sobre 10. Los nombres usan el idioma de tu juego.",
+    "p02": "Antes de que un mayordomo cocine, haga café o mezcle una bebida, la habilidad correspondiente (Cocina, Arte del café o Elaboración de bebidas) sube al nivel 10."
+  },
+  "customize_looks": {
+    "title": "Cambiar aspecto",
+    "p01": "Gestionar, Cambiar aspecto abre Crear un Zoi para ese mayordomo, para que puedas cambiar su apariencia y su ropa.",
+    "p02": "Los mayordomos llevan como ropa de trabajo el atuendo Formal que guardaste en Crear un Zoi. Los disfraces que quedan de una vida anterior de un Zoi (un uniforme de limpiador, de guardia o de pescador, un disfraz de trabajo) taparían ese atuendo, así que se eliminan automáticamente cada vez que un mayordomo se cambia de ropa y durante la revisión periódica de la ropa."
+  },
+  "assigning_objects": {
+    "title": "Asignar objetos",
+    "p01": "Abre el menú de un objeto y elige Ancla del mayordomo: Asignar / Desasignar en camas, mesas, asientos, estanterías, duchas, bañeras, inodoros y equipamiento de gimnasio (esterillas de yoga, cinta de correr, press de banca, barra de dominadas, rack de sentadillas, mancuernas, sacos de arena y máquinas de gimnasio).",
+    "p02": "En las camas elige “Cama del mayordomo: Asignar / Desasignar” en su lugar, y en las mesas “Mesa del mayordomo: Asignar / Desasignar”. La mesa de la familia también tiene “Mesa del hogar: Establecer / Quitar” (consulta Mesas del comedor).",
+    "p03": "Los mayordomos duermen en una cama asignada, usan la ducha, el baño o el inodoro asignado más cercano, leen en una estantería asignada y comen en una mesa asignada. Si no hay nada asignado, eligen con normalidad. Los objetos asignados también deciden dónde pasa el mayordomo su tiempo libre (consulta Tiempo libre y ejercicio).",
+    "p04": "Una mesa asignada a los mayordomos es su propia mesa: solo se usa para las comidas de los propios mayordomos. Los platos y bebidas del hogar nunca se ponen en ella, a menos que no haya otra mesa con sitio."
+  },
+  "objects_page": {
+    "title": "Página Objetos",
+    "p01": "El botón Objetos, junto a Horario, enumera todo lo asignado en el solar con el que juegas: camas, mesas, asientos, estanterías, duchas, baños, inodoros y equipamiento de gimnasio de los mayordomos, y las mesas fijadas como Mesa del comedor del hogar.",
+    "p02": "Cada entrada muestra el nombre del objeto, la planta en la que está y a qué está asignado (Mayordomos o Mesa del comedor del hogar). La lista se desplaza cuando es larga.",
+    "p03": "Desasignar quita esa asignación concreta. Desasignar todo pide confirmación y luego quita todas las asignaciones de este solar. No se elimina nada: los mayordomos vuelven a elegir objetos con normalidad, y el ajuste de la mesa del hogar se borra como cualquier otra entrada. Los demás solares no se tocan."
+  },
+  "dining_tables": {
+    "title": "Mesas del comedor",
+    "p01": "Las mesas del comedor tienen dos acciones separadas en su menú. “Mesa del mayordomo: Asignar / Desasignar” hace que la mesa sea de los mayordomos. “Mesa del hogar: Establecer / Quitar” hace que sea la mesa del hogar.",
+    "p02": "Mesa del comedor del hogar: las mesas con esto activado son donde se ponen los platos, el café, el zumo y el agua, y las únicas mesas que mira la revisión de la mesa. Puedes activarlo en más de una mesa. Una mesa que es la mesa del comedor del hogar nunca se trata como una mesa de los mayordomos. Cuando hay una fijada, los platos y bebidas del hogar van solo en ella: si no tiene sitio, el pedido espera y lo intenta de nuevo en lugar de usar otra mesa, y un plato suelto que encuentra un mayordomo también se lleva allí.",
+    "p03": "Sin una mesa del comedor del hogar, los mayordomos usan cualquier mesa del comedor que no tengan asignada (la más cercana con sitio suficiente), luego la mesa del bar, una mesa de centro u otra superficie. Si la mesa está llena, usan otra mesa sin asignar.",
+    "p04": "Mesa de los mayordomos: cuando un mayordomo cocina para sí mismo, el plato va primero a una mesa que tenga asignada. Para cualquier otra persona, la mesa asignada se omite, a menos que no haya sitio en ninguna otra. La mesa del bar nunca recibe la acción de Mesa del comedor del hogar."
+  },
+  "setting_the_table": {
+    "title": "Preparar la mesa",
+    "p01": "Antes de cocinar, se prepara la mesa del hogar. Esto ocurre antes de cada comida y antes de que un mayordomo cocine para una persona con hambre.",
+    "p02": "Primero un mayordomo mira todo lo que hay en la mesa del hogar: la comida que sigue entera va a la nevera, y todo lo demás (sobras, comida estropeada, bebidas viejas) se recoge. Luego, si el juego ofrece una limpieza de mesa, se limpia la propia mesa.",
+    "p03": "Cocinar y las bebidas esperan hasta que la mesa está lista. Cuando un mayordomo se encarga de la comida, otro mayordomo puede empezar con las bebidas. La comida de una mesa de los mayordomos se deja en paz, y un plato que alguien aún no ha comido no se recoge mientras un mayordomo cocina para otra persona con hambre. La comida y las bebidas que un mayordomo colocó en los últimos 30 minutos del juego también se dejan en paz, así que la revisión de la mesa nunca recoge una comida recién puesta."
+  },
+  "free_time_and_exercise": {
+    "title": "Tiempo libre y ejercicio",
+    "p01": "Un mayordomo que no tiene nada más que hacer pasa un rato de tiempo libre en las habitaciones de los objetos que tiene asignados: asientos, estanterías, mesas y equipamiento de gimnasio, además de otras cosas de esas habitaciones como la tele, los altavoces o un ordenador. Comprueban qué acciones ofrece realmente el objeto, eligen una al azar y paran al cabo de uno o dos minutos.",
+    "p02": "El equipamiento de gimnasio que asignas a un mayordomo se usa para hacer ejercicio en el tiempo libre: yoga y flexiones en una esterilla, correr en la cinta, press de banca, remos, dominadas, sentadillas, mancuernas y sacos de arena.",
+    "p03": "Sin nada asignado, solo usan los asientos, estanterías y televisores más cercanos. Los altavoces solo se usan en una habitación que tenga objetos asignados."
+  },
+  "idle_safeguards": {
+    "title": "Salvaguardas en reposo",
+    "p01": "Cuando un mayordomo no tiene nada que hacer, una pose sobrante (por ejemplo, atascado en una dominada) se reinicia, y una bandeja, un plato o cualquier otro objeto que aún lleve se guarda o se tira. A un bebé se le deja en el suelo.",
+    "p02": "El cerebro también impide que empiece el tiempo libre mientras un mayordomo aún tiene algo que terminar, como una bolsa de semillas que acaba de hacer. Las acciones que el juego inicia por sí mismo en un mayordomo y que no forman parte de su trabajo se pueden cancelar de esta forma.",
+    "p03": "Antes de que un mayordomo se detenga por hambre, por el baño o por una enfermedad, se ocupa primero de lo que lleva en las manos: un vaso o plato que va camino de la mesa se entrega, y una herramienta, una fregona, un plato u otro objeto se guarda."
+  },
+  "babysitting": {
+    "title": "Cuidado de bebés",
+    "p01": "Con Cuidado de bebés en Activo, los mayordomos dan de comer a bebés y niños pequeños, cambian pañales y limpian después. El sistema normal de niñera sigue funcionando: cuando hay una niñera en casa, los mayordomos le dejan a ella el cuidado del bebé.",
+    "p02": "Con Cuidado de bebés en Inactivo, un mayordomo se mantiene totalmente al margen del cuidado infantil: si el juego inicia por sí mismo una interacción de niño pequeño o de bebé con él (por ejemplo, por la autonomía de los Zoi inteligentes), se cancela."
+  },
+  "households": {
+    "title": "Hogares",
+    "p01": "La aplicación solo muestra los mayordomos contratados por el hogar con el que juegas ahora mismo. Los mayordomos de otros hogares nunca se muestran y nunca trabajan para ti.",
+    "p02": "Cuando cambias a otro solar u hogar, los mayordomos olvidan al instante los objetos del solar anterior, de modo que nadie se dirige hacia un objeto que no está en el solar con el que juegas."
+  },
+  "staff_needs_and_sleep": {
+    "title": "Necesidades del personal y sueño",
+    "p01": "Los mayordomos tienen necesidades. Cuando todos los miembros del hogar están despiertos, su energía, sueño y diversión se mantienen, pero el hambre y el baño no. Cuando todos duermen, ellos también duermen.",
+    "p02": "Un mayordomo con hambre (50% o menos) se detiene y come. Al despertar se duchan y se ponen la ropa de trabajo. Un mayordomo enfermo busca un botiquín."
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "what_is_majordomo": {
+    "title": "Czym jest Majordomo?",
+    "p01": "Majordomo pozwala zatrudniać personel domowy z aplikacji w stylu telefonu. Mężczyźni i kobiety są wyświetlani z tym samym tytułem Kamerdyner.",
+    "p02": "Personel to NPC, a nie członkowie rodziny. Zostają w domu, w którym zostali zatrudnieni, noszą domyślny ubiór, mają potrzeby jak każdy inny Zoi i nigdy nie przerywają innym Zoi rozmowami."
+  },
+  "first_steps": {
+    "title": "Pierwsze kroki",
+    "p01": "Witaj w Majordomo. Ten mod pozwala mieć w domu kamerdynerów. Wykonują oni ciężką pracę przy prowadzeniu domu, od gotowania i sprzątania po pranie i rozrywkę podczas twoich wydarzeń. Kamerdynerzy mają potrzeby, tak jak członkowie gospodarstwa, więc przygotuj dom na ich przyjęcie.",
+    "p02": "Czego potrzebuje twoja działka: łóżka dla każdego kamerdynera; stołu z jednym krzesłem na kamerdynera na ich własne posiłki (idealny jest mały pokój dla personelu); stołu, przy którym je twoja rodzina; kuchni z kuchenką, lodówką i zlewem; łazienki z toaletą i prysznicem; oraz pieniędzy, bo każdy kamerdyner dostaje $1000 codziennie o 00:00. Jeśli gospodarstwo nie może zapłacić, ten kamerdyner i wszyscy zatrudnieni po nim odchodzą.",
+    "p03": "Krok 1. Zatrudnij kamerdynerów. Naciśnij Ctrl+M, a potem Zatrudnij. Zatrudnić można tylko młodych dorosłych i dorosłych bez pracy i bez partnera, a gospodarstwo może mieć do 4 kamerdynerów.",
+    "p04": "Krok 2. Daj im łóżko. Otwórz menu łóżka i wybierz “Łóżko kamerdynera: Przypisz / Cofnij”. Bez przypisanego łóżka używają wolnego: najpierw własnego, potem pojedynczego bez właściciela, potem podwójnego bez właściciela, a w ostateczności łóżka dzielonego z innym kamerdynerem.",
+    "p05": "Krok 3. Daj im stół. Otwórz menu stołu i wybierz “Stół kamerdynera: Przypisz / Cofnij”. Dodaj po jednym krześle na kamerdynera (4 kamerdynerów zmieści się przy małym stole). Kamerdynerzy jedzą tu własne posiłki. Jeśli stół nie jest przypisany, używają dowolnego stołu jadalnianego na działce.",
+    "p06": "Krok 4. Wybierz stół rodziny. Otwórz menu stołu, na którym mają być podawane jedzenie i napoje dla gospodarstwa, i wybierz “Stół domowników: Ustaw / Cofnij”. Możesz ustawić więcej niż jeden stół. Talerze i napoje dla gospodarstwa trafiają tylko tam. Zostaw wokół stołu dość miejsca dla kamerdynerów (3 do 4 pól od innych mebli) i nie stawiaj blisko innych powierzchni, na których można położyć jedzenie lub napoje.",
+    "p07": "Krok 5. Ustal zasady. W aplikacji zaznacz potrawy i napoje na stronie Przepisy, ustaw godziny posiłków na stronie Harmonogram i sprawdź obowiązki każdego kamerdynera na jego stronie Zarządzaj (gotowanie, bar, sprzątanie, pranie, naprawy, ogrodnictwo, opieka nad dziećmi).",
+    "p08": "Rodzaje przypisań. “Łóżko kamerdynera: Przypisz / Cofnij” i “Stół kamerdynera: Przypisz / Cofnij” to własne łóżko i stół kamerdynerów (kroki 2 i 3). “Stół domowników: Ustaw / Cofnij” to stół rodziny (krok 4). “Kotwica kamerdynera: Przypisz / Cofnij” stosuje się do siedzisk, regałów, pryszniców, wanien, toalet i sprzętu do ćwiczeń: w wolnym czasie kamerdynerzy używają też innych obiektów w tym pomieszczeniu, jak telewizora, głośników czy komputera. “Stałe stanowisko: Występy Wł./Wył.” i “Stałe stanowisko: Obsługa baru Wł./Wył.” dają kamerdynerowi stanowisko (instrumenty, mikrofony, stoły DJ-a, dozownik napojów mieszanych): kamerdyner ze stanowiskiem zostaje tam i odchodzi tylko z powodu potrzeb osobistych. “Stół z narzędziami: Przypisz / Cofnij” ustawia stół na narzędzia rolnicze.",
+    "p09": "Sen. Kamerdynerzy śpią w przypisanym łóżku, a jeśli go nie ma, w wolnym. Idą spać, gdy śpi twoje gospodarstwo (nie przed 22:00), i wstają 2 godziny przed śniadaniem, najpóźniej o 05:00 (najwcześniej o 03:00). Po przebudzeniu biorą prysznic i zakładają strój roboczy.",
+    "p10": "Jedzenie. Głodni kamerdynerzy przerywają i jedzą, więc daj im stół z krzesłami (krok 3). Gdy członek gospodarstwa jest głodny (60% lub mniej), kamerdyner gotuje mu pojedynczą porcję czegoś, co lubi.",
+    "p11": "Rozrywka. Przypisz sprzęt do ćwiczeń, regały i siedziska jako kotwice. Gdy nie mają nic do roboty, kamerdynerzy spędzają trochę wolnego czasu w tych pomieszczeniach i używają innych obiektów, jak telewizora, głośników czy komputera. Bez przypisań używają tylko najbliższych siedzisk, regałów i telewizorów.",
+    "p12": "Maluchy. Gdy opieka nad dziećmi jest włączona, kamerdynerzy karmią niemowlęta i małe dzieci, zmieniają pieluszki i sprzątają po nich. Gdy w domu jest opiekunka, kamerdynerzy zostawiają jej opiekę nad dziećmi.",
+    "p13": "Uprawy. Gdy ogrodnictwo jest włączone, kamerdynerzy dbają o grządki na działce. Przypisz stół z narzędziami blisko grządek (“Stół z narzędziami: Przypisz / Cofnij”), żeby zostawiali tam narzędzia. Trzymaj z dala inne powierzchnie, żeby kamerdynerzy nie odkładali narzędzi w złym miejscu.",
+    "p14": "Kamerdynerzy wiedzą, co lubisz. Na śniadanie, obiad i kolację gotują jedną z potraw zaznaczonych na stronie Przepisy i podają ją przy stole gospodarstwa. Gdy tylko członek gospodarstwa jest głodny, gotują coś, co lubi.",
+    "p15": "Dlaczego mój kamerdyner czegoś nie robi? Sprawdź: przełącznik obowiązku na jego stronie Zarządzaj jest wyłączony; w tym pomieszczeniu nie ma przypisanego obiektu; przy stole gospodarstwa nie ma wolnego miejsca albo przeszkadzają inne powierzchnie obok (krok 4); kamerdyner ma stanowisko “Stałe stanowisko” (gdy stanowisko jest aktywne, zwykłe obowiązki są wyłączone). Jeśli naprawdę utknął, naciśnij Napraw na jego stronie Zarządzaj. To awaryjny ratunek: przerywa to, co robi, i resetuje pozycję, bonusy, harmonogram i strój, zachowując łóżka, obiekty i ustawienia.",
+    "p16": "Zamówienia na wydarzenia. Planujesz przyjęcie? Naciśnij Zamówienie u góry strony kamerdynerów. Użyj “Posprzątaj dom”, zanim przyjdą goście, a “Występ osobisty”, żeby kamerdyner zaśpiewał, zatańczył lub zagrał dla Zoi. Nie można składać zamówień na 2 godziny przed śniadaniem ani na 1 godzinę przed obiadem i kolacją.",
+    "p17": "Masz napięty harmonogram i ciągle jesteś w ruchu? Pozwól kamerdynerom zająć się tobą i twoją rodziną!"
+  },
+  "opening_and_closing_the_app": {
+    "title": "Otwieranie i zamykanie aplikacji",
+    "p01": "Naciśnij Ctrl+M, aby otworzyć aplikację. Nigdy nie otwiera się sama i działa tylko podczas rozgrywki.",
+    "p02": "Przycisk X ją zamyka. Okno chowa się, gdy jesteś w menu pauzy, ustawieniach lub na ekranie ładowania. Przeciągnij pasek tytułu, aby przesunąć okno."
+  },
+  "how_do_i_hire_a_butler": {
+    "title": "Jak zatrudnić kamerdynera?",
+    "p01": "Otwórz stronę Kamerdynerzy i naciśnij Zatrudnij. Lista pokazuje każdego Zoi, którego można zatrudnić: młodych dorosłych i dorosłych bez pracy i bez partnera. Lista jest czytana strona po stronie i działa nawet wtedy, gdy nazwa miejsca zawiera apostrof.",
+    "p02": "Użyj filtrów Wszyscy, Mężczyźni i Kobiety, aby przefiltrować listę, a potem naciśnij Zatrudnij obok wybranego Zoi."
+  },
+  "how_many_butlers_can_i_have": {
+    "title": "Ilu kamerdynerów mogę mieć?",
+    "p01": "Gospodarstwo domowe może mieć do 4 kamerdynerów. Licznik obok Kamerdynerzy pokazuje, ilu masz, na przykład 2 / 4.",
+    "p02": "Gdy osiągniesz 4, przycisk Zatrudnij jest wyszarzony. Zwolnij kamerdynera, aby zwolnić miejsce."
+  },
+  "limits_and_safeguards": {
+    "title": "Ograniczenia i zabezpieczenia",
+    "p01": "Kogo można zatrudnić: tylko młodych dorosłych i dorosłych bez pracy i bez partnera. Dzieci, nastolatki i seniorzy nie pojawiają się na liście zatrudnienia. Gospodarstwo może mieć najwyżej 4 kamerdynerów, a kamerdynerzy pracują tylko dla gospodarstwa i działki, w które grasz.",
+    "p02": "Personel pracuje dla gospodarstwa, więc nie ma pracy ani szkoły: każda praca lub szkoła Zoi jest porzucana w chwili zatrudnienia, a mod utrzymuje ten stan.",
+    "p03": "Zabezpieczenie wieku: jeśli nastolatek lub ktoś młodszy trafi do personelu (ktoś odmłodzony albo zatrudniony przed pojawieniem się tej kontroli), mod postarza go do młodego dorosłego w ciągu około 30 sekund. Nastolatki mają status ucznia, a gra zaprasza uczniów na wydarzenia szkolne, takie jak bal maturalny. Takie wydarzenia mają pierwszeństwo przed grafikiem kamerdynera i wyprowadzają go z działki, co psuje jego pracę.",
+    "p04": "Zabezpieczenie przed utratą statusu: co 30 sekund oraz zaraz po wczytaniu zapisu mod sprawdza personel. Kamerdyner, który stracił efekt kamerdynera, dostaje go z powrotem. Kamerdynerowi, któremu zniknął grafik pobytu, przerywana jest czynność, jest sprowadzany z powrotem na działkę i dostaje efekty ponownie. Kamerdynerzy, którzy wciąż mają efekt, ale zniknęli z listy w aplikacji, są cicho rejestrowani na nowo.",
+    "p05": "Wydarzenia w grze: jeśli gra przytrzymuje kamerdynera na wydarzeniu (na przykład na balu maturalnym), mod nie może go anulować. Czeka na koniec wydarzenia, a potem kamerdyner sam wraca do pracy.",
+    "p06": "Prędkość gry: kamerdynerzy podążają za prędkością gry i czekają, gdy gra jest zatrzymana. Ich liczniki nadążają do x6, a powyżej już nie przyspieszają, więc przy najwyższych prędkościach kamerdyner może zareagować na zakończoną czynność nieco później niż sama gra.",
+    "p07": "Przycisk Napraw: na stronie zarządzania kamerdynerem Napraw to ratunek awaryjny dla zawieszonego kamerdynera. Przerywa jego czynność, resetuje pozycję (na miejscu, jeśli jest na działce, i z powrotem na działkę tylko wtedy, gdy go tam nie ma), porzuca każdą pracę i szkołę, w razie potrzeby postarza, przywraca efekty kamerdynera, ponownie przypisuje grafik pobytu i zakłada strój roboczy. Łóżka, obiekty i ustawienia pozostają bez zmian."
+  },
+  "how_do_i_fire_a_butler": {
+    "title": "Jak zwolnić kamerdynera?",
+    "p01": "Otwórz Zarządzaj przy kamerdynerze, naciśnij Zwolnij i potwierdź przyciskiem Tak. Kamerdyner zostaje czysto usunięty i przestaje pracować dla twojego gospodarstwa.",
+    "p02": "Kamerdyner, który umrze lub w inny sposób zniknie ze świata, jest automatycznie usuwany z twojego personelu (nie liczy się to jako rezygnacja): miejsce się zwalnia, płaca przestaje być wypłacana, a komunikat cię o tym informuje. Mózg czeka około 90 sekund nieobecności kamerdynera, zanim to zrobi, więc reset lub ekran ładowania nigdy nikogo nie usuwa."
+  },
+  "daily_wage": {
+    "title": "Dzienna płaca",
+    "p01": "Każdy kamerdyner dostaje $1,000 dziennie o 00:00. Pieniądze pochodzą z gospodarstwa, którym grasz, i trafiają na własne środki kamerdynera, aby mógł płacić za to, co wytwarza.",
+    "p02": "Kamerdynerzy są opłacani w kolejności zatrudnienia. Jeśli gospodarstwa nie stać na pełną płacę kamerdynera, ten kamerdyner i wszyscy po nim odchodzą tej nocy: komunikat mówi, kto odszedł i dlaczego (brak środków), kamerdyner mówi \"No pay, no work!\" nad głową i opuszcza działkę.",
+    "p03": "Kamerdyner zatrudniony w ciągu dnia dostaje pierwszą płacę o następnej 00:00. Opłacani są tylko kamerdynerzy działki, na której grasz. Jeśli czas przeskoczy kilka północy, naliczana jest płaca za jeden dzień."
+  },
+  "duties_and_switches": {
+    "title": "Obowiązki i przełączniki",
+    "p01": "Zarządzaj, karta Obowiązki, lewa kolumna: Gotowanie, Barmaństwo, Sprzątanie, Pranie. Prawa kolumna: Wołaj na posiłek (obok Gotowanie), Naprawy, Ogrodnictwo i Opieka nad dziećmi. Każdy kamerdyner kieruje się własnymi przełącznikami, więc jeden może gotować, podczas gdy inny tylko sprząta.",
+    "p02": "Obowiązek, który jest Wył., jest przez tego kamerdynera całkowicie pomijany. Przełączniki są zapisywane osobno dla każdego kamerdynera i zachowują wartości po zmianie układu.",
+    "p03": "Stałe przypisania od razu podążają za twoimi zmianami: gdy włączasz lub wyłączasz stałą akcję, zmieniasz, jakich aktywności może używać (na przykład śpiewu), lub oznaczasz dla niej obiekt, kamerdyner porzuca to, co robi, nawet w środku piosenki lub zadania, i idzie prosto do nowego ustawienia. Sen i pilne potrzeby (głód, toaleta, prysznic) nie są przerywane: zmiana jest stosowana, gdy tylko skończą. Ustawienia innego kamerdynera nigdy go nie ruszają."
+  },
+  "fixed_assignment": {
+    "title": "Stałe stanowisko",
+    "p01": "Zarządzaj, Stałe stanowisko: każdy kamerdyner może mieć jedno stanowisko: Śpiewać piosenki, Występować jako DJ, Obsługiwać bar, Grać: Gitara, Grać: Gitara elektryczna, Grać: Fortepian, Grać: Syntezator, Grać: Perkusja. Wszystkie są domyślnie wyłączone. Kamerdyner ze stanowiskiem zostaje na nim i odchodzi tylko z powodu osobistych potrzeb (głód, toaleta, sen, prysznic, choroba), po czym wraca. Zwykłe obowiązki są wyłączone, gdy stanowisko jest aktywne.",
+    "p02": "Obiekty wybiera się z menu obiektu: Stałe stanowisko: Występy Wł./Wył. (mikrofon, stół DJ-a, instrumenty) lub Stałe stanowisko: Obsługa baru Wł./Wył. (Dystrybutor drinków). Można oznaczyć dowolną liczbę obiektów. Kamerdyner idzie do najbliższego wolnego oznaczonego obiektu dla swojego stanowiska. Jeśli oznaczenie zostanie zdjęte lub obiekt usunięty, znajduje inny, a gdy żadnego nie ma, wraca do zwykłych obowiązków.",
+    "p03": "Obsługiwać bar: barman trzyma po jednym drinku mieszanym dla każdego młodego dorosłego lub starszego na działce i po jednej wodzie dla wszystkich młodszych. Działka to członkowie gospodarstwa, którzy są w domu, oraz goście; niemowlęta i personel nie są liczone. Liczy napoje już stojące na dowolnym stole i przygotowuje tylko brakujące, a gdy jest ich dość, czeka przy barze.",
+    "p04": "Drinki mieszane i woda są stawiane na blacie, przy którym stoi Dystrybutor drinków. Woda pochodzi z Dozownika napojów najbliższego Dystrybutor drinków, potem z lodówek, potem ze zlewów. Dopóki barman jest przy barze, Dystrybutor drinków jest zamknięty dla innych kamerdynerów."
+  },
+  "cooking_and_meals": {
+    "title": "Gotowanie i posiłki",
+    "p01": "W porze Śniadania, Obiadu i Kolacji (ustawianej na stronie Harmonogram) jeden kamerdyner wybiera jedno z dań zaznaczonych na stronie Przepisy, gotuje danie rodzinne dla członków gospodarstwa na działce i podaje je przy stole jadalnianym gospodarstwa. Kamerdyner gotuje też pojedynczą porcję, według upodobań danej osoby, dla członka gospodarstwa, którego głód wynosi 60% lub mniej.",
+    "p02": "Nic nie jest gotowane, dopóki stół nie jest gotowy: najpierw kontrola stołu (zobacz Nakrywanie do stołu), potem posiłek. Napoje czekają, aż jedzenie znajdzie się na stole, więc nikt nie walczy o miejsce. Kamerdyner korzysta tylko z lodówki, z której nikt inny nie korzysta.",
+    "p03": "Gdy Wołaj na posiłek jest Wł., kamerdyner, który zrobił talerz, woła tę osobę, aby go zjadła, ale dopiero gdy jest przytomna i na działce. Talerze są oferowane tylko osobie, dla której je zrobiono. Zepsute jedzenie i brudne naczynia są sprzątane, a jedzenie, które szybko się psuje, trafia do lodówki.",
+    "p04": "Wszystko, co robi kamerdyner (talerze, kawa, sok, woda i drinki, także te, które robi własne gotowanie gry), dostaje jakość Superb, gdy zostaje położone na stole.",
+    "p05": "Jeśli gra odmówi rozpoczęcia dania, kamerdyner idzie z tacą do kuchenki i zamiast niego kładzie na stole pojedyncze porcje tego dania. Nic nie jest wyrzucane."
+  },
+  "drinks": {
+    "title": "Napoje",
+    "p01": "Do każdego posiłku podawane są napoje: kawa dla miłośników kawy, sok dla wegetarian i woda dla pozostałych. Napój jest wybierany losowo spośród zaznaczonych w jego menu na stronie Przepisy.",
+    "p02": "Napoje są przygotowywane po jednym kubku, gdy jedzenie już stoi na stole, i noszone na tacy do stołu jadalnianego gospodarstwa. Każdy kamerdyner zapowiada krzesło, do którego idzie, aby inni wybrali inne, a kubek, który wyląduje obok stołu, jest ponownie podnoszony i odstawiany.",
+    "p03": "Podawaj napoje to osobna runda o Godzinie podania: każdy młody dorosły lub starszy dostaje drinka, a wszyscy pozostali wodę. Kamerdynerzy najpierw liczą wody i drinki, które już stoją, i przygotowują tylko brakujące. Jeśli kamerdyner jest przypisany do obsługi baru, runda jest pomijana: barman dba o zaopatrzenie baru.",
+    "p04": "Gdy kamerdyner bierze wodę, a nikt nie obsługuje baru, bierze ją z najbliższego Dozownika napojów. Jeśli żaden nie jest dostępny, szuka lodówek, a potem zlewów.",
+    "p05": "Gdy Wołaj na posiłek jest Wł., kamerdyner, który zrobił napoje, woła też ludzi, aby je wypili: gdy drinki lub woda zostają postawione, każdy przytomny członek gospodarstwa i gość na działce (drinki dla młodych dorosłych i starszych, woda dla młodszych) zostaje poproszony o wypicie napoju znajdującego się najbliżej niego. Zoi, którym grasz, nigdy nie jest wołany, a ta sama osoba jest wołana po ten sam rodzaj napoju co najwyżej raz na 2 godziny gry, więc uzupełniony bar nie sprawia, że pije cały dzień."
+  },
+  "cleaning_laundry_and_repairs": {
+    "title": "Sprzątanie, pranie i naprawy",
+    "p01": "Kamerdynerzy sprzątają najpierw najbliższe brudne miejsce, pomieszczenie po pomieszczeniu i piętro po piętrze. Zamiatają, myją podłogi, wycierają, zmywają naczynia, robią pranie i wynoszą zepsute jedzenie.",
+    "p02": "Naprawiają też zepsute obiekty i odnawiają zużyte, najbliższe najpierw. Dom jest sprawdzany ponownie mniej więcej co dwie minuty, więc nowo zepsuty obiekt jest szybko zauważany, a najbliższy wolny kamerdyner go naprawia.",
+    "p03": "Stare jedzenie i napoje: każdy talerz, szklanka, sok, kawa i napój, który leży na stole, blacie lub barze dłużej niż 2 godziny gry, jest załatwiany. Zepsute lub napoczęte są wyrzucane; pełne, niezepsute trafia do lodówki, gdy gra na to pozwala (napój jest wyrzucany). Czas liczy się od chwili, gdy kamerdyner po raz pierwszy to tam zauważył, i zaczyna się od nowa po ponownym wczytaniu gry lub moda.",
+    "p04": "Kamerdyner nigdy nie je zepsutego jedzenia: jeśli niesie zepsute danie, jest ono wyrzucane, a jeśli gra rozpocznie łańcuch jedzenia na zepsutym daniu, kamerdyner go przerywa i wyrzuca danie.",
+    "p05": "Lodówka z zepsutym jedzeniem jest czyszczona w pierwszej kolejności, zanim ktoś ugotuje lub weźmie z niej jedzenie. Jeśli lodówka wciąż pokazuje zapach zepsucia, choć nie ma już nic do wyczyszczenia, kamerdynerzy sami ją resetują.",
+    "p06": "Kamerdynerzy sprawdzają też pełne kosze na śmieci i wynoszą śmieci. Zadbaj o duży kosz na zewnątrz, do którego mogą wkładać worki.",
+    "p07": "Kamerdynerzy nigdy nie usuwają obiektów. Sprzątają tylko to, co sam mod postawił, oraz codzienne pozostałości, takie jak książki i śmieci, używając własnych działań sprzątania gry."
+  },
+  "gardening": {
+    "title": "Ogrodnictwo",
+    "p01": "Gdy Ogrodnictwo jest Wł., kamerdynerzy opiekują się grządkami działki, na której grasz. W tej kolejności: pielą chwasty (kilka zachwaszczonych grządek jest załatwianych za jednym razem), zbierają dojrzałe plony, sadzą puste grządki, nawożą i podlewają suche. Kamerdyner trzyma plony we własnej kieszeni (zobacz Ekwipunek).",
+    "p02": "Sadzenie: opróżniona grządka dostaje tę samą roślinę co wcześniej; grządka bez zapisu dostaje losowe warzywo (pomidor, marchew, ziemniak, batat lub kukurydzę). Kamerdyner robi woreczek z nasionami, podnosi go i od razu sadzi. Grządka jest sadzona tylko wtedy, gdy wszystkie jej cztery miejsca są naprawdę puste, a grządka jest zarezerwowana dla kamerdynera, który robi do niej woreczek, więc dwóch kamerdynerów nigdy nie sadzi tej samej. Woreczek z nasionami nigdy nie zostaje leżeć: jeśli nie ma wolnej grządki, jest wyrzucany.",
+    "p03": "Nawożenie odbywa się raz na uprawę, jedna grządka naraz, i kosztuje kamerdynera 3 Mew. Podlewanie odbywa się dla wszystkich grządek naraz, konewką, którą kamerdyner podnosi lub robi. Ogrodnictwo ma własne szybkie tempo: następny krok w ogrodzie zaczyna się około pół sekundy po poprzednim.",
+    "p04": "Siew jest pilnowany: kamerdyner sadzi tylko akcją siewu obszarowego i tylko na grządce, której cztery miejsca są puste. Jeśli gra rozpocznie u kamerdynera jakikolwiek inny siew (akcję pojedynczego nasiona, która wypełnia też środkowe miejsce grządki, lub siew na grządce, która już ma uprawy), jest on natychmiast anulowany, więc uprawy nigdy nie są sadzone jedna na drugiej."
+  },
+  "inventory": {
+    "title": "Ekwipunek",
+    "p01": "Na liście Kamerdynerzy kamerdyner, którego kieszeń zawiera przedmioty, pokazuje przycisk Ekwipunek obok Zarządzaj (jest ukryty, gdy kieszeń jest pusta). Wyświetla on, co kamerdyner niesie, na przykład plony, z nazwami w języku twojej gry.",
+    "p02": "Odbierz przenosi jeden przedmiot, a Odbierz wszystko każdy przedmiot do kieszeni Zoi, którym aktualnie grasz, i usuwa go u kamerdynera. Wyrzuć i Wyrzuć wszystko usuwają przedmioty. Nic nie jest oszukane: przedmioty naprawdę są przenoszone między dwoma ekwipunkami."
+  },
+  "schedule": {
+    "title": "Harmonogram",
+    "p01": "Strona Harmonogram ustawia godziny Śniadania, Obiadu i Kolacji dla całego gospodarstwa. Wszyscy kamerdynerzy się do niego stosują w obowiązkach, które mają włączone.",
+    "p02": "Śniadanie, Obiad i Kolacja mają każde przełącznik Wł./Wył. Posiłek, który jest Wył., nie jest w ogóle przygotowywany (poranne napoje do śniadania też są pomijane), ale kamerdynerzy nadal gotują dla każdego, kto jest głodny. Przygotowania do śniadania zaczynają się 2 godziny przed ustaloną porą, a do obiadu i kolacji 1 godzinę przed. Podawaj napoje ma własną Godzinę podania i nie zaczyna się wcześniej.",
+    "p03": "Śniadanie można ustawić od 05:00 do 11:00, Obiad od 12:00 do 15:00, Kolację od 18:00 do 23:00, a Godzinę podania od 12:00 do 23:00. Jeśli śniadanie jest wcześnie, poranna rutyna (budzenie, prysznic, ubranie robocze) zaczyna się 2 godziny wcześniej, więc najwcześniejsza pobudka jest o 03:00.",
+    "p04": "Dania na każdy posiłek wybiera się na stronie Przepisy."
+  },
+  "recipes_page": {
+    "title": "Strona Przepisy",
+    "p01": "Przycisk Przepisy na stronie głównej otwiera dania i napoje przygotowywane przez kamerdynerów. Dla Śniadania, Obiadu i Kolacji zaznacz dania rodzinne, które mogą gotować: o porze posiłku losowo wybierane jest jedno z zaznaczonych dań, gotowane dla członków gospodarstwa na działce i podawane przy stole jadalnianym gospodarstwa. Gdy nic nie zaznaczono, kamerdynerzy gotują tak jak wcześniej. Dania wymagające składników z ekwipunku nie są oferowane.",
+    "p02": "Pod daniami znajdują się trzy menu: Kawy, Soki i Drinki mieszane. Wszystkie napoje przygotowywane przez kamerdynerów pochodzą z nich. Naciśnij +, aby rozwinąć menu, i -, aby je zwinąć. Zapalona kropka oznacza, że kamerdynerzy mogą przygotować ten napój, zgaszona, że nigdy tego nie robią. Spośród zapalonych napojów losowo wybierany jest jeden.",
+    "p03": "Nazwy napojów są wyświetlane w języku Twojej gry."
+  },
+  "orders": {
+    "title": "Zamówienia",
+    "p01": "Naciśnij przycisk “Zamówienie” na górze strony kamerdynerów, obok “Zatrudnij”, “Harmonogram”, “Przepisy” i “Obiekty”. Zamówienia to jednorazowe zadania, które od razu zlecasz kamerdynerom. Naraz może trwać tylko jedno zamówienie. Strona ma trzy sekcje: “Sprzątanie”, “Występ osobisty” i “Jedzenie i napoje”.",
+    "p02": "“Posprzątaj dom”: biorą udział wszyscy dostępni kamerdynerzy, a cała posesja jest sprawdzana pod kątem kurzu. Dwóch kamerdynerów nigdy nie jest wysyłanych do sprzątania tego samego kurzu. “Posprzątaj mój pokój”: jeden dostępny kamerdyner sprząta pokój z łóżkiem przypisanym do Zoi, którym grasz. Jeśli ten Zoi nie ma przypisanego łóżka, zamówienie jest odrzucane i pojawia się komunikat. Jeśli części kurzu nie da się usunąć, zamówienie kończy się jako “Zakończone (część kurzu nie dała się usunąć)”. Zamówienie, które trwa dłużej niż godzinę gry, jest przerywane z powodu przekroczenia czasu.",
+    "p03": "“Występ osobisty”: wybierz kamerdynera (albo “Dowolny dostępny kamerdyner”), strój, Zoi, dla którego ma wystąpić (domyślnie Zoi, którym grasz), i aktywność: “Granie na ulicy”, “Taniec” lub “Serenada”. Instrumenty i inne obiekty włączone przez “Stałe stanowisko” (na przykład gra na gitarze lub śpiewanie) są dodawane do aktywności, gdy są dostępne: kamerdyner idzie do obiektu i go używa. “Granie na ulicy” to jeden styl naraz (domyślnie “Piosenka”, a także rap, R&B, jazz, rock i gitara). W “Taniec” i “Serenada” możesz wybrać kilka: za każdym razem losowany jest jeden, a bez wyboru dozwolone są wszystkie. Na końcu wybierz “Rozpocznij występ”.",
+    "p04": "Kamerdyner idzie do Zoi, staje przed nim i występuje. Nie jest zwalniany, zanim do niego nie dotrze. Po dotarciu zostaje na miejscu i już za nim nie chodzi. Występ kończy się, gdy Zoi zmieni piętro, przejdzie z wnętrza na zewnątrz (lub odwrotnie) albo gdy wybierzesz “Zakończ występ”. W trakcie możesz zmieniać aktywność i styl, a zmiana działa od razu. Kamerdyner zachowuje wybrany strój do końca występu.",
+    "p05": "Tuż przed zaplanowanym posiłkiem nie można składać zamówień: 2 godziny przed śniadaniem i 1 godzinę przed obiadem i kolacją, żeby kamerdynerzy mogli gotować. Wtedy pojawia się komunikat. Bieżące zamówienie pokazuje swój stan (“Czeka na wolnego kamerdynera”, “W toku”), kto bierze w nim udział i kto je złożył, a zatrzymasz je przyciskiem “Anuluj zamówienie”. Zakończone zamówienia trafiają do “Historia”: “Usuń” usuwa jedno, a “Usuń wszystko” czyści listę."
+  },
+  "food_and_drinks_orders": {
+    "title": "Zamówienia jedzenia i napojów",
+    "p01": "Zamówienia jedzenia i napojów pozwalają poprosić o posiłek, napoje i deser dla dowolnego Zoi z twojego gospodarstwa lub dla gościa na działce. Naciśnij “Zamówienie” na górze strony kamerdynerów i rozwiń “Jedzenie i napoje”. Tak jak inne zamówienia, nowego nie można wysłać, gdy trwa inne zamówienie ani tuż przed zaplanowanym posiłkiem.",
+    "p02": "Składanie zamówienia. Wybierz Zoi z listy “Dodaj Zoi...” albo naciśnij “Dodaj wszystkich”. Każdy Zoi dostaje własną kartę, a “Usuń” usuwa go z listy. Na każdej karcie wybierz “Posiłek”, “Napój 1”, “Napój 2” i “Deser”; każde z nich może zostać ustawione na “Brak wyboru”. Listy rozwijane mają pole wyszukiwania do filtrowania kategorii, napojów i dań, a całe ciasta, blachy i tarty są oznaczone jako “cały”. Opcja “Według upodobań” pozwala kamerdynerom wybrać coś, co Zoi lubi, według jego własnych upodobań (kawa jest przed warzywami, bo warzywa obejmują też dania wegańskie). Naciśnij “Wyślij zamówienie”, aby je wysłać, albo “Wyczyść listę”, aby opróżnić karty.",
+    "p03": "Zamówienia są wysyłane od razu, gdy są gotowe, tam, gdzie jest Zoi. Jeśli Zoi opuści działkę, jego zamówienie zostaje anulowane.",
+    "p04": "Kto to robi. Każda pozycja zamówienia jest robiona przez osobnego kamerdynera, w tym samym czasie. Posiłki są gotowane, napoje przygotowywane, a gotowe pozycje (takie jak napoje gazowane, zwykłe ciasta i tarty) są brane prosto z lady, dokładnie tak, jak zamówiono. Zamówiona pozycja nigdy nie jest zamieniana na inne danie. Kamerdynerzy muszą mieć włączone odpowiednie obowiązki: Gotowanie dla posiłków i deserów oraz Barmaństwo dla napojów. Używana jest też maszyna do popcornu: zamów popcorn, a kamerdyner nabierze go z maszyny i przyniesie. Jeśli nie ma maszyny do popcornu, popcorn jest brany prosto z lady.",
+    "p05": "Gdzie jest dostarczane. Każde zamówienie ma numer, a stół jest wybierany dla każdego Zoi osobno: wszystkie pozycje jednego Zoi w zamówieniu trafiają na ten sam stół. Kamerdyner próbuje w tej kolejności: 1) stół lub lada dość blisko Zoi z wolnym miejscem, na tym samym piętrze i po tej samej stronie (wewnątrz lub na zewnątrz); lady barowe i stoły barowe liczą się jako stoły. 2) Mały stolik lub stolik pomocniczy obok Zoi z wolnymi miejscami na blacie; na czas tego zamówienia staje się jego stołem i nigdy nie jest usuwany. 3) Stół, który kamerdyner stawia w pobliżu: mały niski stolik tylko na napoje, duży niski stolik, gdy jest jedzenie. Jest stawiany w pokoju samego Zoi, nigdy za ścianą, w wodzie ani na innych obiektach, i znika sam, gdy nic na nim nie zostanie. 4) Jeśli żaden stół się nie mieści z powodu braku miejsca, jedzenie i napoje trafiają do ekwipunku (torby) Zoi. Jeśli Zoi jest w wodzie, kamerdynerzy nigdy tam nie wchodzą: czekają na suchym lądzie w pobliżu.",
+    "p06": "Stół przeszkadza? Stół postawiony w ciasnym miejscu może blokować przejście. Znika sam, gdy nie zostanie na nim jedzenie ani napoje. Możesz też przez niego przejść: kliknij podłogę i wybierz “Przenieś tutaj”. Stół jest wygenerowany przez grę, więc ta akcja omija jego kolizję, czego nie robi poruszanie się za pomocą WASD.",
+    "p07": "Status. Strona wyświetla “Bieżące zamówienia” i “Historia”. Przy każdej pozycji widać: Oczekuje, Przygotowywane, W drodze, Dostarczone lub Anulowane, a zaangażowani kamerdynerzy mają jako zadanie “Realizacja zamówienia”. Zamówienie można anulować w każdej chwili. Pozycję anuluje kamerdyner, jeśli nie dało się jej zrobić lub dostarczyć, i pokazywany jest powód (“anulowane przez ciebie”, “anulowane: Zoi nie ma już na działce”, “anulowane przez kamerdynera: nikt nie mógł tego zrobić”). “Usuń” usuwa jeden wpis z historii, a “Wyczyść historię” ją opróżnia.",
+    "p08": "Ochrona. Dania i napoje na stole Zoi są zachowywane przez 2 godziny. W tym czasie nikt ich nie sprząta, nie chowa ani nie wyrzuca, poza zepsutym jedzeniem i pustymi naczyniami. Kamerdynerzy nigdy nie sprzątają ani nie odkurzają stołu stworzonego na potrzeby zamówienia.",
+    "p09": "Niepełnoletni i alkohol. Napoje alkoholowe (w “Więcej napojów”) są zamieniane na Wodę, gdy Zoi nie jest dorosłe; Młodzi dorośli i starsi liczą się jako dorośli. Alkohol jest tylko na liście zamówień, a nie w menu na stronie Przepisy.",
+    "p10": "Rozwiązywanie problemów. Nie pojawił się stół: mogło nie być wolnego miejsca w pokoju Zoi, więc sprawdź jego ekwipunek, jedzenie i napoje mogą być w torbie. Brakuje pozycji: zajrzyj do “Historia”, pozycja jest anulowana, jeśli żaden kamerdyner nie mógł jej zrobić ani dostarczyć, i pokazywany jest powód. Zamiast wybranego napoju jest Woda: Zoi nie jest dorosłe. Nic się nie robi: sprawdź, czy kamerdynerzy mają włączone obowiązki Gotowanie i Barmaństwo. Zamówienie zostało anulowane: historia pokazuje, czy to była twoja decyzja, czy Zoi opuściło działkę, czy nie dało się go zrobić ani dostarczyć.",
+    "p11": "Przepisy w zamówieniach jedzenia i napojów nie zostały jeszcze w pełni przetestowane. Jeśli napój lub danie nie działa, zgłoś to tak, jak opisano na stronie “Co nowego”."
+  },
+  "skills_tab": {
+    "title": "Karta Umiejętności",
+    "p01": "Zarządzaj, karta Umiejętności pokazuje umiejętności, które kamerdyner wytrenował, z paskiem poziomu i poziomem w skali do 10. Nazwy używają języka twojej gry.",
+    "p02": "Zanim kamerdyner zacznie gotować, robić kawę lub mieszać napój, odpowiednia umiejętność (Gotowanie, Sztuka kawy lub Przygotowywanie napojów) jest podnoszona do poziomu 10."
+  },
+  "customize_looks": {
+    "title": "Zmień wygląd",
+    "p01": "Zarządzaj, Zmień wygląd otwiera Stwórz Zoi dla tego kamerdynera, abyś mógł zmienić jego wygląd i ubrania.",
+    "p02": "Kamerdynerzy noszą jako ubranie robocze strój Formalny, który zapisałeś w Stwórz Zoi. Kostiumy pozostałe z wcześniejszego życia Zoi (mundur sprzątacza, strażnika lub rybaka, kostium zawodowy) zasłaniałyby ten strój, więc są usuwane automatycznie za każdym razem, gdy kamerdyner się przebiera, i podczas regularnej kontroli strojów."
+  },
+  "assigning_objects": {
+    "title": "Przypisywanie obiektów",
+    "p01": "Otwórz menu obiektu i wybierz Kotwica kamerdynera: Przypisz / Cofnij przy łóżkach, stołach, siedziskach, regałach, prysznicach, wannach, toaletach i sprzęcie do ćwiczeń (maty do jogi, bieżnia, ławka do wyciskania, drążek do podciągania, stojak do przysiadów, hantle, worki z piaskiem i maszyny siłowni).",
+    "p02": "Przy łóżkach wybierz zamiast tego “Łóżko kamerdynera: Przypisz / Cofnij”, a przy stołach “Stół kamerdynera: Przypisz / Cofnij”. Stół rodziny ma też “Stół domowników: Ustaw / Cofnij” (zobacz Stoły jadalniane).",
+    "p03": "Kamerdynerzy śpią w przypisanym łóżku, korzystają z najbliższego przypisanego prysznica, wanny lub toalety, czytają przy przypisanym regale i jedzą przy przypisanym stole. Gdy nic nie jest przypisane, wybierają normalnie. Przypisane obiekty decydują też, gdzie kamerdyner spędza czas wolny (zobacz Czas wolny i ćwiczenia).",
+    "p04": "Stół przypisany kamerdynerom jest ich własnym stołem: służy tylko do posiłków samych kamerdynerów. Talerze i napoje dla gospodarstwa nigdy się na nim nie kładzie, chyba że nie ma innego stołu z miejscem."
+  },
+  "objects_page": {
+    "title": "Strona Obiekty",
+    "p01": "Przycisk Obiekty, obok Harmonogram, wyświetla wszystko, co jest przypisane na działce, na której grasz: łóżka, stoły, siedziska, regały, prysznice, wanny, toalety i sprzęt do ćwiczeń kamerdynerów oraz stoły ustawione jako Stół jadalniany gospodarstwa.",
+    "p02": "Każdy wpis pokazuje nazwę obiektu, piętro, na którym się znajduje, i do czego jest przypisany (Kamerdynerzy lub Stół jadalniany gospodarstwa). Lista przewija się, gdy jest długa.",
+    "p03": "Cofnij usuwa to jedno przypisanie. Cofnij wszystko prosi o potwierdzenie, a potem usuwa każde przypisanie na tej działce. Nic nie jest usuwane: kamerdynerzy wracają do normalnego wybierania obiektów, a ustawienie stołu gospodarstwa jest czyszczone jak każdy inny wpis. Inne działki nie są ruszane."
+  },
+  "dining_tables": {
+    "title": "Stoły jadalniane",
+    "p01": "Stoły jadalniane mają w menu dwie osobne akcje. “Stół kamerdynera: Przypisz / Cofnij” robi ze stołu własny stół kamerdynerów. “Stół domowników: Ustaw / Cofnij” robi z niego stół dla gospodarstwa.",
+    "p02": "Stół jadalniany gospodarstwa: stoły z tym włączonym to miejsca, gdzie kładzie się talerze, kawę, sok i wodę, i jedyne stoły, które sprawdza kontrola stołu. Możesz to włączyć dla więcej niż jednego stołu. Stół, który jest stołem jadalnianym gospodarstwa, nigdy nie jest traktowany jako stół kamerdynerów. Gdy jakiś jest ustawiony, talerze i napoje gospodarstwa trafiają tylko na niego: jeśli nie ma miejsca, zamówienie czeka i próbuje ponownie zamiast użyć innego stołu, a luźne danie znalezione przez kamerdynera też jest tam niesione.",
+    "p03": "Bez stołu jadalnianego gospodarstwa kamerdynerzy używają dowolnego stołu jadalnianego, który nie jest im przypisany (najbliższego z wystarczającą ilością miejsca), potem stołu barowego, stolika kawowego lub innej powierzchni. Jeśli stół jest pełny, używają innego nieprzypisanego stołu.",
+    "p04": "Stół kamerdynerów: gdy kamerdyner gotuje dla siebie, talerz trafia najpierw na stół przypisany jemu. Dla kogokolwiek innego przypisany stół jest pomijany, chyba że nic innego nie ma miejsca. Stół barowy nigdy nie dostaje akcji Stół jadalniany gospodarstwa."
+  },
+  "setting_the_table": {
+    "title": "Nakrywanie do stołu",
+    "p01": "Przed jakimkolwiek gotowaniem przygotowywany jest stół gospodarstwa. Dzieje się to przed każdym posiłkiem i zanim kamerdyner ugotuje dla jednej głodnej osoby.",
+    "p02": "Najpierw kamerdyner przegląda wszystko na stole gospodarstwa: jedzenie, które jest jeszcze pełne, trafia do lodówki, wszystko inne (resztki, zepsute jedzenie, stare napoje) jest sprzątane. Potem, jeśli gra oferuje czyszczenie stołu, sam stół jest wycierany.",
+    "p03": "Gotowanie i napoje czekają, aż stół będzie gotowy. Gdy posiłek zostanie przejęty przez kamerdynera, inny kamerdyner może zacząć napoje. Jedzenie na stole kamerdynerów jest zostawiane w spokoju, a talerz, którego ktoś jeszcze nie zjadł, nie jest sprzątany, gdy kamerdyner gotuje dla innej głodnej osoby. Jedzenie i napoje, które kamerdyner postawił w ciągu ostatnich 30 minut gry, też są zostawiane w spokoju, więc kontrola stołu nigdy nie sprząta świeżego posiłku."
+  },
+  "free_time_and_exercise": {
+    "title": "Czas wolny i ćwiczenia",
+    "p01": "Kamerdyner, który nie ma już nic do roboty, spędza trochę czasu wolnego w pomieszczeniach przypisanych mu obiektów: siedzisk, regałów, stołów i sprzętu do ćwiczeń, a także innych rzeczy w tych pomieszczeniach, jak telewizor, głośniki lub komputer. Sprawdza, jakie akcje obiekt naprawdę oferuje, wybiera jedną losowo i przestaje po minucie lub dwóch.",
+    "p02": "Sprzęt do ćwiczeń, który przypiszesz kamerdynerowi, jest używany do ćwiczeń w czasie wolnym: joga i pompki na macie, bieganie na bieżni, wyciskanie na ławce, wiosłowanie, podciąganie, przysiady, hantle i worki z piaskiem.",
+    "p03": "Gdy nic nie jest przypisane, używają tylko najbliższych siedzisk, regałów i telewizorów. Głośniki są używane tylko w pomieszczeniu, które ma przypisane obiekty."
+  },
+  "idle_safeguards": {
+    "title": "Zabezpieczenia bezczynności",
+    "p01": "Gdy kamerdyner nie ma nic do roboty, pozostała poza (na przykład utknięcie w podciąganiu) jest resetowana, a taca, danie lub każdy inny przedmiot, który wciąż niesie, jest odkładany lub wyrzucany. Dziecko jest zamiast tego odkładane.",
+    "p02": "Mózg zapobiega też rozpoczęciu czasu wolnego, gdy kamerdyner ma jeszcze coś do dokończenia, na przykład właśnie zrobiony woreczek z nasionami. Akcje, które gra sama rozpoczyna u kamerdynera i które nie są częścią jego pracy, mogą być w ten sposób anulowane.",
+    "p03": "Zanim kamerdyner zatrzyma się z powodu głodu, toalety lub choroby, najpierw zajmuje się tym, co trzyma w rękach: kubek lub talerz niesiony do stołu jest dostarczany, a narzędzie, mop, talerz lub inny przedmiot jest odkładany."
+  },
+  "babysitting": {
+    "title": "Opieka nad dziećmi",
+    "p01": "Gdy Opieka nad dziećmi jest Wł., kamerdynerzy karmią niemowlęta i małe dzieci, zmieniają pieluchy i sprzątają po nich. Zwykły system opiekunki nadal działa: gdy opiekunka jest w domu, kamerdynerzy zostawiają jej opiekę nad dzieckiem.",
+    "p02": "Gdy Opieka nad dziećmi jest Wył., kamerdyner całkowicie trzyma się z dala od opieki nad dziećmi: jeśli gra sama rozpocznie u niego interakcję z małym dzieckiem lub niemowlęciem (na przykład z autonomii inteligentnych Zoi), zostaje ona anulowana."
+  },
+  "households": {
+    "title": "Gospodarstwa domowe",
+    "p01": "Aplikacja pokazuje tylko kamerdynerów zatrudnionych przez gospodarstwo, którym grasz w tej chwili. Kamerdynerzy z innych gospodarstw nigdy nie są pokazywani i nigdy nie pracują dla ciebie.",
+    "p02": "Gdy przełączysz się na inną działkę lub gospodarstwo, kamerdynerzy od razu zapominają obiekty poprzedniej działki, więc nikt nie idzie w stronę obiektu, którego nie ma na działce, na której grasz."
+  },
+  "staff_needs_and_sleep": {
+    "title": "Potrzeby personelu i sen",
+    "p01": "Kamerdynerzy mają potrzeby. Gdy wszyscy członkowie gospodarstwa są przytomni, ich energia, sen i zabawa są utrzymywane, ale głód i toaleta nie. Gdy wszyscy śpią, oni też śpią.",
+    "p02": "Głodny kamerdyner (50% lub mniej) zatrzymuje się i je. Po przebudzeniu bierze prysznic i zakłada ubranie robocze. Chory kamerdyner szuka apteczki."
+  }
+}

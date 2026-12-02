@@ -1,0 +1,212 @@
+{
+  "what_is_majordomo": {
+    "title": "Cos'è Majordomo?",
+    "p01": "Majordomo ti permette di assumere personale domestico da un'app in stile telefono. Uomini e donne vengono mostrati entrambi con il titolo di Maggiordomo.",
+    "p02": "Il personale è composto da NPC, non da membri della famiglia. Restano nella casa in cui sono stati assunti, indossano un abbigliamento predefinito, hanno bisogni come qualsiasi altro Zoi e non interrompono mai gli altri Zoi con conversazioni."
+  },
+  "first_steps": {
+    "title": "Primi passi",
+    "p01": "Benvenuto in Majordomo. Questo mod ti permette di avere dei maggiordomi in casa. Si occupano del lavoro pesante della gestione domestica, dalla cucina e dalle pulizie al bucato e all'intrattenimento per i tuoi eventi. I maggiordomi hanno dei bisogni, proprio come i membri della tua famiglia, quindi prepara la casa ad accoglierli.",
+    "p02": "Di cosa ha bisogno il tuo lotto: un letto per ogni maggiordomo; un tavolo con una sedia per maggiordomo per i loro pasti (una piccola stanza del personale è l'ideale); il tavolo dove mangia la tua famiglia; una cucina con fornello, frigorifero e lavandino; un bagno con water e doccia; e denaro, perché ogni maggiordomo riceve $1.000 ogni giorno alle 00:00. Se il nucleo familiare non può pagare, quel maggiordomo e tutti quelli assunti dopo di lui si licenziano.",
+    "p03": "Passo 1. Assumi i maggiordomi. Premi Ctrl+M, poi Assumi. Si possono assumere solo Giovani adulti e Adulti senza lavoro e senza partner, e un nucleo familiare può avere fino a 4 maggiordomi.",
+    "p04": "Passo 2. Dai loro un letto. Apri il menu di un letto e scegli “Letto del maggiordomo: Assegna / Rimuovi”. Senza un letto assegnato usano uno libero: prima il proprio, poi un letto singolo senza proprietario, poi un matrimoniale senza proprietario e, come ultima risorsa, un letto condiviso con un altro maggiordomo.",
+    "p05": "Passo 3. Dai loro un tavolo. Apri il menu di un tavolo e scegli “Tavolo del maggiordomo: Assegna / Rimuovi”. Aggiungi una sedia per maggiordomo (4 maggiordomi stanno a un tavolo piccolo). I maggiordomi consumano qui i propri pasti. Senza un tavolo assegnato, usano un qualsiasi tavolo da pranzo del lotto.",
+    "p06": "Passo 4. Scegli il tavolo della famiglia. Apri il menu del tavolo dove vuoi che vengano serviti cibo e bevande del nucleo familiare e scegli “Tavolo della famiglia: Imposta / Rimuovi”. Puoi impostare più di un tavolo. Piatti e bevande per il nucleo familiare vanno solo lì. Lascia abbastanza spazio intorno al tavolo per i maggiordomi (da 3 a 4 caselle dagli altri mobili) e non mettere vicino altre superfici che possano ricevere cibo o bevande.",
+    "p07": "Passo 5. Imposta le regole. Nell'app, spunta piatti e bevande nella pagina Ricette, imposta gli orari dei pasti nella pagina Orari e controlla i compiti di ogni maggiordomo nella sua pagina Gestisci (cucina, bar, pulizie, bucato, riparazioni, giardinaggio, cura dei bambini).",
+    "p08": "Tipi di assegnazione. “Letto del maggiordomo: Assegna / Rimuovi” e “Tavolo del maggiordomo: Assegna / Rimuovi” sono il letto e il tavolo propri dei maggiordomi (passi 2 e 3). “Tavolo della famiglia: Imposta / Rimuovi” è il tavolo della famiglia (passo 4). “Ancora del maggiordomo: Assegna / Rimuovi” si usa su sedute, librerie, docce, vasche, water e attrezzi da palestra: nel tempo libero i maggiordomi usano anche gli altri oggetti della stanza, come la TV, gli altoparlanti o un computer. “Incarico fisso: Esibizione Sì/No” e “Incarico fisso: Servi al bar Sì/No” danno al maggiordomo una postazione (strumenti, microfoni, tavoli da DJ, il dispenser di bevande miste): chi ha una postazione resta lì e se ne va solo per i bisogni personali. “Tavolo degli attrezzi: Assegna / Rimuovi” imposta il tavolo per gli attrezzi agricoli.",
+    "p09": "Sonno. I maggiordomi dormono nel letto assegnato o, se manca, in uno libero. Vanno a letto quando dorme la tua famiglia (non prima delle 22:00) e si svegliano 2 ore prima della colazione, mai dopo le 05:00 (al più presto alle 03:00). Dopo il risveglio fanno la doccia e indossano gli abiti da lavoro.",
+    "p10": "Mangiare. I maggiordomi affamati si fermano e mangiano, quindi dai loro un tavolo con le sedie (passo 3). Quando un membro del nucleo familiare ha fame (60% o meno), un maggiordomo gli cucina una porzione singola di qualcosa che gli piace.",
+    "p11": "Intrattenimento. Assegna come ancore attrezzi da palestra, librerie e sedute. Quando non hanno nulla da fare, i maggiordomi passano un po' di tempo libero in quelle stanze e usano gli altri oggetti, come la TV, gli altoparlanti o un computer. Senza assegnazioni usano solo le sedute, le librerie e le TV più vicine.",
+    "p12": "I più piccoli. Con la cura dei bambini attiva, i maggiordomi danno da mangiare a neonati e bambini piccoli, cambiano i pannolini e riordinano dopo di loro. Quando c'è una babysitter in casa, lasciano a lei la cura dei piccoli.",
+    "p13": "Colture. Con il giardinaggio attivo, i maggiordomi si prendono cura degli appezzamenti del lotto. Assegna un tavolo degli attrezzi vicino agli appezzamenti (“Tavolo degli attrezzi: Assegna / Rimuovi”) perché vi lascino gli attrezzi. Tieni lontane le altre superfici, così i maggiordomi non posano gli attrezzi nel posto sbagliato.",
+    "p14": "I maggiordomi sanno cosa ti piace. A colazione, pranzo e cena cucinano uno dei piatti che hai spuntato nella pagina Ricette e lo servono al tavolo del nucleo familiare. Ogni volta che un membro del nucleo familiare ha fame, cucinano qualcosa che gli piace.",
+    "p15": "Perché il mio maggiordomo non fa qualcosa? Controlla: l'interruttore del compito nella sua pagina Gestisci è disattivato; non c'è nessun oggetto assegnato in quella stanza; il tavolo del nucleo familiare non ha posto libero o altre superfici vicine sono d'intralcio (passo 4); il maggiordomo ha una postazione “Incarico fisso” (finché una postazione è attiva, i compiti normali sono disattivati). Se è davvero bloccato, premi Ripara nella sua pagina Gestisci. È un salvataggio d'emergenza: ferma ciò che sta facendo e reimposta posizione, bonus, programma e abiti, mantenendo letti, oggetti e impostazioni.",
+    "p16": "Ordini per gli eventi. Organizzi una festa? Premi Ordine in cima alla pagina dei maggiordomi. Usa “Pulisci la casa” prima che arrivino gli ospiti e “Esibizione personale” per far cantare, ballare o suonare un maggiordomo per uno Zoi. Non si possono fare ordini 2 ore prima della colazione e 1 ora prima di pranzo e cena.",
+    "p17": "Hai un'agenda fitta che ti tiene sempre in movimento? Lascia che i maggiordomi si prendano cura di te e della tua famiglia!"
+  },
+  "opening_and_closing_the_app": {
+    "title": "Aprire e chiudere l'app",
+    "p01": "Premi Ctrl+M per aprire l'app. Non si apre mai da sola e funziona solo durante il gioco.",
+    "p02": "Il pulsante X la chiude. La finestra si nasconde mentre sei nel menu di pausa, nelle impostazioni o in una schermata di caricamento. Trascina la barra del titolo per spostare la finestra."
+  },
+  "how_do_i_hire_a_butler": {
+    "title": "Come assumo un maggiordomo?",
+    "p01": "Apri la pagina Maggiordomi e premi Assumi. L'elenco mostra ogni Zoi che può essere assunto: giovani adulti e adulti senza lavoro e senza partner. L'elenco viene letto pagina per pagina e continua a funzionare anche se il nome di un luogo contiene un apostrofo.",
+    "p02": "Usa i filtri Tutti, Uomini e Donne per filtrare l'elenco, poi premi Assumi accanto allo Zoi che vuoi."
+  },
+  "how_many_butlers_can_i_have": {
+    "title": "Quanti maggiordomi posso avere?",
+    "p01": "Un nucleo familiare può avere fino a 4 maggiordomi. Il contatore accanto a Maggiordomi mostra quanti ne hai, per esempio 2 / 4.",
+    "p02": "Quando arrivi a 4, il pulsante Assumi diventa grigio. Licenzia un maggiordomo per liberare un posto."
+  },
+  "limits_and_safeguards": {
+    "title": "Limiti e salvaguardie",
+    "p01": "Chi può essere assunto: solo giovani adulti e adulti senza lavoro e senza partner. Bambini, adolescenti e anziani non compaiono nell'elenco di assunzione. Una famiglia può avere al massimo 4 maggiordomi, e i maggiordomi lavorano solo per la famiglia e il lotto che stai giocando.",
+    "p02": "Il personale lavora per la famiglia, quindi non ha né lavoro né scuola: qualsiasi lavoro o scuola di uno Zoi viene lasciato al momento dell'assunzione, e il mod lo mantiene così.",
+    "p03": "Salvaguardia dell'età: se un adolescente o qualcuno più giovane finisce nel personale (qualcuno ringiovanito, o assunto prima che esistesse questo controllo), il mod lo fa crescere a giovane adulto in circa 30 secondi. Gli adolescenti hanno lo stato di studente, e il gioco invita gli studenti a eventi scolastici come il ballo di fine anno. Questi eventi hanno la precedenza sull'orario del maggiordomo e lo portano fuori dal lotto, rovinando il suo lavoro.",
+    "p04": "Salvaguardia dello stato perso: ogni 30 secondi, e appena si carica un salvataggio, il mod controlla il personale. Un maggiordomo che ha perso l'effetto da maggiordomo lo riottiene. A uno che ha perso l'orario di permanenza viene interrotta l'azione, viene riportato nel lotto e riceve di nuovo gli effetti. I maggiordomi che hanno ancora l'effetto ma sono spariti dall'elenco dell'app vengono registrati di nuovo, in silenzio.",
+    "p05": "Eventi del gioco: se il gioco trattiene un maggiordomo per un evento (ad esempio un ballo di fine anno), il mod non può annullarlo. Aspetta che l'evento finisca e poi il maggiordomo torna al lavoro da solo.",
+    "p06": "Velocità del gioco: i maggiordomi seguono la velocità del gioco e aspettano mentre il gioco è in pausa. I loro timer tengono il passo fino a x6; oltre non accelerano più, quindi alle velocità più alte un maggiordomo può reagire a un'azione terminata un po' più tardi del gioco stesso.",
+    "p07": "Pulsante Ripara: nella pagina di gestione di un maggiordomo, Ripara è un soccorso d'emergenza per un maggiordomo bloccato. Interrompe ciò che sta facendo, ripristina la posizione (sul posto se è nel lotto, e riportato nel lotto solo se non lo è), lascia qualsiasi lavoro o scuola, lo fa crescere se serve, restituisce gli effetti da maggiordomo, ricollega l'orario di permanenza e rimette l'abbigliamento da lavoro. Letti, oggetti e impostazioni restano invariati."
+  },
+  "how_do_i_fire_a_butler": {
+    "title": "Come licenzio un maggiordomo?",
+    "p01": "Apri Gestisci sul maggiordomo, premi Licenzia e conferma con Sì. Il maggiordomo viene rimosso in modo pulito e smette di lavorare per il tuo nucleo familiare.",
+    "p02": "Un maggiordomo che muore o scompare in altro modo dal mondo viene rimosso automaticamente dal tuo personale (non conta come dimissioni): il posto si libera, non viene più pagato alcun salario e un messaggio ti avvisa. Il cervello aspetta circa 90 secondi di assenza del maggiordomo prima di farlo, quindi un reset o una schermata di caricamento non rimuovono mai nessuno."
+  },
+  "daily_wage": {
+    "title": "Paga giornaliera",
+    "p01": "Ogni maggiordomo riceve $1,000 al giorno alle 00:00. Il denaro esce dal nucleo familiare che stai giocando e va nei fondi personali del maggiordomo, così può pagare ciò che prepara.",
+    "p02": "I maggiordomi vengono pagati nell'ordine in cui sono stati assunti. Se il nucleo familiare non può pagare l'intero salario di un maggiordomo, quel maggiordomo e tutti quelli dopo di lui si licenziano quella notte: un messaggio dice chi si è licenziato e perché (mancanza di fondi), il maggiordomo dice \"No pay, no work!\" sopra la testa e lascia il lotto.",
+    "p03": "Un maggiordomo assunto durante il giorno viene pagato per la prima volta alla successiva 00:00. Vengono pagati solo i maggiordomi del lotto che stai giocando. Se il tempo salta più mezzanotti, viene addebitata la paga di un solo giorno."
+  },
+  "duties_and_switches": {
+    "title": "Compiti e interruttori",
+    "p01": "Gestisci, scheda Compiti, colonna sinistra: Cucina, Bartending, Pulizie, Bucato. Colonna destra: Chiamare a tavola (accanto a Cucina), Riparazioni, Giardinaggio e Babysitting. Ogni maggiordomo segue i propri interruttori, quindi uno può cucinare mentre un altro fa solo le pulizie.",
+    "p02": "Un compito Spento viene saltato completamente da quel maggiordomo. Gli interruttori sono salvati per maggiordomo e mantengono i valori quando cambia il layout.",
+    "p03": "Le assegnazioni fisse seguono subito le tue modifiche: quando attivi o disattivi un'azione fissa, cambi le attività che può usare (per esempio cantare) o contrassegni un oggetto per essa, il maggiordomo lascia quello che sta facendo, anche nel mezzo di una canzone o di un lavoretto, e va dritto alla nuova impostazione. Il sonno e i bisogni urgenti (fame, bagno, doccia) non vengono interrotti: la modifica viene applicata appena hanno finito. Le impostazioni di un altro maggiordomo non lo spostano mai."
+  },
+  "fixed_assignment": {
+    "title": "Incarico fisso",
+    "p01": "Gestisci, Incarico fisso: ogni maggiordomo può avere un incarico: Cantare canzoni, Esibirsi come DJ, Gestire il bar, Suonare Chitarra, Suonare Chitarra elettrica, Suonare Pianoforte a coda, Suonare Sintetizzatore, Suonare Batteria. Tutti sono disattivati per impostazione predefinita. Un maggiordomo con un incarico resta lì e se ne va solo per bisogni personali (fame, bagno, sonno, doccia, malattia), poi torna. I compiti normali sono disattivati finché un incarico è attivo.",
+    "p02": "Scegli gli oggetti dal menu di un oggetto: Incarico fisso: Esibizione Sì/No (microfono, tavolo da DJ, strumenti) o Incarico fisso: Servi al bar Sì/No (Distributore di drink misti). Si può segnare qualsiasi numero di oggetti. Il maggiordomo va all'oggetto segnato libero più vicino per il suo incarico. Se il segno viene tolto o l'oggetto eliminato, ne trova un altro, e se non ne resta nessuno torna ai compiti normali.",
+    "p03": "Gestire il bar: il barista tiene un drink misto per ogni giovane adulto o più grande sul lotto e un'acqua per tutti i più piccoli. Il lotto sono i membri del nucleo familiare che sono in casa più i visitatori; neonati e personale non contano. Conta le bevande già presenti su qualsiasi tavolo e prepara solo quelle mancanti, e quando ce ne sono abbastanza aspetta al bar.",
+    "p04": "I drink misti e le acque vengono messi sul bancone dove si trova il Distributore di drink misti. L'acqua viene dal Distributore di bevande più vicino al Distributore di drink misti, poi dai frigoriferi e poi dai lavandini. Finché un barista è al bar, il Distributore di drink misti è chiuso agli altri maggiordomi."
+  },
+  "cooking_and_meals": {
+    "title": "Cucina e pasti",
+    "p01": "All'ora di Colazione, Pranzo e Cena (impostata nella pagina Orari) un maggiordomo sceglie uno dei piatti spuntati nella pagina Ricette, cucina un piatto per la famiglia per i membri del nucleo familiare presenti sul lotto e lo serve al tavolo da pranzo del nucleo familiare. Un maggiordomo cucina anche una porzione singola, scelta in base a ciò che piace alla persona, per un membro del nucleo familiare la cui fame è al 60% o meno.",
+    "p02": "Non si cucina nulla finché il tavolo non è pronto: prima il controllo del tavolo (vedi Apparecchiare la tavola), poi il pasto. Le bevande aspettano che il cibo sia sul tavolo, così nessuno si contende un posto. Un maggiordomo usa solo un frigorifero che nessun altro sta usando.",
+    "p03": "Con Chiamare a tavola Attivo, il maggiordomo che ha preparato un piatto chiama quella persona a mangiarlo, ma solo quando è sveglia e sul lotto. I piatti vengono offerti solo alla persona per cui sono stati preparati. Il cibo avariato e i piatti usati vengono puliti, e il cibo che si guasta in fretta va in frigorifero.",
+    "p04": "Tutto ciò che un maggiordomo prepara (piatti, caffè, succo, acqua e cocktail, compresi quelli preparati dalla cucina del gioco stesso) viene portato a qualità Superb quando è messo in tavola.",
+    "p05": "Se il gioco rifiuta di avviare un piatto, il maggiordomo va ai fornelli con il vassoio e mette invece sul tavolo porzioni singole di quel piatto. Non viene buttato nulla."
+  },
+  "drinks": {
+    "title": "Bevande",
+    "p01": "Ogni pasto è accompagnato da bevande: caffè per gli amanti del caffè, succo per i vegetariani e acqua per tutti gli altri. Una bevanda viene scelta a caso tra quelle spuntate nel suo menu della pagina Ricette.",
+    "p02": "Le bevande vengono preparate una alla volta, dopo che il cibo è sul tavolo, e portate su un vassoio al tavolo da pranzo del nucleo familiare. Ogni maggiordomo annuncia la sedia verso cui va, così gli altri ne usano un'altra, e un bicchiere finito accanto al tavolo viene ripreso e rimesso.",
+    "p03": "Servi le bevande è un giro separato all'Orario di servizio: ogni giovane adulto o più grande riceve un cocktail e tutti gli altri ricevono acqua. I maggiordomi contano prima le acque e i cocktail già fuori e preparano solo quelli che mancano. Se un maggiordomo è assegnato al bar, il giro viene saltato: il barista tiene il bar rifornito.",
+    "p04": "Quando un maggiordomo prende l'acqua e nessuno gestisce il bar, la prende dal Distributore di bevande più vicino a lui. Se non ce n'è nessuno, cerca i frigoriferi e poi i lavandini.",
+    "p05": "Con Chiamare a tavola Attivo, il maggiordomo che ha preparato le bevande chiama anche le persone a berle: quando cocktail o acque vengono posati, ogni membro del nucleo familiare e visitatore sveglio sul lotto (cocktail per giovani adulti e più grandi, acqua per i più giovani) viene invitato a bere la bevanda più vicina a sé. Lo Zoi che stai giocando non viene mai chiamato, e la stessa persona viene chiamata per lo stesso tipo di bevanda al massimo una volta ogni 2 ore di gioco, così un bar rifornito non la fa bere tutto il giorno."
+  },
+  "cleaning_laundry_and_repairs": {
+    "title": "Pulizie, bucato e riparazioni",
+    "p01": "I maggiordomi puliscono prima il punto sporco più vicino, stanza per stanza e piano per piano. Spazzano, lavano i pavimenti, puliscono, lavano i piatti, fanno il bucato e portano via il cibo avariato.",
+    "p02": "Riparano anche gli oggetti rotti e rimettono a nuovo quelli consumati, dal più vicino. La casa viene ricontrollata circa ogni due minuti, quindi un oggetto appena rotto viene notato in fretta e il maggiordomo libero più vicino lo ripara.",
+    "p03": "Cibo e bevande vecchi: ogni piatto, bicchiere, succo, caffè e bevanda che sta su un tavolo, un piano di lavoro o il bar da più di 2 ore di gioco viene gestito. Quelli avariati o mangiati a metà vengono buttati; uno pieno e non avariato va in frigorifero quando il gioco lo permette (una bevanda viene buttata). Il tempo si conta da quando il maggiordomo l'ha notato lì per la prima volta e ricomincia dopo il ricaricamento del gioco o della mod.",
+    "p04": "Un maggiordomo non mangia mai cibo avariato: se porta un piatto avariato viene buttato, e se il gioco avvia una catena di azioni per mangiare su un piatto avariato il maggiordomo la interrompe e butta il piatto.",
+    "p05": "Un frigorifero che contiene cibo avariato viene pulito per primo, prima che qualcuno cucini o ne prenda del cibo. Se un frigorifero continua a mostrare l'odore di avariato anche se non c'è più nulla da pulire, i maggiordomi lo resettano da soli.",
+    "p06": "I maggiordomi controllano anche i bidoni pieni e portano fuori la spazzatura. Tieni all'esterno un grande bidone dove possano mettere i sacchi.",
+    "p07": "I maggiordomi non eliminano mai oggetti. Puliscono solo ciò che il mod ha messo da sé e i resti di tutti i giorni, come libri e spazzatura, usando le azioni di pulizia del gioco."
+  },
+  "gardening": {
+    "title": "Giardinaggio",
+    "p01": "Con Giardinaggio Attivo, i maggiordomi si occupano degli appezzamenti agricoli del lotto che stai giocando. In quest'ordine: estirpare le erbacce (più appezzamenti infestati vengono sistemati in una volta), raccogliere i raccolti maturi, piantare gli appezzamenti vuoti, concimare e annaffiare quelli asciutti. Il maggiordomo tiene il raccolto nella propria tasca (vedi Inventario).",
+    "p02": "Semina: un appezzamento svuotato riceve la stessa coltura di prima; un appezzamento senza registro riceve un ortaggio casuale (pomodoro, carota, patata, patata dolce o mais). Il maggiordomo prepara un sacchetto di semi, lo raccoglie e pianta subito. Un appezzamento viene piantato solo quando tutti e quattro i suoi posti sono davvero vuoti, e un appezzamento è riservato al maggiordomo che sta preparando il suo sacchetto, quindi due maggiordomi non piantano mai lo stesso. Un sacchetto di semi non viene mai lasciato in giro: se non c'è un appezzamento libero, viene buttato.",
+    "p03": "La concimazione si fa una volta per coltura, un appezzamento alla volta, e costa al maggiordomo 3 Mew. L'annaffiatura si fa su tutti gli appezzamenti insieme, con un annaffiatoio che il maggiordomo raccoglie o prepara. Il giardinaggio ha un proprio ritmo veloce: il passo successivo in giardino inizia circa mezzo secondo dopo il precedente.",
+    "p04": "La semina è sorvegliata: un maggiordomo pianta solo con l'azione di semina ad area, e solo su un appezzamento i cui quattro posti sono vuoti. Se il gioco avvia qualsiasi altra semina su un maggiordomo (l'azione del singolo seme, che riempie anche il posto centrale di un appezzamento, o la semina su un appezzamento che ha già colture), viene annullata subito, così le colture non vengono mai piantate una sopra l'altra."
+  },
+  "inventory": {
+    "title": "Inventario",
+    "p01": "Nell'elenco Maggiordomi, un maggiordomo la cui tasca contiene oggetti mostra un pulsante Inventario accanto a Gestisci (è nascosto quando la tasca è vuota). Elenca ciò che il maggiordomo trasporta, per esempio il raccolto, con nomi nella lingua del tuo gioco.",
+    "p02": "Ritira sposta un oggetto, o Ritira tutto sposta tutti gli oggetti, nella tasca dello Zoi che stai giocando e li rimuove dal maggiordomo. Scarta e Scarta tutto eliminano gli oggetti. Non si bara: gli oggetti vengono davvero spostati tra i due inventari."
+  },
+  "schedule": {
+    "title": "Orari",
+    "p01": "La pagina Orari imposta gli orari di Colazione, Pranzo e Cena per tutto il nucleo familiare. Tutti i maggiordomi la seguono per i compiti che hanno attivato.",
+    "p02": "Colazione, Pranzo e Cena hanno ciascuno un interruttore Attivo/Spento. Un pasto Spento non viene preparato affatto (anche le bevande del mattino che accompagnano la colazione vengono saltate), ma i maggiordomi cucinano comunque per chiunque abbia fame. La preparazione della colazione inizia 2 ore prima dell'orario, e quella di pranzo e cena 1 ora prima. Servi le bevande ha un proprio Orario di servizio e non inizia in anticipo.",
+    "p03": "La Colazione può essere impostata dalle 05:00 alle 11:00, il Pranzo dalle 12:00 alle 15:00, la Cena dalle 18:00 alle 23:00 e l'Orario di servizio dalle 12:00 alle 23:00. Se la colazione è presto, la routine del mattino (sveglia, doccia, abiti da lavoro) inizia 2 ore prima, quindi la sveglia più presto è alle 03:00.",
+    "p04": "I piatti di ogni pasto si scelgono nella pagina Ricette."
+  },
+  "recipes_page": {
+    "title": "Pagina Ricette",
+    "p01": "Il pulsante Ricette della pagina principale apre i piatti e le bevande che preparano i maggiordomi. Per Colazione, Pranzo e Cena, spunta i piatti per la famiglia che possono cucinare: all'ora del pasto uno dei piatti spuntati viene scelto a caso, cucinato per i membri del nucleo familiare presenti sul lotto e servito al tavolo da pranzo del nucleo familiare. Se non ne è spuntato nessuno, i maggiordomi cucinano come prima. I piatti che richiedono ingredienti dell'inventario non vengono proposti.",
+    "p02": "Sotto i piatti ci sono tre menu: Caffè, Succhi e Drink misti. Tutte le bevande che i maggiordomi preparano provengono da qui. Premi + per aprire un menu e - per chiuderlo. Un punto acceso significa che i maggiordomi possono preparare quella bevanda; spento, che non la preparano mai. Tra le bevande accese ne viene scelta una a caso.",
+    "p03": "I nomi delle bevande sono mostrati nella lingua del tuo gioco."
+  },
+  "orders": {
+    "title": "Ordini",
+    "p01": "Premi il pulsante “Ordine” in cima alla pagina dei maggiordomi, accanto a “Assumi”, “Orari”, “Ricette” e “Oggetti”. Gli ordini sono compiti singoli che dai ai maggiordomi al momento. Può essere in corso un solo ordine alla volta. La pagina ha tre sezioni: “Pulire”, “Esibizione personale” e “Cibo e bevande”.",
+    "p02": "“Pulisci la casa”: tutti i maggiordomi disponibili partecipano e l'intero terreno viene controllato in cerca di polvere. Due maggiordomi non vengono mai mandati a pulire la stessa polvere. “Pulisci la mia stanza”: un maggiordomo disponibile pulisce la stanza del letto assegnato allo Zoi che stai giocando. Se quello Zoi non ha un letto assegnato, l'ordine viene rifiutato e compare un messaggio. Se parte della polvere non si può rimuovere, l'ordine termina come “Completato (un po' di polvere non si è potuta rimuovere)”. Un ordine che dura più di un'ora di gioco viene interrotto per tempo scaduto.",
+    "p03": "“Esibizione personale”: scegli un maggiordomo (o “Qualsiasi maggiordomo disponibile”), un vestito, lo Zoi per cui esibirsi (di default lo Zoi che stai giocando) e un'attività: “Musica di strada”, “Danza” o “Serenata”. Gli strumenti e gli altri oggetti attivati con “Incarico fisso” (per esempio suonare la chitarra o cantare) vengono aggiunti alle attività quando sono disponibili: il maggiordomo va fino all'oggetto e lo usa. “Musica di strada” è uno stile alla volta (“Canzone” di default, più rap, R&B, jazz, rock e chitarra). Per “Danza” e “Serenata” puoi sceglierne più d'uno: ogni volta ne viene scelto uno a caso, e se non ne scegli nessuno vanno bene tutti. Concludi con “Inizia l'esibizione”.",
+    "p04": "Il maggiordomo va dallo Zoi, si mette davanti a lui e si esibisce. Non viene liberato prima di averlo raggiunto. Una volta arrivato resta dov'è e non lo segue più. L'esibizione termina quando lo Zoi cambia piano, passa dall'interno all'esterno (o viceversa) o quando premi “Termina l'esibizione”. Mentre è in corso puoi cambiare attività e stile, e la modifica vale subito. Il maggiordomo tiene il vestito scelto fino alla fine dell'esibizione.",
+    "p05": "Non si possono fare ordini poco prima di un pasto programmato: 2 ore prima della colazione e 1 ora prima di pranzo e cena, così i maggiordomi possono cucinare. In quel caso compare un messaggio. L'ordine corrente mostra il suo stato (“In attesa di un maggiordomo libero”, “In corso”), chi partecipa e chi l'ha fatto, e si ferma con “Annulla ordine”. Gli ordini finiti vanno in “Cronologia”: “Elimina” ne rimuove uno e “Elimina tutto” svuota l'elenco."
+  },
+  "food_and_drinks_orders": {
+    "title": "Ordini di cibo e bevande",
+    "p01": "Gli ordini di cibo e bevande ti permettono di chiedere un pasto, delle bevande e un dolce per qualsiasi Zoi della tua famiglia o per un visitatore sul lotto. Premi “Ordine” in cima alla pagina dei maggiordomi e apri “Cibo e bevande”. Come per gli altri ordini, non se ne può inviare uno nuovo mentre un altro è in corso o poco prima di un pasto programmato.",
+    "p02": "Fare un ordine. Scegli uno Zoi da “Aggiungi uno Zoi...” o premi “Aggiungi tutti”. Ogni Zoi ha la sua scheda, e “Rimuovi” lo toglie dall'elenco. Su ogni scheda scegli un “Pasto”, una “Bevanda 1”, una “Bevanda 2” e un “Dolce”; ognuno può restare su “Nessuna selezione”. I menu a discesa hanno una casella di ricerca per filtrare categorie, bevande e piatti, e torte, teglie e crostate intere sono segnate come “intero”. “Per preferenza” lascia che i maggiordomi scelgano qualcosa che allo Zoi piace, in base alle sue preferenze (il caffè viene prima delle verdure, perché le verdure comprendono anche i piatti vegani). Premi “Invia ordine” per inviarlo, oppure “Svuota elenco” per svuotare le schede.",
+    "p03": "Gli ordini vengono inviati appena sono pronti, dove si trova lo Zoi. Se uno Zoi lascia il lotto, il suo ordine viene annullato.",
+    "p04": "Chi lo prepara. Ogni elemento di un ordine è preparato da un maggiordomo diverso, nello stesso momento. I pasti vengono cucinati, le bevande preparate, e gli elementi già pronti (come bibite, torte semplici e crostate) vengono presi direttamente dal bancone, esattamente come ordinati. Un elemento ordinato non viene mai sostituito con un altro piatto. I maggiordomi devono avere attivi i compiti corrispondenti: Cucina per pasti e dolci, e Bartending per le bevande. Si usa anche la macchina del popcorn: ordina del popcorn e un maggiordomo lo prende dalla macchina e te lo porta. Se non c'è una macchina del popcorn, il popcorn viene preso direttamente dal bancone.",
+    "p05": "Dove viene consegnato. Ogni ordine ha un numero e il tavolo viene scelto per ogni Zoi: tutti gli elementi di uno Zoi in un ordine vanno allo stesso tavolo. Il maggiordomo prova, in quest'ordine: 1) un tavolo o un bancone abbastanza vicino allo Zoi con un posto libero, sullo stesso piano e dallo stesso lato (interno o esterno); i banconi del bar e i tavoli del bar contano come tavoli. 2) Un tavolino o un tavolo d'appoggio accanto allo Zoi con spazi liberi sul piano; diventa il suo tavolo per quell'ordine e non viene mai rimosso. 3) Un tavolo che il maggiordomo mette lì vicino: un tavolino basso piccolo solo per le bevande, un tavolo basso grande quando c'è del cibo. Viene messo nella stanza stessa dello Zoi, mai dietro un muro, in acqua o sopra altri oggetti, e sparisce da solo quando non resta più nulla sopra. 4) Se nessun tavolo ci sta perché lo spazio è stretto, cibo e bevande vanno nell'inventario (borsa) dello Zoi. Se lo Zoi è in acqua, i maggiordomi non entrano mai: aspettano sulla terraferma lì vicino.",
+    "p06": "Un tavolo ti dà fastidio? Un tavolo messo in uno spazio stretto può bloccare il passaggio. Sparisce da solo quando non restano cibo o bevande. Puoi anche attraversarlo: clicca sul pavimento e scegli “Sposta qui”. Il tavolo è generato dal gioco, quindi questa azione ignora la sua collisione, cosa che muoversi con WASD non fa.",
+    "p07": "Stato. La pagina elenca gli “Ordini attuali” e una “Cronologia”. Ogni elemento mostra In attesa, In preparazione, In arrivo, Consegnato o Annullato, e i maggiordomi coinvolti mostrano “Esecuzione ordine” come compito. Un ordine si può annullare in qualsiasi momento. Un elemento viene annullato dal maggiordomo se non è stato possibile prepararlo o consegnarlo, e il motivo viene mostrato (“annullato da te”, “annullato: lo Zoi ha lasciato il lotto”, “annullato dal maggiordomo: nessuno poteva prepararlo”). “Elimina” rimuove una voce dalla cronologia e “Cancella cronologia” la svuota.",
+    "p08": "Protezione. Piatti e bevande sul tavolo di uno Zoi vengono conservati per 2 ore. Nessuno li sparecchia, li ripone o li getta in quel tempo, tranne il cibo avariato e i piatti vuoti. I maggiordomi non puliscono né spolverano mai un tavolo creato per un ordine.",
+    "p09": "Minori e alcol. Le bevande alcoliche (sotto “Altre bevande”) vengono sostituite con Acqua quando lo Zoi non è adulto; i Giovani adulti e oltre contano come adulti. L'alcol c'è solo nell'elenco degli ordini, non nei menu della pagina Ricette.",
+    "p10": "Risoluzione dei problemi. Non è comparso nessun tavolo: forse non c'era un posto libero nella stanza dello Zoi, quindi controlla il suo inventario, cibo e bevande potrebbero essere nella borsa. Manca un elemento: guarda nella “Cronologia”, viene annullato se nessun maggiordomo ha potuto prepararlo o consegnarlo, e il motivo viene mostrato. Una bevanda è Acqua invece di quella che hai scelto: lo Zoi non è adulto. Non viene preparato nulla: controlla che i maggiordomi abbiano i compiti Cucina e Bartending attivi. L'ordine è stato annullato: la cronologia dice se sei stato tu, se lo Zoi ha lasciato il lotto o se non è stato possibile prepararlo o consegnarlo.",
+    "p11": "Le ricette negli ordini di cibo e bevande non sono ancora state testate del tutto. Se una bevanda o un piatto non funziona, segnalalo come descritto nella pagina “Novità”."
+  },
+  "skills_tab": {
+    "title": "Scheda Abilità",
+    "p01": "Gestisci, scheda Abilità mostra le abilità che il maggiordomo ha allenato, con una barra del livello e il livello su 10. I nomi usano la lingua del tuo gioco.",
+    "p02": "Prima che un maggiordomo cucini, faccia un caffè o prepari un drink, l'abilità corrispondente (Cucina, Arte del caffè o Preparazione di bevande) viene portata al livello 10."
+  },
+  "customize_looks": {
+    "title": "Cambia aspetto",
+    "p01": "Gestisci, Cambia aspetto apre Crea uno Zoi per quel maggiordomo, così puoi cambiarne l'aspetto e i vestiti.",
+    "p02": "I maggiordomi indossano come abiti da lavoro l'outfit Formale che hai salvato in Crea uno Zoi. I costumi rimasti dalla vita precedente di uno Zoi (un'uniforme da addetto alle pulizie, da guardia o da pescatore, un costume da lavoro) nasconderebbero quell'outfit, quindi vengono rimossi automaticamente ogni volta che un maggiordomo cambia vestiti e durante il controllo regolare degli outfit."
+  },
+  "assigning_objects": {
+    "title": "Assegnare oggetti",
+    "p01": "Apri il menu di un oggetto e scegli Ancora del maggiordomo: Assegna / Rimuovi su letti, tavoli, sedute, librerie, docce, vasche, bagni e attrezzature da palestra (tappetini yoga, tapis roulant, panca piana, sbarra per trazioni, rack per squat, manubri, sacchi di sabbia e macchine da palestra).",
+    "p02": "Sui letti scegli invece “Letto del maggiordomo: Assegna / Rimuovi”, sui tavoli “Tavolo del maggiordomo: Assegna / Rimuovi”. Il tavolo della famiglia ha anche “Tavolo della famiglia: Imposta / Rimuovi” (vedi Tavoli da pranzo).",
+    "p03": "I maggiordomi dormono in un letto assegnato, usano la doccia, la vasca o il bagno assegnati più vicini, leggono a una libreria assegnata e mangiano a un tavolo assegnato. Senza nulla di assegnato scelgono normalmente. Gli oggetti assegnati decidono anche dove un maggiordomo passa il tempo libero (vedi Tempo libero ed esercizio).",
+    "p04": "Un tavolo assegnato ai maggiordomi è il loro tavolo: viene usato solo per i pasti dei maggiordomi stessi. I piatti e le bevande del nucleo familiare non vengono mai messi lì, a meno che non ci sia nessun altro tavolo con spazio."
+  },
+  "objects_page": {
+    "title": "Pagina Oggetti",
+    "p01": "Il pulsante Oggetti, accanto a Orari, elenca tutto ciò che è assegnato sul lotto che stai giocando: letti, tavoli, sedute, librerie, docce, vasche, bagni e attrezzature da palestra dei maggiordomi, e i tavoli impostati come Tavolo da pranzo del nucleo familiare.",
+    "p02": "Ogni voce mostra il nome dell'oggetto, il piano in cui si trova e a cosa è assegnato (Maggiordomi o Tavolo da pranzo del nucleo familiare). L'elenco scorre quando è lungo.",
+    "p03": "Rimuovi toglie quella singola assegnazione. Rimuovi tutto chiede conferma e poi toglie ogni assegnazione su questo lotto. Non viene eliminato nulla: i maggiordomi tornano a scegliere gli oggetti normalmente, e l'impostazione del tavolo del nucleo familiare viene cancellata come qualsiasi altra voce. Gli altri lotti non vengono toccati."
+  },
+  "dining_tables": {
+    "title": "Tavoli da pranzo",
+    "p01": "I tavoli da pranzo hanno due azioni separate nel menu. “Tavolo del maggiordomo: Assegna / Rimuovi” rende il tavolo proprio dei maggiordomi. “Tavolo della famiglia: Imposta / Rimuovi” lo rende il tavolo per il nucleo familiare.",
+    "p02": "Tavolo da pranzo del nucleo familiare: i tavoli con questa opzione attiva sono dove si mettono piatti, caffè, succo e acqua, e gli unici tavoli che il controllo della tavola esamina. Puoi attivarlo su più di un tavolo. Un tavolo che è il tavolo da pranzo del nucleo familiare non viene mai trattato come tavolo dei maggiordomi. Quando ne è impostato uno, piatti e bevande del nucleo familiare vanno solo su di esso: se non ha spazio, l'ordine aspetta e riprova invece di usare un altro tavolo, e anche un piatto abbandonato che un maggiordomo trova viene portato lì.",
+    "p03": "Senza un tavolo da pranzo del nucleo familiare, i maggiordomi usano qualsiasi tavolo da pranzo che non sia assegnato a loro (il più vicino con abbastanza spazio), poi il tavolo del bar, un tavolino o un'altra superficie. Se il tavolo è pieno usano un altro tavolo non assegnato.",
+    "p04": "Tavolo dei maggiordomi: quando un maggiordomo cucina per sé, il piatto va prima su un tavolo assegnato a lui. Per chiunque altro il tavolo assegnato viene saltato, a meno che nient'altro abbia spazio. Il tavolo del bar non riceve mai l'azione Tavolo da pranzo del nucleo familiare."
+  },
+  "setting_the_table": {
+    "title": "Apparecchiare la tavola",
+    "p01": "Prima di cucinare, la tavola del nucleo familiare viene preparata. Succede prima di ogni pasto e prima che un maggiordomo cucini per una persona affamata.",
+    "p02": "Prima un maggiordomo guarda tutto ciò che c'è sul tavolo del nucleo familiare: il cibo ancora intero va in frigorifero, tutto il resto (avanzi, cibo avariato, bevande vecchie) viene sparecchiato. Poi, se il gioco offre una pulizia del tavolo, il tavolo stesso viene pulito.",
+    "p03": "Cucina e bevande aspettano che la tavola sia pronta. Quando il pasto è stato preso in carico da un maggiordomo, un altro maggiordomo può iniziare le bevande. Il cibo su un tavolo dei maggiordomi viene lasciato stare, e un piatto che qualcuno non ha ancora mangiato non viene sparecchiato mentre un maggiordomo cucina per un'altra persona affamata. Anche il cibo e le bevande che un maggiordomo ha messo negli ultimi 30 minuti di gioco vengono lasciati stare, quindi un controllo della tavola non sparecchia mai un pasto fresco."
+  },
+  "free_time_and_exercise": {
+    "title": "Tempo libero ed esercizio",
+    "p01": "Un maggiordomo che non ha più nulla da fare passa un po' di tempo libero nelle stanze degli oggetti a lui assegnati: sedute, librerie, tavoli e attrezzature da palestra, più altre cose in quelle stanze come la TV, le casse o un computer. Controlla quali azioni l'oggetto offre davvero, ne sceglie una a caso e si ferma dopo un minuto o due.",
+    "p02": "Le attrezzature da palestra che assegni a un maggiordomo vengono usate per l'esercizio nel tempo libero: yoga e flessioni su un tappetino, corsa sul tapis roulant, panca piana, rematore, trazioni, squat, manubri e sacchi di sabbia.",
+    "p03": "Senza nulla di assegnato usano solo le sedute, le librerie e le TV più vicine. Le casse vengono usate solo in una stanza che ha oggetti assegnati."
+  },
+  "idle_safeguards": {
+    "title": "Salvaguardie di inattività",
+    "p01": "Quando un maggiordomo non ha nulla da fare, una posa rimasta (per esempio bloccato in una trazione) viene azzerata, e un vassoio, un piatto o qualsiasi altro oggetto che sta ancora portando viene riposto o buttato. Un neonato viene invece posato.",
+    "p02": "Il cervello impedisce anche che il tempo libero inizi mentre un maggiordomo ha ancora qualcosa da finire, come un sacchetto di semi appena preparato. Le azioni che il gioco avvia da solo su un maggiordomo e che non fanno parte del suo lavoro possono essere annullate in questo modo.",
+    "p03": "Prima che un maggiordomo si fermi per fame, bagno o malattia, si occupa prima di ciò che tiene in mano: un bicchiere o un piatto in viaggio verso il tavolo viene consegnato, e un attrezzo, un mocio, un piatto o qualsiasi altro oggetto viene messo via."
+  },
+  "babysitting": {
+    "title": "Babysitting",
+    "p01": "Con Babysitting Attivo, i maggiordomi danno da mangiare a neonati e bambini piccoli, cambiano i pannolini e puliscono dopo di loro. Il normale sistema di babysitter funziona ancora: quando una babysitter è in casa, i maggiordomi le lasciano la cura del bambino.",
+    "p02": "Con Babysitting Spento, un maggiordomo sta completamente fuori dalla cura dei bambini: se il gioco avvia da solo un'interazione con un bambino piccolo o un neonato su di lui (per esempio dall'autonomia degli Zoi intelligenti), viene annullata."
+  },
+  "households": {
+    "title": "Nuclei familiari",
+    "p01": "L'app mostra solo i maggiordomi assunti dal nucleo familiare che stai giocando in questo momento. I maggiordomi di altri nuclei familiari non vengono mai mostrati e non lavorano mai per te.",
+    "p02": "Quando passi a un altro lotto o nucleo familiare, i maggiordomi dimenticano subito gli oggetti del lotto precedente, così nessuno si dirige verso un oggetto che non è sul lotto che stai giocando."
+  },
+  "staff_needs_and_sleep": {
+    "title": "Bisogni del personale e sonno",
+    "p01": "I maggiordomi hanno dei bisogni. Quando tutti i membri del nucleo familiare sono svegli, la loro energia, il sonno e il divertimento vengono mantenuti, ma la fame e il bagno no. Quando tutti dormono, dormono anche loro.",
+    "p02": "Un maggiordomo affamato (50% o meno) si ferma e mangia. Dopo il risveglio fa la doccia e indossa gli abiti da lavoro. Un maggiordomo malato cerca un kit medico."
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "what_is_majordomo": {
+    "title": "What is Majordomo?",
+    "p01": "Majordomo lets you hire household staff from a phone-style app. Men and women are both shown with the title Butler.",
+    "p02": "Staff are NPCs, not family members. They stay in the house where they were hired, wear a default dress code, have needs like any other Zoi, and never interrupt other Zois with conversations."
+  },
+  "first_steps": {
+    "title": "First steps",
+    "p01": "Welcome to Majordomo. This mod lets you have butlers in your home. They do the heavy lifting of household management, from cooking and cleaning to laundry and entertainment for your events. Butlers have needs, just like your household members, so prepare your home to welcome them.",
+    "p02": "What your lot needs: a bed for each butler; a table with one chair per butler for their own meals (a small staff room is ideal); the table where your family eats; a kitchen with a stove, a fridge and a sink; a bathroom with a toilet and a shower; and money, because each butler is paid $1,000 every day at 00:00. If the household cannot pay, that butler and every butler hired after them quit.",
+    "p03": "Step 1. Hire your butlers. Press Ctrl+M, then “Hire”. Only Young Adults and Adults with no job and no partner can be hired, and a household can have up to 4 butlers.",
+    "p04": "Step 2. Give them a bed. Open the menu of a bed and choose “Butler Bed: Assign / Unassign”. Without an assigned bed they use a free one: first their own, then an unowned single bed, then an unowned double bed, and as a last resort a bed shared with another butler.",
+    "p05": "Step 3. Give them a table. Open the menu of a table and choose “Butler Table: Assign / Unassign”. Add one chair per butler (4 butlers fit at a small table). Butlers eat their own meals here. If no table is assigned, they use any dining table in your lot.",
+    "p06": "Step 4. Choose the family table. Open the menu of the table where the household's food and drinks should be served and choose “Household Table: Set / Unset”. You can set more than one table. Plates and drinks for the household go only there. Leave enough room around the table for butlers (3 to 4 grid squares from other furniture), and do not place other surfaces that can receive food or drinks close to it.",
+    "p07": "Step 5. Set the rules. In the app, tick the dishes and drinks on the “Recipes” page, set the meal times on the “Schedule” page and check each butler's duties on their “Manage” page (cooking, bartending, cleaning, laundry, repairs, gardening, babysitting).",
+    "p08": "Types of assignment. “Butler Bed: Assign / Unassign” and “Butler Table: Assign / Unassign” are the butlers' own bed and table (steps 2 and 3). “Household Table: Set / Unset” is the family table (step 4). “Butler Anchor: Assign / Unassign” goes on seats, bookshelves, showers, bathtubs, toilets and gym equipment: butlers also use the other objects in that room, such as the TV, speakers or a computer, in their free time. “Fixed Assignment: Perform On/Off” and “Fixed Assignment: Tend Bar On/Off” give a butler a post (instruments, microphones, DJ tables, the mixed drink dispenser): a butler with a post stays there and only leaves for personal needs. “Tool Table: Assign / Unassign” sets the table for farm tools.",
+    "p09": "Sleep. Butlers sleep in an assigned bed, or in a free one if none is assigned. They go to bed when your household sleeps (not before 22:00) and wake up 2 hours before breakfast, never later than 05:00 (the earliest is 03:00). After waking they shower and put on their work clothes.",
+    "p10": "Eating. Hungry butlers stop and eat, so give them a table with chairs (step 3). When a household member is hungry (60% or below), a butler cooks them a single portion of something they like.",
+    "p11": "Entertainment. Assign gym equipment, bookshelves and seats as anchors. With nothing to do, butlers spend a little free time in those rooms and use the other objects there, like the TV, speakers or a computer. With nothing assigned they only use the nearest seats, bookshelves and TVs.",
+    "p12": "The little ones. With babysitting on, butlers feed babies and toddlers, change diapers and clean up after them. When a babysitter is home, the butlers leave the baby care to her.",
+    "p13": "Crops. With gardening on, butlers look after the farm plots of your lot. Assign a tool table close to your farm plots (“Tool Table: Assign / Unassign”) so they can leave their tools there. Keep other surfaces away from it, so your butlers do not put their tools down in the wrong place.",
+    "p14": "Butlers know what you like. At breakfast, lunch and dinner they cook one of the dishes you ticked on the “Recipes” page and serve it at the household table. Whenever a household member is hungry, they cook something that person likes.",
+    "p15": "Why isn't my butler doing something? Check these: the duty switch on their “Manage” page is off; there is no assigned object in that room; the household table has no free place, or other surfaces next to it are in the way (step 4); the butler has a “Fixed Assignment” post (regular duties are off while a post is active). If a butler is really stuck, press “Fix” on their “Manage” page. It is an emergency rescue: it stops what they are doing and resets their position, buffs, schedule and outfit, and keeps their beds, objects and settings.",
+    "p16": "Orders for events. Planning a party? Press “Order” at the top of the butlers page. Use “Clean the house” before guests arrive, and “Personal Performance” to have a butler sing, dance or play for a Zoi. Orders cannot be placed 2 hours before breakfast or 1 hour before lunch and dinner.",
+    "p17": "Do you have a tight schedule that keeps you on the move? Let butlers take care of you and your family!"
+  },
+  "opening_and_closing_the_app": {
+    "title": "Opening and closing the app",
+    "p01": "Press Ctrl+M to open the app. It never opens by itself and only works during gameplay.",
+    "p02": "The X button closes it. The window hides while you are in the pause menu, settings or a loading screen. Drag the title bar to move the window."
+  },
+  "how_do_i_hire_a_butler": {
+    "title": "How do I hire a butler?",
+    "p01": "Open the Butlers page and press Hire. The list shows every Zoi who can be hired: Young Adults and Adults with no job and no partner. The list is read page by page and keeps working even if a place name contains an apostrophe.",
+    "p02": "Use the All, Male and Female chips to filter the list, then press Hire next to the Zoi you want."
+  },
+  "how_many_butlers_can_i_have": {
+    "title": "How many butlers can I have?",
+    "p01": "A household can have up to 4 butlers. The counter next to Butlers shows how many you have, for example 2 / 4.",
+    "p02": "When you reach 4, the Hire button is greyed out. Fire a butler to free a spot."
+  },
+  "limits_and_safeguards": {
+    "title": "Limits and safeguards",
+    "p01": "Who can be hired: only Young Adults and Adults with no job and no partner. Children, teens and elders are not offered in the Hire list. A household can have at most 4 butlers, and butlers only work for the household and lot you are playing.",
+    "p02": "Staff work for the household, so they have no job and no school: any job or school a Zoi has is dropped the moment they are hired, and the mod keeps them that way.",
+    "p03": "Age safeguard: if a teen or younger ends up on the staff (someone who was aged down, or hired before this check existed), the mod ages them up to Young Adult within about 30 seconds. Teens carry a student status, and the game invites students to school events such as the Prom. Those events outrank a butler's schedule and walk them off the lot, which breaks their work.",
+    "p04": "Lost status safeguard: every 30 seconds, and as soon as a save loads, the mod checks the staff. A butler who lost the butler buff gets it back. One whose stay schedule is missing is stopped, brought back onto the lot and given the buffs again. Butlers who still carry the buff but vanished from the app's list are registered again, silently.",
+    "p05": "Game events: if the game holds a butler for an event (for example a school Prom), the mod cannot cancel it. It waits until the event ends, and the butler goes back to work by themselves afterwards.",
+    "p06": "Game speed: butlers follow the game speed and wait while the game is paused. Their timers keep pace up to x6. Above that they stop speeding up, so at the very highest speeds a butler may react a little later than the game itself to a finished action.",
+    "p07": "Fix button: on a butler's Manage page, Fix is an emergency rescue for a butler who is stuck. It stops what they are doing, resets their position (in place when they are on the lot, back onto the lot only if they are not), drops any job or school, ages them up if needed, gives the butler buffs back, attaches the stay schedule again and puts the work clothes back on. Their beds, objects and settings are kept."
+  },
+  "how_do_i_fire_a_butler": {
+    "title": "How do I fire a butler?",
+    "p01": "Open Manage on the butler, press Fire and confirm with Yes. The butler is removed cleanly and stops working for your household.",
+    "p02": "A butler who dies or otherwise disappears from the world is removed from your staff automatically (it is not counted as a quit): the slot is freed, no more wage is paid and a message tells you. The brain waits for about 90 seconds of the butler being missing before doing it, so a reset or a loading screen never removes anyone."
+  },
+  "daily_wage": {
+    "title": "Daily wage",
+    "p01": "Each butler is paid $1,000 every day at 00:00. The money comes out of the household you are playing and goes into the butler's own funds, so they can pay for what they craft.",
+    "p02": "Butlers are paid in the order they were hired. If the household cannot pay a butler's full wage, that butler and every butler after them quit that night: a message says who quit and why (lack of funds), the butler says \"No pay, no work!\" above their head and walks off the lot.",
+    "p03": "A butler hired during the day is first paid at the next 00:00. Only the butlers of the lot you are playing are paid. If time is skipped over several midnights, one day's wage is charged."
+  },
+  "duties_and_switches": {
+    "title": "Duties and switches",
+    "p01": "Manage, Duties tab, left column: Cooking, Bartending, Cleaning, Laundry. Right column: Call to meal (next to Cooking), Repairs, Gardening and Babysitting. Each butler follows their own switches, so one can cook while another only cleans.",
+    "p02": "A duty that is Off is skipped completely by that butler. The switches are saved per butler and keep their values when the layout changes.",
+    "p03": "Fixed assignments follow your changes at once: when you turn a fixed action on or off, change which activities it may use (for example singing), or flag an object for it, the butler drops whatever they are doing, even in the middle of a song or a chore, and goes straight to the new setting. Sleeping and urgent needs (hunger, toilet, shower) are not interrupted: the change is applied as soon as they are done. Another butler's settings never move them."
+  },
+  "fixed_assignment": {
+    "title": "Fixed Assignment",
+    "p01": "Manage, Fixed Assignment: each butler can have one post: Sing Songs, Perform as DJ, Tend Bar, Play Guitar, Play Electric Guitar, Play Grand Piano, Play Synthesizer, Play Drums. All are off by default. A butler with a post stays there and only leaves for personal needs (hunger, toilet, sleep, shower, sickness), then comes back. Regular duties are off while a post is active.",
+    "p02": "Choose the objects from an object's menu: Fixed Assignment: Perform On/Off (microphone, DJ table, instruments) or Fixed Assignment: Tend Bar On/Off (Mixed drink dispenser). Any number of objects can be flagged. The butler goes to the nearest free flagged object for the post. If it is unflagged or deleted they find another one, and with none left they go back to regular duties.",
+    "p03": "Tend Bar: the bartender keeps one mixed drink for every Young Adult or older on the lot and one water for everyone younger. The lot means the household members who are home plus visitors; babies and staff are not counted. They count the drinks already on any table and make only the missing ones, and with enough drinks they wait at the bar.",
+    "p04": "Mixed drinks and waters are placed on the counter where the Mixed drink dispenser is. Waters come from the Beverage Dispenser closest to the Mixed drink dispenser, then fridges, then sinks. While a bartender is at the bar, the Mixed drink dispenser is closed to other butlers."
+  },
+  "cooking_and_meals": {
+    "title": "Cooking and meals",
+    "p01": "At Breakfast, Lunch and Dinner time (set on the Schedule page) one butler cooks a family dish for the household members on the lot, chosen from the dishes you ticked on the Recipes page, and serves it at the household dining table. A butler also cooks a single portion, chosen by what that person likes, for a household member whose hunger is at 60% or below.",
+    "p02": "Nothing is cooked until the table is ready: first the table check (see Setting the table), then the meal. Drinks wait until the food is on the table, so nobody competes for a seat. A butler only uses a fridge nobody else is using.",
+    "p03": "With Call to meal On, the butler who made a plate calls that person to eat it, but only once they are awake and on the lot. Plates are only ever offered to the person they were made for. Spoiled food and used dishes are cleaned up, and food that spoils quickly goes to the fridge.",
+    "p04": "Everything a butler makes (plates, coffee, juice, water and mixed drinks, including the ones the game's own cooking makes) is set to Superb quality when it is put on the table.",
+    "p05": "If the game refuses to start a dish, the butler walks to the stove with the serving tray and puts single portions of that dish on the table instead. Nothing is thrown away."
+  },
+  "drinks": {
+    "title": "Drinks",
+    "p01": "Every meal comes with drinks: coffee for coffee lovers, juice for vegetarians and water for everyone else. A drink is picked at random among the ones ticked in its menu on the Recipes page.",
+    "p02": "Drinks are made one cup at a time and carried on a serving tray to the household dining table, after the food is there. Each butler announces the chair they walk to so the others use another one, and a cup that lands beside the table is picked up and placed again.",
+    "p03": "Serve Drinks is a separate round at the Serve time: every Young Adult or older gets a mixed drink and everyone else gets water. Butlers first count the waters and mixed drinks already out and only make the missing ones. If a butler is assigned to tend the bar, the round is skipped: the bartender keeps the bar stocked.",
+    "p04": "When a butler fetches water and nobody is tending the bar, they take it from the Beverage Dispenser closest to them. If none is available, they look for fridges and then sinks.",
+    "p05": "With Call to meal On, the butler who made the drinks also calls people to drink them: when mixed drinks or waters are put down, every household member and visitor on the lot who is awake (mixed drinks for Young Adults and older, water for the younger ones) is asked to drink the drink closest to them. The Zoi you are playing is never called, and the same person is called for the same kind of drink at most once every 2 in-game hours, so a restocked bar does not make them drink all day."
+  },
+  "cleaning_laundry_and_repairs": {
+    "title": "Cleaning, laundry and repairs",
+    "p01": "Butlers clean the nearest dirty spot first, going room by room and floor by floor. They sweep, mop, wipe, wash dishes, do the laundry and take out spoiled food.",
+    "p02": "They also repair broken objects and refurbish worn ones, nearest first. The house is checked again about every two minutes, so a newly broken object is noticed quickly and the nearest free butler fixes it.",
+    "p03": "Old food and drinks: every plate, glass, juice, coffee and drink that has been on a table, counter or the bar for more than 2 in-game hours is dealt with. Spoiled or half-eaten ones are thrown away; a full one that is not spoiled goes into the fridge when the game allows it (a drink is thrown away). The time counts from when the butler first noticed it there, and starts again after the game or the mod is reloaded.",
+    "p04": "A butler never eats spoiled food: if one is carrying a spoiled dish it is thrown away, and if the game starts an eating chain on a spoiled dish the butler stops it and throws the dish away.",
+    "p05": "A fridge that holds spoiled food is cleaned first, before anyone cooks or takes food out of it. If a fridge keeps showing the spoiled smell although it has nothing left to clean, the butlers reset it themselves.",
+    "p06": "Butlers also check for full trash cans and take the trash out. Keep a large trash can outside where they can place the trash bags.",
+    "p07": "Butlers never delete objects. They only clean up what the mod placed itself and everyday leftovers such as books and trash, using the game's own cleaning actions."
+  },
+  "gardening": {
+    "title": "Gardening",
+    "p01": "With Gardening On, butlers look after the farm plots of the lot you are playing. In this order: pull the weeds (several weedy plots are done in one go), harvest the ripe crops, plant the empty plots, fertilize and water the dry ones. The butler keeps the harvest in their own pocket (see Inventory).",
+    "p02": "Planting: an emptied plot gets the same crop it had before; a plot with no record gets a random vegetable (tomato, carrot, potato, sweet potato or corn). The butler makes a seed bag, picks it up and plants it right away. A plot is only planted when all four of its places are really empty, and a plot is reserved for the butler who is making its bag, so two butlers never plant the same one. A seed bag is never left lying around: if there is no free plot it is thrown away.",
+    "p03": "Fertilizing is done once per crop, one plot at a time, and costs the butler 3 Mew. Watering is done for all plots at once, with a watering can that the butler picks up or makes. Gardening has its own fast pace: the next garden step starts about half a second after the previous one.",
+    "p04": "Seeding is guarded: a butler only plants with the area seeding action, and only on a plot whose four places are empty. If the game starts any other seeding on a butler (the single-seed action, which also fills a plot's middle place, or seeding on a plot that already has crops), it is cancelled right away, so crops are never planted on top of each other."
+  },
+  "inventory": {
+    "title": "Inventory",
+    "p01": "On the Butlers list, a butler whose pocket has items shows an Inventory button next to Manage (it is hidden when the pocket is empty). It lists what the butler carries, for example the harvest, with names in your game language.",
+    "p02": "Retrieve moves one item, or Retrieve all every item, into the pocket of the Zoi you are currently playing, and removes it from the butler. Discard and Discard all delete the items. Nothing is cheated in: the items are really moved between the two inventories."
+  },
+  "schedule": {
+    "title": "Schedule",
+    "p01": "The Schedule page sets Breakfast, Lunch and Dinner times for the whole household. All butlers follow it for the duties they have turned on.",
+    "p02": "Breakfast, Lunch and Dinner each have an On/Off switch. A meal that is Off is not prepared at all (the morning drinks that come with breakfast are skipped too), but butlers still cook for anyone who is hungry. Preparation for breakfast starts 2 hours before the time, and for lunch and dinner 1 hour before. Serve Drinks has its own Serve time and does not start early.",
+    "p03": "Breakfast can be set from 05:00 to 11:00, Lunch from 12:00 to 15:00, Dinner from 18:00 to 23:00 and the Serve time from 12:00 to 23:00. If breakfast is early, the morning routine (waking, showering, work clothes) starts 2 hours before it, so the earliest wake-up is 03:00.",
+    "p04": "The dishes for each meal are chosen on the Recipes page."
+  },
+  "recipes_page": {
+    "title": "Recipes page",
+    "p01": "The Recipes button on the main page opens the dishes and drinks your butlers make. For Breakfast, Lunch and Dinner, tick the family-size dishes they may cook: at meal time one of the ticked dishes is picked at random, cooked for the household members on the lot and served at the household dining table. With none ticked, the butlers cook the way they did before. Dishes that need ingredients from your inventory are not offered.",
+    "p02": "Below the dishes are three menus: Coffee, Juice and Mixed Drinks. Every drink the butlers make comes from them. Press + to open a menu and - to close it. A lit dot means butlers may make that drink, an unlit dot means they never do. One of the lit drinks is picked at random.",
+    "p03": "Drink names are shown in your game language."
+  },
+  "orders": {
+    "title": "Orders",
+    "p01": "Press the “Order” button at the top of the Butlers page, next to “Hire”, “Schedule”, “Recipes” and “Objects”. Orders are one-off tasks you give your butlers on the spot. Only one order can run at a time. The page has three sections: “Clean”, “Personal Performance” and “Food & Drinks”.",
+    "p02": "“Clean the house”: all available butlers take part and the whole lot is scanned for dust. Two butlers are never sent to clean the same dust. “Clean my room”: one available butler cleans the room of the bed assigned to the Zoi you are playing. If that Zoi has no bed assigned, the order is refused and a message says so. If some dust cannot be removed, the order ends as “Completed, some dust could not be removed”. An order that takes longer than one hour of game time is stopped as timed out.",
+    "p03": "“Personal Performance”: pick a butler (or “Any available Butler”), an outfit, the Zoi to perform for (the Zoi you are playing by default) and an activity: “Busking”, “Dancing” or “Serenade”. Instruments and other objects switched on with “Fixed Assignment” (such as playing a guitar or singing) are added to the activities when they are available, and the butler walks to the object and uses it. “Busking” is one style at a time (“Song” by default, or rap, R&B, jazz, rock, guitar). For “Dancing” and “Serenade” you can pick several: one is chosen at random each time, and none picked means all. Finish with “Start performance”.",
+    "p04": "The butler goes to the Zoi, stands in front of them and performs. He is not released before he has reached the Zoi. After arriving he stays where he is and never follows them. The performance ends when the Zoi changes floor, goes between inside and outside, or when you press “End performance”. While it runs you can change the activity and style and it applies at once. The butler keeps the chosen outfit until the performance ends.",
+    "p05": "Orders cannot be placed shortly before a scheduled meal: 2 hours before breakfast and 1 hour before lunch and dinner, so the butlers can cook. A message shows when this applies. The current order shows its status (“Waiting for a free butler”, “In progress”), who is taking part and who ordered it, and can be stopped with “Cancel order”. Finished orders move to “History”: “Delete” removes one and “Delete all” clears the list."
+  },
+  "food_and_drinks_orders": {
+    "title": "Food & Drinks Orders",
+    "p01": "Food & Drinks orders let you ask for a meal, drinks and a dessert for any Zoi in your household or for a visitor on the lot. Press “Order” at the top of the Butlers page and unfold “Food & Drinks”. Like the other orders, a new one cannot be sent while another order is running or shortly before a scheduled meal.",
+    "p02": "Making an order. Pick a Zoi from “Add a Zoi...” or press “Add everyone”. Each Zoi gets their own card, and “Remove” takes them out of the list. On each card choose a “Meal”, “Drink 1”, “Drink 2” and a “Dessert”; any of them can stay on “No selection”. The drop-downs have a search box to filter categories, drinks and dishes, and whole cakes, trays and pies are marked “whole”. “By preference” lets the butlers pick something the Zoi likes, from their own preferences (coffee comes before vegetables, because vegetables also covers vegan dishes). Press “Send order” to send it, or “Clear list” to empty the cards.",
+    "p03": "Orders are sent as soon as they are ready, to where the Zoi is. If a Zoi leaves the lot, their order is cancelled.",
+    "p04": "Who makes it. Each item of an order is made by its own butler, at the same time. Meals are cooked, drinks are made, and ready-made items (such as sodas, plain cakes and pies) are grabbed directly from the counter, exactly as ordered. An ordered item is never swapped for another dish. The butlers need the matching duties switched on: Cooking for meals and desserts, and Bartending for drinks. The Popcorn Maker is used too: order popcorn and a butler scoops it from the machine and brings it to you. If there is no Popcorn Maker, the popcorn is grabbed directly from the counter.",
+    "p05": "Where it is delivered. Each order has a number and the table is chosen per Zoi: all the items for one Zoi in an order go to the same table. The butler tries, in this order: 1) a table or counter close enough to the Zoi with a free spot, on the same floor and on the same side (inside or outside); bar counters and bar tables count as tables. 2) A small table or side table next to the Zoi with free counter slots; it becomes their table for that order and is never removed. 3) A table the butler places near them: a small low table for drinks only, a large low table when there is food. It is placed in the Zoi's own room, never behind a wall, in the water or on top of other objects, and it disappears by itself once nothing is left on it. 4) If no table fits because the space is tight, the food and drinks go into the Zoi's inventory (bag). If the Zoi is in the water, butlers never walk in: they wait on dry land near them.",
+    "p06": "A table is in your way? A table placed in a tight space can block a path. It disappears on its own when no food or drinks are left on it. You can also walk through it: click the floor and choose “Move Here”. The table is a spawned one, so this action bypasses its collision, which moving with WASD does not.",
+    "p07": "Status. The page lists the “Current orders” and a “History”. Each item shows Waiting, Preparing, On its way, Delivered or Cancelled, and the butlers involved show “Fulfilling Order” as their task. An order can be cancelled at any time. An item is cancelled by the butler if it could not be made or delivered, and the reason is shown (“cancelled by you”, “cancelled: the Zoi left the lot”, “cancelled by the butler: nothing could make it”). “Delete” removes one entry from the history and “Clear history” empties it.",
+    "p08": "Protection. Dishes and drinks on a Zoi's table are kept for 2 hours. Nobody clears, stores or throws them away in that time, except spoiled food and empty dishes. Butlers never clean or dust a table made for an order.",
+    "p09": "Minors and alcohol. Alcoholic drinks (under “More drinks”) are swapped for Water when the Zoi is not an adult; Young Adults and older count as adults. Alcohol is only in the order list, not in the menus of the Recipes page.",
+    "p10": "Troubleshooting. No table appeared: there may have been no free spot in the Zoi's room, so check their inventory, the food and drinks may be in the bag. An item is missing: look in the “History”, it is cancelled if no butler could make or deliver it, and the reason is shown. A drink is Water instead of what you chose: the Zoi is not an adult. Nothing is made at all: check that the butlers have the Cooking and Bartending duties on. The order was cancelled: the history says whether you did it, the Zoi left the lot, or it could not be made or delivered.",
+    "p11": "The recipes in Food & Drinks orders have not been fully tested yet. If a drink or dish does not work, please report it as described on the “What's New” page."
+  },
+  "skills_tab": {
+    "title": "Skills tab",
+    "p01": "Manage, Skills tab shows the skills the butler has trained, with a level bar and the level out of 10. Names use your game language.",
+    "p02": "Before a butler cooks, makes coffee or mixes a drink, the matching skill (Cooking, Coffee Art or Beverage Craft) is raised to level 10."
+  },
+  "customize_looks": {
+    "title": "Customize looks",
+    "p01": "Manage, Customize looks opens Create a Zoi for that butler so you can change their appearance and clothes.",
+    "p02": "Butlers wear the Formal outfit you saved in Create a Zoi as their work clothes. Costumes left over from a Zoi's earlier life (a cleaner's, guard's or fisher's uniform, a job costume) would hide that outfit, so they are removed automatically whenever a butler changes clothes and during the regular outfit check."
+  },
+  "assigning_objects": {
+    "title": "Assigning objects",
+    "p01": "Open an object's menu and choose Butler Anchor: Assign / Unassign on beds, tables, seats, bookshelves, showers, bathtubs, toilets and gym equipment (yoga mats, treadmill, bench press, pull-up bar, squat rack, dumbbells, sandbags and gym machines).",
+    "p02": "On beds, choose “Butler Bed: Assign / Unassign” instead, and on tables “Butler Table: Assign / Unassign”. The family table also has “Household Table: Set / Unset” (see Dining tables).",
+    "p03": "Butlers sleep in an assigned bed, use the closest assigned shower, bath or toilet, read at an assigned bookshelf and eat at an assigned table. With nothing assigned they pick normally. Assigned objects also decide where a butler spends free time (see Free time and exercise).",
+    "p04": "A table that is assigned to butlers is their own table: it is only used for the butlers' own meals. Plates and drinks for the household are never put on it, unless there is no other table with room."
+  },
+  "objects_page": {
+    "title": "Objects page",
+    "p01": "The Objects button, next to Schedule, lists everything assigned on the lot you are playing: butlers' beds, tables, seats, bookshelves, showers, baths, toilets and gym equipment, and the tables set as Household dining table.",
+    "p02": "Each entry shows the object's name, the floor it is on and what it is assigned to (Butlers or Household dining table). The list scrolls when it is long.",
+    "p03": "Unassign removes that one assignment. Unassign all asks for confirmation and then removes every assignment on this lot. Nothing is deleted: butlers go back to choosing objects normally, and the household table setting is cleared like any other entry. Other lots are not touched."
+  },
+  "dining_tables": {
+    "title": "Dining tables",
+    "p01": "Dining tables have two separate actions in their menu. “Butler Table: Assign / Unassign” makes the table the butlers' own. “Household Table: Set / Unset” makes it the table for the household.",
+    "p02": "Household dining table: the tables with this switched on are where plates, coffee, juice and water are put, and the only tables the table check looks at. You can switch it on for more than one table. A table that is the household dining table is never treated as a butlers' table. When one is set, household plates and drinks go only on it: if it has no room, the order waits and tries again instead of using another table, and a loose dish a butler finds is carried there too.",
+    "p03": "Without a household dining table, butlers use any dining table that is not assigned to them (nearest with enough room), then the bar table, a coffee table or another surface. If the table is full they use another unassigned table.",
+    "p04": "Butlers' table: when a butler cooks for themselves the plate goes on a table assigned to them first. For anyone else the assigned table is skipped, unless nothing else has room. The bar table never gets the Household dining table action."
+  },
+  "setting_the_table": {
+    "title": "Setting the table",
+    "p01": "Before any cooking, the household table is prepared. This happens before every meal and before a butler cooks for one hungry person.",
+    "p02": "First a butler looks at everything on the household table: food that is still full goes into the fridge, anything else (leftovers, spoiled food, old drinks) is cleaned up. Then, if the game offers a table clean, the table itself is wiped.",
+    "p03": "Cooking and drinks wait until the table is ready. Once the meal is taken by a butler, another butler can start the drinks. Food on a butlers' table is left alone, and a plate someone has not eaten yet is not cleared while a butler cooks for another hungry person. Food and drinks a butler placed during the last 30 in-game minutes are also left alone, so a table check never clears a fresh meal."
+  },
+  "free_time_and_exercise": {
+    "title": "Free time and exercise",
+    "p01": "A butler with nothing left to do spends a little free time in the rooms of the objects assigned to them: seats, bookshelves, tables and gym equipment, plus other things in those rooms such as the TV, speakers or a computer. They check which actions the object really offers, then pick one at random and stop after a minute or two.",
+    "p02": "Gym equipment that you assign to a butler is used for exercise in free time: yoga and push-ups on a mat, treadmill jogging, bench press, rows, pull-ups, squats, dumbbells and sandbags.",
+    "p03": "With nothing assigned they only use the nearest seats, bookshelves and TVs. Speakers are only used in a room that has assigned objects."
+  },
+  "idle_safeguards": {
+    "title": "Idle safeguards",
+    "p01": "When a butler has nothing to do, a leftover pose (for example stuck in a pull-up) is reset, and a tray, a dish or any other item they are still carrying is put away or thrown away. A baby is put down instead.",
+    "p02": "The brain also keeps free time from starting while a butler still has something to finish, such as a seed bag they just made. Actions the game starts on a butler by itself that are not part of their work can be cancelled this way.",
+    "p03": "Before a butler stops for hunger, the toilet or sickness, whatever is in their hands is dealt with first: a cup or dish on its way to the table is delivered, and a tool, mop, plate or any other item is put away."
+  },
+  "babysitting": {
+    "title": "Babysitting",
+    "p01": "With Babysitting On, butlers feed babies and toddlers, change diapers and clean up after them. The normal babysitter system still works: when a babysitter is home, the butlers leave the baby care to her.",
+    "p02": "With Babysitting Off, a butler stays out of child care completely: if the game starts a toddler or infant interaction on them by itself (for example from smart-Zoi autonomy), it is cancelled."
+  },
+  "households": {
+    "title": "Households",
+    "p01": "The app only shows the butlers hired by the household you are playing right now. Butlers of other households are never shown and never work for you.",
+    "p02": "When you switch to another lot or household, the butlers forget the objects of the previous lot at once, so nobody walks off toward an object that is not on the lot you are playing."
+  },
+  "staff_needs_and_sleep": {
+    "title": "Staff needs and sleep",
+    "p01": "Butlers have needs. When every household member is awake their energy, sleep and fun are kept up, but hunger and toilet are not. When everyone sleeps, they sleep too.",
+    "p02": "A hungry butler (50% or below) stops and eats. After waking they shower and put on work clothes. A sick butler looks for a medkit."
+  }
+}

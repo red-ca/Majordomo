@@ -1,0 +1,212 @@
+{
+  "what_is_majordomo": {
+    "title": "O que é o Majordomo?",
+    "p01": "O Majordomo permite contratar funcionários domésticos por meio de um aplicativo no estilo de celular. Homens e mulheres aparecem com o título de mordomo.",
+    "p02": "Os funcionários são NPCs, não membros da família. Eles ficam na casa onde foram contratados, usam um código de vestimenta padrão, têm necessidades como qualquer outro Zoi e nunca interrompem outros Zois com conversas."
+  },
+  "first_steps": {
+    "title": "Primeiros passos",
+    "p01": "Boas-vindas ao Majordomo. Este mod permite ter mordomos em casa. Eles cuidam do trabalho pesado da administração da casa, de cozinhar e limpar até lavar roupa e animar seus eventos. Os mordomos têm necessidades, como os membros da sua família, então prepare a casa para recebê-los.",
+    "p02": "O que o seu lote precisa: uma cama para cada mordomo; uma mesa com uma cadeira por mordomo para as refeições deles (uma pequena sala de funcionários é ideal); a mesa onde sua família come; uma cozinha com fogão, geladeira e pia; um banheiro com vaso sanitário e chuveiro; e dinheiro, porque cada mordomo recebe $1.000 por dia às 00:00. Se a família não puder pagar, esse mordomo e todos os contratados depois dele pedem demissão.",
+    "p03": "Passo 1. Contrate seus mordomos. Aperte Ctrl+M e depois Contratar. Só Jovens Adultos e Adultos sem emprego e sem parceiro podem ser contratados, e uma família pode ter até 4 mordomos.",
+    "p04": "Passo 2. Dê uma cama a eles. Abra o menu de uma cama e escolha “Cama do mordomo: Atribuir / Remover”. Sem cama atribuída, eles usam uma livre: primeiro a própria, depois uma cama de solteiro sem dono, depois uma de casal sem dono e, por último, uma cama dividida com outro mordomo.",
+    "p05": "Passo 3. Dê uma mesa a eles. Abra o menu de uma mesa e escolha “Mesa do mordomo: Atribuir / Remover”. Coloque uma cadeira por mordomo (4 mordomos cabem numa mesa pequena). Os mordomos fazem as próprias refeições aqui. Sem mesa atribuída, eles usam qualquer mesa de jantar do lote.",
+    "p06": "Passo 4. Escolha a mesa da família. Abra o menu da mesa onde a comida e as bebidas da casa devem ser servidas e escolha “Mesa da casa: Definir / Remover”. Você pode definir mais de uma mesa. Os pratos e bebidas da casa vão só para lá. Deixe espaço suficiente em volta da mesa para os mordomos (3 a 4 quadrados de distância de outros móveis) e não coloque perto dela outras superfícies que possam receber comida ou bebidas.",
+    "p07": "Passo 5. Defina as regras. No app, marque os pratos e bebidas na página Receitas, defina os horários das refeições na página Horários e confira as tarefas de cada mordomo na página Gerenciar dele (cozinha, bar, limpeza, lavanderia, reparos, jardinagem, cuidado de crianças).",
+    "p08": "Tipos de atribuição. “Cama do mordomo: Atribuir / Remover” e “Mesa do mordomo: Atribuir / Remover” são a cama e a mesa dos próprios mordomos (passos 2 e 3). “Mesa da casa: Definir / Remover” é a mesa da família (passo 4). “Âncora do mordomo: Atribuir / Remover” vale para assentos, estantes, chuveiros, banheiras, vasos sanitários e equipamentos de academia: no tempo livre, os mordomos também usam os outros objetos do cômodo, como a TV, os alto-falantes ou o computador. “Posto fixo: Apresentar Ligado/Desligado” e “Posto fixo: Atender o bar Ligado/Desligado” dão um posto ao mordomo (instrumentos, microfones, mesas de DJ, o dispensador de bebidas mistas): quem tem um posto fica lá e só sai por necessidades pessoais. “Mesa de ferramentas: Atribuir / Remover” define a mesa das ferramentas da lavoura.",
+    "p09": "Sono. Os mordomos dormem na cama atribuída ou, se não houver, numa livre. Vão dormir quando sua família dorme (não antes das 22:00) e acordam 2 horas antes do café da manhã, nunca depois das 05:00 (o mais cedo é 03:00). Depois de acordar, tomam banho e vestem a roupa de trabalho.",
+    "p10": "Comer. Mordomos com fome param e comem, então dê a eles uma mesa com cadeiras (passo 3). Quando um membro da casa está com fome (60% ou menos), um mordomo cozinha uma porção individual de algo de que ele gosta.",
+    "p11": "Entretenimento. Atribua equipamentos de academia, estantes e assentos como âncoras. Sem nada para fazer, os mordomos passam um pouco do tempo livre nesses cômodos e usam os outros objetos de lá, como a TV, os alto-falantes ou o computador. Sem nada atribuído, só usam os assentos, estantes e TVs mais próximos.",
+    "p12": "Os pequenos. Com o cuidado de crianças ligado, os mordomos alimentam bebês e crianças pequenas, trocam fraldas e arrumam a bagunça. Quando uma babá está em casa, os mordomos deixam o cuidado dos pequenos com ela.",
+    "p13": "Plantações. Com a jardinagem ligada, os mordomos cuidam dos canteiros do lote. Atribua uma mesa de ferramentas perto dos canteiros (“Mesa de ferramentas: Atribuir / Remover”) para que deixem as ferramentas lá. Mantenha outras superfícies longe dela, para que os mordomos não deixem as ferramentas no lugar errado.",
+    "p14": "Os mordomos sabem do que você gosta. No café da manhã, almoço e jantar, eles cozinham um dos pratos que você marcou na página Receitas e servem na mesa da casa. Sempre que um membro da casa está com fome, cozinham algo de que ele gosta.",
+    "p15": "Por que meu mordomo não está fazendo algo? Confira: o interruptor da tarefa na página Gerenciar dele está desligado; não há objeto atribuído naquele cômodo; a mesa da casa não tem lugar livre ou outras superfícies ao lado atrapalham (passo 4); o mordomo tem um posto de “Posto fixo” (com um posto ativo, as tarefas normais ficam desligadas). Se ele estiver mesmo travado, aperte Consertar na página Gerenciar dele. É um resgate de emergência: interrompe o que ele está fazendo e redefine posição, buffs, agenda e roupa, mantendo camas, objetos e configurações.",
+    "p16": "Pedidos para eventos. Vai dar uma festa? Aperte Pedido no topo da página de mordomos. Use “Limpar a casa” antes de os convidados chegarem e “Apresentação pessoal” para um mordomo cantar, dançar ou tocar para um Zoi. Não é possível fazer pedidos 2 horas antes do café da manhã nem 1 hora antes do almoço e do jantar.",
+    "p17": "Sua agenda é apertada e não deixa você parar? Deixe os mordomos cuidarem de você e da sua família!"
+  },
+  "opening_and_closing_the_app": {
+    "title": "Abrir e fechar o aplicativo",
+    "p01": "Pressione Ctrl+M para abrir o aplicativo. Ele nunca abre sozinho e só funciona durante o jogo.",
+    "p02": "O botão X o fecha. A janela fica oculta enquanto você está no menu de pausa, nas configurações ou em uma tela de carregamento. Arraste a barra de título para mover a janela."
+  },
+  "how_do_i_hire_a_butler": {
+    "title": "Como contratar um mordomo?",
+    "p01": "Abra a página Mordomos e pressione Contratar. A lista mostra todos os Zois que podem ser contratados: Jovens Adultos e Adultos sem emprego e sem parceiro. A lista é lida página por página e continua funcionando mesmo que o nome de um lugar contenha um apóstrofo.",
+    "p02": "Use as etiquetas Todos, Homens e Mulheres para filtrar a lista e depois pressione Contratar ao lado do Zoi que você quer."
+  },
+  "how_many_butlers_can_i_have": {
+    "title": "Quantos mordomos posso ter?",
+    "p01": "Uma casa pode ter até 4 mordomos. O contador ao lado de Mordomos mostra quantos você tem, por exemplo 2 / 4.",
+    "p02": "Quando você chega a 4, o botão Contratar fica acinzentado. Demita um mordomo para liberar uma vaga."
+  },
+  "limits_and_safeguards": {
+    "title": "Limites e salvaguardas",
+    "p01": "Quem pode ser contratado: somente Jovens Adultos e Adultos sem emprego e sem parceiro. Crianças, adolescentes e idosos não aparecem na lista de contratação. Uma família pode ter no máximo 4 mordomos, e os mordomos só trabalham para a família e o lote que você está jogando.",
+    "p02": "A equipe trabalha para a família, então não tem emprego nem escola: qualquer emprego ou escola que um Zoi tenha é abandonado no momento da contratação, e o mod mantém assim.",
+    "p03": "Salvaguarda de idade: se um adolescente ou alguém mais novo entrar na equipe (alguém rejuvenescido, ou contratado antes desta verificação existir), o mod o envelhece para Jovem Adulto em cerca de 30 segundos. Adolescentes têm o status de estudante, e o jogo convida estudantes para eventos escolares como o baile de formatura. Esses eventos têm prioridade sobre a agenda do mordomo e o tiram do lote, o que atrapalha o trabalho.",
+    "p04": "Salvaguarda de status perdido: a cada 30 segundos, e assim que um jogo salvo é carregado, o mod verifica a equipe. Um mordomo que perdeu o efeito de mordomo o recebe de volta. Um mordomo sem a agenda de permanência tem a ação interrompida, volta para o lote e recebe os efeitos novamente. Mordomos que ainda têm o efeito mas sumiram da lista do aplicativo são registrados de novo, em silêncio.",
+    "p05": "Eventos do jogo: se o jogo prender um mordomo em um evento (por exemplo, um baile de formatura), o mod não pode cancelá-lo. Ele espera o evento terminar e depois o mordomo volta ao trabalho sozinho.",
+    "p06": "Velocidade do jogo: os mordomos seguem a velocidade do jogo e esperam enquanto o jogo está pausado. Os temporizadores acompanham até x6; acima disso não aceleram mais, então nas velocidades mais altas um mordomo pode reagir a uma ação concluída um pouco depois do próprio jogo.",
+    "p07": "Botão Consertar: na página de gerenciamento de um mordomo, Consertar é um resgate de emergência para um mordomo travado. Ele interrompe o que o mordomo está fazendo, redefine a posição (no lugar se estiver no lote, e de volta ao lote somente se não estiver), abandona qualquer emprego ou escola, envelhece se for preciso, devolve os efeitos de mordomo, anexa de novo a agenda de permanência e coloca a roupa de trabalho de volta. Camas, objetos e configurações são mantidos."
+  },
+  "how_do_i_fire_a_butler": {
+    "title": "Como demitir um mordomo?",
+    "p01": "Abra Gerenciar no mordomo, pressione Demitir e confirme com Sim. O mordomo é removido de forma limpa e para de trabalhar para a sua casa.",
+    "p02": "Um mordomo que morre ou desaparece do mundo de outra forma é removido da sua equipe automaticamente (não conta como pedido de demissão): a vaga é liberada, nenhum salário a mais é pago e uma mensagem avisa você. O cérebro espera cerca de 90 segundos com o mordomo desaparecido antes de fazer isso, então uma reinicialização ou uma tela de carregamento nunca remove ninguém."
+  },
+  "daily_wage": {
+    "title": "Salário diário",
+    "p01": "Cada mordomo recebe $1,000 todos os dias às 00:00. O dinheiro sai da casa com a qual você está jogando e vai para os fundos do próprio mordomo, para que ele possa pagar pelo que produz.",
+    "p02": "Os mordomos são pagos na ordem em que foram contratados. Se a casa não conseguir pagar o salário completo de um mordomo, esse mordomo e todos os que vêm depois dele pedem demissão naquela noite: uma mensagem informa quem saiu e por quê (falta de fundos), e o mordomo diz «No pay, no work!» acima da cabeça e sai do lote.",
+    "p03": "Um mordomo contratado durante o dia recebe pela primeira vez às próximas 00:00. Apenas os mordomos do lote com o qual você está jogando são pagos. Se o tempo for pulado por várias meias-noites, o salário de um dia é cobrado."
+  },
+  "duties_and_switches": {
+    "title": "Tarefas e interruptores",
+    "p01": "Gerenciar, aba Tarefas, coluna da esquerda: Cozinhar, Bartender, Limpeza, Lavanderia. Coluna da direita: Chamar para comer (ao lado de Cozinhar), Reparos, Jardinagem e Cuidar de bebês. Cada mordomo segue os próprios interruptores, então um pode cozinhar enquanto outro só limpa.",
+    "p02": "Uma tarefa em Desligado é totalmente ignorada por esse mordomo. Os interruptores são salvos por mordomo e mantêm seus valores quando o layout muda.",
+    "p03": "As atribuições fixas seguem suas mudanças na hora: quando você liga ou desliga uma ação fixa, muda as atividades que ela pode usar (por exemplo, cantar) ou marca um objeto para ela, o mordomo larga o que estiver fazendo, mesmo no meio de uma música ou de uma tarefa, e vai direto para a nova configuração. Dormir e as necessidades urgentes (fome, banheiro, banho) não são interrompidos: a mudança é aplicada assim que terminarem. As configurações de outro mordomo nunca o movem."
+  },
+  "fixed_assignment": {
+    "title": "Posto fixo",
+    "p01": "Gerenciar, Posto fixo: cada mordomo pode ter um posto: Cantar músicas, Atuar como DJ, Cuidar do bar, Tocar Violão, Tocar Guitarra elétrica, Tocar Piano de cauda, Tocar Sintetizador, Tocar Bateria. Todos vêm desligados por padrão. Um mordomo com posto fica ali e só sai por necessidades pessoais (fome, banheiro, sono, banho, doença), depois volta. As tarefas normais ficam desligadas enquanto um posto estiver ativo.",
+    "p02": "Escolha os objetos no menu de um objeto: Posto fixo: Apresentar Ligado/Desligado (microfone, mesa de DJ, instrumentos) ou Posto fixo: Atender o bar Ligado/Desligado (Dispensador de drinques). Qualquer número de objetos pode ser marcado. O mordomo vai ao objeto marcado livre mais próximo para o seu posto. Se for desmarcado ou excluído, ele encontra outro, e sem nenhum restante ele volta às tarefas normais.",
+    "p03": "Cuidar do bar: o barman mantém um drink misto para cada Jovem Adulto ou mais velho no lote e uma água para todos os mais novos. O lote são os membros da casa que estão em casa mais os visitantes; bebês e funcionários não contam. Ele conta as bebidas que já estão em qualquer mesa e prepara só as que faltam, e com bebidas suficientes ele espera no bar.",
+    "p04": "Drinks mistos e águas são colocados no balcão onde está o Dispensador de drinques. A água vem do Dispensador de bebidas mais próximo do Dispensador de drinques, depois de geladeiras e depois de pias. Enquanto um barman está no bar, o Dispensador de drinques fica fechado para os outros mordomos."
+  },
+  "cooking_and_meals": {
+    "title": "Cozinhar e refeições",
+    "p01": "Na hora do Café da manhã, do Almoço e do Jantar (definida na página Horários), um mordomo escolhe um dos pratos marcados na página Receitas, cozinha um prato para a família para os membros da casa que estão no lote e o serve na mesa de jantar da casa. Um mordomo também cozinha uma porção individual, conforme o gosto de cada pessoa, para um membro da casa cuja fome esteja em 60% ou menos.",
+    "p02": "Nada é cozinhado até a mesa estar pronta: primeiro a verificação da mesa (veja Arrumar a mesa), depois a refeição. As bebidas esperam até a comida estar na mesa, então ninguém disputa lugar. Um mordomo só usa uma geladeira que ninguém mais esteja usando.",
+    "p03": "Com Chamar para comer Ligado, o mordomo que fez um prato chama aquela pessoa para comê-lo, mas só quando ela estiver acordada e no lote. Os pratos só são oferecidos à pessoa para quem foram feitos. Comida estragada e louça usada são limpas, e comida que estraga rápido vai para a geladeira.",
+    "p04": "Tudo o que um mordomo faz (pratos, café, suco, água e bebidas misturadas, incluindo as que a culinária do próprio jogo faz) é definido com qualidade Soberba quando é colocado na mesa.",
+    "p05": "Se o jogo recusar iniciar um prato, o mordomo vai até o fogão com a bandeja e coloca porções individuais desse prato na mesa. Nada é jogado fora."
+  },
+  "drinks": {
+    "title": "Bebidas",
+    "p01": "Toda refeição vem com bebidas: café para quem gosta de café, suco para vegetarianos e água para os demais. A bebida é escolhida ao acaso entre as marcadas no cardápio dela na página Receitas.",
+    "p02": "As bebidas são preparadas uma por vez, depois que a comida está na mesa, e levadas em uma bandeja até a mesa de jantar da casa. Cada mordomo anuncia a cadeira para a qual vai, para os outros usarem outra, e um copo que cai ao lado da mesa é pego de novo e colocado outra vez.",
+    "p03": "Servir bebidas é uma rodada separada na Hora de servir: todo Jovem Adulto ou mais velho recebe uma bebida misturada e todos os outros recebem água. Os mordomos primeiro contam as águas e bebidas misturadas que já estão servidas e preparam só as que faltam. Se um mordomo estiver designado para cuidar do bar, a rodada é ignorada: o barman mantém o bar abastecido.",
+    "p04": "Quando um mordomo busca água e ninguém está cuidando do bar, ele pega no Dispensador de bebidas mais próximo dele. Se nenhum estiver disponível, procura geladeiras e depois pias.",
+    "p05": "Com Chamar para comer Ligado, o mordomo que fez as bebidas também chama as pessoas para bebê-las: quando bebidas misturadas ou águas são colocadas, todo membro da casa e visitante no lote que esteja acordado (bebidas misturadas para Jovens Adultos e mais velhos, água para os mais novos) é convidado a beber a bebida mais próxima. O Zoi que você está jogando nunca é chamado, e a mesma pessoa é chamada para o mesmo tipo de bebida no máximo uma vez a cada 2 horas do jogo, então um bar reabastecido não a faz beber o dia todo."
+  },
+  "cleaning_laundry_and_repairs": {
+    "title": "Limpeza, lavanderia e reparos",
+    "p01": "Os mordomos limpam primeiro o local sujo mais próximo, indo cômodo por cômodo e andar por andar. Eles varrem, passam pano, limpam, lavam a louça, fazem a lavanderia e jogam fora a comida estragada.",
+    "p02": "Eles também consertam objetos quebrados e reformam os desgastados, começando pelo mais próximo. A casa é verificada de novo mais ou menos a cada dois minutos, então um objeto recém-quebrado é notado rapidamente e o mordomo livre mais próximo o conserta.",
+    "p03": "Comida e bebidas velhas: cada prato, copo, suco, café e bebida que ficou em uma mesa, balcão ou no bar por mais de 2 horas do jogo é tratado. Os estragados ou comidos pela metade são jogados fora; um cheio que não esteja estragado vai para a geladeira quando o jogo permite (uma bebida é jogada fora). O tempo conta a partir de quando o mordomo o notou ali pela primeira vez e recomeça depois que o jogo ou o mod é recarregado.",
+    "p04": "Um mordomo nunca come comida estragada: se estiver carregando um prato estragado, ele é jogado fora, e se o jogo iniciar uma sequência de comer em um prato estragado, o mordomo a interrompe e joga o prato fora.",
+    "p05": "Uma geladeira com comida estragada é limpa primeiro, antes que alguém cozinhe ou tire comida dela. Se uma geladeira continua mostrando o cheiro de estragado mesmo sem nada mais para limpar, os mordomos a reiniciam sozinhos.",
+    "p06": "Os mordomos também verificam as latas de lixo cheias e levam o lixo para fora. Deixe do lado de fora uma lata de lixo grande onde eles possam colocar os sacos.",
+    "p07": "Os mordomos nunca excluem objetos. Eles só limpam o que o próprio mod colocou e restos do dia a dia, como livros e lixo, usando as ações de limpeza do próprio jogo."
+  },
+  "gardening": {
+    "title": "Jardinagem",
+    "p01": "Com Jardinagem Ligado, os mordomos cuidam dos canteiros do lote com o qual você está jogando. Nesta ordem: arrancar as ervas daninhas (vários canteiros com ervas são feitos de uma vez), colher as plantações maduras, plantar os canteiros vazios, adubar e regar os secos. O mordomo guarda a colheita no próprio bolso (veja Inventário).",
+    "p02": "Plantio: um canteiro esvaziado recebe a mesma plantação que tinha antes; um canteiro sem registro recebe um legume aleatório (tomate, cenoura, batata, batata-doce ou milho). O mordomo faz um saco de sementes, pega e planta na hora. Um canteiro só é plantado quando seus quatro lugares estão realmente vazios, e um canteiro é reservado para o mordomo que está fazendo o saco dele, então dois mordomos nunca plantam o mesmo. Um saco de sementes nunca fica jogado por aí: se não houver canteiro livre, ele é jogado fora.",
+    "p03": "A adubação é feita uma vez por plantação, um canteiro de cada vez, e custa 3 Mew ao mordomo. A rega é feita em todos os canteiros de uma vez, com um regador que o mordomo pega ou faz. A jardinagem tem seu próprio ritmo rápido: o próximo passo do jardim começa cerca de meio segundo depois do anterior.",
+    "p04": "A semeadura é protegida: um mordomo só planta com a ação de semeadura por área, e apenas em um canteiro cujos quatro lugares estejam vazios. Se o jogo iniciar qualquer outra semeadura em um mordomo (a ação de semente única, que também preenche o lugar do meio de um canteiro, ou a semeadura em um canteiro que já tem plantações), ela é cancelada na hora, então as plantações nunca são plantadas umas sobre as outras."
+  },
+  "inventory": {
+    "title": "Inventário",
+    "p01": "Na lista de Mordomos, um mordomo cujo bolso tem itens mostra um botão Inventário ao lado de Gerenciar (ele fica oculto quando o bolso está vazio). Ele lista o que o mordomo carrega, por exemplo a colheita, com os nomes no idioma do seu jogo.",
+    "p02": "Recuperar move um item, ou Recuperar tudo move todos os itens, para o bolso do Zoi que você está jogando no momento e o remove do mordomo. Descartar e Descartar tudo apagam os itens. Nada é trapaça: os itens são realmente movidos entre os dois inventários."
+  },
+  "schedule": {
+    "title": "Horários",
+    "p01": "A página Horários define as horas do Café da manhã, do Almoço e do Jantar para toda a casa. Todos os mordomos a seguem para as tarefas que têm ligadas.",
+    "p02": "O Café da manhã, o Almoço e o Jantar têm cada um um interruptor Ligado/Desligado. Uma refeição Desligado não é preparada de jeito nenhum (as bebidas da manhã que acompanham o café da manhã também são puladas), mas os mordomos ainda cozinham para quem estiver com fome. A preparação do café da manhã começa 2 horas antes do horário, e a do almoço e do jantar, 1 hora antes. Servir bebidas tem sua própria Hora de servir e não começa antes.",
+    "p03": "O Café da manhã pode ser definido das 05:00 às 11:00, o Almoço das 12:00 às 15:00, o Jantar das 18:00 às 23:00 e a Hora de servir das 12:00 às 23:00. Se o café da manhã for cedo, a rotina da manhã (acordar, tomar banho, roupas de trabalho) começa 2 horas antes, então o despertar mais cedo é às 03:00.",
+    "p04": "Os pratos de cada refeição são escolhidos na página Receitas."
+  },
+  "recipes_page": {
+    "title": "Página Receitas",
+    "p01": "O botão Receitas da página principal abre os pratos e as bebidas que os mordomos preparam. Para o Café da manhã, o Almoço e o Jantar, marque os pratos para a família que eles podem cozinhar: na hora da refeição, um dos pratos marcados é escolhido ao acaso, cozinhado para os membros da casa que estão no lote e servido na mesa de jantar da casa. Sem nenhum marcado, os mordomos cozinham como antes. Pratos que exigem ingredientes do inventário não são oferecidos.",
+    "p02": "Abaixo dos pratos há três cardápios: Café, Sucos e Drinks mistos. Todas as bebidas que os mordomos preparam vêm deles. Toque em + para abrir um cardápio e em - para fechá-lo. Um ponto aceso significa que os mordomos podem preparar a bebida; apagado, que nunca a preparam. Uma das bebidas acesas é escolhida ao acaso.",
+    "p03": "Os nomes das bebidas aparecem no idioma do seu jogo."
+  },
+  "orders": {
+    "title": "Pedidos",
+    "p01": "Toque no botão “Pedido” no topo da página de mordomos, ao lado de “Contratar”, “Horários”, “Receitas” e “Objetos”. Os pedidos são tarefas avulsas que você dá aos mordomos na hora. Só um pedido pode estar em andamento por vez. A página tem três seções: “Limpar”, “Apresentação pessoal” e “Comida e bebidas”.",
+    "p02": "“Limpar a casa”: todos os mordomos disponíveis participam e o terreno inteiro é verificado em busca de poeira. Dois mordomos nunca são enviados para limpar a mesma poeira. “Limpar meu quarto”: um mordomo disponível limpa o cômodo da cama atribuída ao Zoi que você está jogando. Se esse Zoi não tem cama atribuída, o pedido é recusado e uma mensagem aparece. Se parte da poeira não puder ser removida, o pedido termina como “Concluído (um pouco de poeira não pôde ser removida)”. Um pedido que demora mais de uma hora de jogo é interrompido por tempo esgotado.",
+    "p03": "“Apresentação pessoal”: escolha um mordomo (ou “Qualquer mordomo disponível”), uma roupa, o Zoi para quem se apresentar (por padrão, o Zoi que você está jogando) e uma atividade: “Música de rua”, “Dança” ou “Serenata”. Instrumentos e outros objetos ativados com “Posto fixo” (como tocar violão ou cantar) entram nas atividades quando estão disponíveis: o mordomo vai até o objeto e o usa. “Música de rua” é um estilo por vez (“Canção” por padrão, além de rap, R&B, jazz, rock e guitarra). Em “Dança” e “Serenata” você pode escolher vários: um é sorteado a cada vez, e sem escolha vale qualquer um. Termine com “Iniciar apresentação”.",
+    "p04": "O mordomo vai até o Zoi, fica na frente dele e se apresenta. Ele não é liberado antes de chegar ao Zoi. Depois de chegar, fica onde está e não o segue mais. A apresentação termina quando o Zoi muda de andar, passa do interior para o exterior (ou o contrário) ou quando você toca em “Encerrar a apresentação”. Enquanto ela acontece, você pode mudar a atividade e o estilo, e a mudança vale na hora. O mordomo mantém a roupa escolhida até o fim da apresentação.",
+    "p05": "Não é possível fazer pedidos pouco antes de uma refeição programada: 2 horas antes do café da manhã e 1 hora antes do almoço e do jantar, para que os mordomos possam cozinhar. Nesse caso, uma mensagem aparece. O pedido atual mostra seu status (“Aguardando um mordomo livre”, “Em andamento”), quem participa e quem o fez, e pode ser interrompido com “Cancelar pedido”. Os pedidos concluídos vão para “Histórico”: “Excluir” remove um e “Excluir tudo” limpa a lista."
+  },
+  "food_and_drinks_orders": {
+    "title": "Pedidos de comida e bebidas",
+    "p01": "Os pedidos de comida e bebidas permitem pedir um prato, bebidas e uma sobremesa para qualquer Zoi da sua casa ou para um visitante no terreno. Toque em “Pedido” no topo da página de mordomos e abra “Comida e bebidas”. Como nos outros pedidos, não dá para enviar um novo enquanto outro estiver em andamento ou pouco antes de uma refeição programada.",
+    "p02": "Como fazer um pedido. Escolha um Zoi em “Adicionar um Zoi...” ou toque em “Adicionar todos”. Cada Zoi tem seu próprio cartão, e “Remover” tira o Zoi da lista. Em cada cartão, escolha “Prato”, “Bebida 1”, “Bebida 2” e “Sobremesa”; qualquer um deles pode ficar em “Sem seleção”. As listas suspensas têm uma caixa de pesquisa para filtrar categorias, bebidas e pratos, e bolos, bandejas e tortas inteiros são marcados com “inteiro”. “Por preferência” deixa os mordomos escolherem algo de que o Zoi goste, a partir das preferências do próprio Zoi (o café vem antes dos vegetais, porque vegetais também inclui pratos veganos). Toque em “Enviar pedido” para enviar ou em “Limpar lista” para esvaziar os cartões.",
+    "p03": "Os pedidos são enviados assim que ficam prontos, para onde o Zoi está. Se um Zoi sai do terreno, o pedido desse Zoi é cancelado.",
+    "p04": "Quem faz. Cada item de um pedido é feito por um mordomo diferente, todos ao mesmo tempo. Os pratos são cozinhados, as bebidas são preparadas e os itens prontos (como refrigerantes, bolos simples e tortas) são pegos direto do balcão, exatamente como pedidos. Um item pedido nunca é trocado por outro prato. Os mordomos precisam estar com as tarefas correspondentes ativadas: Cozinhar para pratos e sobremesas e Bartender para bebidas. A máquina de pipoca também é usada: peça pipoca e um mordomo a pega da máquina e leva até você. Se não houver máquina de pipoca, ela é pega direto do balcão.",
+    "p05": "Onde é entregue. Cada pedido tem um número e a mesa é escolhida por Zoi: todos os itens de um mesmo Zoi em um pedido vão para a mesma mesa. O mordomo tenta, nesta ordem: 1) uma mesa ou balcão perto o bastante do Zoi, com um lugar livre, no mesmo andar e do mesmo lado (interno ou externo); balcões de bar e mesas de bar contam como mesas. 2) Uma mesa pequena ou de apoio ao lado do Zoi com espaços livres na superfície; ela passa a ser a mesa desse Zoi durante o pedido e nunca é removida. 3) Uma mesa que o mordomo coloca por perto: uma mesa baixa pequena só para bebidas e uma mesa baixa grande quando há comida. Ela é colocada no próprio cômodo do Zoi, nunca atrás de uma parede, na água ou em cima de outros objetos, e some sozinha quando não sobra nada nela. 4) Se nenhuma mesa couber por falta de espaço, a comida e as bebidas vão para o inventário (bolsa) do Zoi. Se o Zoi está na água, os mordomos nunca entram: esperam em terra firme por perto.",
+    "p06": "Uma mesa está no caminho? Uma mesa colocada num espaço apertado pode bloquear a passagem. Ela some sozinha quando não resta comida nem bebida nela. Você também pode atravessá-la: clique no chão e escolha “Mover para cá”. A mesa é um objeto gerado, então essa ação ignora a colisão dela, o que andar com WASD não faz.",
+    "p07": "Status. A página mostra “Pedidos atuais” e “Histórico”. Cada item exibe Aguardando, Preparando, A caminho, Entregue ou Cancelado, e os mordomos envolvidos mostram “Atendendo pedido” como tarefa. Um pedido pode ser cancelado a qualquer momento. Um item é cancelado pelo mordomo se não pôde ser feito ou entregue, e o motivo é mostrado (“cancelado por você”, “cancelado: o Zoi saiu do terreno”, “cancelado pelo mordomo: nenhum mordomo conseguiu fazer”). “Excluir” remove uma entrada do histórico e “Limpar histórico” esvazia o histórico.",
+    "p08": "Proteção. Os pratos e bebidas na mesa de um Zoi são mantidos por 2 horas. Nesse tempo, ninguém os recolhe, guarda ou joga fora, exceto comida estragada e pratos vazios. Os mordomos nunca limpam nem tiram o pó de uma mesa feita para um pedido.",
+    "p09": "Menores e álcool. Bebidas alcoólicas (em “Mais bebidas”) são trocadas por Água quando o Zoi não é adulto; Jovens adultos e mais velhos contam como adultos. O álcool só aparece na lista do pedido, não nos menus da página de Receitas.",
+    "p10": "Solução de problemas. Nenhuma mesa apareceu: pode não ter havido lugar livre no cômodo do Zoi, então confira o inventário dele, pois a comida e as bebidas podem estar na bolsa. Um item está faltando: veja em “Histórico”, ele é cancelado se nenhum mordomo conseguiu fazer ou entregar, e o motivo é mostrado. Uma bebida veio como Água em vez da que você escolheu: o Zoi não é adulto. Nada é feito: confira se os mordomos estão com as tarefas Cozinhar e Bartender ativadas. O pedido foi cancelado: o histórico diz se foi você, se o Zoi saiu do terreno ou se não foi possível fazer ou entregar.",
+    "p11": "As receitas dos pedidos de comida e bebidas ainda não foram totalmente testadas. Se uma bebida ou um prato não funcionar, avise como descrito na página “Novidades”."
+  },
+  "skills_tab": {
+    "title": "Aba Habilidades",
+    "p01": "Gerenciar, aba Habilidades mostra as habilidades que o mordomo treinou, com uma barra de nível e o nível em 10. Os nomes usam o idioma do seu jogo.",
+    "p02": "Antes de um mordomo cozinhar, fazer café ou misturar uma bebida, a habilidade correspondente (Culinária, Arte do café ou Preparo de bebidas) é elevada ao nível 10."
+  },
+  "customize_looks": {
+    "title": "Mudar aparência",
+    "p01": "Gerenciar, Mudar aparência abre Criar um Zoi para aquele mordomo, para que você possa mudar a aparência e as roupas dele.",
+    "p02": "Os mordomos usam como roupa de trabalho o traje Formal que você salvou em Criar um Zoi. Fantasias que sobraram de uma vida anterior de um Zoi (um uniforme de faxineiro, de guarda ou de pescador, uma fantasia de emprego) esconderiam esse traje, então são removidas automaticamente sempre que um mordomo troca de roupa e durante a verificação regular de roupas."
+  },
+  "assigning_objects": {
+    "title": "Atribuir objetos",
+    "p01": "Abra o menu de um objeto e escolha Âncora do mordomo: Atribuir / Remover em camas, mesas, assentos, estantes, chuveiros, banheiras, vasos sanitários e equipamentos de academia (tapetes de ioga, esteira, supino, barra fixa, rack de agachamento, halteres, sacos de pancada e máquinas de academia).",
+    "p02": "Em camas, escolha “Cama do mordomo: Atribuir / Remover” no lugar, e em mesas “Mesa do mordomo: Atribuir / Remover”. A mesa da família também tem “Mesa da casa: Definir / Remover” (veja Mesas de jantar).",
+    "p03": "Os mordomos dormem em uma cama atribuída, usam o chuveiro, a banheira ou o vaso sanitário atribuído mais próximo, leem em uma estante atribuída e comem em uma mesa atribuída. Sem nada atribuído, eles escolhem normalmente. Os objetos atribuídos também decidem onde o mordomo passa o tempo livre (veja Tempo livre e exercício).",
+    "p04": "Uma mesa atribuída aos mordomos é a mesa deles: só é usada para as refeições dos próprios mordomos. Pratos e bebidas da casa nunca são colocados nela, a menos que não haja outra mesa com espaço."
+  },
+  "objects_page": {
+    "title": "Página Objetos",
+    "p01": "O botão Objetos, ao lado de Horários, lista tudo o que está atribuído no lote com o qual você está jogando: camas, mesas, assentos, estantes, chuveiros, banheiras, vasos sanitários e equipamentos de academia dos mordomos, e as mesas definidas como Mesa de jantar da casa.",
+    "p02": "Cada entrada mostra o nome do objeto, o andar em que está e a que está atribuído (Mordomos ou Mesa de jantar da casa). A lista rola quando é longa.",
+    "p03": "Remover tira aquela atribuição específica. Remover tudo pede confirmação e depois tira todas as atribuições deste lote. Nada é apagado: os mordomos voltam a escolher objetos normalmente, e a configuração da mesa da casa é limpa como qualquer outra entrada. Os outros lotes não são tocados."
+  },
+  "dining_tables": {
+    "title": "Mesas de jantar",
+    "p01": "As mesas de jantar têm duas ações separadas no menu. “Mesa do mordomo: Atribuir / Remover” torna a mesa dos mordomos. “Mesa da casa: Definir / Remover” a torna a mesa da casa.",
+    "p02": "Mesa de jantar da casa: as mesas com isso ligado são onde pratos, café, suco e água são colocados, e as únicas mesas que a verificação da mesa olha. Você pode ligar isso em mais de uma mesa. Uma mesa que é a mesa de jantar da casa nunca é tratada como mesa dos mordomos. Quando uma está definida, os pratos e bebidas da casa vão somente nela: se ela não tiver espaço, o pedido espera e tenta de novo em vez de usar outra mesa, e um prato solto que o mordomo encontra também é levado para lá.",
+    "p03": "Sem uma mesa de jantar da casa, os mordomos usam qualquer mesa de jantar que não esteja atribuída a eles (a mais próxima com espaço suficiente), depois a mesa do bar, uma mesa de centro ou outra superfície. Se a mesa estiver cheia, eles usam outra mesa não atribuída.",
+    "p04": "Mesa dos mordomos: quando um mordomo cozinha para si mesmo, o prato vai primeiro para uma mesa atribuída a ele. Para qualquer outra pessoa, a mesa atribuída é pulada, a menos que nenhuma outra tenha espaço. A mesa do bar nunca recebe a ação de Mesa de jantar da casa."
+  },
+  "setting_the_table": {
+    "title": "Arrumar a mesa",
+    "p01": "Antes de qualquer cozimento, a mesa da casa é preparada. Isso acontece antes de cada refeição e antes de um mordomo cozinhar para uma pessoa com fome.",
+    "p02": "Primeiro um mordomo olha tudo o que está na mesa da casa: a comida que ainda está inteira vai para a geladeira, e qualquer outra coisa (sobras, comida estragada, bebidas velhas) é limpa. Depois, se o jogo oferecer uma limpeza de mesa, a própria mesa é limpa.",
+    "p03": "O cozimento e as bebidas esperam até que a mesa esteja pronta. Quando a refeição é assumida por um mordomo, outro mordomo pode começar as bebidas. A comida em uma mesa dos mordomos é deixada em paz, e um prato que alguém ainda não comeu não é retirado enquanto um mordomo cozinha para outra pessoa com fome. A comida e as bebidas que um mordomo colocou nos últimos 30 minutos do jogo também são deixadas em paz, então uma verificação da mesa nunca retira uma refeição recém-servida."
+  },
+  "free_time_and_exercise": {
+    "title": "Tempo livre e exercício",
+    "p01": "Um mordomo sem mais nada para fazer passa um pouco de tempo livre nos cômodos dos objetos atribuídos a ele: assentos, estantes, mesas e equipamentos de academia, além de outras coisas nesses cômodos, como a TV, as caixas de som ou um computador. Ele verifica quais ações o objeto realmente oferece, escolhe uma aleatoriamente e para depois de um ou dois minutos.",
+    "p02": "Os equipamentos de academia que você atribui a um mordomo são usados para exercício no tempo livre: ioga e flexões em um tapete, corrida na esteira, supino, remada, barra fixa, agachamentos, halteres e sacos de pancada.",
+    "p03": "Sem nada atribuído, eles só usam os assentos, estantes e TVs mais próximos. As caixas de som só são usadas em um cômodo que tenha objetos atribuídos."
+  },
+  "idle_safeguards": {
+    "title": "Salvaguardas de ociosidade",
+    "p01": "Quando um mordomo não tem nada para fazer, uma pose que sobrou (por exemplo, preso em uma barra fixa) é reiniciada, e uma bandeja, um prato ou qualquer outro item que ele ainda esteja carregando é guardado ou jogado fora. Um bebê é colocado no chão.",
+    "p02": "O cérebro também impede que o tempo livre comece enquanto um mordomo ainda tem algo para terminar, como um saco de sementes que acabou de fazer. As ações que o jogo inicia por conta própria em um mordomo e que não fazem parte do trabalho dele podem ser canceladas dessa forma.",
+    "p03": "Antes de um mordomo parar por fome, banheiro ou doença, ele resolve primeiro o que está nas mãos: um copo ou prato a caminho da mesa é entregue, e uma ferramenta, esfregão, prato ou qualquer outro item é guardado."
+  },
+  "babysitting": {
+    "title": "Cuidar de bebês",
+    "p01": "Com Cuidar de bebês Ligado, os mordomos alimentam bebês e crianças pequenas, trocam fraldas e limpam depois deles. O sistema normal de babá continua funcionando: quando uma babá está em casa, os mordomos deixam o cuidado do bebê com ela.",
+    "p02": "Com Cuidar de bebês Desligado, um mordomo fica totalmente fora do cuidado infantil: se o jogo iniciar por conta própria uma interação de criança pequena ou de bebê com ele (por exemplo, pela autonomia dos Zois inteligentes), ela é cancelada."
+  },
+  "households": {
+    "title": "Casas",
+    "p01": "O aplicativo só mostra os mordomos contratados pela casa com a qual você está jogando agora. Os mordomos de outras casas nunca são mostrados e nunca trabalham para você.",
+    "p02": "Quando você muda para outro lote ou casa, os mordomos esquecem na hora os objetos do lote anterior, então ninguém sai andando em direção a um objeto que não está no lote com o qual você está jogando."
+  },
+  "staff_needs_and_sleep": {
+    "title": "Necessidades da equipe e sono",
+    "p01": "Os mordomos têm necessidades. Quando todos os membros da casa estão acordados, a energia, o sono e a diversão deles são mantidos, mas a fome e o banheiro não. Quando todos dormem, eles também dormem.",
+    "p02": "Um mordomo com fome (50% ou menos) para e come. Depois de acordar, eles tomam banho e vestem as roupas de trabalho. Um mordomo doente procura um kit médico."
+  }
+}

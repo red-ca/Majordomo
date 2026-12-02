@@ -1,0 +1,48 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Majordomo_Data\n"
+"Language: zh-TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "ST_InteractionBag_031DBC17,mod_InteractionBag_DisplayInfo_Majordomo_Assign_DisplayTextId"
+msgid "Butler Anchor: Assign / Unassign"
+msgstr "管家錨點：指派 / 取消指派"
+
+msgctxt "ST_InteractionBag_031DBC17,mod_InteractionBag_DisplayInfo_Majordomo_AssignTable_DisplayTextId"
+msgid "Butler Table: Assign / Unassign"
+msgstr "管家桌子：指派 / 取消指派"
+
+msgctxt "ST_InteractionBag_031DBC17,mod_InteractionBag_DisplayInfo_Majordomo_AssignBed_DisplayTextId"
+msgid "Butler Bed: Assign / Unassign"
+msgstr "管家床：指派 / 取消指派"
+
+msgctxt "ST_InteractionBag_031DBC17,mod_InteractionBag_DisplayInfo_Majordomo_HouseTable_DisplayTextId"
+msgid "Household Table: Set / Unset"
+msgstr "家庭餐桌：設定 / 取消設定"
+
+
+msgctxt "ST_InteractionBag_031DBC17,mod_InteractionBag_DisplayInfo_Majordomo_ToolTable_DisplayTextId"
+msgid "Tool Table: Assign / Unassign"
+msgstr "工具桌子：指派 / 取消指派"
+msgctxt "ST_InteractionBag_031DBC17,mod_InteractionBag_DisplayInfo_Majordomo_Perform_DisplayTextId"
+msgid "Fixed Assignment: Perform On/Off"
+msgstr "固定崗位：表演 開/關"
+
+msgctxt "ST_InteractionBag_031DBC17,mod_InteractionBag_DisplayInfo_Majordomo_TendBar_DisplayTextId"
+msgid "Fixed Assignment: Tend Bar On/Off"
+msgstr "固定崗位：吧台服務 開/關"
+
+msgctxt "ST_Buff_031DBC17,mod_Buff_BuffDisplayInfo_Majordomo_Buff_DisplayTextId"
+msgid "Household Staff"
+msgstr "家務人員"
+
+msgctxt "ST_Buff_031DBC17,mod_Buff_BuffDisplayInfo_Majordomo_Buff_ReasonTextId"
+msgid "Works for your household as staff."
+msgstr "作為員工為你的家庭工作。"
+
+msgctxt "ST_Timeline_031DBC17,mod_Timeline_Majordomo_Stay_Butler_NameTextId"
+msgid "Butler"
+msgstr "管家"
+

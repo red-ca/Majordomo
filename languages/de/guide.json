@@ -1,0 +1,212 @@
+{
+  "what_is_majordomo": {
+    "title": "Was ist Majordomo?",
+    "p01": "Mit Majordomo kannst du Hauspersonal über eine App im Smartphone-Stil einstellen. Männer und Frauen werden beide mit dem Titel Butler angezeigt.",
+    "p02": "Das Personal besteht aus NPCs, nicht aus Familienmitgliedern. Sie bleiben in dem Haus, in dem sie eingestellt wurden, tragen eine Standard-Kleiderordnung, haben Bedürfnisse wie jeder andere Zoi und unterbrechen andere Zois nie mit Gesprächen."
+  },
+  "first_steps": {
+    "title": "Erste Schritte",
+    "p01": "Willkommen bei Majordomo. Mit diesem Mod ziehen Butler in dein Zuhause ein. Sie übernehmen die schwere Arbeit im Haushalt, vom Kochen und Putzen bis zur Wäsche und zur Unterhaltung bei deinen Events. Butler haben Bedürfnisse wie die Mitglieder deines Haushalts, also bereite dein Zuhause auf sie vor.",
+    "p02": "Was dein Grundstück braucht: ein Bett für jeden Butler; einen Tisch mit einem Stuhl pro Butler für ihre eigenen Mahlzeiten (ein kleiner Personalraum ist ideal); den Tisch, an dem deine Familie isst; eine Küche mit Herd, Kühlschrank und Spüle; ein Bad mit Toilette und Dusche; und Geld, denn jeder Butler bekommt jeden Tag um 00:00 Uhr $1.000. Kann der Haushalt nicht zahlen, kündigen dieser Butler und alle danach eingestellten Butler.",
+    "p03": "Schritt 1. Stelle Butler ein. Drücke Strg+M und dann Einstellen. Nur junge Erwachsene und Erwachsene ohne Job und ohne Partner können eingestellt werden, und ein Haushalt kann bis zu 4 Butler haben.",
+    "p04": "Schritt 2. Gib ihnen ein Bett. Öffne das Menü eines Bettes und wähle “Butlerbett: Zuweisen / Aufheben”. Ohne zugewiesenes Bett nehmen sie ein freies: zuerst ihr eigenes, dann ein Einzelbett ohne Besitzer, dann ein Doppelbett ohne Besitzer und zuletzt ein Bett, das sie mit einem anderen Butler teilen.",
+    "p05": "Schritt 3. Gib ihnen einen Tisch. Öffne das Menü eines Tisches und wähle “Butlertisch: Zuweisen / Aufheben”. Stelle pro Butler einen Stuhl dazu (4 Butler passen an einen kleinen Tisch). Hier essen die Butler ihre eigenen Mahlzeiten. Ist kein Tisch zugewiesen, nutzen sie irgendeinen Esstisch auf dem Grundstück.",
+    "p06": "Schritt 4. Wähle den Familientisch. Öffne das Menü des Tisches, an dem Essen und Getränke für den Haushalt serviert werden sollen, und wähle “Haushaltstisch: Festlegen / Aufheben”. Du kannst mehrere Tische festlegen. Teller und Getränke für den Haushalt kommen nur dorthin. Lass rund um den Tisch genug Platz für die Butler (3 bis 4 Rasterfelder bis zu anderen Möbeln) und stelle keine anderen Flächen in die Nähe, die Essen oder Getränke aufnehmen können.",
+    "p07": "Schritt 5. Lege die Regeln fest. Hake in der App auf der Seite Rezepte die Gerichte und Getränke an, stelle auf der Seite Zeitplan die Essenszeiten ein und prüfe auf der Seite Verwalten jedes Butlers seine Aufgaben (Kochen, Bar, Putzen, Wäsche, Reparaturen, Gartenarbeit, Kinderbetreuung).",
+    "p08": "Arten der Zuweisung. “Butlerbett: Zuweisen / Aufheben” und “Butlertisch: Zuweisen / Aufheben” sind das eigene Bett und der eigene Tisch der Butler (Schritte 2 und 3). “Haushaltstisch: Festlegen / Aufheben” ist der Familientisch (Schritt 4). “Butler-Anker: Zuweisen / Aufheben” gehört an Sitze, Bücherregale, Duschen, Badewannen, Toiletten und Sportgeräte: In ihrer Freizeit nutzen die Butler auch die anderen Objekte in diesem Raum, etwa Fernseher, Lautsprecher oder einen Computer. “Feste Zuweisung: Auftritt An/Aus” und “Feste Zuweisung: Bar bedienen An/Aus” geben einem Butler einen festen Posten (Instrumente, Mikrofone, DJ-Pulte, den Mixgetränke-Spender): Ein Butler mit Posten bleibt dort und geht nur für persönliche Bedürfnisse weg. “Werkzeugtisch: Zuweisen / Aufheben” legt den Tisch für Gartenwerkzeug fest.",
+    "p09": "Schlaf. Butler schlafen im zugewiesenen Bett, sonst in einem freien. Sie gehen ins Bett, wenn dein Haushalt schläft (nicht vor 22:00 Uhr), und stehen 2 Stunden vor dem Frühstück auf, spätestens um 05:00 Uhr (frühestens 03:00 Uhr). Nach dem Aufstehen duschen sie und ziehen ihre Arbeitskleidung an.",
+    "p10": "Essen. Hungrige Butler hören auf und essen, also gib ihnen einen Tisch mit Stühlen (Schritt 3). Ist ein Haushaltsmitglied hungrig (60 % oder weniger), kocht ein Butler eine Einzelportion von etwas, das die Person mag.",
+    "p11": "Unterhaltung. Weise Sportgeräte, Bücherregale und Sitze als Anker zu. Haben die Butler nichts zu tun, verbringen sie etwas Freizeit in diesen Räumen und nutzen die anderen Objekte dort, etwa Fernseher, Lautsprecher oder einen Computer. Ohne Zuweisung nutzen sie nur die nächsten Sitze, Bücherregale und Fernseher.",
+    "p12": "Die Kleinen. Bei eingeschalteter Kinderbetreuung füttern Butler Babys und Kleinkinder, wechseln Windeln und räumen hinter ihnen auf. Ist ein Babysitter zu Hause, überlassen die Butler ihm die Betreuung.",
+    "p13": "Ernte. Bei eingeschalteter Gartenarbeit kümmern sich die Butler um die Anbauflächen des Grundstücks. Weise einen Werkzeugtisch in der Nähe der Anbauflächen zu (“Werkzeugtisch: Zuweisen / Aufheben”), damit sie dort ihr Werkzeug ablegen. Halte andere Flächen von ihm fern, damit die Butler ihr Werkzeug nicht an der falschen Stelle ablegen.",
+    "p14": "Butler wissen, was du magst. Zu Frühstück, Mittag- und Abendessen kochen sie eines der Gerichte, die du auf der Seite Rezepte angehakt hast, und servieren es am Haushaltstisch. Wann immer ein Haushaltsmitglied hungrig ist, kochen sie etwas, das die Person mag.",
+    "p15": "Warum tut mein Butler etwas nicht? Prüfe Folgendes: Der Aufgabenschalter auf seiner Seite Verwalten ist aus; im Raum ist kein Objekt zugewiesen; am Haushaltstisch ist kein Platz frei oder andere Flächen daneben stehen im Weg (Schritt 4); der Butler hat einen Posten über “Feste Zuweisung” (solange ein Posten aktiv ist, sind die normalen Aufgaben aus). Steckt ein Butler wirklich fest, drücke auf seiner Seite Verwalten auf Reparieren. Das ist eine Notrettung: Sie stoppt, was er tut, und setzt Position, Buffs, Zeitplan und Outfit zurück, Betten, Objekte und Einstellungen bleiben erhalten.",
+    "p16": "Aufträge für Events. Planst du eine Party? Drücke oben auf der Butler-Seite auf Auftrag. Nutze “Haus putzen”, bevor die Gäste kommen, und “Persönlicher Auftritt”, damit ein Butler für einen Zoi singt, tanzt oder spielt. Aufträge sind 2 Stunden vor dem Frühstück und 1 Stunde vor Mittag- und Abendessen nicht möglich.",
+    "p17": "Hast du einen straffen Zeitplan, der dich ständig auf Trab hält? Lass die Butler für dich und deine Familie sorgen!"
+  },
+  "opening_and_closing_the_app": {
+    "title": "Die App öffnen und schließen",
+    "p01": "Drücke Ctrl+M, um die App zu öffnen. Sie öffnet sich nie von selbst und funktioniert nur während des Spiels.",
+    "p02": "Mit der X-Schaltfläche schließt du sie. Das Fenster wird ausgeblendet, solange du im Pausenmenü, in den Einstellungen oder auf einem Ladebildschirm bist. Ziehe die Titelleiste, um das Fenster zu verschieben."
+  },
+  "how_do_i_hire_a_butler": {
+    "title": "Wie stelle ich einen Butler ein?",
+    "p01": "Öffne die Seite Butler und drücke Einstellen. Die Liste zeigt jeden Zoi, der eingestellt werden kann: junge Erwachsene und Erwachsene ohne Job und ohne Partner. Die Liste wird seitenweise gelesen und funktioniert auch dann, wenn ein Ortsname ein Apostroph enthält.",
+    "p02": "Filtere die Liste mit den Chips Alle, Männlich und Weiblich und drücke dann neben dem gewünschten Zoi auf Einstellen."
+  },
+  "how_many_butlers_can_i_have": {
+    "title": "Wie viele Butler kann ich haben?",
+    "p01": "Ein Haushalt kann bis zu 4 Butler haben. Der Zähler neben Butler zeigt, wie viele du hast, zum Beispiel 2 / 4.",
+    "p02": "Bei 4 ist die Schaltfläche Einstellen ausgegraut. Entlasse einen Butler, um einen Platz freizumachen."
+  },
+  "limits_and_safeguards": {
+    "title": "Grenzen und Absicherungen",
+    "p01": "Wer eingestellt werden kann: nur junge Erwachsene und Erwachsene ohne Job und ohne Partner. Kinder, Teenager und Senioren erscheinen nicht in der Einstellungsliste. Ein Haushalt kann höchstens 4 Butler haben, und Butler arbeiten nur für den Haushalt und das Grundstück, die du gerade spielst.",
+    "p02": "Das Personal arbeitet für den Haushalt, hat also keinen Job und keine Schule: Jeder Job und jede Schule eines Zois wird im Moment der Einstellung beendet, und der Mod hält es so.",
+    "p03": "Altersschutz: Gelangt ein Teenager oder ein jüngerer Zoi in den Personalstamm (jemand, der verjüngt wurde, oder der vor dieser Prüfung eingestellt wurde), altert ihn der Mod innerhalb von etwa 30 Sekunden zum jungen Erwachsenen. Teenager haben den Schülerstatus, und das Spiel lädt Schüler zu Schulveranstaltungen wie dem Abschlussball ein. Diese Ereignisse haben Vorrang vor dem Zeitplan des Butlers und führen ihn vom Grundstück weg, was seine Arbeit stört.",
+    "p04": "Schutz vor Statusverlust: Alle 30 Sekunden und sofort nach dem Laden eines Spielstands prüft der Mod das Personal. Ein Butler, der den Butler-Buff verloren hat, bekommt ihn zurück. Fehlt einem Butler der Aufenthaltsplan, wird seine Aktion gestoppt, er wird aufs Grundstück zurückgebracht und bekommt die Buffs erneut. Butler, die den Buff noch tragen, aber aus der Liste der App verschwunden sind, werden still wieder eingetragen.",
+    "p05": "Spielereignisse: Hält das Spiel einen Butler für ein Ereignis fest (zum Beispiel einen Abschlussball), kann der Mod es nicht abbrechen. Er wartet, bis das Ereignis endet, und der Butler kehrt danach von selbst zur Arbeit zurück.",
+    "p06": "Spielgeschwindigkeit: Butler folgen der Spielgeschwindigkeit und warten, solange das Spiel pausiert ist. Ihre Timer halten bis x6 Schritt. Darüber werden sie nicht schneller, daher kann ein Butler bei den höchsten Geschwindigkeiten auf eine beendete Aktion etwas später reagieren als das Spiel selbst.",
+    "p07": "Reparieren-Knopf: Auf der Verwaltungsseite eines Butlers ist Reparieren eine Notrettung für einen festhängenden Butler. Er stoppt die aktuelle Tätigkeit, setzt die Position zurück (an Ort und Stelle, wenn er auf dem Grundstück ist, und zurück aufs Grundstück nur, wenn er nicht dort ist), beendet jeden Job und jede Schule, altert ihn bei Bedarf, gibt die Butler-Buffs zurück, hängt den Aufenthaltsplan wieder an und zieht die Arbeitskleidung wieder an. Betten, Objekte und Einstellungen bleiben erhalten."
+  },
+  "how_do_i_fire_a_butler": {
+    "title": "Wie entlasse ich einen Butler?",
+    "p01": "Öffne Verwalten beim Butler, drücke Entlassen und bestätige mit Ja. Der Butler wird sauber entfernt und arbeitet nicht mehr für deinen Haushalt.",
+    "p02": "Ein Butler, der stirbt oder anderweitig aus der Welt verschwindet, wird automatisch aus deinem Personal entfernt (das zählt nicht als Kündigung): Der Platz wird frei, es wird kein Gehalt mehr gezahlt und eine Nachricht informiert dich. Das Gehirn wartet etwa 90 Sekunden, in denen der Butler fehlt, bevor es das tut, sodass ein Reset oder ein Ladebildschirm nie jemanden entfernt."
+  },
+  "daily_wage": {
+    "title": "Tagesgehalt",
+    "p01": "Jeder Butler erhält jeden Tag um 00:00 $1,000. Das Geld kommt aus dem Haushalt, den du gerade spielst, und geht auf das eigene Guthaben des Butlers, damit er bezahlen kann, was er herstellt.",
+    "p02": "Butler werden in der Reihenfolge ihrer Einstellung bezahlt. Kann der Haushalt das volle Gehalt eines Butlers nicht zahlen, kündigen dieser Butler und alle danach in dieser Nacht: Eine Nachricht nennt, wer gekündigt hat und warum (Geldmangel), der Butler sagt über seinem Kopf \"No pay, no work!\" und verlässt das Grundstück.",
+    "p03": "Ein tagsüber eingestellter Butler wird erstmals um 00:00 des nächsten Tages bezahlt. Nur die Butler des Grundstücks, das du spielst, werden bezahlt. Wird die Zeit über mehrere Mitternächte übersprungen, wird ein Tagesgehalt abgebucht."
+  },
+  "duties_and_switches": {
+    "title": "Aufgaben und Schalter",
+    "p01": "Verwalten, Reiter Aufgaben, linke Spalte: Kochen, Getränke, Putzen, Wäsche. Rechte Spalte: Zum Essen rufen (neben Kochen), Reparaturen, Gartenarbeit und Babysitting. Jeder Butler folgt seinen eigenen Schaltern, sodass einer kochen kann, während ein anderer nur putzt.",
+    "p02": "Eine Aufgabe, die Aus ist, wird von diesem Butler komplett übersprungen. Die Schalter werden pro Butler gespeichert und behalten ihre Werte, wenn sich das Layout ändert.",
+    "p03": "Feste Zuweisungen folgen deinen Änderungen sofort: Wenn du eine feste Aktion ein- oder ausschaltest, änderst, welche Aktivitäten sie nutzen darf (zum Beispiel Singen), oder ein Objekt dafür markierst, lässt der Butler alles stehen und liegen, auch mitten in einem Lied oder einer Aufgabe, und geht direkt zur neuen Einstellung. Schlafen und dringende Bedürfnisse (Hunger, Toilette, Dusche) werden nicht unterbrochen: Die Änderung wird angewendet, sobald sie fertig sind. Die Einstellungen eines anderen Butlers bewegen ihn nie."
+  },
+  "fixed_assignment": {
+    "title": "Feste Zuweisung",
+    "p01": "Verwalten, Feste Zuweisung: Jeder Butler kann einen Posten haben: Lieder singen, Als DJ auftreten, Bar betreiben, Spielen: Gitarre, Spielen: E-Gitarre, Spielen: Flügel, Spielen: Synthesizer, Spielen: Schlagzeug. Alle sind standardmäßig aus. Ein Butler mit Posten bleibt dort und verlässt ihn nur für persönliche Bedürfnisse (Hunger, Toilette, Schlaf, Duschen, Krankheit), dann kehrt er zurück. Die regulären Aufgaben sind aus, solange ein Posten aktiv ist.",
+    "p02": "Wähle die Objekte im Menü eines Objekts: Feste Zuweisung: Auftritt An/Aus (Mikrofon, DJ-Pult, Instrumente) oder Feste Zuweisung: Bar bedienen An/Aus (Mixgetränkespender). Es können beliebig viele Objekte markiert werden. Der Butler geht zum nächsten freien markierten Objekt für seinen Posten. Wird die Markierung entfernt oder das Objekt gelöscht, sucht er ein anderes, und bleibt keines übrig, kehrt er zu den regulären Aufgaben zurück.",
+    "p03": "Bar betreiben: Der Barkeeper hält für jeden jungen Erwachsenen oder Älteren auf dem Grundstück ein Mixgetränk bereit und für alle Jüngeren ein Wasser. Zum Grundstück zählen die Haushaltsmitglieder, die zu Hause sind, und die Besucher; Babys und Personal werden nicht gezählt. Er zählt die Getränke, die schon auf irgendeinem Tisch stehen, bereitet nur die fehlenden zu und wartet bei genug Getränken an der Bar.",
+    "p04": "Mixgetränke und Wasser werden auf der Theke abgestellt, an der der Mixgetränkespender steht. Wasser kommt vom Getränkespender, der dem Mixgetränkespender am nächsten ist, dann aus Kühlschränken und dann aus Spülen. Solange ein Barkeeper an der Bar ist, ist der Mixgetränkespender für andere Butler gesperrt."
+  },
+  "cooking_and_meals": {
+    "title": "Kochen und Mahlzeiten",
+    "p01": "Zur Zeit von Frühstück, Mittagessen und Abendessen (auf der Seite Zeitplan eingestellt) wählt ein Butler eines der Gerichte, die du auf der Rezeptseite markiert hast, kocht ein Familiengericht für die Haushaltsmitglieder auf dem Grundstück und serviert es am Esstisch des Haushalts. Ein Butler kocht auch eine Einzelportion nach dem Geschmack der Person für ein Haushaltsmitglied, dessen Hunger bei 60% oder darunter liegt.",
+    "p02": "Es wird nichts gekocht, bevor der Tisch bereit ist: zuerst der Tischcheck (siehe Den Tisch decken), dann die Mahlzeit. Getränke warten, bis das Essen auf dem Tisch steht, damit niemand um einen Platz konkurriert. Ein Butler benutzt nur einen Kühlschrank, den sonst niemand benutzt.",
+    "p03": "Bei Zum Essen rufen An ruft der Butler, der einen Teller zubereitet hat, die Person zum Essen, aber erst wenn sie wach und auf dem Grundstück ist. Teller werden nur der Person angeboten, für die sie gemacht wurden. Verdorbenes Essen und benutztes Geschirr werden weggeräumt, und schnell verderbendes Essen kommt in den Kühlschrank.",
+    "p04": "Alles, was ein Butler zubereitet (Teller, Kaffee, Saft, Wasser und Mixgetränke, auch die, die das spieleigene Kochen herstellt), wird auf Superb-Qualität gesetzt, wenn es auf den Tisch gestellt wird.",
+    "p05": "Lehnt das Spiel es ab, ein Gericht zu starten, geht der Butler mit dem Serviertablett zum Herd und stellt stattdessen Einzelportionen dieses Gerichts auf den Tisch. Nichts wird weggeworfen."
+  },
+  "drinks": {
+    "title": "Getränke",
+    "p01": "Zu jeder Mahlzeit gibt es Getränke: Kaffee für Kaffeeliebhaber, Saft für Vegetarier und Wasser für alle anderen. Ein Getränk wird zufällig unter den markierten Getränken der zugehörigen Karte auf der Rezeptseite gewählt.",
+    "p02": "Getränke werden Tasse für Tasse zubereitet, nachdem das Essen auf dem Tisch steht, und auf einem Serviertablett zum Esstisch des Haushalts gebracht. Jeder Butler kündigt den Stuhl an, zu dem er geht, damit die anderen einen anderen nehmen, und ein Becher, der neben dem Tisch landet, wird wieder aufgenommen und neu abgestellt.",
+    "p03": "Getränke servieren ist eine eigene Runde zur Servierzeit: Jeder, der junger Erwachsener oder älter ist, bekommt ein Mixgetränk, alle anderen bekommen Wasser. Die Butler zählen zuerst die Wasser und Mixgetränke, die schon bereitstehen, und bereiten nur die fehlenden zu. Ist ein Butler für die Bar eingeteilt, entfällt die Runde: Der Barkeeper hält die Bar gefüllt.",
+    "p04": "Holt ein Butler Wasser und betreut niemand die Bar, nimmt er es vom Getränkespender, der ihm am nächsten ist. Ist keiner verfügbar, sucht er Kühlschränke und danach Spülen.",
+    "p05": "Bei Zum Essen rufen An ruft der Butler, der die Getränke zubereitet hat, die Leute auch zum Trinken: Wenn Mixgetränke oder Wasser abgestellt werden, wird jedes wache Haushaltsmitglied und jeder wache Besucher auf dem Grundstück (Mixgetränke für junge Erwachsene und älter, Wasser für die Jüngeren) gebeten, das Getränk in seiner Nähe zu trinken. Der Zoi, den du spielst, wird nie gerufen, und dieselbe Person wird für dieselbe Getränkeart höchstens einmal alle 2 Spielstunden gerufen, damit eine neu aufgefüllte Bar sie nicht den ganzen Tag trinken lässt."
+  },
+  "cleaning_laundry_and_repairs": {
+    "title": "Putzen, Wäsche und Reparaturen",
+    "p01": "Butler putzen zuerst die nächstgelegene schmutzige Stelle, Raum für Raum und Etage für Etage. Sie fegen, wischen, putzen, spülen Geschirr, waschen Wäsche und bringen verdorbenes Essen weg.",
+    "p02": "Sie reparieren auch kaputte Objekte und arbeiten abgenutzte auf, das nächste zuerst. Das Haus wird etwa alle zwei Minuten erneut geprüft, sodass ein neu kaputtes Objekt schnell bemerkt wird und der nächste freie Butler es repariert.",
+    "p03": "Altes Essen und Getränke: Jeder Teller, jedes Glas, jeder Saft, Kaffee und jedes Getränk, das länger als 2 Spielstunden auf einem Tisch, einer Arbeitsplatte oder der Bar stand, wird behandelt. Verdorbene oder halb gegessene werden weggeworfen; ein volles, nicht verdorbenes kommt in den Kühlschrank, wenn das Spiel es erlaubt (ein Getränk wird weggeworfen). Die Zeit zählt ab dem Moment, in dem der Butler es dort zum ersten Mal bemerkt hat, und beginnt nach einem Neuladen des Spiels oder des Mods von vorn.",
+    "p04": "Ein Butler isst nie verdorbenes Essen: Trägt er ein verdorbenes Gericht, wird es weggeworfen, und startet das Spiel eine Essensabfolge mit einem verdorbenen Gericht, bricht der Butler sie ab und wirft das Gericht weg.",
+    "p05": "Ein Kühlschrank mit verdorbenem Essen wird zuerst gereinigt, bevor jemand kocht oder Essen daraus nimmt. Zeigt ein Kühlschrank weiterhin den Verdorben-Geruch, obwohl nichts mehr zu reinigen ist, setzen die Butler ihn selbst zurück.",
+    "p06": "Butler prüfen auch volle Mülleimer und bringen den Müll raus. Stelle draußen eine große Mülltonne bereit, in die sie die Müllsäcke legen können.",
+    "p07": "Butler löschen niemals Objekte. Sie räumen nur auf, was der Mod selbst platziert hat, sowie alltägliche Überbleibsel wie Bücher und Müll, und nutzen dafür die eigenen Reinigungsaktionen des Spiels."
+  },
+  "gardening": {
+    "title": "Gartenarbeit",
+    "p01": "Bei Gartenarbeit An kümmern sich die Butler um die Beete des Grundstücks, das du spielst. In dieser Reihenfolge: Unkraut jäten (mehrere verunkrautete Beete werden in einem Rutsch erledigt), reife Ernte einbringen, leere Beete bepflanzen, trockene düngen und gießen. Der Butler behält die Ernte in seiner eigenen Tasche (siehe Inventar).",
+    "p02": "Bepflanzen: Ein geleertes Beet bekommt dieselbe Pflanze wie zuvor; ein Beet ohne Aufzeichnung bekommt ein zufälliges Gemüse (Tomate, Karotte, Kartoffel, Süßkartoffel oder Mais). Der Butler stellt einen Saatbeutel her, nimmt ihn auf und pflanzt sofort. Ein Beet wird nur bepflanzt, wenn alle vier Plätze wirklich leer sind, und ein Beet ist für den Butler reserviert, der den Beutel dafür herstellt, sodass zwei Butler nie dasselbe bepflanzen. Ein Saatbeutel bleibt nie herumliegen: Gibt es kein freies Beet, wird er weggeworfen.",
+    "p03": "Gedüngt wird einmal pro Pflanze, ein Beet nach dem anderen, und kostet den Butler 3 Mew. Gegossen werden alle Beete auf einmal, mit einer Gießkanne, die der Butler aufnimmt oder herstellt. Die Gartenarbeit hat ihr eigenes schnelles Tempo: Der nächste Gartenschritt beginnt etwa eine halbe Sekunde nach dem vorherigen.",
+    "p04": "Das Säen wird überwacht: Ein Butler pflanzt nur mit der Flächen-Säaktion und nur auf einem Beet, dessen vier Plätze leer sind. Startet das Spiel bei einem Butler irgendeine andere Aussaat (die Einzelsamen-Aktion, die auch den mittleren Platz eines Beets füllt, oder Säen auf einem Beet, das schon Pflanzen hat), wird sie sofort abgebrochen, sodass Pflanzen nie übereinander gesetzt werden."
+  },
+  "inventory": {
+    "title": "Inventar",
+    "p01": "In der Butler-Liste zeigt ein Butler, dessen Tasche Gegenstände enthält, neben Verwalten eine Schaltfläche Inventar (sie ist ausgeblendet, wenn die Tasche leer ist). Sie listet auf, was der Butler trägt, zum Beispiel die Ernte, mit Namen in deiner Spielsprache.",
+    "p02": "Abholen verschiebt einen Gegenstand, Alles abholen jeden Gegenstand in die Tasche des Zois, den du gerade spielst, und entfernt ihn beim Butler. Wegwerfen und Alles wegwerfen löschen die Gegenstände. Es wird nichts geschummelt: Die Gegenstände werden wirklich zwischen den beiden Inventaren verschoben."
+  },
+  "schedule": {
+    "title": "Zeitplan",
+    "p01": "Auf der Seite Zeitplan stellst du die Zeiten für Frühstück, Mittagessen und Abendessen für den ganzen Haushalt ein. Alle Butler folgen ihm bei den Aufgaben, die sie eingeschaltet haben.",
+    "p02": "Frühstück, Mittagessen und Abendessen haben jeweils einen An/Aus-Schalter. Eine Mahlzeit, die Aus ist, wird gar nicht zubereitet (die Morgengetränke zum Frühstück entfallen ebenfalls), aber Butler kochen trotzdem für jeden, der Hunger hat. Die Vorbereitung des Frühstücks beginnt 2 Stunden vor der Zeit, die von Mittag- und Abendessen 1 Stunde vorher. Getränke servieren hat eine eigene Servierzeit und beginnt nicht früher.",
+    "p03": "Das Frühstück kann von 05:00 bis 11:00 eingestellt werden, das Mittagessen von 12:00 bis 15:00, das Abendessen von 18:00 bis 23:00 und die Servierzeit von 12:00 bis 23:00. Ist das Frühstück früh, beginnt die Morgenroutine (Aufwachen, Duschen, Arbeitskleidung) 2 Stunden davor, sodass das früheste Aufwachen um 03:00 ist.",
+    "p04": "Die Gerichte für jede Mahlzeit werden auf der Rezeptseite gewählt."
+  },
+  "recipes_page": {
+    "title": "Rezeptseite",
+    "p01": "Die Schaltfläche Rezepte auf der Hauptseite zeigt die Gerichte und Getränke, die deine Butler zubereiten. Setze für Frühstück, Mittagessen und Abendessen ein Häkchen bei den Familiengerichten, die sie kochen dürfen: Zur Mahlzeit wird eines der markierten Gerichte zufällig gewählt, für die Haushaltsmitglieder auf dem Grundstück gekocht und am Esstisch des Haushalts serviert. Ist nichts markiert, kochen die Butler wie zuvor. Gerichte, die Zutaten aus dem Inventar brauchen, werden nicht angeboten.",
+    "p02": "Unter den Gerichten stehen drei Karten: Kaffee, Saft und Mixgetränke. Jedes Getränk, das die Butler zubereiten, stammt aus ihnen. Mit + öffnest du eine Karte, mit - schließt du sie. Ein leuchtender Punkt bedeutet, dass Butler das Getränk zubereiten dürfen, ein erloschener, dass sie es nie tun. Aus den leuchtenden Getränken wird zufällig eines gewählt.",
+    "p03": "Getränkenamen werden in deiner Spielsprache angezeigt."
+  },
+  "orders": {
+    "title": "Aufträge",
+    "p01": "Mit der Schaltfläche “Auftrag” oben auf der Butler-Seite (neben “Einstellen”, “Zeitplan”, “Rezepte” und “Objekte”) öffnest du die Aufträge. Aufträge sind einmalige Aufgaben, die du deinen Butlern sofort gibst. Es kann immer nur ein Auftrag gleichzeitig laufen. Die Seite hat drei Bereiche: “Putzen”, “Persönlicher Auftritt” und “Essen & Getränke”.",
+    "p02": "“Haus putzen”: Alle verfügbaren Butler machen mit, und das ganze Grundstück wird auf Staub geprüft. Zwei Butler werden nie zum selben Staub geschickt. “Mein Zimmer putzen”: Ein verfügbarer Butler putzt das Zimmer des Bettes, das dem Zoi zugewiesen ist, den du gerade spielst. Hat dieser Zoi kein zugewiesenes Bett, wird der Auftrag mit einer Meldung abgelehnt. Lässt sich Staub nicht entfernen, endet der Auftrag mit “Erledigt (etwas Staub ließ sich nicht entfernen)”. Ein Auftrag, der länger als eine Spielstunde dauert, wird wegen Zeitüberschreitung beendet.",
+    "p03": "“Persönlicher Auftritt”: Wähle einen Butler (oder “Beliebiger verfügbarer Butler”), ein Outfit, den Zoi, für den gespielt wird (standardmäßig der Zoi, den du gerade spielst), und eine Aktivität: “Straßenmusik”, “Tanzen” oder “Ständchen”. Instrumente und andere Objekte, die mit “Feste Zuweisung” eingeschaltet sind (zum Beispiel Gitarre spielen oder singen), kommen zu den Aktivitäten dazu, sobald sie verfügbar sind. Der Butler geht dann zum Objekt und benutzt es. Bei “Straßenmusik” gilt ein Stil auf einmal (“Song” ist Standard, dazu Rap, R&B, Jazz, Rock, Gitarre). Bei “Tanzen” und “Ständchen” kannst du mehrere wählen: Jedes Mal wird einer zufällig genommen, und ohne Auswahl sind alle möglich. Zum Schluss “Auftritt starten”.",
+    "p04": "Der Butler geht zum Zoi, stellt sich vor ihn und tritt auf. Er wird nicht freigegeben, bevor er den Zoi erreicht hat. Nach der Ankunft bleibt er an seinem Platz und folgt dem Zoi nicht mehr. Der Auftritt endet, wenn der Zoi das Stockwerk wechselt, zwischen drinnen und draußen wechselt oder du “Auftritt beenden” wählst. Während er läuft, kannst du Aktivität und Stil ändern, was sofort gilt. Das gewählte Outfit behält der Butler bis zum Ende des Auftritts.",
+    "p05": "Kurz vor einer geplanten Mahlzeit können keine Aufträge erteilt werden: 2 Stunden vor dem Frühstück und 1 Stunde vor Mittag- und Abendessen, damit die Butler kochen können. Dann erscheint ein Hinweis. Der aktuelle Auftrag zeigt seinen Status (“Wartet auf einen freien Butler”, “In Arbeit”), wer mitmacht und wer ihn erteilt hat, und lässt sich mit “Auftrag abbrechen” stoppen. Beendete Aufträge landen im “Verlauf”: “Löschen” entfernt einen, “Alle löschen” leert die Liste."
+  },
+  "food_and_drinks_orders": {
+    "title": "Essen-&-Getränke-Aufträge",
+    "p01": "Mit Essen-&-Getränke-Aufträgen kannst du eine Mahlzeit, Getränke und einen Nachtisch für jeden Zoi in deinem Haushalt oder für einen Besucher auf dem Grundstück bestellen. Drücke oben auf der Butler-Seite auf “Auftrag” und klappe “Essen & Getränke” auf. Wie bei den anderen Aufträgen kann kein neuer gesendet werden, solange ein anderer läuft oder kurz vor einer geplanten Mahlzeit.",
+    "p02": "Einen Auftrag erstellen. Wähle einen Zoi über “Zoi hinzufügen...” oder drücke auf “Alle hinzufügen”. Jeder Zoi bekommt eine eigene Karte, und mit “Entfernen” nimmst du ihn wieder aus der Liste. Wähle auf jeder Karte eine “Mahlzeit”, “Getränk 1”, “Getränk 2” und einen “Nachtisch”; jedes davon kann auf “Keine Auswahl” bleiben. Die Dropdown-Listen haben ein Suchfeld zum Filtern von Kategorien, Getränken und Gerichten, und ganze Kuchen, Bleche und Torten sind mit “ganz” markiert. Mit “Nach Vorliebe” suchen die Butler etwas aus, das der Zoi mag, nach den eigenen Vorlieben des Zoi (Kaffee kommt vor Gemüse, weil Gemüse auch vegane Gerichte umfasst). Drücke auf “Auftrag senden”, um ihn zu senden, oder auf “Liste leeren”, um die Karten zu leeren.",
+    "p03": "Aufträge werden gesendet, sobald sie fertig sind, dorthin, wo der Zoi ist. Verlässt ein Zoi das Grundstück, wird sein Auftrag abgebrochen.",
+    "p04": "Wer es macht. Jedes Stück eines Auftrags wird von einem eigenen Butler gleichzeitig zubereitet. Mahlzeiten werden gekocht, Getränke gemixt, und fertige Sachen (wie Limonaden, einfache Kuchen und Torten) werden direkt von der Theke genommen, genau wie bestellt. Ein bestelltes Stück wird nie gegen ein anderes Gericht getauscht. Die Butler brauchen die passenden Aufgaben eingeschaltet: Kochen für Mahlzeiten und Nachtische sowie Getränke für Drinks. Auch die Popcornmaschine wird genutzt: Bestelle Popcorn, und ein Butler schöpft es aus der Maschine und bringt es dir. Gibt es keine Popcornmaschine, wird das Popcorn direkt von der Theke genommen.",
+    "p05": "Wohin geliefert wird. Jeder Auftrag hat eine Nummer, und der Tisch wird pro Zoi gewählt: Alle Stücke eines Zoi in einem Auftrag kommen an denselben Tisch. Der Butler versucht der Reihe nach: 1) einen Tisch oder eine Theke nah genug beim Zoi mit einem freien Platz, im selben Stockwerk und auf derselben Seite (drinnen oder draußen); Bartheken und Bartische zählen als Tische. 2) Einen kleinen Tisch oder Beistelltisch neben dem Zoi mit freien Ablageplätzen; er wird für diesen Auftrag zum Tisch des Zoi und nie entfernt. 3) Einen Tisch, den der Butler in der Nähe aufstellt: einen kleinen niedrigen Tisch nur für Getränke, einen großen niedrigen Tisch, wenn es Essen gibt. Er wird im eigenen Raum des Zoi aufgestellt, nie hinter einer Wand, im Wasser oder auf anderen Objekten, und verschwindet von selbst, sobald nichts mehr darauf steht. 4) Passt wegen Platzmangels kein Tisch, kommen Essen und Getränke ins Inventar (die Tasche) des Zoi. Steht der Zoi im Wasser, gehen die Butler nie hinein: Sie warten an Land in seiner Nähe.",
+    "p06": "Ein Tisch steht im Weg? Ein Tisch an einer engen Stelle kann einen Weg versperren. Er verschwindet von selbst, wenn kein Essen und keine Getränke mehr darauf sind. Du kannst auch einfach hindurchgehen: Klicke auf den Boden und wähle “Hierher bewegen”. Der Tisch wurde vom Spiel erzeugt, deshalb umgeht diese Aktion seine Kollision, was beim Bewegen mit WASD nicht der Fall ist.",
+    "p07": "Status. Die Seite listet die “Aktuelle Aufträge” und einen “Verlauf” auf. Jedes Stück zeigt Wartet, Wird zubereitet, Unterwegs, Geliefert oder Abgebrochen, und die beteiligten Butler zeigen “Auftrag ausführen” als Aufgabe. Ein Auftrag kann jederzeit abgebrochen werden. Ein Stück wird vom Butler abgebrochen, wenn es nicht gemacht oder geliefert werden konnte, und der Grund wird angezeigt (“von dir abgebrochen”, “abgebrochen: Der Zoi hat das Grundstück verlassen”, “vom Butler abgebrochen: Niemand konnte es zubereiten”). Mit “Löschen” entfernst du einen Eintrag aus dem Verlauf, und “Verlauf leeren” leert ihn.",
+    "p08": "Schutz. Gerichte und Getränke auf dem Tisch eines Zoi bleiben 2 Stunden erhalten. In dieser Zeit räumt sie niemand weg, lagert sie ein oder wirft sie weg, außer verdorbenes Essen und leeres Geschirr. Butler putzen oder entstauben nie einen Tisch, der für einen Auftrag aufgestellt wurde.",
+    "p09": "Minderjährige und Alkohol. Alkoholische Getränke (unter “Weitere Getränke”) werden durch Wasser ersetzt, wenn der Zoi nicht erwachsen ist; Junge Erwachsene und älter zählen als erwachsen. Alkohol gibt es nur in der Auftragsliste, nicht in den Menüs der Rezepte-Seite.",
+    "p10": "Fehlersuche. Es ist kein Tisch erschienen: Vielleicht gab es im Raum des Zoi keinen freien Platz, also schau ins Inventar, Essen und Getränke könnten in der Tasche sein. Ein Stück fehlt: Schau in den “Verlauf”, es wird abgebrochen, wenn kein Butler es machen oder liefern konnte, und der Grund wird angezeigt. Ein Getränk ist Wasser statt dem, was du gewählt hast: Der Zoi ist nicht erwachsen. Es wird gar nichts gemacht: Prüfe, ob bei den Butlern die Aufgaben Kochen und Getränke eingeschaltet sind. Der Auftrag wurde abgebrochen: Der Verlauf zeigt, ob du es warst, ob der Zoi das Grundstück verlassen hat oder ob er nicht gemacht oder geliefert werden konnte.",
+    "p11": "Die Rezepte in Essen-&-Getränke-Aufträgen sind noch nicht vollständig getestet. Wenn ein Getränk oder Gericht nicht funktioniert, melde es bitte wie auf der Seite “Neuigkeiten” beschrieben."
+  },
+  "skills_tab": {
+    "title": "Reiter Fähigkeiten",
+    "p01": "Verwalten, Reiter Fähigkeiten zeigt die Fähigkeiten, die der Butler trainiert hat, mit einer Stufenleiste und der Stufe von 10. Die Namen verwenden deine Spielsprache.",
+    "p02": "Bevor ein Butler kocht, Kaffee macht oder ein Getränk mixt, wird die passende Fertigkeit (Kochen, Kaffeekunst oder Getränkezubereitung) auf Stufe 10 gesteigert."
+  },
+  "customize_looks": {
+    "title": "Aussehen ändern",
+    "p01": "Verwalten, Aussehen ändern öffnet Zoi erstellen für diesen Butler, damit du sein Aussehen und seine Kleidung ändern kannst.",
+    "p02": "Butler tragen das Formelle Outfit, das du in Zoi erstellen gespeichert hast, als Arbeitskleidung. Kostüme aus dem früheren Leben eines Zois (eine Reinigungs-, Wächter- oder Fischeruniform, ein Berufskostüm) würden dieses Outfit verdecken, daher werden sie automatisch entfernt, wann immer ein Butler sich umzieht, und bei der regelmäßigen Outfit-Prüfung."
+  },
+  "assigning_objects": {
+    "title": "Objekte zuweisen",
+    "p01": "Öffne das Menü eines Objekts und wähle Butler-Anker: Zuweisen / Aufheben bei Betten, Tischen, Sitzen, Bücherregalen, Duschen, Badewannen, Toiletten und Fitnessgeräten (Yogamatten, Laufband, Bankdrücken, Klimmzugstange, Kniebeugenständer, Hanteln, Sandsäcke und Fitnessmaschinen).",
+    "p02": "Bei Betten wählst du stattdessen “Butlerbett: Zuweisen / Aufheben”, bei Tischen “Butlertisch: Zuweisen / Aufheben”. Der Familientisch hat außerdem “Haushaltstisch: Festlegen / Aufheben” (siehe Esstische).",
+    "p03": "Butler schlafen in einem zugewiesenen Bett, benutzen die nächste zugewiesene Dusche, Badewanne oder Toilette, lesen an einem zugewiesenen Bücherregal und essen an einem zugewiesenen Tisch. Ist nichts zugewiesen, wählen sie ganz normal. Zugewiesene Objekte bestimmen auch, wo ein Butler seine Freizeit verbringt (siehe Freizeit und Sport).",
+    "p04": "Ein Tisch, der Butlern zugewiesen ist, ist ihr eigener Tisch: Er wird nur für die eigenen Mahlzeiten der Butler benutzt. Teller und Getränke für den Haushalt kommen nie darauf, außer es gibt keinen anderen Tisch mit Platz."
+  },
+  "objects_page": {
+    "title": "Seite Objekte",
+    "p01": "Die Schaltfläche Objekte neben Zeitplan listet alles auf, was auf dem Grundstück, das du spielst, zugewiesen ist: Betten, Tische, Sitze, Bücherregale, Duschen, Bäder, Toiletten und Fitnessgeräte der Butler sowie die Tische, die als Esstisch des Haushalts eingestellt sind.",
+    "p02": "Jeder Eintrag zeigt den Namen des Objekts, die Etage, auf der es steht, und wozu es zugewiesen ist (Butler oder Esstisch des Haushalts). Die Liste lässt sich scrollen, wenn sie lang ist.",
+    "p03": "Aufheben entfernt genau diese eine Zuweisung. Alle aufheben fragt nach einer Bestätigung und entfernt dann jede Zuweisung auf diesem Grundstück. Es wird nichts gelöscht: Butler wählen Objekte wieder ganz normal, und die Esstisch-Einstellung des Haushalts wird wie jeder andere Eintrag gelöscht. Andere Grundstücke bleiben unberührt."
+  },
+  "dining_tables": {
+    "title": "Esstische",
+    "p01": "Esstische haben in ihrem Menü zwei getrennte Aktionen. “Butlertisch: Zuweisen / Aufheben” macht den Tisch zum eigenen Tisch der Butler. “Haushaltstisch: Festlegen / Aufheben” macht ihn zum Tisch für den Haushalt.",
+    "p02": "Esstisch des Haushalts: Auf den Tischen, bei denen dies eingeschaltet ist, werden Teller, Kaffee, Saft und Wasser abgestellt, und es sind die einzigen Tische, die die Tischprüfung ansieht. Du kannst es für mehr als einen Tisch einschalten. Ein Tisch, der der Esstisch des Haushalts ist, wird nie als Tisch der Butler behandelt. Ist einer festgelegt, kommen Teller und Getränke des Haushalts nur darauf: Hat er keinen Platz, wartet die Bestellung und versucht es erneut, statt einen anderen Tisch zu benutzen, und auch ein loses Gericht, das ein Butler findet, wird dorthin getragen.",
+    "p03": "Ohne Esstisch des Haushalts benutzen Butler jeden Esstisch, der ihnen nicht zugewiesen ist (den nächsten mit genug Platz), dann den Bartisch, einen Couchtisch oder eine andere Fläche. Ist der Tisch voll, benutzen sie einen anderen nicht zugewiesenen Tisch.",
+    "p04": "Tisch der Butler: Kocht ein Butler für sich selbst, kommt der Teller zuerst auf einen ihm zugewiesenen Tisch. Für alle anderen wird der zugewiesene Tisch übersprungen, außer es hat sonst nichts Platz. Der Bartisch bekommt nie die Aktion Esstisch des Haushalts."
+  },
+  "setting_the_table": {
+    "title": "Den Tisch decken",
+    "p01": "Vor dem Kochen wird der Tisch des Haushalts vorbereitet. Das passiert vor jeder Mahlzeit und bevor ein Butler für eine hungrige Person kocht.",
+    "p02": "Zuerst sieht sich ein Butler alles auf dem Tisch des Haushalts an: Essen, das noch voll ist, kommt in den Kühlschrank, alles andere (Reste, verdorbenes Essen, alte Getränke) wird weggeräumt. Dann wird, falls das Spiel eine Tischreinigung anbietet, der Tisch selbst abgewischt.",
+    "p03": "Kochen und Getränke warten, bis der Tisch bereit ist. Sobald ein Butler die Mahlzeit übernommen hat, kann ein anderer Butler mit den Getränken beginnen. Essen auf einem Tisch der Butler bleibt unberührt, und ein Teller, den jemand noch nicht gegessen hat, wird nicht abgeräumt, während ein Butler für eine andere hungrige Person kocht. Essen und Getränke, die ein Butler in den letzten 30 Spielminuten abgestellt hat, bleiben ebenfalls unberührt, sodass eine Tischprüfung nie eine frische Mahlzeit abräumt."
+  },
+  "free_time_and_exercise": {
+    "title": "Freizeit und Sport",
+    "p01": "Ein Butler, der nichts mehr zu tun hat, verbringt etwas Freizeit in den Räumen der ihm zugewiesenen Objekte: Sitze, Bücherregale, Tische und Fitnessgeräte, dazu andere Dinge in diesen Räumen wie der Fernseher, Lautsprecher oder ein Computer. Sie prüfen, welche Aktionen das Objekt wirklich anbietet, wählen dann eine zufällig aus und hören nach ein bis zwei Minuten auf.",
+    "p02": "Fitnessgeräte, die du einem Butler zuweist, werden in der Freizeit zum Sport benutzt: Yoga und Liegestütze auf einer Matte, Laufbandjogging, Bankdrücken, Rudern, Klimmzüge, Kniebeugen, Hanteln und Sandsäcke.",
+    "p03": "Ist nichts zugewiesen, benutzen sie nur die nächsten Sitze, Bücherregale und Fernseher. Lautsprecher werden nur in einem Raum mit zugewiesenen Objekten benutzt."
+  },
+  "idle_safeguards": {
+    "title": "Leerlauf-Absicherungen",
+    "p01": "Hat ein Butler nichts zu tun, wird eine übrig gebliebene Pose (zum Beispiel in einem Klimmzug stecken geblieben) zurückgesetzt, und ein Tablett, ein Gericht oder jeder andere Gegenstand, den er noch trägt, wird weggeräumt oder weggeworfen. Ein Baby wird stattdessen abgesetzt.",
+    "p02": "Das Gehirn verhindert außerdem, dass die Freizeit beginnt, solange ein Butler noch etwas zu beenden hat, etwa einen Saatbeutel, den er gerade hergestellt hat. Aktionen, die das Spiel von selbst bei einem Butler startet und die nicht zu seiner Arbeit gehören, können so abgebrochen werden.",
+    "p03": "Bevor ein Butler wegen Hunger, Toilette oder Krankheit anhält, kümmert er sich zuerst um das, was er in den Händen hält: Ein Becher oder Teller auf dem Weg zum Tisch wird abgeliefert, und ein Werkzeug, Mopp, Teller oder anderer Gegenstand wird weggeräumt."
+  },
+  "babysitting": {
+    "title": "Babysitting",
+    "p01": "Bei Babysitting An füttern Butler Babys und Kleinkinder, wechseln Windeln und räumen hinter ihnen auf. Das normale Babysitter-System funktioniert weiterhin: Ist ein Babysitter zu Hause, überlassen die Butler ihr die Babypflege.",
+    "p02": "Bei Babysitting Aus hält sich ein Butler komplett aus der Kinderbetreuung heraus: Startet das Spiel von selbst eine Kleinkind- oder Säuglingsinteraktion bei ihm (zum Beispiel durch die Autonomie smarter Zois), wird sie abgebrochen."
+  },
+  "households": {
+    "title": "Haushalte",
+    "p01": "Die App zeigt nur die Butler, die der Haushalt eingestellt hat, den du gerade spielst. Butler anderer Haushalte werden nie angezeigt und arbeiten nie für dich.",
+    "p02": "Wechselst du zu einem anderen Grundstück oder Haushalt, vergessen die Butler sofort die Objekte des vorherigen Grundstücks, sodass niemand zu einem Objekt läuft, das nicht auf dem Grundstück liegt, das du spielst."
+  },
+  "staff_needs_and_sleep": {
+    "title": "Bedürfnisse und Schlaf des Personals",
+    "p01": "Butler haben Bedürfnisse. Sind alle Haushaltsmitglieder wach, werden ihre Energie, ihr Schlaf und ihr Spaß aufrechterhalten, Hunger und Toilette aber nicht. Wenn alle schlafen, schlafen sie auch.",
+    "p02": "Ein hungriger Butler (50% oder darunter) hält an und isst. Nach dem Aufwachen duschen sie und ziehen Arbeitskleidung an. Ein kranker Butler sucht einen Verbandskasten."
+  }
+}

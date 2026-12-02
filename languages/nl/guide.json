@@ -1,0 +1,212 @@
+{
+  "what_is_majordomo": {
+    "title": "Wat is Majordomo?",
+    "p01": "Met Majordomo kun je huispersoneel inhuren via een app in telefoonstijl. Mannen en vrouwen worden allebei getoond met de titel Butler.",
+    "p02": "Het personeel bestaat uit NPC's, niet uit gezinsleden. Ze blijven in het huis waar ze zijn ingehuurd, dragen een standaard kledingvoorschrift, hebben behoeften zoals elke andere Zoi en onderbreken andere Zois nooit met gesprekken."
+  },
+  "first_steps": {
+    "title": "Eerste stappen",
+    "p01": "Welkom bij Majordomo. Met deze mod heb je butlers in huis. Zij doen het zware werk van het huishouden, van koken en schoonmaken tot de was en entertainment bij je evenementen. Butlers hebben behoeften, net als de leden van je huishouden, dus maak je huis klaar om hen te ontvangen.",
+    "p02": "Wat je perceel nodig heeft: een bed voor elke butler; een tafel met een stoel per butler voor hun eigen maaltijden (een kleine personeelsruimte is ideaal); de tafel waar je gezin eet; een keuken met fornuis, koelkast en gootsteen; een badkamer met toilet en douche; en geld, want elke butler krijgt elke dag om 00:00 $1.000. Kan het huishouden niet betalen, dan nemen die butler en alle daarna aangenomen butlers ontslag.",
+    "p03": "Stap 1. Neem butlers aan. Druk op Ctrl+M en dan op Inhuren. Alleen jongvolwassenen en volwassenen zonder baan en zonder partner kunnen worden aangenomen, en een huishouden kan maximaal 4 butlers hebben.",
+    "p04": "Stap 2. Geef ze een bed. Open het menu van een bed en kies “Butlerbed: Toewijzen / Ongedaan maken”. Zonder toegewezen bed gebruiken ze een vrij bed: eerst hun eigen, dan een eenpersoonsbed zonder eigenaar, dan een tweepersoonsbed zonder eigenaar en als laatste redmiddel een bed dat ze met een andere butler delen.",
+    "p05": "Stap 3. Geef ze een tafel. Open het menu van een tafel en kies “Butlertafel: Toewijzen / Ongedaan maken”. Zet per butler een stoel erbij (4 butlers passen aan een kleine tafel). Butlers eten hier hun eigen maaltijden. Is er geen tafel toegewezen, dan gebruiken ze een willekeurige eettafel op je perceel.",
+    "p06": "Stap 4. Kies de familietafel. Open het menu van de tafel waar het eten en drinken van het huishouden moet worden geserveerd en kies “Huishoudtafel: Instellen / Opheffen”. Je kunt meer dan één tafel instellen. Borden en drankjes voor het huishouden gaan alleen daarheen. Laat genoeg ruimte rond de tafel voor de butlers (3 tot 4 roostervakjes tot andere meubels) en zet geen andere oppervlakken in de buurt waarop eten of drinken kan worden gezet.",
+    "p07": "Stap 5. Stel de regels in. Vink in de app de gerechten en drankjes aan op de pagina Recepten, stel de maaltijdtijden in op de pagina Schema en controleer de taken van elke butler op zijn pagina Beheren (koken, barwerk, schoonmaken, was, reparaties, tuinieren, kinderopvang).",
+    "p08": "Soorten toewijzing. “Butlerbed: Toewijzen / Ongedaan maken” en “Butlertafel: Toewijzen / Ongedaan maken” zijn het eigen bed en de eigen tafel van de butlers (stap 2 en 3). “Huishoudtafel: Instellen / Opheffen” is de familietafel (stap 4). “Butlerankerpunt: Toewijzen / Ongedaan maken” gebruik je op zitplaatsen, boekenkasten, douches, baden, toiletten en sportapparatuur: in hun vrije tijd gebruiken butlers ook de andere objecten in die kamer, zoals de tv, de speakers of een computer. “Vaste taak: Optreden Aan/Uit” en “Vaste taak: Bar bedienen Aan/Uit” geven een butler een post (instrumenten, microfoons, dj-tafels, de mixdrankdispenser): een butler met een post blijft daar en gaat alleen weg voor persoonlijke behoeften. “Gereedschapstafel: Toewijzen / Ongedaan maken” stelt de tafel voor tuingereedschap in.",
+    "p09": "Slapen. Butlers slapen in het toegewezen bed, of anders in een vrij bed. Ze gaan naar bed als je huishouden slaapt (niet voor 22:00) en staan 2 uur voor het ontbijt op, uiterlijk om 05:00 (op zijn vroegst 03:00). Na het opstaan douchen ze en trekken ze hun werkkleding aan.",
+    "p10": "Eten. Hongerige butlers stoppen om te eten, dus geef ze een tafel met stoelen (stap 3). Als een huishoudlid honger heeft (60% of lager), kookt een butler een enkele portie van iets wat diegene lekker vindt.",
+    "p11": "Entertainment. Wijs sportapparatuur, boekenkasten en zitplaatsen toe als ankerpunt. Als ze niets te doen hebben, brengen butlers wat vrije tijd door in die kamers en gebruiken ze de andere objecten daar, zoals de tv, de speakers of een computer. Zonder toewijzing gebruiken ze alleen de dichtstbijzijnde zitplaatsen, boekenkasten en tv's.",
+    "p12": "De kleintjes. Met kinderopvang aan voeden butlers baby's en peuters, verschonen ze luiers en ruimen ze achter hen op. Is er een oppas thuis, dan laten de butlers de zorg voor de kleintjes aan haar over.",
+    "p13": "Gewassen. Met tuinieren aan zorgen butlers voor de landbouwpercelen op je perceel. Wijs een gereedschapstafel toe dicht bij de percelen (“Gereedschapstafel: Toewijzen / Ongedaan maken”), zodat ze daar hun gereedschap neerleggen. Houd andere oppervlakken uit de buurt, zodat butlers hun gereedschap niet op de verkeerde plek neerleggen.",
+    "p14": "Butlers weten wat je lekker vindt. Bij ontbijt, lunch en diner koken ze een van de gerechten die je op de pagina Recepten hebt aangevinkt en serveren ze het aan de huishoudtafel. Telkens als een huishoudlid honger heeft, koken ze iets wat diegene lekker vindt.",
+    "p15": "Waarom doet mijn butler iets niet? Controleer dit: de taakschakelaar op zijn pagina Beheren staat uit; er is geen object toegewezen in die kamer; aan de huishoudtafel is geen plek vrij of andere oppervlakken ernaast zitten in de weg (stap 4); de butler heeft een “Vaste taak”-post (zolang een post actief is, staan de gewone taken uit). Zit een butler echt vast, druk dan op zijn pagina Beheren op Herstellen. Dat is een noodredding: hij stopt waar hij mee bezig is en zet positie, buffs, schema en outfit terug, en behoudt zijn bedden, objecten en instellingen.",
+    "p16": "Bestellingen voor evenementen. Plan je een feest? Druk bovenaan de butlerpagina op Bestelling. Gebruik “Het huis schoonmaken” voordat de gasten komen en “Persoonlijk optreden” om een butler te laten zingen, dansen of spelen voor een Zoi. Bestellingen zijn niet mogelijk 2 uur voor het ontbijt en 1 uur voor de lunch en het diner.",
+    "p17": "Heb je een volle agenda waardoor je altijd onderweg bent? Laat de butlers voor jou en je gezin zorgen!"
+  },
+  "opening_and_closing_the_app": {
+    "title": "De app openen en sluiten",
+    "p01": "Druk op Ctrl+M om de app te openen. Hij opent nooit uit zichzelf en werkt alleen tijdens het spelen.",
+    "p02": "De X-knop sluit hem. Het venster verbergt zich terwijl je in het pauzemenu, de instellingen of een laadscherm zit. Sleep de titelbalk om het venster te verplaatsen."
+  },
+  "how_do_i_hire_a_butler": {
+    "title": "Hoe huur ik een butler in?",
+    "p01": "Open de pagina Butlers en druk op Inhuren. De lijst toont elke Zoi die kan worden ingehuurd: jongvolwassenen en volwassenen zonder baan en zonder partner. De lijst wordt pagina voor pagina gelezen en blijft werken, ook als een plaatsnaam een apostrof bevat.",
+    "p02": "Gebruik de chips Alle, Mannen en Vrouwen om de lijst te filteren en druk dan op Inhuren naast de Zoi die je wilt."
+  },
+  "how_many_butlers_can_i_have": {
+    "title": "Hoeveel butlers kan ik hebben?",
+    "p01": "Een huishouden kan maximaal 4 butlers hebben. De teller naast Butlers toont hoeveel je er hebt, bijvoorbeeld 2 / 4.",
+    "p02": "Als je 4 bereikt, is de knop Inhuren grijs. Ontsla een butler om een plek vrij te maken."
+  },
+  "limits_and_safeguards": {
+    "title": "Beperkingen en beveiligingen",
+    "p01": "Wie kan worden ingehuurd: alleen jongvolwassenen en volwassenen zonder baan en zonder partner. Kinderen, tieners en ouderen staan niet in de inhuurlijst. Een huishouden kan maximaal 4 butlers hebben, en butlers werken alleen voor het huishouden en de kavel die je speelt.",
+    "p02": "Het personeel werkt voor het huishouden en heeft dus geen baan en geen school: elke baan of school van een Zoi wordt gestopt op het moment van inhuren, en de mod houdt het zo.",
+    "p03": "Leeftijdsbeveiliging: als een tiener of jonger iemand in het personeel terechtkomt (iemand die jonger is gemaakt, of die is ingehuurd voordat deze controle bestond), laat de mod hem binnen ongeveer 30 seconden opgroeien tot jongvolwassene. Tieners hebben de studentenstatus, en het spel nodigt studenten uit voor schoolevenementen zoals het eindfeest. Die evenementen gaan voor op het rooster van de butler en voeren hem van de kavel weg, waardoor zijn werk stukloopt.",
+    "p04": "Beveiliging tegen verloren status: elke 30 seconden, en zodra een savegame wordt geladen, controleert de mod het personeel. Een butler die de butlerbuff kwijt is, krijgt die terug. Bij een butler zonder verblijfsrooster wordt de actie gestopt, hij wordt teruggebracht naar de kavel en krijgt de buffs opnieuw. Butlers die de buff nog hebben maar uit de lijst van de app zijn verdwenen, worden stilletjes opnieuw geregistreerd.",
+    "p05": "Spelevenementen: als het spel een butler vasthoudt voor een evenement (bijvoorbeeld een eindfeest), kan de mod het niet annuleren. Hij wacht tot het evenement afloopt, en daarna gaat de butler zelf weer aan het werk.",
+    "p06": "Spelsnelheid: butlers volgen de spelsnelheid en wachten zolang het spel gepauzeerd is. Hun timers houden gelijke tred tot x6. Daarboven versnellen ze niet meer, dus bij de allerhoogste snelheden kan een butler iets later dan het spel zelf reageren op een afgeronde actie.",
+    "p07": "Herstellen-knop: op de beheerpagina van een butler is Herstellen een noodredding voor een vastgelopen butler. Het stopt waar hij mee bezig is, herstelt zijn positie (ter plekke als hij op de kavel is, en alleen terug naar de kavel als hij er niet is), stopt elke baan of school, laat hem indien nodig ouder worden, geeft de butlerbuffs terug, koppelt het verblijfsrooster opnieuw en trekt de werkkleding weer aan. Bedden, objecten en instellingen blijven behouden."
+  },
+  "how_do_i_fire_a_butler": {
+    "title": "Hoe ontsla ik een butler?",
+    "p01": "Open Beheren bij de butler, druk op Ontslaan en bevestig met Ja. De butler wordt netjes verwijderd en werkt niet meer voor je huishouden.",
+    "p02": "Een butler die sterft of op andere wijze uit de wereld verdwijnt, wordt automatisch uit je personeel verwijderd (dit telt niet als opzeggen): de plek komt vrij, er wordt geen loon meer betaald en een bericht laat het je weten. Het brein wacht ongeveer 90 seconden terwijl de butler ontbreekt voordat het dit doet, dus een reset of een laadscherm verwijdert nooit iemand."
+  },
+  "daily_wage": {
+    "title": "Dagloon",
+    "p01": "Elke butler krijgt elke dag om 00:00 $1,000. Het geld komt uit het huishouden dat je speelt en gaat naar het eigen geld van de butler, zodat die kan betalen wat hij maakt.",
+    "p02": "Butlers worden betaald in de volgorde waarin ze zijn ingehuurd. Als het huishouden het volledige loon van een butler niet kan betalen, zeggen die butler en alle butlers na hem die nacht op: een bericht vertelt wie er opzegde en waarom (geldgebrek), de butler zegt \"No pay, no work!\" boven zijn hoofd en loopt van het perceel af.",
+    "p03": "Een butler die overdag wordt ingehuurd, wordt voor het eerst betaald om de volgende 00:00. Alleen de butlers van het perceel dat je speelt worden betaald. Als de tijd over meerdere middernachten wordt overgeslagen, wordt het loon van één dag afgeschreven."
+  },
+  "duties_and_switches": {
+    "title": "Taken en schakelaars",
+    "p01": "Beheren, tabblad Taken, linkerkolom: Koken, Bartending, Schoonmaken, Wassen. Rechterkolom: Roepen om te eten (naast Koken), Reparaties, Tuinieren en Babysitten. Elke butler volgt zijn eigen schakelaars, dus de een kan koken terwijl een ander alleen schoonmaakt.",
+    "p02": "Een taak die Uit staat, wordt door die butler volledig overgeslagen. De schakelaars worden per butler opgeslagen en behouden hun waarden als de indeling verandert.",
+    "p03": "Vaste toewijzingen volgen je wijzigingen meteen: als je een vaste actie aan- of uitzet, verandert welke activiteiten ze mag gebruiken (bijvoorbeeld zingen) of een object ervoor markeert, laat de butler alles vallen waar hij mee bezig is, zelfs midden in een lied of klus, en gaat direct naar de nieuwe instelling. Slapen en dringende behoeften (honger, toilet, douche) worden niet onderbroken: de wijziging wordt toegepast zodra ze klaar zijn. De instellingen van een andere butler brengen hem nooit in beweging."
+  },
+  "fixed_assignment": {
+    "title": "Vaste taak",
+    "p01": "Beheren, Vaste taak: elke butler kan één post hebben: Liedjes zingen, Optreden als DJ, De bar bedienen, Bespeel: Gitaar, Bespeel: Elektrische gitaar, Bespeel: Vleugel, Bespeel: Synthesizer, Bespeel: Drumstel. Alles staat standaard uit. Een butler met een post blijft daar en gaat alleen weg voor persoonlijke behoeften (honger, toilet, slaap, douche, ziekte), en komt daarna terug. De gewone taken staan uit zolang een post actief is.",
+    "p02": "Kies de objecten via het menu van een object: Vaste taak: Optreden Aan/Uit (microfoon, dj-tafel, instrumenten) of Vaste taak: Bar bedienen Aan/Uit (Mixdrankdispenser). Er kan een willekeurig aantal objecten worden gemarkeerd. De butler gaat naar het dichtstbijzijnde vrije gemarkeerde object voor zijn post. Wordt de markering verwijderd of het object gewist, dan zoekt hij een ander, en blijft er geen over, dan gaat hij terug naar de gewone taken.",
+    "p03": "De bar bedienen: de barman houdt voor elke jongvolwassene of ouder op het perceel één mixdrankje klaar en voor alle jongere personen één water. Het perceel zijn de huisgenoten die thuis zijn plus bezoekers; baby's en personeel tellen niet mee. Hij telt de drankjes die al op een tafel staan, maakt alleen wat ontbreekt en wacht bij genoeg drankjes bij de bar.",
+    "p04": "Mixdrankjes en waters worden neergezet op het aanrecht waar de Mixdrankdispenser staat. Water komt van de Drankautomaat die het dichtst bij de Mixdrankdispenser staat, daarna uit koelkasten en daarna uit gootstenen. Zolang een barman bij de bar is, is de Mixdrankdispenser gesloten voor andere butlers."
+  },
+  "cooking_and_meals": {
+    "title": "Koken en maaltijden",
+    "p01": "Op het tijdstip van Ontbijt, Lunch en Diner (ingesteld op de pagina Schema) kiest een butler een van de gerechten die je op de receptenpagina hebt aangevinkt, kookt een gezinsgerecht voor de huisgenoten op het perceel en serveert het aan de eettafel van het huishouden. Een butler kookt ook een portie voor één persoon, naar de smaak van die persoon, voor een huisgenoot wiens honger op 60% of lager staat.",
+    "p02": "Er wordt niets gekookt voordat de tafel klaar is: eerst de tafelcontrole (zie De tafel dekken), dan de maaltijd. Drankjes wachten tot het eten op tafel staat, zodat niemand om een plek strijdt. Een butler gebruikt alleen een koelkast die niemand anders gebruikt.",
+    "p03": "Met Roepen om te eten Aan roept de butler die een bord heeft gemaakt die persoon om het te eten, maar pas als die wakker en op het perceel is. Borden worden alleen aangeboden aan de persoon voor wie ze gemaakt zijn. Bedorven eten en gebruikte vaat worden opgeruimd, en eten dat snel bederft gaat naar de koelkast.",
+    "p04": "Alles wat een butler maakt (borden, koffie, sap, water en mixdrankjes, inclusief die het eigen koken van het spel maakt) wordt op Superb-kwaliteit gezet wanneer het op tafel wordt gezet.",
+    "p05": "Weigert het spel een gerecht te starten, dan loopt de butler met het dienblad naar het fornuis en zet in plaats daarvan porties voor één persoon van dat gerecht op tafel. Er wordt niets weggegooid."
+  },
+  "drinks": {
+    "title": "Drankjes",
+    "p01": "Bij elke maaltijd horen drankjes: koffie voor koffieliefhebbers, sap voor vegetariërs en water voor alle anderen. Een drankje wordt willekeurig gekozen uit de aangevinkte drankjes in het bijbehorende menu op de receptenpagina.",
+    "p02": "Drankjes worden één kopje tegelijk gemaakt, nadat het eten op tafel staat, en op een dienblad naar de eettafel van het huishouden gebracht. Elke butler kondigt de stoel aan waar hij naartoe loopt zodat de anderen een andere nemen, en een kopje dat naast de tafel terechtkomt, wordt weer opgepakt en opnieuw neergezet.",
+    "p03": "Drankjes serveren is een aparte ronde op de Serveertijd: iedere jongvolwassene of ouder krijgt een mixdrankje en alle anderen krijgen water. Butlers tellen eerst de waters en mixdrankjes die er al staan en maken alleen wat ontbreekt. Is een butler toegewezen aan de bar, dan wordt de ronde overgeslagen: de barman houdt de bar gevuld.",
+    "p04": "Haalt een butler water en bedient niemand de bar, dan pakt hij het bij de Drankautomaat die het dichtst bij hem staat. Is er geen beschikbaar, dan zoekt hij koelkasten en daarna gootstenen.",
+    "p05": "Met Roepen om te eten Aan roept de butler die de drankjes heeft gemaakt ook mensen om ze te drinken: wanneer mixdrankjes of waters worden neergezet, wordt elk wakker huisgenoot en elke bezoeker op het perceel (mixdrankjes voor jongvolwassenen en ouder, water voor de jongere) gevraagd het drankje te drinken dat het dichtst bij hem of haar staat. De Zoi die je speelt wordt nooit geroepen, en dezelfde persoon wordt voor dezelfde soort drankje hooguit eens per 2 speluren geroepen, zodat een bijgevulde bar hem of haar niet de hele dag laat drinken."
+  },
+  "cleaning_laundry_and_repairs": {
+    "title": "Schoonmaken, wassen en reparaties",
+    "p01": "Butlers maken eerst de dichtstbijzijnde vuile plek schoon, kamer voor kamer en verdieping voor verdieping. Ze vegen, dweilen, wissen af, doen de afwas, wassen de was en ruimen bedorven eten op.",
+    "p02": "Ze repareren ook kapotte objecten en knappen versleten objecten op, de dichtstbijzijnde eerst. Het huis wordt ongeveer elke twee minuten opnieuw gecontroleerd, dus een net kapot object wordt snel opgemerkt en de dichtstbijzijnde vrije butler repareert het.",
+    "p03": "Oud eten en drinken: elk bord, glas, sap, koffie en drankje dat langer dan 2 speluren op een tafel, aanrecht of de bar heeft gestaan, wordt afgehandeld. Bedorven of half opgegeten dingen worden weggegooid; een vol, niet bedorven exemplaar gaat naar de koelkast als het spel dat toestaat (een drankje wordt weggegooid). De tijd telt vanaf het moment dat de butler het daar voor het eerst opmerkte en begint opnieuw nadat het spel of de mod opnieuw is geladen.",
+    "p04": "Een butler eet nooit bedorven eten: als hij een bedorven gerecht draagt, wordt het weggegooid, en als het spel een eetketen start op een bedorven gerecht, stopt de butler die en gooit het gerecht weg.",
+    "p05": "Een koelkast met bedorven eten wordt eerst schoongemaakt, voordat iemand kookt of eten eruit haalt. Als een koelkast de bedorven geur blijft tonen terwijl er niets meer schoon te maken is, resetten de butlers hem zelf.",
+    "p06": "Butlers controleren ook volle vuilnisbakken en brengen het afval naar buiten. Zorg voor een grote vuilnisbak buiten waar ze de zakken in kunnen leggen.",
+    "p07": "Butlers verwijderen nooit objecten. Ze ruimen alleen op wat de mod zelf heeft geplaatst en alledaagse restanten zoals boeken en afval, met de eigen schoonmaakacties van het spel."
+  },
+  "gardening": {
+    "title": "Tuinieren",
+    "p01": "Met Tuinieren Aan zorgen butlers voor de akkerpercelen van het perceel dat je speelt. In deze volgorde: onkruid wieden (meerdere percelen met onkruid worden in één keer gedaan), rijpe gewassen oogsten, lege percelen inzaaien, droge percelen bemesten en water geven. De butler bewaart de oogst in zijn eigen zak (zie Inventaris).",
+    "p02": "Planten: een leeggemaakt perceel krijgt hetzelfde gewas als daarvoor; een perceel zonder registratie krijgt een willekeurige groente (tomaat, wortel, aardappel, zoete aardappel of maïs). De butler maakt een zaadzakje, pakt het op en plant meteen. Een perceel wordt alleen beplant als alle vier de plekken echt leeg zijn, en een perceel is gereserveerd voor de butler die het zakje ervoor maakt, dus twee butlers planten nooit hetzelfde perceel. Een zaadzakje blijft nooit rondslingeren: als er geen vrij perceel is, wordt het weggegooid.",
+    "p03": "Bemesten gebeurt één keer per gewas, één perceel tegelijk, en kost de butler 3 Mew. Water geven gebeurt voor alle percelen tegelijk, met een gieter die de butler oppakt of maakt. Tuinieren heeft een eigen snel tempo: de volgende tuinstap begint ongeveer een halve seconde na de vorige.",
+    "p04": "Zaaien wordt bewaakt: een butler plant alleen met de gebiedszaai-actie en alleen op een perceel waarvan de vier plekken leeg zijn. Als het spel bij een butler een andere zaai-actie start (de enkelzaad-actie, die ook de middelste plek van een perceel vult, of zaaien op een perceel dat al gewassen heeft), wordt die meteen geannuleerd, zodat gewassen nooit op elkaar worden geplant."
+  },
+  "inventory": {
+    "title": "Inventaris",
+    "p01": "In de lijst Butlers toont een butler met items in zijn zak een knop Inventaris naast Beheren (verborgen als de zak leeg is). Die toont wat de butler draagt, bijvoorbeeld de oogst, met namen in de taal van je spel.",
+    "p02": "Ophalen verplaatst één item, of Alles ophalen elk item, naar de zak van de Zoi die je nu speelt en verwijdert het bij de butler. Weggooien en Alles weggooien verwijderen de items. Er wordt niet vals gespeeld: de items worden echt tussen de twee inventarissen verplaatst."
+  },
+  "schedule": {
+    "title": "Schema",
+    "p01": "De pagina Schema stelt de tijden voor Ontbijt, Lunch en Diner in voor het hele huishouden. Alle butlers volgen het voor de taken die ze aan hebben staan.",
+    "p02": "Ontbijt, Lunch en Diner hebben elk een Aan/Uit-schakelaar. Een maaltijd die Uit staat, wordt helemaal niet voorbereid (de ochtenddrankjes bij het ontbijt worden ook overgeslagen), maar butlers koken nog steeds voor iedereen die honger heeft. De voorbereiding van het ontbijt begint 2 uur voor het tijdstip, die van lunch en diner 1 uur ervoor. Drankjes serveren heeft een eigen Serveertijd en begint niet eerder.",
+    "p03": "Ontbijt kan worden ingesteld van 05:00 tot 11:00, Lunch van 12:00 tot 15:00, Diner van 18:00 tot 23:00 en de Serveertijd van 12:00 tot 23:00. Als het ontbijt vroeg is, begint de ochtendroutine (wakker worden, douchen, werkkleding) 2 uur ervoor, dus de vroegste wektijd is 03:00.",
+    "p04": "De gerechten voor elke maaltijd kies je op de receptenpagina."
+  },
+  "recipes_page": {
+    "title": "Receptenpagina",
+    "p01": "De knop Recepten op de hoofdpagina opent de gerechten en drankjes die je butlers maken. Vink voor Ontbijt, Lunch en Diner de gezinsgerechten aan die ze mogen koken: op het maaltijdtijdstip wordt willekeurig een van de aangevinkte gerechten gekozen, gekookt voor de huisgenoten op het perceel en geserveerd aan de eettafel van het huishouden. Is er niets aangevinkt, dan koken de butlers zoals eerder. Gerechten waarvoor ingrediënten uit de inventaris nodig zijn, worden niet aangeboden.",
+    "p02": "Onder de gerechten staan drie menu's: Koffie, Sap en Mixdrankjes. Elk drankje dat de butlers maken komt hieruit. Druk op + om een menu te openen en op - om het te sluiten. Een brandend lampje betekent dat butlers dat drankje mogen maken, een gedoofd lampje dat ze het nooit maken. Uit de brandende drankjes wordt er willekeurig een gekozen.",
+    "p03": "Drankjesnamen worden getoond in de taal van je spel."
+  },
+  "orders": {
+    "title": "Bestellingen",
+    "p01": "Druk op de knop “Bestelling” bovenaan de butlerpagina, naast “Inhuren”, “Schema”, “Recepten” en “Objecten”. Bestellingen zijn eenmalige taken die je je butlers meteen geeft. Er kan maar één bestelling tegelijk lopen. De pagina heeft drie onderdelen: “Schoonmaken”, “Persoonlijk optreden” en “Eten en drinken”.",
+    "p02": "“Het huis schoonmaken”: alle beschikbare butlers doen mee en het hele perceel wordt op stof gecontroleerd. Twee butlers worden nooit naar hetzelfde stof gestuurd. “Mijn kamer schoonmaken”: één beschikbare butler maakt de kamer schoon van het bed dat is toegewezen aan de Zoi die je speelt. Heeft die Zoi geen toegewezen bed, dan wordt de bestelling geweigerd en verschijnt er een melding. Kan een deel van het stof niet worden verwijderd, dan eindigt de bestelling als “Voltooid (wat stof kon niet worden verwijderd)”. Een bestelling die langer dan een speluur duurt, wordt wegens time-out gestopt.",
+    "p03": "“Persoonlijk optreden”: kies een butler (of “Elke beschikbare butler”), een outfit, de Zoi voor wie wordt opgetreden (standaard de Zoi die je speelt) en een activiteit: “Straatmuziek”, “Dansen” of “Serenade”. Instrumenten en andere objecten die met “Vaste taak” zijn ingeschakeld (bijvoorbeeld gitaar spelen of zingen) worden aan de activiteiten toegevoegd zodra ze beschikbaar zijn: de butler loopt naar het object en gebruikt het. “Straatmuziek” gaat met één stijl tegelijk (“Lied” is de standaard, daarnaast rap, R&B, jazz, rock en gitaar). Bij “Dansen” en “Serenade” kun je er meerdere kiezen: elke keer wordt er willekeurig één genomen, en zonder keuze zijn alle mogelijk. Sluit af met “Optreden starten”.",
+    "p04": "De butler loopt naar de Zoi, gaat ervoor staan en treedt op. Hij wordt niet vrijgegeven voordat hij de Zoi heeft bereikt. Na aankomst blijft hij staan waar hij is en volgt de Zoi niet meer. Het optreden eindigt wanneer de Zoi van verdieping wisselt, tussen binnen en buiten wisselt of wanneer je “Optreden beëindigen” kiest. Terwijl het loopt, kun je de activiteit en stijl wijzigen, en dat geldt direct. De butler houdt de gekozen outfit aan tot het optreden voorbij is.",
+    "p05": "Kort voor een geplande maaltijd kunnen er geen bestellingen worden geplaatst: 2 uur voor het ontbijt en 1 uur voor de lunch en het diner, zodat de butlers kunnen koken. Er verschijnt dan een melding. De huidige bestelling toont de status (“Wacht op een vrije butler”, “Bezig”), wie meedoet en wie hem heeft geplaatst, en kan met “Bestelling annuleren” worden gestopt. Afgeronde bestellingen komen in “Geschiedenis”: “Verwijderen” verwijdert er één en “Alles verwijderen” maakt de lijst leeg."
+  },
+  "food_and_drinks_orders": {
+    "title": "Bestellingen voor eten en drinken",
+    "p01": "Met bestellingen voor eten en drinken kun je een maaltijd, drankjes en een dessert vragen voor elke Zoi in je huishouden of voor een bezoeker op het perceel. Druk op “Bestelling” bovenaan de butlerpagina en klap “Eten en drinken” open. Net als bij de andere bestellingen kan er geen nieuwe worden verstuurd zolang er een andere loopt of vlak voor een geplande maaltijd.",
+    "p02": "Een bestelling plaatsen. Kies een Zoi via “Zoi toevoegen...” of druk op “Iedereen toevoegen”. Elke Zoi krijgt een eigen kaart, en met “Verwijderen” haal je de Zoi uit de lijst. Kies op elke kaart een “Maaltijd”, “Drankje 1”, “Drankje 2” en een “Dessert”; elk daarvan mag op “Geen selectie” blijven staan. De uitklaplijsten hebben een zoekvak om categorieën, drankjes en gerechten te filteren, en hele taarten, bakken en vlaaien zijn gemarkeerd met “heel”. Met “Naar voorkeur” laten de butlers iets kiezen dat de Zoi lekker vindt, op basis van de eigen voorkeuren van de Zoi (koffie komt vóór groenten, omdat groenten ook veganistische gerechten omvat). Druk op “Bestelling versturen” om te versturen, of op “Lijst wissen” om de kaarten leeg te maken.",
+    "p03": "Bestellingen worden verstuurd zodra ze klaar zijn, naar de plek waar de Zoi is. Verlaat een Zoi het perceel, dan wordt de bestelling geannuleerd.",
+    "p04": "Wie het maakt. Elk onderdeel van een bestelling wordt tegelijk door een eigen butler gemaakt. Maaltijden worden gekookt, drankjes gemaakt, en kant-en-klare onderdelen (zoals frisdrank, gewone taarten en vlaaien) worden rechtstreeks van het aanrecht gepakt, precies zoals besteld. Een besteld onderdeel wordt nooit voor een ander gerecht verwisseld. De butlers hebben de bijbehorende taken nodig: Koken voor maaltijden en desserts, en Bartending voor drankjes. De Popcornmachine wordt ook gebruikt: bestel popcorn en een butler schept het uit de machine en brengt het naar je toe. Is er geen Popcornmachine, dan wordt de popcorn rechtstreeks van het aanrecht gepakt.",
+    "p05": "Waar het wordt bezorgd. Elke bestelling heeft een nummer en de tafel wordt per Zoi gekozen: alle onderdelen voor één Zoi in een bestelling gaan naar dezelfde tafel. De butler probeert in deze volgorde: 1) een tafel of aanrecht dichtbij genoeg bij de Zoi met een vrije plek, op dezelfde verdieping en aan dezelfde kant (binnen of buiten); bartoonbanken en bartafels tellen als tafels. 2) Een klein tafeltje of bijzettafel naast de Zoi met vrije plekken op het blad; die wordt voor die bestelling de tafel van de Zoi en wordt nooit weggehaald. 3) Een tafel die de butler dichtbij neerzet: een klein laag tafeltje alleen voor drankjes, een groot laag tafeltje als er eten is. Die staat in de eigen kamer van de Zoi, nooit achter een muur, in het water of boven op andere objecten, en verdwijnt vanzelf zodra er niets meer op staat. 4) Past er door ruimtegebrek geen tafel, dan gaan het eten en de drankjes in het inventaris (de tas) van de Zoi. Staat de Zoi in het water, dan lopen de butlers er nooit in: ze wachten op het droge in de buurt.",
+    "p06": "Staat een tafel in de weg? Een tafel in een krappe ruimte kan een pad blokkeren. Hij verdwijnt vanzelf als er geen eten of drinken meer op staat. Je kunt er ook doorheen lopen: klik op de vloer en kies “Hierheen verplaatsen”. De tafel is door het spel gemaakt, dus deze actie negeert de botsing, wat bewegen met WASD niet doet.",
+    "p07": "Status. De pagina toont de “Huidige bestellingen” en een “Geschiedenis”. Elk onderdeel toont Wacht, Wordt bereid, Onderweg, Bezorgd of Geannuleerd, en de betrokken butlers tonen “Bestelling uitvoeren” als taak. Een bestelling kan op elk moment worden geannuleerd. Een onderdeel wordt door de butler geannuleerd als het niet kon worden gemaakt of bezorgd, en de reden wordt getoond (“door jou geannuleerd”, “geannuleerd: de Zoi heeft het perceel verlaten”, “door de butler geannuleerd: niemand kon het maken”). Met “Verwijderen” verwijder je één item uit de geschiedenis en met “Geschiedenis wissen” maak je die leeg.",
+    "p08": "Bescherming. Gerechten en drankjes op de tafel van een Zoi blijven 2 uur bewaard. In die tijd ruimt niemand ze op, bergt ze op of gooit ze weg, behalve bedorven eten en lege borden. Butlers maken of stoffen een tafel die voor een bestelling is gemaakt nooit schoon.",
+    "p09": "Minderjarigen en alcohol. Alcoholische drankjes (onder “Meer drankjes”) worden door Water vervangen als de Zoi niet volwassen is; Jongvolwassenen en ouder tellen als volwassen. Alcohol staat alleen in de bestellijst, niet in de menu's van de Recepten-pagina.",
+    "p10": "Problemen oplossen. Er verscheen geen tafel: misschien was er geen vrije plek in de kamer van de Zoi, dus kijk in het inventaris, het eten en de drankjes kunnen in de tas zitten. Een onderdeel ontbreekt: kijk in de “Geschiedenis”, het wordt geannuleerd als geen enkele butler het kon maken of bezorgen, en de reden wordt getoond. Een drankje is Water in plaats van wat je koos: de Zoi is niet volwassen. Er wordt helemaal niets gemaakt: controleer of de butlers de taken Koken en Bartending hebben ingeschakeld. De bestelling is geannuleerd: de geschiedenis laat zien of jij het deed, de Zoi het perceel verliet of het niet kon worden gemaakt of bezorgd.",
+    "p11": "De recepten in bestellingen voor eten en drinken zijn nog niet volledig getest. Werkt een drankje of gerecht niet, meld het dan zoals beschreven op de pagina “Nieuw”."
+  },
+  "skills_tab": {
+    "title": "Tabblad Vaardigheden",
+    "p01": "Beheren, tabblad Vaardigheden toont de vaardigheden die de butler heeft getraind, met een niveaubalk en het niveau uit 10. Namen gebruiken de taal van je spel.",
+    "p02": "Voordat een butler kookt, koffie zet of een drankje mixt, wordt de bijbehorende vaardigheid (Koken, Koffiekunst of Dranken maken) naar niveau 10 verhoogd."
+  },
+  "customize_looks": {
+    "title": "Uiterlijk aanpassen",
+    "p01": "Beheren, Uiterlijk aanpassen opent Maak een Zoi voor die butler, zodat je zijn uiterlijk en kleding kunt veranderen.",
+    "p02": "Butlers dragen de Formele outfit die je in Maak een Zoi hebt opgeslagen als werkkleding. Kostuums die overgebleven zijn uit het vroegere leven van een Zoi (een uniform van een schoonmaker, bewaker of visser, een beroepskostuum) zouden die outfit verbergen, dus ze worden automatisch verwijderd telkens wanneer een butler zich omkleedt en tijdens de reguliere outfitcontrole."
+  },
+  "assigning_objects": {
+    "title": "Objecten toewijzen",
+    "p01": "Open het menu van een object en kies Butlerankerpunt: Toewijzen / Ongedaan maken bij bedden, tafels, zitplaatsen, boekenkasten, douches, baden, toiletten en sportapparatuur (yogamatten, loopband, bankdrukken, optrekstang, squatrek, dumbbells, bokszakken en sportmachines).",
+    "p02": "Kies bij bedden in plaats daarvan “Butlerbed: Toewijzen / Ongedaan maken” en bij tafels “Butlertafel: Toewijzen / Ongedaan maken”. De familietafel heeft ook “Huishoudtafel: Instellen / Opheffen” (zie Eettafels).",
+    "p03": "Butlers slapen in een toegewezen bed, gebruiken de dichtstbijzijnde toegewezen douche, bad of toilet, lezen bij een toegewezen boekenkast en eten aan een toegewezen tafel. Als er niets is toegewezen, kiezen ze gewoon zelf. Toegewezen objecten bepalen ook waar een butler zijn vrije tijd doorbrengt (zie Vrije tijd en training).",
+    "p04": "Een tafel die aan butlers is toegewezen, is hun eigen tafel: hij wordt alleen gebruikt voor de eigen maaltijden van de butlers. Borden en drankjes voor het huishouden worden er nooit op gezet, tenzij er geen andere tafel met ruimte is."
+  },
+  "objects_page": {
+    "title": "Pagina Objecten",
+    "p01": "De knop Objecten, naast Schema, toont alles wat is toegewezen op het perceel dat je speelt: de bedden, tafels, zitplaatsen, boekenkasten, douches, baden, toiletten en sportapparatuur van butlers, en de tafels die zijn ingesteld als Eettafel van het huishouden.",
+    "p02": "Elk item toont de naam van het object, de verdieping waarop het staat en waaraan het is toegewezen (Butlers of Eettafel van het huishouden). De lijst scrolt als hij lang is.",
+    "p03": "Ongedaan maken verwijdert die ene toewijzing. Alles ongedaan maken vraagt om bevestiging en verwijdert dan elke toewijzing op dit perceel. Er wordt niets verwijderd: butlers kiezen objecten weer gewoon zelf, en de instelling van de huishoudtafel wordt gewist zoals elk ander item. Andere percelen worden niet aangeraakt."
+  },
+  "dining_tables": {
+    "title": "Eettafels",
+    "p01": "Eettafels hebben twee aparte acties in hun menu. “Butlertafel: Toewijzen / Ongedaan maken” maakt de tafel de eigen tafel van de butlers. “Huishoudtafel: Instellen / Opheffen” maakt hem de tafel voor het huishouden.",
+    "p02": "Eettafel van het huishouden: de tafels waarbij dit is ingeschakeld, zijn waar borden, koffie, sap en water worden neergezet, en de enige tafels die de tafelcontrole bekijkt. Je kunt het voor meer dan één tafel inschakelen. Een tafel die de eettafel van het huishouden is, wordt nooit als tafel van butlers behandeld. Als er een is ingesteld, gaan borden en drankjes van het huishouden alleen daarop: als er geen ruimte is, wacht de bestelling en probeert het opnieuw in plaats van een andere tafel te gebruiken, en een los gerecht dat een butler vindt, wordt er ook naartoe gebracht.",
+    "p03": "Zonder eettafel van het huishouden gebruiken butlers elke eettafel die niet aan hen is toegewezen (de dichtstbijzijnde met genoeg ruimte), dan de bartafel, een salontafel of een ander oppervlak. Als de tafel vol is, gebruiken ze een andere niet-toegewezen tafel.",
+    "p04": "Tafel van de butlers: als een butler voor zichzelf kookt, gaat het bord eerst op een tafel die aan hem is toegewezen. Voor iemand anders wordt de toegewezen tafel overgeslagen, tenzij niets anders ruimte heeft. De bartafel krijgt nooit de actie Eettafel van het huishouden."
+  },
+  "setting_the_table": {
+    "title": "De tafel dekken",
+    "p01": "Voordat er gekookt wordt, wordt de tafel van het huishouden voorbereid. Dit gebeurt voor elke maaltijd en voordat een butler voor één hongerig persoon kookt.",
+    "p02": "Eerst bekijkt een butler alles op de tafel van het huishouden: eten dat nog vol is, gaat naar de koelkast, al het andere (restjes, bedorven eten, oude drankjes) wordt opgeruimd. Daarna wordt, als het spel een tafelreiniging aanbiedt, de tafel zelf afgeveegd.",
+    "p03": "Koken en drankjes wachten tot de tafel klaar is. Zodra de maaltijd door een butler is opgepakt, kan een andere butler met de drankjes beginnen. Eten op een tafel van de butlers blijft met rust gelaten, en een bord dat iemand nog niet heeft opgegeten wordt niet opgeruimd terwijl een butler voor een ander hongerig persoon kookt. Eten en drankjes die een butler in de laatste 30 spelminuten heeft neergezet, blijven ook met rust gelaten, zodat een tafelcontrole nooit een verse maaltijd opruimt."
+  },
+  "free_time_and_exercise": {
+    "title": "Vrije tijd en training",
+    "p01": "Een butler die niets meer te doen heeft, brengt wat vrije tijd door in de kamers van de aan hem toegewezen objecten: zitplaatsen, boekenkasten, tafels en sportapparatuur, plus andere dingen in die kamers zoals de tv, luidsprekers of een computer. Hij kijkt welke acties het object echt biedt, kiest er willekeurig een en stopt na een of twee minuten.",
+    "p02": "Sportapparatuur die je aan een butler toewijst, wordt in de vrije tijd gebruikt om te trainen: yoga en push-ups op een mat, joggen op de loopband, bankdrukken, roeien, optrekken, squats, dumbbells en bokszakken.",
+    "p03": "Als er niets is toegewezen, gebruiken ze alleen de dichtstbijzijnde zitplaatsen, boekenkasten en tv's. Luidsprekers worden alleen gebruikt in een kamer met toegewezen objecten."
+  },
+  "idle_safeguards": {
+    "title": "Beveiligingen bij inactiviteit",
+    "p01": "Als een butler niets te doen heeft, wordt een overgebleven houding (bijvoorbeeld vast in een optrekoefening) gereset, en een dienblad, een gerecht of elk ander item dat hij nog draagt, wordt opgeborgen of weggegooid. Een baby wordt in plaats daarvan neergelegd.",
+    "p02": "Het brein voorkomt ook dat vrije tijd begint zolang een butler nog iets af te maken heeft, zoals een zaadzakje dat hij net heeft gemaakt. Acties die het spel zelf bij een butler start en die geen deel van zijn werk zijn, kunnen op deze manier worden geannuleerd.",
+    "p03": "Voordat een butler stopt voor honger, toilet of ziekte, handelt hij eerst af wat hij vasthoudt: een kopje of bord onderweg naar de tafel wordt afgeleverd, en gereedschap, een zwabber, een bord of een ander voorwerp wordt opgeruimd."
+  },
+  "babysitting": {
+    "title": "Babysitten",
+    "p01": "Met Babysitten Aan voeden butlers baby's en peuters, verschonen luiers en ruimen achter hen op. Het normale oppassysteem werkt nog steeds: als er een babysitter thuis is, laten de butlers de babyzorg aan haar over.",
+    "p02": "Met Babysitten Uit blijft een butler volledig weg van kinderzorg: als het spel zelf een peuter- of babyinteractie bij hem start (bijvoorbeeld door de autonomie van slimme Zois), wordt die geannuleerd."
+  },
+  "households": {
+    "title": "Huishoudens",
+    "p01": "De app toont alleen de butlers die zijn ingehuurd door het huishouden dat je nu speelt. Butlers van andere huishoudens worden nooit getoond en werken nooit voor jou.",
+    "p02": "Wanneer je naar een ander perceel of huishouden overschakelt, vergeten de butlers meteen de objecten van het vorige perceel, zodat niemand naar een object loopt dat niet op het perceel staat dat je speelt."
+  },
+  "staff_needs_and_sleep": {
+    "title": "Behoeften en slaap van het personeel",
+    "p01": "Butlers hebben behoeften. Wanneer alle huisgenoten wakker zijn, worden hun energie, slaap en plezier op peil gehouden, maar honger en toilet niet. Wanneer iedereen slaapt, slapen zij ook.",
+    "p02": "Een hongerige butler (50% of lager) stopt en eet. Na het wakker worden douchen ze en trekken werkkleding aan. Een zieke butler zoekt een verbanddoos."
+  }
+}

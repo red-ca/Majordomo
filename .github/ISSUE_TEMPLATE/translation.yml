@@ -1,0 +1,43 @@
+name: Translation suggestion
+description: Suggest a better text, or a missing one, if you do not want to edit a file.
+title: "[translation] "
+labels: ["translation"]
+body:
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options:
+        - Korean (ko)
+        - Chinese (Simplified) (zh-CN)
+        - Chinese (Traditional) (zh-TW)
+        - Japanese (ja)
+        - Russian (ru)
+        - Spanish (es)
+        - Portuguese (Brazil) (pt-BR)
+        - Portuguese (Portugal) (pt-PT)
+        - German (de)
+        - French (fr)
+        - Italian (it)
+        - Polish (pl)
+        - Turkish (tr)
+        - Dutch (nl)
+    validations:
+      required: true
+  - type: input
+    id: key
+    attributes:
+      label: File and key
+      description: For example "ui.json: fo_send" or "guide.json: first_steps p03" or the msgctxt of the .po entry.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Your suggested text
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it better? (optional)

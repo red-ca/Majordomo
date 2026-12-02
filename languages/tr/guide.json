@@ -1,0 +1,212 @@
+{
+  "what_is_majordomo": {
+    "title": "Majordomo nedir?",
+    "p01": "Majordomo, telefon tarzı bir uygulamadan ev personeli işe almanı sağlar. Erkekler ve kadınlar ikisi de Uşak unvanıyla gösterilir.",
+    "p02": "Personel NPC'dir, aile üyesi değildir. İşe alındıkları evde kalırlar, varsayılan bir kıyafet düzeni giyerler, diğer Zoi'ler gibi ihtiyaçları vardır ve diğer Zoi'lerin sohbetini asla bölmezler."
+  },
+  "first_steps": {
+    "title": "İlk adımlar",
+    "p01": "Majordomo'ya hoş geldin. Bu mod evinde uşaklar bulundurmanı sağlar. Yemek ve temizlikten çamaşıra ve etkinliklerindeki eğlenceye kadar ev yönetiminin ağır işlerini onlar üstlenir. Uşakların da hane üyeleri gibi ihtiyaçları vardır, bu yüzden evini onları karşılayacak şekilde hazırla.",
+    "p02": "Arsanın neye ihtiyacı var: her uşak için bir yatak; uşakların kendi yemekleri için uşak başına bir sandalyeli bir masa (küçük bir personel odası idealdir); ailenin yemek yediği masa; ocak, buzdolabı ve lavabosu olan bir mutfak; tuvalet ve duşu olan bir banyo; ve para, çünkü her uşağa her gün 00:00'da $1.000 ödenir. Hane ödeyemezse o uşak ve ondan sonra işe alınan tüm uşaklar istifa eder.",
+    "p03": "Adım 1. Uşakları işe al. Ctrl+M'ye bas, sonra İşe al seç. Yalnızca işi ve partneri olmayan Genç Yetişkinler ve Yetişkinler işe alınabilir, bir hane en fazla 4 uşağa sahip olabilir.",
+    "p04": "Adım 2. Onlara bir yatak ver. Bir yatağın menüsünü aç ve “Uşak Yatağı: Ata / Atamayı kaldır” seç. Atanmış yatak yoksa boş bir yatağı kullanırlar: önce kendi yatakları, sonra sahipsiz tek kişilik yatak, sonra sahipsiz çift kişilik yatak ve son çare olarak başka bir uşakla paylaşılan yatak.",
+    "p05": "Adım 3. Onlara bir masa ver. Bir masanın menüsünü aç ve “Uşak Masası: Ata / Atamayı kaldır” seç. Uşak başına bir sandalye ekle (küçük bir masaya 4 uşak sığar). Uşaklar kendi yemeklerini burada yer. Masa atanmamışsa arsadaki herhangi bir yemek masasını kullanırlar.",
+    "p06": "Adım 4. Aile masasını seç. Hanenin yiyecek ve içeceklerinin servis edileceği masanın menüsünü aç ve “Hane Masası: Ayarla / Kaldır” seç. Birden fazla masa ayarlayabilirsin. Hane için tabaklar ve içecekler yalnızca oraya gider. Masanın çevresinde uşaklar için yeterli yer bırak (diğer mobilyalardan 3 ila 4 kare uzakta) ve yakınına yiyecek ya da içecek alabilecek başka yüzeyler koyma.",
+    "p07": "Adım 5. Kuralları belirle. Uygulamada Tarifler sayfasındaki yemek ve içecekleri işaretle, Program sayfasında yemek saatlerini ayarla ve her uşağın Yönet sayfasında görevlerini (yemek, barmenlik, temizlik, çamaşır, onarım, bahçecilik, çocuk bakımı) kontrol et.",
+    "p08": "Atama türleri. “Uşak Yatağı: Ata / Atamayı kaldır” ve “Uşak Masası: Ata / Atamayı kaldır” uşakların kendi yatağı ve masasıdır (adım 2 ve 3). “Hane Masası: Ayarla / Kaldır” aile masasıdır (adım 4). “Uşak Çıpası: Ata / Atamayı kaldır” koltuk, kitaplık, duş, küvet, tuvalet ve spor ekipmanı için kullanılır: uşaklar boş zamanlarında o odadaki televizyon, hoparlör veya bilgisayar gibi diğer nesneleri de kullanır. “Sabit Görev: Performans Açık/Kapalı” ve “Sabit Görev: Barı yönet Açık/Kapalı” uşağa bir görev yeri verir (enstrümanlar, mikrofonlar, DJ masaları, karışık içecek dağıtıcısı): görev yeri olan uşak orada kalır ve yalnızca kişisel ihtiyaçlar için ayrılır. “Alet Masası: Ata / Atamayı kaldır” tarım aletleri için masayı belirler.",
+    "p09": "Uyku. Uşaklar atanmış yatakta, yoksa boş bir yatakta uyur. Haneniz uyurken yatarlar (22:00'den önce değil) ve kahvaltıdan 2 saat önce kalkarlar, en geç 05:00'te (en erken 03:00). Uyandıktan sonra duş alır ve iş kıyafetlerini giyerler.",
+    "p10": "Yemek. Aç uşaklar durup yemek yer, bu yüzden onlara sandalyeli bir masa ver (adım 3). Bir hane üyesi açken (%60 veya altı), bir uşak ona sevdiği bir şeyden tek porsiyon pişirir.",
+    "p11": "Eğlence. Spor ekipmanı, kitaplık ve koltukları çıpa olarak ata. Yapacak işi olmayan uşaklar bu odalarda biraz boş zaman geçirir ve oradaki televizyon, hoparlör veya bilgisayar gibi diğer nesneleri kullanır. Hiçbir şey atanmamışsa yalnızca en yakın koltuk, kitaplık ve televizyonları kullanırlar.",
+    "p12": "Küçükler. Çocuk bakımı açıkken uşaklar bebekleri ve yürümeye başlayanları besler, bez değiştirir ve arkalarını toplar. Evde bir bebek bakıcısı varsa çocukların bakımını ona bırakırlar.",
+    "p13": "Ekinler. Bahçecilik açıkken uşaklar arsadaki tarla parsellerine bakar. Aletlerini orada bırakabilmeleri için parsellerin yakınına bir alet masası ata (“Alet Masası: Ata / Atamayı kaldır”). Uşaklar aletlerini yanlış yere bırakmasın diye diğer yüzeyleri ondan uzak tut.",
+    "p14": "Uşaklar neyi sevdiğini bilir. Kahvaltı, öğle ve akşam yemeğinde Tarifler sayfasında işaretlediğin yemeklerden birini pişirip hane masasında servis ederler. Bir hane üyesi aç olduğunda ise o kişinin sevdiği bir şey pişirirler.",
+    "p15": "Uşağım neden bir şey yapmıyor? Şunlara bak: Yönet sayfasındaki görev düğmesi kapalı; o odada atanmış nesne yok; hane masasında boş yer yok ya da yanındaki diğer yüzeyler engel oluyor (adım 4); uşağın bir “Sabit Görev” görev yeri var (görev yeri açıkken olağan görevler kapalıdır). Uşak gerçekten takıldıysa Yönet sayfasında Onar düğmesine bas. Bu bir acil kurtarmadır: yaptığı işi durdurur, konumunu, bufflarını, programını ve kıyafetini sıfırlar; yataklarını, nesnelerini ve ayarlarını korur.",
+    "p16": "Etkinlikler için siparişler. Parti mi planlıyorsun? Uşak sayfasının üstündeki Sipariş düğmesine bas. Misafirler gelmeden önce “Evi temizle”, bir uşağın bir Zoi için şarkı söylemesi, dans etmesi ya da çalması için “Kişisel gösteri” seçeneğini kullan. Kahvaltıdan 2 saat önce ve öğle ile akşam yemeğinden 1 saat önce sipariş verilemez.",
+    "p17": "Seni sürekli koşturan yoğun bir programın mı var? Bırak uşaklar sana ve ailene baksın!"
+  },
+  "opening_and_closing_the_app": {
+    "title": "Uygulamayı açma ve kapatma",
+    "p01": "Uygulamayı açmak için Ctrl+M tuşlarına bas. Kendiliğinden asla açılmaz ve yalnızca oyun sırasında çalışır.",
+    "p02": "X düğmesi uygulamayı kapatır. Duraklatma menüsünde, ayarlarda veya yükleme ekranındayken pencere gizlenir. Pencereyi taşımak için başlık çubuğunu sürükle."
+  },
+  "how_do_i_hire_a_butler": {
+    "title": "Nasıl uşak işe alırım?",
+    "p01": "Uşaklar sayfasını aç ve İşe al düğmesine bas. Liste işe alınabilecek her Zoi'yi gösterir: işi ve partneri olmayan genç yetişkinler ve yetişkinler. Liste sayfa sayfa okunur ve bir yer adında kesme işareti olsa bile çalışmaya devam eder.",
+    "p02": "Listeyi süzmek için Tümü, Erkek ve Kadın etiketlerini kullan, sonra istediğin Zoi'nin yanındaki İşe al düğmesine bas."
+  },
+  "how_many_butlers_can_i_have": {
+    "title": "Kaç uşağım olabilir?",
+    "p01": "Bir hanenin en fazla 4 uşağı olabilir. Uşaklar yanındaki sayaç kaç uşağın olduğunu gösterir, örneğin 2 / 4.",
+    "p02": "4'e ulaştığında İşe al düğmesi gri olur. Yer açmak için bir uşağı kov."
+  },
+  "limits_and_safeguards": {
+    "title": "Sınırlar ve korumalar",
+    "p01": "Kimler işe alınabilir: yalnızca işi ve partneri olmayan genç yetişkinler ve yetişkinler. Çocuklar, ergenler ve yaşlılar işe alma listesinde görünmez. Bir hanede en fazla 4 uşak olabilir ve uşaklar yalnızca oynadığın hane ve arsa için çalışır.",
+    "p02": "Personel haneye çalışır, bu yüzden işi de okulu da yoktur: bir Zoi'nin sahip olduğu her iş veya okul işe alındığı anda bırakılır ve mod bunu böyle tutar.",
+    "p03": "Yaş koruması: bir ergen ya da daha küçük biri personele girerse (yaşı küçültülmüş biri veya bu kontrol yokken işe alınmış biri), mod onu yaklaşık 30 saniye içinde genç yetişkine büyütür. Ergenlerde öğrenci durumu vardır ve oyun öğrencileri mezuniyet balosu gibi okul etkinliklerine davet eder. Bu etkinlikler uşağın programından önceliklidir ve uşağı arsadan götürerek işini bozar.",
+    "p04": "Kayıp durum koruması: her 30 saniyede bir ve bir kayıt yüklenir yüklenmez mod personeli kontrol eder. Uşak etkisini kaybeden uşak etkisini geri alır. Kalma programı kaybolan uşağın eylemi durdurulur, arsaya geri getirilir ve etkiler yeniden verilir. Etkiyi hâlâ taşıyan ama uygulamanın listesinden kaybolan uşaklar sessizce yeniden kaydedilir.",
+    "p05": "Oyun etkinlikleri: oyun bir uşağı bir etkinlikte (örneğin mezuniyet balosunda) tutarsa mod bunu iptal edemez. Etkinliğin bitmesini bekler ve sonrasında uşak kendi kendine işine döner.",
+    "p06": "Oyun hızı: uşaklar oyun hızını izler ve oyun duraklatıldığında bekler. Zamanlayıcıları x6'ya kadar hızla birlikte ilerler; bunun üstünde hızlanmazlar, bu yüzden en yüksek hızlarda bir uşak biten bir eyleme oyunun kendisinden biraz geç tepki verebilir.",
+    "p07": "Onar düğmesi: Bir uşağın yönetim sayfasındaki Onar, takılıp kalan uşak için acil kurtarmadır. Yaptığı işi durdurur, konumu sıfırlar (arsadaysa yerinde, arsada değilse yalnızca arsaya geri getirerek), her türlü iş ve okulu bıraktırır, gerekirse yaşını büyütür, uşak etkilerini geri verir, kalma programını yeniden bağlar ve iş kıyafetini yeniden giydirir. Yatakları, nesneleri ve ayarları korunur."
+  },
+  "how_do_i_fire_a_butler": {
+    "title": "Bir uşağı nasıl kovarım?",
+    "p01": "Uşakta Yönet'i aç, Kov düğmesine bas ve Evet ile onayla. Uşak temiz bir şekilde kaldırılır ve haneniz için çalışmayı bırakır.",
+    "p02": "Ölen veya başka şekilde dünyadan kaybolan bir uşak personelinden otomatik olarak çıkarılır (bu istifa sayılmaz): yer boşalır, daha fazla ücret ödenmez ve bir mesaj seni bilgilendirir. Beyin bunu yapmadan önce uşağın yaklaşık 90 saniye kayıp kalmasını bekler, bu yüzden bir sıfırlama veya yükleme ekranı kimseyi asla kaldırmaz."
+  },
+  "daily_wage": {
+    "title": "Günlük ücret",
+    "p01": "Her uşağa her gün 00:00'da $1,000 ödenir. Para oynadığın haneden çıkar ve uşağın kendi parasına geçer, böylece ürettiklerinin parasını ödeyebilir.",
+    "p02": "Uşaklara işe alındıkları sırayla ödeme yapılır. Hane bir uşağın ücretinin tamamını ödeyemezse, o uşak ve ondan sonraki tüm uşaklar o gece istifa eder: bir mesaj kimin neden istifa ettiğini söyler (para yetersizliği), uşak başının üstünde \"No pay, no work!\" der ve arsadan çıkıp gider.",
+    "p03": "Gün içinde işe alınan bir uşağa ilk ödeme bir sonraki 00:00'da yapılır. Yalnızca oynadığın arsanın uşaklarına ödeme yapılır. Zaman birkaç gece yarısı atlatılırsa tek bir günün ücreti kesilir."
+  },
+  "duties_and_switches": {
+    "title": "Görevler ve anahtarlar",
+    "p01": "Yönet, Görevler sekmesi, sol sütun: Yemek, Barmenlik, Temizlik, Çamaşır. Sağ sütun: Yemeğe çağır (Yemek'in yanında), Onarım, Bahçıvanlık ve Bebek bakımı. Her uşak kendi anahtarlarını izler, böylece biri yemek pişirirken diğeri yalnızca temizlik yapabilir.",
+    "p02": "Kapalı olan bir görev o uşak tarafından tamamen atlanır. Anahtarlar uşak başına kaydedilir ve düzen değişse bile değerlerini korur.",
+    "p03": "Sabit atamalar yaptığın değişiklikleri hemen izler: sabit bir eylemi açıp kapattığında, kullanabileceği etkinlikleri değiştirdiğinde (örneğin şarkı söylemek) veya onun için bir nesneyi işaretlediğinde, uşak yaptığı her şeyi, bir şarkının veya işin ortasında bile, bırakır ve doğrudan yeni ayara gider. Uyku ve acil ihtiyaçlar (açlık, tuvalet, duş) kesilmez: değişiklik onlar bitirir bitirmez uygulanır. Başka bir uşağın ayarları onu asla hareket ettirmez."
+  },
+  "fixed_assignment": {
+    "title": "Sabit Görev",
+    "p01": "Yönet, Sabit Görev: her uşağın bir görevi olabilir: Şarkı Söyle, DJ Olarak Performans, Barı Yönet, Çal: Gitar, Çal: Elektro Gitar, Çal: Kuyruklu Piyano, Çal: Sentezleyici, Çal: Davul. Hepsi varsayılan olarak kapalıdır. Görevi olan uşak orada kalır ve yalnızca kişisel ihtiyaçlar (açlık, tuvalet, uyku, duş, hastalık) için ayrılır, sonra geri döner. Bir görev etkinken olağan işler kapalıdır.",
+    "p02": "Nesneleri bir nesnenin menüsünden seçin: Sabit Görev: Performans Açık/Kapalı (mikrofon, DJ masası, enstrümanlar) veya Sabit Görev: Barı yönet Açık/Kapalı (Karışık İçecek Makinesi). İstediğiniz kadar nesne işaretlenebilir. Uşak, görevi için en yakın boş işaretli nesneye gider. İşaret kaldırılırsa veya nesne silinirse başka birini bulur, hiç kalmadıysa olağan işlerine döner.",
+    "p03": "Barı Yönet: barmen, arsadaki genç yetişkin ve üzeri herkes için bir karışık içecek, daha küçükler için bir su hazır tutar. Arsa, evde olan hane üyeleri ve ziyaretçilerdir; bebekler ve personel sayılmaz. Herhangi bir masada zaten bulunan içecekleri sayar, yalnızca eksik olanları hazırlar ve yeterli içecek varsa barda bekler.",
+    "p04": "Karışık içecekler ve sular, Karışık İçecek Makinesi bulunan tezgâha konur. Su, Karışık İçecek Makinesi en yakın İçecek Dağıtıcısından, sonra buzdolaplarından, sonra lavabolardan alınır. Bir barmen barda olduğu sürece Karışık İçecek Makinesi diğer uşaklara kapalıdır."
+  },
+  "cooking_and_meals": {
+    "title": "Yemek ve öğünler",
+    "p01": "Kahvaltı, Öğle yemeği ve Akşam yemeği saatinde (Program sayfasında ayarlanır) bir uşak Tarifler sayfasında işaretlediğiniz yemeklerden birini seçer, arsadaki hane üyeleri için bir aile boyu yemek pişirir ve hanenin yemek masasında servis eder. Bir uşak ayrıca açlığı %60 veya altında olan bir hane üyesi için, kişinin zevklerine göre tek kişilik bir porsiyon da pişirir.",
+    "p02": "Masa hazır olana kadar hiçbir şey pişirilmez: önce masa kontrolü (bkz. Masayı hazırlama), sonra öğün. İçecekler yemek masaya konana kadar bekler, böylece kimse yer için yarışmaz. Uşak yalnızca kimsenin kullanmadığı bir buzdolabını kullanır.",
+    "p03": "Yemeğe çağır Açık olduğunda, tabağı yapan uşak o kişiyi yemesi için çağırır, ama yalnızca uyanık ve arsadaysa. Tabaklar yalnızca yapıldıkları kişiye sunulur. Bozulmuş yiyecekler ve kullanılmış tabaklar temizlenir, çabuk bozulan yiyecekler buzdolabına gider.",
+    "p04": "Bir uşağın yaptığı her şey (tabaklar, kahve, meyve suyu, su ve karışık içecekler, oyunun kendi yemek pişirmesinin yaptıkları da dahil) masaya konduğunda Superb kalitesine ayarlanır.",
+    "p05": "Oyun bir yemeği başlatmayı reddederse uşak servis tepsisiyle ocağa gider ve onun yerine o yemeğin tek kişilik porsiyonlarını masaya koyar. Hiçbir şey atılmaz."
+  },
+  "drinks": {
+    "title": "İçecekler",
+    "p01": "Her öğünün yanında içecek gelir: kahve severlere kahve, vejetaryenlere meyve suyu, diğer herkese su. İçecek, Tarifler sayfasındaki kendi menüsünde işaretli olanlar arasından rastgele seçilir.",
+    "p02": "İçecekler yemek masaya konduktan sonra tek tek bardak olarak hazırlanır ve servis tepsisiyle hanenin yemek masasına götürülür. Her uşak yürüdüğü sandalyeyi duyurur ki diğerleri başkasını kullansın; masanın yanına düşen bir bardak tekrar alınır ve yeniden konur.",
+    "p03": "İçecek servis et, Servis saatinde ayrı bir turdur: genç yetişkin veya daha büyük herkes karışık bir içecek alır, diğer herkes su alır. Uşaklar önce hâlihazırda çıkmış suları ve karışık içecekleri sayar ve yalnızca eksik olanları hazırlar. Bir uşak barı yönetmek üzere atanmışsa tur atlanır: barmen barı dolu tutar.",
+    "p04": "Bir uşak su getirirken barı kimse yönetmiyorsa, suyu kendisine en yakın İçecek Dağıtıcısından alır. Hiçbiri yoksa buzdolaplarına, ardından lavabolara bakar.",
+    "p05": "Yemeğe çağır Açık olduğunda, içecekleri yapan uşak insanları içmeleri için de çağırır: karışık içecekler veya sular bırakıldığında, arsadaki uyanık her hane üyesinden ve ziyaretçiden (genç yetişkin ve daha büyükler için karışık içecek, daha küçükler için su) kendilerine en yakın içeceği içmeleri istenir. Oynadığın Zoi asla çağrılmaz ve aynı kişi aynı tür içecek için en fazla 2 oyun saatinde bir çağrılır, böylece yeniden doldurulan bir bar onun bütün gün içmesine yol açmaz."
+  },
+  "cleaning_laundry_and_repairs": {
+    "title": "Temizlik, çamaşır ve onarım",
+    "p01": "Uşaklar önce en yakın kirli noktayı temizler, oda oda ve kat kat ilerleyerek. Süpürür, paspaslar, siler, bulaşık yıkar, çamaşır yapar ve bozulmuş yiyecekleri çıkarır.",
+    "p02": "Ayrıca bozuk nesneleri onarır ve yıpranmış olanları yeniler, en yakından başlayarak. Ev yaklaşık iki dakikada bir yeniden kontrol edilir, bu yüzden yeni bozulan bir nesne çabuk fark edilir ve en yakın boş uşak onu onarır.",
+    "p03": "Eski yiyecek ve içecekler: bir masada, tezgahta veya barda 2 oyun saatinden fazla duran her tabak, bardak, meyve suyu, kahve ve içecek ele alınır. Bozulmuş veya yarım yenmiş olanlar atılır; bozulmamış dolu olan, oyun izin verirse buzdolabına gider (içecek atılır). Süre, uşağın onu orada ilk fark ettiği andan itibaren sayılır ve oyun veya mod yeniden yüklendikten sonra baştan başlar.",
+    "p04": "Bir uşak bozulmuş yiyecek asla yemez: bozulmuş bir yemek taşıyorsa atılır ve oyun bozulmuş bir yemekte yeme zinciri başlatırsa uşak onu durdurur ve yemeği atar.",
+    "p05": "Bozulmuş yiyecek içeren bir buzdolabı, kimse yemek pişirmeden veya ondan yiyecek almadan önce ilk olarak temizlenir. Bir buzdolabı temizlenecek bir şey kalmamasına rağmen bozulmuş kokuyu göstermeye devam ederse, uşaklar onu kendileri sıfırlar.",
+    "p06": "Uşaklar ayrıca dolu çöp kutularını kontrol eder ve çöpü dışarı çıkarır. Çöp torbalarını koyabilecekleri büyük bir çöp kutusunu dışarıda hazır bulundurun.",
+    "p07": "Uşaklar asla nesne silmez. Yalnızca modun kendi koyduklarını ve kitap, çöp gibi günlük artıkları, oyunun kendi temizlik eylemleriyle temizler."
+  },
+  "gardening": {
+    "title": "Bahçıvanlık",
+    "p01": "Bahçıvanlık Açık olduğunda, uşaklar oynadığın arsanın tarla parsellerine bakar. Şu sırayla: yabani otları yolmak (birkaç otlu parsel tek seferde yapılır), olgun ürünleri hasat etmek, boş parselleri ekmek, kuru olanları gübrelemek ve sulamak. Uşak hasadı kendi cebinde tutar (bkz. Envanter).",
+    "p02": "Ekim: boşaltılan bir parsele daha önce ekili olan ürün ekilir; kaydı olmayan bir parsele rastgele bir sebze (domates, havuç, patates, tatlı patates veya mısır) ekilir. Uşak bir tohum çantası yapar, alır ve hemen eker. Bir parsel yalnızca dört yeri de gerçekten boşsa ekilir ve bir parsel kendi çantasını yapan uşağa ayrılır, bu yüzden iki uşak asla aynı parseli ekmez. Bir tohum çantası asla ortada bırakılmaz: boş parsel yoksa atılır.",
+    "p03": "Gübreleme ürün başına bir kez, her seferinde bir parsele yapılır ve uşağa 3 Mew'ye mal olur. Sulama tüm parseller için bir seferde, uşağın aldığı veya yaptığı bir sulama kovasıyla yapılır. Bahçıvanlığın kendi hızlı temposu vardır: bir sonraki bahçe adımı bir öncekinden yaklaşık yarım saniye sonra başlar.",
+    "p04": "Ekim korunur: bir uşak yalnızca alan ekme eylemiyle ve yalnızca dört yeri de boş olan bir parsele eker. Oyun bir uşakta başka herhangi bir ekim başlatırsa (parselin orta yerini de dolduran tek tohum eylemi veya zaten ürünü olan bir parsele ekim), hemen iptal edilir, böylece ürünler asla üst üste ekilmez."
+  },
+  "inventory": {
+    "title": "Envanter",
+    "p01": "Uşaklar listesinde, cebinde eşya olan bir uşağın Yönet yanında bir Envanter düğmesi görünür (cep boşken gizlidir). Uşağın taşıdıklarını, örneğin hasadı, oyun dilindeki adlarıyla listeler.",
+    "p02": "Geri al bir eşyayı, Hepsini geri al ise her eşyayı şu an oynadığın Zoi'nin cebine taşır ve uşaktan kaldırır. At ve Hepsini at eşyaları siler. Hile yapılmaz: eşyalar gerçekten iki envanter arasında taşınır."
+  },
+  "schedule": {
+    "title": "Program",
+    "p01": "Program sayfası tüm hane için Kahvaltı, Öğle yemeği ve Akşam yemeği saatlerini ayarlar. Tüm uşaklar, açık olan görevlerinde bunu izler.",
+    "p02": "Kahvaltı, Öğle yemeği ve Akşam yemeğinin her birinin Açık/Kapalı anahtarı vardır. Kapalı olan bir öğün hiç hazırlanmaz (kahvaltıyla gelen sabah içecekleri de atlanır), ama uşaklar yine de aç olan herkes için yemek pişirir. Kahvaltının hazırlığı saatten 2 saat önce, öğle ve akşam yemeğinin hazırlığı 1 saat önce başlar. İçecek servis et'in kendi Servis saati vardır ve erken başlamaz.",
+    "p03": "Kahvaltı 05:00 ile 11:00 arasında, Öğle yemeği 12:00 ile 15:00 arasında, Akşam yemeği 18:00 ile 23:00 arasında ve Servis saati 12:00 ile 23:00 arasında ayarlanabilir. Kahvaltı erkense, sabah rutini (uyanma, duş, iş kıyafeti) ondan 2 saat önce başlar, yani en erken uyanma 03:00'tür.",
+    "p04": "Her öğünün yemekleri Tarifler sayfasında seçilir."
+  },
+  "recipes_page": {
+    "title": "Tarifler sayfası",
+    "p01": "Ana sayfadaki Tarifler düğmesi, uşakların hazırladığı yemekleri ve içecekleri açar. Kahvaltı, Öğle yemeği ve Akşam yemeği için pişirebilecekleri aile boyu yemekleri işaretleyin: öğün saatinde işaretli yemeklerden biri rastgele seçilir, arsadaki hane üyeleri için pişirilir ve hanenin yemek masasında servis edilir. Hiçbiri işaretli değilse uşaklar eskisi gibi pişirir. Envanterden malzeme gerektiren yemekler sunulmaz.",
+    "p02": "Yemeklerin altında üç menü vardır: Kahve, Meyve Suyu ve Karışık İçecek. Uşakların hazırladığı her içecek bunlardan gelir. Bir menüyü açmak için + düğmesine, kapatmak için - düğmesine basın. Yanan bir nokta uşakların o içeceği hazırlayabileceği, sönük bir nokta ise asla hazırlamayacağı anlamına gelir. Yanan içeceklerden biri rastgele seçilir.",
+    "p03": "İçecek adları oyununuzun dilinde gösterilir."
+  },
+  "orders": {
+    "title": "Siparişler",
+    "p01": "Uşaklar sayfasının üstündeki “İşe al”, “Program”, “Tarifler” ve “Nesneler” düğmelerinin yanında bulunan “Sipariş” düğmesine bas. Siparişler, uşaklara o anda verdiğin tek seferlik görevlerdir. Aynı anda yalnızca bir sipariş sürebilir. Sayfada üç bölüm var: “Temizlik”, “Kişisel gösteri” ve “Yiyecek ve içecek”.",
+    "p02": "“Evi temizle”: müsait tüm uşaklar katılır ve arsanın tamamı toz için taranır. Aynı toza hiçbir zaman iki uşak gönderilmez. “Odamı temizle”: müsait bir uşak, oynadığın Zoi'ye atanmış yatağın bulunduğu odayı temizler. O Zoi'ye atanmış bir yatak yoksa sipariş reddedilir ve bir mesaj görünür. Tozun bir kısmı temizlenemezse sipariş “Tamamlandı (bir miktar toz temizlenemedi)” olarak biter. Oyun içi bir saatten uzun süren sipariş zaman aşımıyla durdurulur.",
+    "p03": "“Kişisel gösteri”: bir uşak (“Müsait herhangi bir uşak” da olur), bir kıyafet, gösteri yapılacak Zoi (varsayılan olarak oynadığın Zoi) ve bir etkinlik seç: “Sokak müziği”, “Dans” veya “Serenat”. “Sabit Görev” ile açılan enstrümanlar ve diğer nesneler (örneğin gitar çalma ya da şarkı söyleme) kullanılabilir olduklarında etkinliklere eklenir: uşak nesneye yürür ve onu kullanır. “Sokak müziği” bir seferde tek tarzla yapılır (varsayılan “Şarkı”; ayrıca rap, R&B, caz, rock ve gitar). “Dans” ve “Serenat” için birden fazlasını seçebilirsin: her seferinde biri rastgele seçilir, hiçbiri seçilmezse hepsi geçerlidir. Sonunda “Gösteriyi başlat” seç.",
+    "p04": "Uşak Zoi'nin yanına gider, önünde durur ve gösteri yapar. Zoi'ye ulaşmadan serbest bırakılmaz. Vardıktan sonra olduğu yerde kalır, Zoi'yi takip etmez. Gösteri, Zoi kat değiştirdiğinde, içeriyle dışarı arasında geçtiğinde ya da “Gösteriyi bitir” seçtiğinde biter. Sürerken etkinliği ve tarzı değiştirebilirsin, değişiklik hemen uygulanır. Uşak seçilen kıyafeti gösteri bitene kadar giyer.",
+    "p05": "Planlanan bir öğünden hemen önce sipariş verilemez: kahvaltıdan 2 saat, öğle ve akşam yemeğinden 1 saat önce, böylece uşaklar yemek yapabilir. Bu durumda bir mesaj görünür. Geçerli sipariş durumunu (“Boşta bir uşak bekleniyor”, “Devam ediyor”), kimlerin katıldığını ve kimin verdiğini gösterir; “Siparişi iptal et” ile durdurulabilir. Biten siparişler “Geçmiş” bölümüne gider: “Sil” birini kaldırır, “Hepsini sil” listeyi temizler."
+  },
+  "food_and_drinks_orders": {
+    "title": "Yiyecek ve İçecek Siparişleri",
+    "p01": "Yiyecek ve içecek siparişleriyle hanendeki herhangi bir Zoi için ya da arsadaki bir ziyaretçi için yemek, içecek ve tatlı isteyebilirsin. Uşaklar sayfasının üstündeki “Sipariş” düğmesine bas ve “Yiyecek ve içecek” bölümünü aç. Diğer siparişler gibi, başka bir sipariş sürerken ya da planlanan bir öğünden hemen önce yeni sipariş gönderilemez.",
+    "p02": "Sipariş verme. “Zoi ekle...” listesinden bir Zoi seç ya da “Herkesi ekle” düğmesine bas. Her Zoi'nin kendi kartı olur ve “Kaldır” onu listeden çıkarır. Her kartta bir “Yemek”, “İçecek 1”, “İçecek 2” ve “Tatlı” seç; hangisi olursa olsun “Seçim yok” olarak kalabilir. Açılır listelerde kategorileri, içecekleri ve yemekleri süzmek için bir arama kutusu vardır; bütün pastalar, tepsiler ve turtalar “bütün” olarak işaretlenir. “Tercihe göre” seçeneği, uşakların Zoi'nin kendi tercihlerine göre sevdiği bir şeyi seçmesini sağlar (kahve sebzeden önce gelir, çünkü sebze vegan yemekleri de kapsar). Göndermek için “Siparişi gönder”, kartları boşaltmak için “Listeyi temizle” düğmesine bas.",
+    "p03": "Siparişler hazır olur olmaz Zoi'nin bulunduğu yere gönderilir. Bir Zoi arsadan ayrılırsa siparişi iptal edilir.",
+    "p04": "Kim yapar. Bir siparişin her kalemi aynı anda kendi uşağı tarafından hazırlanır. Yemekler pişirilir, içecekler yapılır, hazır kalemler (gazlı içecekler, sade pastalar ve turtalar gibi) ise tezgâhtan tam olarak sipariş edildiği gibi doğrudan alınır. Sipariş edilen bir kalem asla başka bir yemekle değiştirilmez. Uşakların ilgili görevleri açık olmalı: yemekler ve tatlılar için Yemek, içecekler için Barmenlik. Patlamış Mısır Makinesi de kullanılır: patlamış mısır sipariş et, bir uşak makineden alıp sana getirsin. Patlamış Mısır Makinesi yoksa patlamış mısır doğrudan tezgâhtan alınır.",
+    "p05": "Nereye teslim edilir. Her siparişin bir numarası vardır ve masa Zoi başına seçilir: bir siparişteki bir Zoi'nin tüm kalemleri aynı masaya gider. Uşak şu sırayla dener: 1) Zoi'ye yeterince yakın, boş yeri olan, aynı katta ve aynı tarafta (iç veya dış) bir masa ya da tezgâh; bar tezgâhları ve bar masaları masa sayılır. 2) Zoi'nin yanında, boş yüzey alanı olan küçük bir masa ya da yan sehpa; o sipariş için Zoi'nin masası olur ve asla kaldırılmaz. 3) Uşağın yakına kurduğu bir masa: yalnızca içecek için küçük alçak masa, yiyecek varsa büyük alçak masa. Masa, Zoi'nin kendi odasına kurulur; asla duvarın arkasına, suya ya da başka nesnelerin üstüne kurulmaz ve üstünde hiçbir şey kalmayınca kendiliğinden kaybolur. 4) Yer dar olduğu için hiçbir masa sığmazsa yiyecek ve içecekler Zoi'nin envanterine (çantasına) gider. Zoi suyun içindeyse uşaklar asla suya girmez: yakınında karada bekler.",
+    "p06": "Bir masa yolunda mı? Dar bir alana kurulan masa yolu kapatabilir. Üstünde yiyecek ve içecek kalmayınca kendiliğinden kaybolur. İstersen içinden de geçebilirsin: zemine tıkla ve “Buraya Taşı” seç. Masa oyun tarafından oluşturulmuş bir masadır, bu yüzden bu eylem çarpışmasını yok sayar; WASD ile hareket etmek bunu yapmaz.",
+    "p07": "Durum. Sayfa “Güncel siparişler” ve bir “Geçmiş” listesi gösterir. Her kalemde Bekliyor, Hazırlanıyor, Yolda, Teslim edildi ya da İptal edildi yazar; işe katılan uşakların görevi olarak “Sipariş Yerine Getiriliyor” görünür. Bir sipariş her an iptal edilebilir. Bir kalem yapılamadıysa veya teslim edilemediyse uşak tarafından iptal edilir ve neden gösterilir (“senin tarafından iptal edildi”, “iptal edildi: Zoi arsadan ayrıldı”, “uşak tarafından iptal edildi: hiçbir uşak yapamadı”). “Sil” geçmişten bir kaydı kaldırır, “Geçmişi temizle” ise geçmişi boşaltır.",
+    "p08": "Koruma. Bir Zoi'nin masasındaki yemek ve içecekler 2 saat boyunca korunur. Bu sürede bozulmuş yiyecekler ve boş tabaklar dışında hiçbir şeyi kimse toplamaz, kaldırmaz veya atmaz. Uşaklar sipariş için kurulan bir masayı asla temizlemez ya da tozunu almaz.",
+    "p09": "Reşit olmayanlar ve alkol. Zoi yetişkin değilse alkollü içecekler (“Daha fazla içecek” altında) Su ile değiştirilir; Genç Yetişkinler ve daha büyükler yetişkin sayılır. Alkol yalnızca sipariş listesinde bulunur, Tarifler sayfasının menülerinde yoktur.",
+    "p10": "Sorun giderme. Masa görünmedi: Zoi'nin odasında boş yer olmayabilir, bu yüzden envanterine bak, yiyecek ve içecekler çantada olabilir. Bir kalem eksik: “Geçmiş” bölümüne bak, hiçbir uşak yapamadıysa ya da teslim edemediyse iptal edilir ve neden gösterilir. İçecek seçtiğin şey yerine Su oldu: Zoi yetişkin değil. Hiçbir şey yapılmıyor: uşaklarda Yemek ve Barmenlik görevlerinin açık olduğunu kontrol et. Sipariş iptal edildi: geçmiş, bunu senin yapıp yapmadığını, Zoi'nin arsadan ayrılıp ayrılmadığını ya da yapılamayıp teslim edilemediğini söyler.",
+    "p11": "Yiyecek ve içecek siparişlerindeki tarifler henüz tam olarak test edilmedi. Bir içecek ya da yemek çalışmazsa lütfen “Yenilikler” sayfasında anlatıldığı gibi bildir."
+  },
+  "skills_tab": {
+    "title": "Beceriler sekmesi",
+    "p01": "Yönet, Beceriler sekmesi uşağın geliştirdiği becerileri, bir seviye çubuğu ve 10 üzerinden seviyesiyle gösterir. Adlar oyun dilini kullanır.",
+    "p02": "Bir uşak yemek pişirmeden, kahve yapmadan veya içecek karıştırmadan önce ilgili beceri (Yemek, Kahve Sanatı veya İçecek Hazırlama) 10. seviyeye çıkarılır."
+  },
+  "customize_looks": {
+    "title": "Görünümü değiştir",
+    "p01": "Yönet, Görünümü değiştir o uşak için Zoi Oluştur'u açar, böylece görünümünü ve kıyafetlerini değiştirebilirsin.",
+    "p02": "Uşaklar iş kıyafeti olarak Zoi Oluştur'da kaydettiğin Resmi kıyafeti giyer. Bir Zoi'nin önceki hayatından kalan kostümler (temizlikçi, muhafız veya balıkçı üniforması, bir iş kostümü) bu kıyafeti gizleyeceği için, bir uşak kıyafet değiştirdiğinde ve düzenli kıyafet kontrolü sırasında otomatik olarak kaldırılır."
+  },
+  "assigning_objects": {
+    "title": "Nesneleri atama",
+    "p01": "Bir nesnenin menüsünü aç ve yataklarda, masalarda, koltuklarda, kitaplıklarda, duşlarda, küvetlerde, tuvaletlerde ve spor aletlerinde (yoga matları, koşu bandı, bench press, barfiks, squat rafı, dambıllar, kum torbaları ve spor makineleri) Uşak Çıpası: Ata / Atamayı kaldır seçeneğini seç.",
+    "p02": "Yataklarda bunun yerine “Uşak Yatağı: Ata / Atamayı kaldır”, masalarda “Uşak Masası: Ata / Atamayı kaldır” seç. Aile masasında ayrıca “Hane Masası: Ayarla / Kaldır” vardır (Yemek masaları bölümüne bak).",
+    "p03": "Uşaklar atanmış bir yatakta uyur, en yakın atanmış duşu, banyoyu veya tuvaleti kullanır, atanmış bir kitaplıkta okur ve atanmış bir masada yer. Hiçbir şey atanmamışsa normal şekilde seçerler. Atanmış nesneler ayrıca bir uşağın boş zamanını nerede geçireceğini belirler (bkz. Boş zaman ve egzersiz).",
+    "p04": "Uşaklara atanmış bir masa onların kendi masasıdır: yalnızca uşakların kendi öğünleri için kullanılır. Başka yeri olan masa yoksa dışında, hane için tabaklar ve içecekler asla oraya konmaz."
+  },
+  "objects_page": {
+    "title": "Nesneler sayfası",
+    "p01": "Program yanındaki Nesneler düğmesi, oynadığın arsada atanmış her şeyi listeler: uşakların yatakları, masaları, koltukları, kitaplıkları, duşları, banyoları, tuvaletleri ve spor aletleri ile Hanenin yemek masası olarak ayarlanan masalar.",
+    "p02": "Her kayıt nesnenin adını, bulunduğu katı ve neye atandığını (Uşaklar veya Hanenin yemek masası) gösterir. Liste uzunsa kaydırılır.",
+    "p03": "Atamayı kaldır yalnızca o tek atamayı kaldırır. Tümünü kaldır onay ister ve sonra bu arsadaki tüm atamaları kaldırır. Hiçbir şey silinmez: uşaklar nesneleri yeniden normal şekilde seçer ve hane masası ayarı diğer kayıtlar gibi temizlenir. Diğer arsalara dokunulmaz."
+  },
+  "dining_tables": {
+    "title": "Yemek masaları",
+    "p01": "Yemek masalarının menüsünde iki ayrı eylem vardır. “Uşak Masası: Ata / Atamayı kaldır” masayı uşakların kendi masası yapar. “Hane Masası: Ayarla / Kaldır” onu hane için masa yapar.",
+    "p02": "Hanenin yemek masası: bu açık olan masalar tabakların, kahvenin, meyve suyunun ve suyun konduğu yerlerdir ve masa kontrolünün baktığı tek masalardır. Bunu birden fazla masa için açabilirsin. Hanenin yemek masası olan bir masa asla uşakların masası sayılmaz. Biri ayarlandığında, hane tabakları ve içecekleri yalnızca oraya konur: yeri yoksa sipariş başka masa kullanmak yerine bekler ve yeniden dener, ve bir uşağın bulduğu başıboş bir yemek de oraya taşınır.",
+    "p03": "Hanenin yemek masası yoksa, uşaklar kendilerine atanmamış herhangi bir yemek masasını (yeterli yeri olan en yakını), sonra bar masasını, bir sehpa veya başka bir yüzeyi kullanır. Masa doluysa atanmamış başka bir masa kullanırlar.",
+    "p04": "Uşakların masası: bir uşak kendisi için yemek pişirdiğinde tabak önce kendisine atanmış bir masaya gider. Başkası için atanmış masa atlanır, başka yer yoksa dışında. Bar masası asla Hanenin yemek masası eylemini almaz."
+  },
+  "setting_the_table": {
+    "title": "Masayı hazırlama",
+    "p01": "Herhangi bir yemek pişirilmeden önce hane masası hazırlanır. Bu her öğünden önce ve bir uşak aç bir kişi için yemek pişirmeden önce olur.",
+    "p02": "Önce bir uşak hane masasındaki her şeye bakar: hâlâ dolu olan yiyecek buzdolabına gider, geri kalan her şey (artıklar, bozulmuş yiyecek, eski içecekler) temizlenir. Sonra oyun bir masa temizliği sunuyorsa masanın kendisi silinir.",
+    "p03": "Yemek pişirme ve içecekler masa hazır olana kadar bekler. Öğün bir uşak tarafından alındıktan sonra başka bir uşak içeceklere başlayabilir. Uşakların masasındaki yiyeceğe dokunulmaz ve bir uşak başka bir aç kişi için yemek pişirirken henüz yenmemiş bir tabak kaldırılmaz. Bir uşağın son 30 oyun dakikası içinde koyduğu yiyecek ve içeceklere de dokunulmaz, böylece masa kontrolü taze bir öğünü asla kaldırmaz."
+  },
+  "free_time_and_exercise": {
+    "title": "Boş zaman ve egzersiz",
+    "p01": "Yapacak işi kalmayan bir uşak, kendisine atanmış nesnelerin odalarında biraz boş zaman geçirir: koltuklar, kitaplıklar, masalar ve spor aletleri ile bu odalardaki TV, hoparlörler veya bir bilgisayar gibi diğer şeyler. Nesnenin gerçekte hangi eylemleri sunduğuna bakar, sonra rastgele birini seçer ve bir iki dakika sonra durur.",
+    "p02": "Bir uşağa atadığın spor aletleri boş zamanda egzersiz için kullanılır: matta yoga ve şınav, koşu bandında koşu, bench press, kürek çekme, barfiks, squat, dambıllar ve kum torbaları.",
+    "p03": "Hiçbir şey atanmamışsa yalnızca en yakın koltukları, kitaplıkları ve TV'leri kullanırlar. Hoparlörler yalnızca atanmış nesneleri olan bir odada kullanılır."
+  },
+  "idle_safeguards": {
+    "title": "Boşta kalma korumaları",
+    "p01": "Bir uşağın yapacak işi olmadığında, kalan bir poz (örneğin barfiks hareketinde takılı kalma) sıfırlanır ve hâlâ taşıdığı bir tepsi, bir yemek veya başka herhangi bir eşya kaldırılır ya da atılır. Bir bebek ise yere bırakılır.",
+    "p02": "Beyin ayrıca, bir uşağın bitirmesi gereken bir şey varken, örneğin yeni yaptığı bir tohum çantası, boş zamanın başlamasını engeller. Oyunun bir uşakta kendiliğinden başlattığı ve işinin parçası olmayan eylemler bu şekilde iptal edilebilir.",
+    "p03": "Bir uşak açlık, tuvalet veya hastalık yüzünden durmadan önce önce elindekiyle ilgilenir: masaya giden bir bardak veya tabak teslim edilir, alet, paspas, tabak veya başka bir eşya ise bırakılır."
+  },
+  "babysitting": {
+    "title": "Bebek bakımı",
+    "p01": "Bebek bakımı Açık olduğunda, uşaklar bebekleri ve yürümeye başlayan çocukları besler, bezlerini değiştirir ve arkalarını temizler. Normal bakıcı sistemi hâlâ çalışır: bir bakıcı evdeyken uşaklar bebek bakımını ona bırakır.",
+    "p02": "Bebek bakımı Kapalı olduğunda, bir uşak çocuk bakımından tamamen uzak durur: oyun onun üzerinde kendiliğinden bir yürümeye başlayan çocuk veya bebek etkileşimi başlatırsa (örneğin akıllı Zoi özerkliğinden), iptal edilir."
+  },
+  "households": {
+    "title": "Haneler",
+    "p01": "Uygulama yalnızca şu anda oynadığın hanenin işe aldığı uşakları gösterir. Diğer hanelerin uşakları asla gösterilmez ve senin için asla çalışmaz.",
+    "p02": "Başka bir arsaya veya haneye geçtiğinde, uşaklar önceki arsanın nesnelerini hemen unutur, böylece kimse oynadığın arsada olmayan bir nesneye doğru yürümez."
+  },
+  "staff_needs_and_sleep": {
+    "title": "Personelin ihtiyaçları ve uykusu",
+    "p01": "Uşakların ihtiyaçları vardır. Tüm hane üyeleri uyanıkken enerjileri, uykuları ve eğlenceleri korunur, ama açlık ve tuvalet korunmaz. Herkes uyuduğunda onlar da uyur.",
+    "p02": "Aç bir uşak (%50 veya altı) durup yemek yer. Uyandıktan sonra duş alır ve iş kıyafetlerini giyer. Hasta bir uşak ilk yardım çantası arar."
+  }
+}
