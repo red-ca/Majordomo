@@ -280,5 +280,10 @@
   "forget_all": "Tout oublier",
   "forget_q": "Supprimer toutes les relations de ce majordome ?",
   "dbg_time": "Heure de débogage",
-  "dbg_time_note": "Pour le débogage uniquement : avance l'horloge du jeu"
+  "dbg_time_note": "Pour le débogage uniquement : avance l'horloge du jeu",
+  "contribute_title": "Participez !",
+  "contribute_text": "Les traductions de ce mod ont été réalisées avec l'aide de l'IA et nous cherchons des locuteurs natifs pour nous aider à les améliorer. Consultez mon dépôt GitHub de Majordomo pour plus d'informations.",
+  "github_copy": "Copier le lien GitHub",
+  "github_hint": "Cliquez sur le bouton pour copier l'adresse GitHub dans le presse-papiers",
+  "github_done": "URL GitHub copiée !"
 }

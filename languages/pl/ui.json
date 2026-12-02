@@ -280,5 +280,10 @@
   "forget_all": "Zapomnij wszystkich",
   "forget_q": "Usunąć wszystkie relacje tego kamerdynera?",
   "dbg_time": "Czas debugowania",
-  "dbg_time_note": "Tylko do debugowania: przeskakuje zegar gry"
+  "dbg_time_note": "Tylko do debugowania: przeskakuje zegar gry",
+  "contribute_title": "Dołącz!",
+  "contribute_text": "Tłumaczenia tego modu powstały z pomocą AI, a my szukamy osób, dla których dany język jest ojczysty, które pomogą je dopracować. Więcej informacji znajdziesz w moim repozytorium Majordomo na GitHubie.",
+  "github_copy": "Kopiuj link do GitHuba",
+  "github_hint": "Kliknij przycisk, aby skopiować adres GitHuba do schowka",
+  "github_done": "Adres GitHuba skopiowany!"
 }

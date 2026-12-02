@@ -280,5 +280,10 @@
   "menu_juice": "Juice Menu",
   "menu_mixed": "Mixed Drinks Menu",
   "menus_note": "Every drink the butlers make comes from these menus: scheduled rounds, the bar and a single Zoi. A drink is picked at random among the ticked ones.",
-  "whatsnew": "What's new"
+  "whatsnew": "What's new",
+  "contribute_title": "Contribute!",
+  "contribute_text": "Translations of this mod were AI assisted and we're looking for native speakers to help us refine them. Visit my Majordomo GitHub repo for more information.",
+  "github_copy": "Copy GitHub link",
+  "github_hint": "Click the button to copy the GitHub address to your clipboard",
+  "github_done": "GitHub URL copied!"
 }

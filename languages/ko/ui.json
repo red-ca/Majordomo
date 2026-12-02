@@ -280,5 +280,10 @@
   "forget_all": "모두 잊기",
   "forget_q": "이 집사의 모든 관계를 제거할까요?",
   "dbg_time": "디버그 시간",
-  "dbg_time_note": "디버그 전용: 게임 시계를 건너뜁니다"
+  "dbg_time_note": "디버그 전용: 게임 시계를 건너뜁니다",
+  "contribute_title": "참여하세요!",
+  "contribute_text": "이 모드의 번역은 AI의 도움으로 만들어졌으며, 번역을 다듬는 데 도움을 주실 원어민을 찾고 있습니다. 자세한 내용은 제 Majordomo GitHub 저장소를 방문하세요.",
+  "github_copy": "GitHub 링크 복사",
+  "github_hint": "버튼을 클릭하면 GitHub 주소가 클립보드에 복사됩니다",
+  "github_done": "GitHub URL이 복사되었습니다!"
 }

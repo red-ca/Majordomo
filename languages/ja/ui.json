@@ -280,5 +280,10 @@
   "forget_all": "全員を忘れる",
   "forget_q": "この執事のすべての関係を外しますか?",
   "dbg_time": "デバッグ時間",
-  "dbg_time_note": "デバッグ専用: ゲーム内の時計を進めます"
+  "dbg_time_note": "デバッグ専用: ゲーム内の時計を進めます",
+  "contribute_title": "協力してください！",
+  "contribute_text": "このモッドの翻訳はAIの助けを借りて作られており、翻訳をより良くするためにネイティブスピーカーの方を探しています。詳しくは私のMajordomoのGitHubリポジトリをご覧ください。",
+  "github_copy": "GitHubのリンクをコピー",
+  "github_hint": "ボタンをクリックすると、GitHubのアドレスがクリップボードにコピーされます",
+  "github_done": "GitHubのURLをコピーしました！"
 }

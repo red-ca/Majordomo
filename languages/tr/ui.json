@@ -280,5 +280,10 @@
   "forget_all": "Herkesi unut",
   "forget_q": "Bu uşağın tüm ilişkileri kaldırılsın mı?",
   "dbg_time": "Hata ayıklama zamanı",
-  "dbg_time_note": "Yalnızca hata ayıklama için: oyun saatini ileri atlatır"
+  "dbg_time_note": "Yalnızca hata ayıklama için: oyun saatini ileri atlatır",
+  "contribute_title": "Katkıda bulunun!",
+  "contribute_text": "Bu modun çevirileri yapay zekâ desteğiyle hazırlandı ve onları iyileştirmemize yardım edecek ana dili konuşanlar arıyoruz. Daha fazla bilgi için Majordomo GitHub depoma göz atın.",
+  "github_copy": "GitHub bağlantısını kopyala",
+  "github_hint": "GitHub adresini panoya kopyalamak için düğmeye tıklayın",
+  "github_done": "GitHub adresi kopyalandı!"
 }

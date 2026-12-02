@@ -280,5 +280,10 @@
   "forget_all": "忘记所有人",
   "forget_q": "移除这位管家的所有关系？",
   "dbg_time": "调试时间",
-  "dbg_time_note": "仅用于调试：跳转游戏时钟"
+  "dbg_time_note": "仅用于调试：跳转游戏时钟",
+  "contribute_title": "参与贡献！",
+  "contribute_text": "本模组的翻译借助了 AI，我们正在寻找母语人士帮助我们完善译文。更多信息请访问我的 Majordomo GitHub 仓库。",
+  "github_copy": "复制 GitHub 链接",
+  "github_hint": "点击按钮将 GitHub 地址复制到剪贴板",
+  "github_done": "GitHub 链接已复制！"
 }

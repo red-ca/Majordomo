@@ -280,5 +280,10 @@
   "forget_all": "Iedereen vergeten",
   "forget_q": "Alle relaties van deze butler verwijderen?",
   "dbg_time": "Debugtijd",
-  "dbg_time_note": "Alleen voor debuggen: springt met de spelklok"
+  "dbg_time_note": "Alleen voor debuggen: springt met de spelklok",
+  "contribute_title": "Doe mee!",
+  "contribute_text": "De vertalingen van deze mod zijn met hulp van AI gemaakt en we zoeken moedertaalsprekers die ze helpen verbeteren. Bekijk mijn Majordomo GitHub-repository voor meer informatie.",
+  "github_copy": "GitHub-link kopiëren",
+  "github_hint": "Klik op de knop om het GitHub-adres naar je klembord te kopiëren",
+  "github_done": "GitHub-URL gekopieerd!"
 }

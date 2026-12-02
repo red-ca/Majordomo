@@ -280,5 +280,10 @@
   "forget_all": "Esquecer todos",
   "forget_q": "Remover todos os relacionamentos deste mordomo?",
   "dbg_time": "Hora de depuração",
-  "dbg_time_note": "Somente depuração: pula o relógio do jogo"
+  "dbg_time_note": "Somente depuração: pula o relógio do jogo",
+  "contribute_title": "Contribua!",
+  "contribute_text": "As traduções deste mod foram feitas com ajuda de IA e estamos procurando falantes nativos para ajudar a aprimorá-las. Visite meu repositório do Majordomo no GitHub para mais informações.",
+  "github_copy": "Copiar link do GitHub",
+  "github_hint": "Clique no botão para copiar o endereço do GitHub para a área de transferência",
+  "github_done": "Link do GitHub copiado!"
 }
