@@ -277,5 +277,12 @@
   "github_done": "GitHub 連結已複製！",
   "need_hunger": "飢餓",
   "need_toilet": "廁所",
-  "find": "尋找"
+  "find": "尋找",
+  "dn_dances": "舞蹈",
+  "dn_default": "預設舞蹈",
+  "dn_add": "新增舞蹈",
+  "dn_clear": "清除舞蹈",
+  "dn_find": "搜尋舞蹈或時長...",
+  "dn_hint": "舞蹈結束後，會從這些舞蹈中隨機選擇下一個。",
+  "dn_all": "所有舞蹈均已啟用。"
 }

@@ -277,5 +277,12 @@
   "github_done": "URL di GitHub copiato!",
   "need_hunger": "Fame",
   "need_toilet": "Bagno",
-  "find": "Trova"
+  "find": "Trova",
+  "dn_dances": "Balli",
+  "dn_default": "Ballo predefinito",
+  "dn_add": "Aggiungi balli",
+  "dn_clear": "Azzera balli",
+  "dn_find": "Cerca balli o durata...",
+  "dn_hint": "Quando un ballo finisce, il successivo viene scelto a caso tra questi.",
+  "dn_all": "Tutti i balli sono attivi."
 }

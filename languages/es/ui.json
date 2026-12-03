@@ -277,5 +277,12 @@
   "github_done": "¡Enlace de GitHub copiado!",
   "need_hunger": "Hambre",
   "need_toilet": "Baño",
-  "find": "Buscar"
+  "find": "Buscar",
+  "dn_dances": "Bailes",
+  "dn_default": "Baile predeterminado",
+  "dn_add": "Añadir bailes",
+  "dn_clear": "Borrar bailes",
+  "dn_find": "Buscar bailes o duración...",
+  "dn_hint": "Cuando termina un baile, el siguiente se elige al azar entre estos.",
+  "dn_all": "Todos los bailes están activos."
 }

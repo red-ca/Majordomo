@@ -277,5 +277,12 @@
   "github_done": "GitHub adresi kopyalandı!",
   "need_hunger": "Açlık",
   "need_toilet": "Tuvalet",
-  "find": "Bul"
+  "find": "Bul",
+  "dn_dances": "Danslar",
+  "dn_default": "Varsayılan dans",
+  "dn_add": "Dans ekle",
+  "dn_clear": "Dansları temizle",
+  "dn_find": "Dans veya süre ara...",
+  "dn_hint": "Bir dans bittiğinde sıradaki bunlar arasından rastgele seçilir.",
+  "dn_all": "Tüm danslar etkin."
 }

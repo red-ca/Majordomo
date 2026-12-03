@@ -277,5 +277,12 @@
   "github_done": "Ligação do GitHub copiada!",
   "need_hunger": "Fome",
   "need_toilet": "Casa de banho",
-  "find": "Localizar"
+  "find": "Localizar",
+  "dn_dances": "Danças",
+  "dn_default": "Dança predefinida",
+  "dn_add": "Adicionar danças",
+  "dn_clear": "Limpar danças",
+  "dn_find": "Procurar danças ou duração...",
+  "dn_hint": "Quando uma dança termina, a seguinte é escolhida ao acaso entre estas.",
+  "dn_all": "Todas as danças estão ativas."
 }

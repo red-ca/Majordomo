@@ -277,5 +277,12 @@
   "github_done": "GitHub URL copied!",
   "need_hunger": "Hunger",
   "need_toilet": "Bathroom",
-  "find": "Find"
+  "find": "Find",
+  "dn_dances": "Dances",
+  "dn_default": "Default Dance",
+  "dn_add": "Add dances",
+  "dn_clear": "Clear Dances",
+  "dn_find": "Search dances or lengths...",
+  "dn_hint": "When a dance ends, the next one is picked at random from these.",
+  "dn_all": "All dances are active."
 }

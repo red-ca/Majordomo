@@ -277,5 +277,12 @@
   "github_done": "GitHub URL이 복사되었습니다!",
   "need_hunger": "배고픔",
   "need_toilet": "화장실",
-  "find": "찾기"
+  "find": "찾기",
+  "dn_dances": "댄스",
+  "dn_default": "기본 댄스",
+  "dn_add": "댄스 추가",
+  "dn_clear": "댄스 초기화",
+  "dn_find": "댄스 또는 길이 검색...",
+  "dn_hint": "댄스가 끝나면 이 중에서 무작위로 다음 댄스를 고릅니다.",
+  "dn_all": "모든 댄스가 활성화되어 있습니다."
 }

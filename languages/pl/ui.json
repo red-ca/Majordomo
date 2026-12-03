@@ -277,5 +277,12 @@
   "github_done": "Adres GitHuba skopiowany!",
   "need_hunger": "Głód",
   "need_toilet": "Toaleta",
-  "find": "Znajdź"
+  "find": "Znajdź",
+  "dn_dances": "Tańce",
+  "dn_default": "Taniec domyślny",
+  "dn_add": "Dodaj tańce",
+  "dn_clear": "Wyczyść tańce",
+  "dn_find": "Szukaj tańców lub czasu...",
+  "dn_hint": "Gdy taniec się kończy, następny jest losowany spośród tych.",
+  "dn_all": "Wszystkie tańce są aktywne."
 }

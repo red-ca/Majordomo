@@ -277,5 +277,12 @@
   "github_done": "GitHub-URL gekopieerd!",
   "need_hunger": "Honger",
   "need_toilet": "Toilet",
-  "find": "Zoek"
+  "find": "Zoek",
+  "dn_dances": "Dansen",
+  "dn_default": "Standaarddans",
+  "dn_add": "Dansen toevoegen",
+  "dn_clear": "Dansen wissen",
+  "dn_find": "Zoek dansen of duur...",
+  "dn_hint": "Als een dans eindigt, wordt de volgende willekeurig uit deze gekozen.",
+  "dn_all": "Alle dansen zijn actief."
 }

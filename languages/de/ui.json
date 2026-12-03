@@ -277,5 +277,12 @@
   "github_done": "GitHub-URL kopiert!",
   "need_hunger": "Hunger",
   "need_toilet": "Toilette",
-  "find": "Finden"
+  "find": "Finden",
+  "dn_dances": "Tänze",
+  "dn_default": "Standardtanz",
+  "dn_add": "Tänze hinzufügen",
+  "dn_clear": "Tänze zurücksetzen",
+  "dn_find": "Tänze oder Dauer suchen...",
+  "dn_hint": "Wenn ein Tanz endet, wird der nächste zufällig aus diesen gewählt.",
+  "dn_all": "Alle Tänze sind aktiv."
 }

@@ -277,5 +277,12 @@
   "github_done": "GitHubのURLをコピーしました！",
   "need_hunger": "空腹",
   "need_toilet": "トイレ",
-  "find": "探す"
+  "find": "探す",
+  "dn_dances": "ダンス",
+  "dn_default": "標準のダンス",
+  "dn_add": "ダンスを追加",
+  "dn_clear": "ダンスをクリア",
+  "dn_find": "ダンスや長さを検索...",
+  "dn_hint": "ダンスが終わると、この中からランダムに次のダンスを選びます。",
+  "dn_all": "すべてのダンスが有効です。"
 }

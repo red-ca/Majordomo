@@ -63,6 +63,13 @@
     "need_hunger": "Label under the Hunger ring on a butler's card. Use the game's own word for the Hunger need.",
     "need_toilet": "Label under the Bathroom ring on a butler's card. Use the game's own word for the Bathroom need.",
     "find": "Tooltip of the round Find button on a butler's card (it moves the camera to that butler). Keep it to one short word.",
-    "inventory": "Tooltip of the backpack button on a butler's card (opens their inventory), and the title of the inventory page."
+    "inventory": "Tooltip of the backpack button on a butler's card (opens their inventory), and the title of the inventory page.",
+    "dn_dances": "Title of the dance list in Personal Performance > Dancing, and the word after a length in the group names (for example '70s Dances'). Plural.",
+    "dn_default": "Name of the first dance of the list: the one the Dancing performance has always played.",
+    "dn_add": "Button that opens the list of dances that are switched off.",
+    "dn_clear": "Button that switches every dance off again except the default one.",
+    "dn_find": "Placeholder of the search box in that list (a dance name, a length like 70, or a group).",
+    "dn_hint": "Line under the title: the next dance is picked at random from the active ones.",
+    "dn_all": "Shown on the Add button when every dance is already active."
   }
 }
