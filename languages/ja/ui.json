@@ -274,5 +274,7 @@
   "contribute_text": "このモッドの翻訳はAIの助けを借りて作られており、翻訳をより良くするためにネイティブスピーカーの方を探しています。詳しくは私のMajordomoのGitHubリポジトリをご覧ください。",
   "github_copy": "GitHubのリンクをコピー",
   "github_hint": "ボタンをクリックすると、GitHubのアドレスがクリップボードにコピーされます",
-  "github_done": "GitHubのURLをコピーしました！"
+  "github_done": "GitHubのURLをコピーしました！",
+  "need_hunger": "空腹",
+  "need_toilet": "トイレ"
 }

@@ -274,5 +274,7 @@
   "contribute_text": "Bu modun çevirileri yapay zekâ desteğiyle hazırlandı ve onları iyileştirmemize yardım edecek ana dili konuşanlar arıyoruz. Daha fazla bilgi için Majordomo GitHub depoma göz atın.",
   "github_copy": "GitHub bağlantısını kopyala",
   "github_hint": "GitHub adresini panoya kopyalamak için düğmeye tıklayın",
-  "github_done": "GitHub adresi kopyalandı!"
+  "github_done": "GitHub adresi kopyalandı!",
+  "need_hunger": "Açlık",
+  "need_toilet": "Tuvalet"
 }

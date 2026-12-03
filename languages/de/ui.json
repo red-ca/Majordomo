@@ -274,5 +274,7 @@
   "contribute_text": "Die Übersetzungen dieses Mods wurden mit KI-Unterstützung erstellt, und wir suchen Muttersprachler, die helfen, sie zu verbessern. Mehr Informationen findest du in meinem Majordomo-GitHub-Repository.",
   "github_copy": "GitHub-Link kopieren",
   "github_hint": "Klicke auf die Schaltfläche, um die GitHub-Adresse in die Zwischenablage zu kopieren",
-  "github_done": "GitHub-URL kopiert!"
+  "github_done": "GitHub-URL kopiert!",
+  "need_hunger": "Hunger",
+  "need_toilet": "Toilette"
 }

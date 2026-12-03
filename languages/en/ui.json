@@ -274,5 +274,7 @@
   "contribute_text": "Translations of this mod were AI assisted and we're looking for native speakers to help us refine them. Visit my Majordomo GitHub repo for more information.",
   "github_copy": "Copy GitHub link",
   "github_hint": "Click the button to copy the GitHub address to your clipboard",
-  "github_done": "GitHub URL copied!"
+  "github_done": "GitHub URL copied!",
+  "need_hunger": "Hunger",
+  "need_toilet": "Bathroom"
 }

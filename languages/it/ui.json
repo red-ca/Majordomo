@@ -274,5 +274,7 @@
   "contribute_text": "Le traduzioni di questo mod sono state realizzate con l'aiuto dell'IA e cerchiamo madrelingua che ci aiutino a perfezionarle. Visita il mio repository GitHub di Majordomo per maggiori informazioni.",
   "github_copy": "Copia il link di GitHub",
   "github_hint": "Fai clic sul pulsante per copiare l'indirizzo di GitHub negli appunti",
-  "github_done": "URL di GitHub copiato!"
+  "github_done": "URL di GitHub copiato!",
+  "need_hunger": "Fame",
+  "need_toilet": "Bagno"
 }

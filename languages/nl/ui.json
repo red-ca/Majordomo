@@ -274,5 +274,7 @@
   "contribute_text": "De vertalingen van deze mod zijn met hulp van AI gemaakt en we zoeken moedertaalsprekers die ze helpen verbeteren. Bekijk mijn Majordomo GitHub-repository voor meer informatie.",
   "github_copy": "GitHub-link kopiëren",
   "github_hint": "Klik op de knop om het GitHub-adres naar je klembord te kopiëren",
-  "github_done": "GitHub-URL gekopieerd!"
+  "github_done": "GitHub-URL gekopieerd!",
+  "need_hunger": "Honger",
+  "need_toilet": "Toilet"
 }

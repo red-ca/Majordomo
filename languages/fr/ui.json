@@ -274,5 +274,7 @@
   "contribute_text": "Les traductions de ce mod ont été réalisées avec l'aide de l'IA et nous cherchons des locuteurs natifs pour nous aider à les améliorer. Consultez mon dépôt GitHub de Majordomo pour plus d'informations.",
   "github_copy": "Copier le lien GitHub",
   "github_hint": "Cliquez sur le bouton pour copier l'adresse GitHub dans le presse-papiers",
-  "github_done": "URL GitHub copiée !"
+  "github_done": "URL GitHub copiée !",
+  "need_hunger": "Faim",
+  "need_toilet": "Toilettes"
 }

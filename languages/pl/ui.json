@@ -274,5 +274,7 @@
   "contribute_text": "Tłumaczenia tego modu powstały z pomocą AI, a my szukamy osób, dla których dany język jest ojczysty, które pomogą je dopracować. Więcej informacji znajdziesz w moim repozytorium Majordomo na GitHubie.",
   "github_copy": "Kopiuj link do GitHuba",
   "github_hint": "Kliknij przycisk, aby skopiować adres GitHuba do schowka",
-  "github_done": "Adres GitHuba skopiowany!"
+  "github_done": "Adres GitHuba skopiowany!",
+  "need_hunger": "Głód",
+  "need_toilet": "Toaleta"
 }
