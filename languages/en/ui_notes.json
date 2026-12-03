@@ -71,6 +71,7 @@
     "dn_find": "Placeholder of the search box in that list (a dance name, a length like 70, or a group).",
     "dn_hint": "Line under the title: the next dance is picked at random from the active ones.",
     "dn_all": "Shown on the Add button when every dance is already active.",
-    "pf_b_carol": "Busking style: the Winter Festival choir (Christmas carol singing). Keep it a short name like 'Song' or 'Rap'."
+    "pf_b_carol": "Busking style: the Winter Festival choir (Christmas carol singing). Keep it a short name like 'Song' or 'Rap'.",
+    "opt_carol": "Activity button of the microphone in Manage > Fixed Assignment: the butler sings a Christmas carol (the Winter Festival choir). Keep it a short name like 'Rap' or 'Jazz'."
   }
 }

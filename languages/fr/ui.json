@@ -285,5 +285,6 @@
   "dn_find": "Chercher des danses ou une durée...",
   "dn_hint": "Quand une danse se termine, la suivante est choisie au hasard parmi celles-ci.",
   "dn_all": "Toutes les danses sont actives.",
-  "pf_b_carol": "Chant de Noël"
+  "pf_b_carol": "Chant de Noël",
+  "opt_carol": "Chant de Noël"
 }

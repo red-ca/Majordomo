@@ -285,5 +285,6 @@
   "dn_find": "Szukaj tańców lub czasu...",
   "dn_hint": "Gdy taniec się kończy, następny jest losowany spośród tych.",
   "dn_all": "Wszystkie tańce są aktywne.",
-  "pf_b_carol": "Kolęda"
+  "pf_b_carol": "Kolęda",
+  "opt_carol": "Kolęda"
 }
