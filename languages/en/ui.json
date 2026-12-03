@@ -284,5 +284,6 @@
   "dn_clear": "Clear Dances",
   "dn_find": "Search dances or lengths...",
   "dn_hint": "When a dance ends, the next one is picked at random from these.",
-  "dn_all": "All dances are active."
+  "dn_all": "All dances are active.",
+  "pf_b_carol": "Carol"
 }

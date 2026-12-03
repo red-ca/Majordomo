@@ -284,5 +284,6 @@
   "dn_clear": "Azzera balli",
   "dn_find": "Cerca balli o durata...",
   "dn_hint": "Quando un ballo finisce, il successivo viene scelto a caso tra questi.",
-  "dn_all": "Tutti i balli sono attivi."
+  "dn_all": "Tutti i balli sono attivi.",
+  "pf_b_carol": "Canto natalizio"
 }
