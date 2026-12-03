@@ -276,5 +276,6 @@
   "github_hint": "點擊按鈕將 GitHub 位址複製到剪貼簿",
   "github_done": "GitHub 連結已複製！",
   "need_hunger": "飢餓",
-  "need_toilet": "廁所"
+  "need_toilet": "廁所",
+  "find": "尋找"
 }

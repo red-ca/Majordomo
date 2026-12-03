@@ -276,5 +276,6 @@
   "github_hint": "버튼을 클릭하면 GitHub 주소가 클립보드에 복사됩니다",
   "github_done": "GitHub URL이 복사되었습니다!",
   "need_hunger": "배고픔",
-  "need_toilet": "화장실"
+  "need_toilet": "화장실",
+  "find": "찾기"
 }

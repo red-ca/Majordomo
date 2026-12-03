@@ -276,5 +276,6 @@
   "github_hint": "Cliquez sur le bouton pour copier l'adresse GitHub dans le presse-papiers",
   "github_done": "URL GitHub copiée !",
   "need_hunger": "Faim",
-  "need_toilet": "Toilettes"
+  "need_toilet": "Toilettes",
+  "find": "Trouver"
 }

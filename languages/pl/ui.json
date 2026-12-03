@@ -276,5 +276,6 @@
   "github_hint": "Kliknij przycisk, aby skopiować adres GitHuba do schowka",
   "github_done": "Adres GitHuba skopiowany!",
   "need_hunger": "Głód",
-  "need_toilet": "Toaleta"
+  "need_toilet": "Toaleta",
+  "find": "Znajdź"
 }

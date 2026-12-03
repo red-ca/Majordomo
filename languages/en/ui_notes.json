@@ -61,6 +61,8 @@
     "opt_play": "Label that ends with a colon. Keep the colon (or the colon of your language).",
     "github_copy": "Button text. The button copies the repository link to the clipboard.",
     "need_hunger": "Label under the Hunger ring on a butler's card. Use the game's own word for the Hunger need.",
-    "need_toilet": "Label under the Bathroom ring on a butler's card. Use the game's own word for the Bathroom need."
+    "need_toilet": "Label under the Bathroom ring on a butler's card. Use the game's own word for the Bathroom need.",
+    "find": "Tooltip of the round Find button on a butler's card (it moves the camera to that butler). Keep it to one short word.",
+    "inventory": "Tooltip of the backpack button on a butler's card (opens their inventory), and the title of the inventory page."
   }
 }

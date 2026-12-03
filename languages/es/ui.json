@@ -276,5 +276,6 @@
   "github_hint": "Haz clic en el botón para copiar la dirección de GitHub al portapapeles",
   "github_done": "¡Enlace de GitHub copiado!",
   "need_hunger": "Hambre",
-  "need_toilet": "Baño"
+  "need_toilet": "Baño",
+  "find": "Buscar"
 }
