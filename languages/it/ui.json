@@ -286,5 +286,8 @@
   "dn_hint": "Quando un ballo finisce, il successivo viene scelto a caso tra questi.",
   "dn_all": "Tutti i balli sono attivi.",
   "pf_b_carol": "Canto natalizio",
-  "opt_carol": "Canto natalizio"
+  "opt_carol": "Canto natalizio",
+  "find_far": "Il maggiordomo è troppo lontano.",
+  "away_title": "Non sei sul tuo lotto.",
+  "away_sub": "{o} e {b} funzionano solo quando sei sul tuo lotto con i tuoi maggiordomi."
 }

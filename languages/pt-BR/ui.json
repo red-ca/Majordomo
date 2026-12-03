@@ -286,5 +286,8 @@
   "dn_hint": "Quando uma dança termina, a próxima é escolhida aleatoriamente entre estas.",
   "dn_all": "Todas as danças estão ativas.",
   "pf_b_carol": "Canção de Natal",
-  "opt_carol": "Canção de Natal"
+  "opt_carol": "Canção de Natal",
+  "find_far": "O mordomo está longe demais.",
+  "away_title": "Você não está no seu terreno.",
+  "away_sub": "{o} e {b} só funcionam quando você está no seu terreno com seus mordomos."
 }

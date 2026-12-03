@@ -286,5 +286,8 @@
   "dn_hint": "Wenn ein Tanz endet, wird der nächste zufällig aus diesen gewählt.",
   "dn_all": "Alle Tänze sind aktiv.",
   "pf_b_carol": "Weihnachtslied",
-  "opt_carol": "Weihnachtslied"
+  "opt_carol": "Weihnachtslied",
+  "find_far": "Der Butler ist zu weit weg.",
+  "away_title": "Du bist nicht auf deinem Grundstück.",
+  "away_sub": "{o} und {b} funktionieren nur, wenn du mit deinen Butlern auf deinem Grundstück bist."
 }

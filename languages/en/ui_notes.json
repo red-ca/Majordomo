@@ -72,6 +72,9 @@
     "dn_hint": "Line under the title: the next dance is picked at random from the active ones.",
     "dn_all": "Shown on the Add button when every dance is already active.",
     "pf_b_carol": "Busking style: the Winter Festival choir (Christmas carol singing). Keep it a short name like 'Song' or 'Rap'.",
-    "opt_carol": "Activity button of the microphone in Manage > Fixed Assignment: the butler sings a Christmas carol (the Winter Festival choir). Keep it a short name like 'Rap' or 'Jazz'."
+    "opt_carol": "Activity button of the microphone in Manage > Fixed Assignment: the butler sings a Christmas carol (the Winter Festival choir). Keep it a short name like 'Rap' or 'Jazz'.",
+    "find_far": "Tooltip of a greyed Find button, and the short message shown when it is pressed: that butler is too far away (not loaded by the game), so the camera cannot go to them.",
+    "away_title": "Title of the cover shown on the Order and Objects pages while the played Zoi is not on its own lot.",
+    "away_sub": "Text under that title. {o} is replaced by the name of the Order page and {b} by the name of the Objects page: keep both markers in the translation."
   }
 }

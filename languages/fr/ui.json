@@ -286,5 +286,8 @@
   "dn_hint": "Quand une danse se termine, la suivante est choisie au hasard parmi celles-ci.",
   "dn_all": "Toutes les danses sont actives.",
   "pf_b_carol": "Chant de Noël",
-  "opt_carol": "Chant de Noël"
+  "opt_carol": "Chant de Noël",
+  "find_far": "Le majordome est trop loin.",
+  "away_title": "Vous n'êtes pas sur votre terrain.",
+  "away_sub": "{o} et {b} ne fonctionnent que lorsque vous êtes sur votre terrain avec vos majordomes."
 }

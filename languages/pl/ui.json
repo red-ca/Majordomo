@@ -286,5 +286,8 @@
   "dn_hint": "Gdy taniec się kończy, następny jest losowany spośród tych.",
   "dn_all": "Wszystkie tańce są aktywne.",
   "pf_b_carol": "Kolęda",
-  "opt_carol": "Kolęda"
+  "opt_carol": "Kolęda",
+  "find_far": "Majordomus jest zbyt daleko.",
+  "away_title": "Nie jesteś na swojej działce.",
+  "away_sub": "{o} i {b} działają tylko wtedy, gdy jesteś na swojej działce ze swoimi majordomusami."
 }

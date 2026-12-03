@@ -286,5 +286,8 @@
   "dn_hint": "Bir dans bittiğinde sıradaki bunlar arasından rastgele seçilir.",
   "dn_all": "Tüm danslar etkin.",
   "pf_b_carol": "Noel şarkısı",
-  "opt_carol": "Noel şarkısı"
+  "opt_carol": "Noel şarkısı",
+  "find_far": "Kâhya çok uzakta.",
+  "away_title": "Parselinde değilsin.",
+  "away_sub": "{o} ve {b} yalnızca kâhyalarınla birlikte parselindeyken çalışır."
 }

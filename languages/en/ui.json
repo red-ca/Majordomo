@@ -286,5 +286,8 @@
   "dn_hint": "When a dance ends, the next one is picked at random from these.",
   "dn_all": "All dances are active.",
   "pf_b_carol": "Carol",
-  "opt_carol": "Carol"
+  "opt_carol": "Carol",
+  "find_far": "The butler is too far away.",
+  "away_title": "You are away from your lot.",
+  "away_sub": "{o} and {b} only work while you are on your lot with your butlers."
 }

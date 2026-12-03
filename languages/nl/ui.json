@@ -286,5 +286,8 @@
   "dn_hint": "Als een dans eindigt, wordt de volgende willekeurig uit deze gekozen.",
   "dn_all": "Alle dansen zijn actief.",
   "pf_b_carol": "Kerstlied",
-  "opt_carol": "Kerstlied"
+  "opt_carol": "Kerstlied",
+  "find_far": "De butler is te ver weg.",
+  "away_title": "Je bent niet op je kavel.",
+  "away_sub": "{o} en {b} werken alleen als je met je butlers op je kavel bent."
 }

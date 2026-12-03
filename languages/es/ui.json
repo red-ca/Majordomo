@@ -286,5 +286,8 @@
   "dn_hint": "Cuando termina un baile, el siguiente se elige al azar entre estos.",
   "dn_all": "Todos los bailes están activos.",
   "pf_b_carol": "Villancico",
-  "opt_carol": "Villancico"
+  "opt_carol": "Villancico",
+  "find_far": "El mayordomo está demasiado lejos.",
+  "away_title": "No estás en tu parcela.",
+  "away_sub": "{o} y {b} solo funcionan cuando estás en tu parcela con tus mayordomos."
 }
