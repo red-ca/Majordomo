@@ -46,3 +46,158 @@ msgctxt "ST_Timeline_031DBC17,mod_Timeline_Majordomo_Stay_Butler_NameTextId"
 msgid "Butler"
 msgstr "管家"
 
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_1_MessageTextId"
+msgid "It's a pleasure to meet you."
+msgstr "很高兴认识您。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_2_MessageTextId"
+msgid "Please call me if you need anything. I'm at your service."
+msgstr "有任何需要请随时叫我，乐意为您效劳。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_3_MessageTextId"
+msgid "Hello! I'll be looking after the house from now on. Delighted to meet you."
+msgstr "您好！我是新来的管家，很荣幸认识您。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_4_MessageTextId"
+msgid "At your service. I'll take good care of the house."
+msgstr "随时为您效劳，我会把家里照顾好的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_5_MessageTextId"
+msgid "Nice to meet you! Just let me know if you need a hand."
+msgstr "很高兴见到您！需要帮忙尽管说。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_1_MessageTextId"
+msgid "Nice to see you again! I'll be working here from now on."
+msgstr "又见面了！从现在起我在这里工作。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_2_MessageTextId"
+msgid "Good to see you again. I'm at your service now."
+msgstr "很高兴再见到您。现在随时为您效劳。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_3_MessageTextId"
+msgid "Hello again! I'll be looking after the house from today."
+msgstr "又见面了！从今天起由我来照看这个家。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_bubble_nopay_MessageTextId"
+msgid "No pay, no work!"
+msgstr "没工资，就不干活！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_first_MessageTextId"
+msgid "Your order is being prepared, it will arrive momentarily."
+msgstr "您的订单正在准备中，马上就到。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_all_MessageTextId"
+msgid "Your order is complete, please enjoy."
+msgstr "您的订单已全部备好，请慢用。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_meal_MessageTextId"
+msgid "Your meal is ready, please enjoy."
+msgstr "您的餐点已经准备好了，请慢用。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_drink_MessageTextId"
+msgid "Your refreshment is ready, please enjoy."
+msgstr "您的饮品已经准备好了，请慢用。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_dessert_MessageTextId"
+msgid "Your dessert is ready, please enjoy."
+msgstr "您的甜点已经准备好了，请慢用。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_bagall_MessageTextId"
+msgid "Here's your order, please enjoy."
+msgstr "这是您的订单，请慢用。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_bagmeal_MessageTextId"
+msgid "Here's your meal, please enjoy."
+msgstr "这是您的餐点，请慢用。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_bagdrink_MessageTextId"
+msgid "Here's your refreshment, please enjoy."
+msgstr "这是您的饮品，请慢用。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_bagdessert_MessageTextId"
+msgid "Here's your dessert, please enjoy."
+msgstr "这是您的甜点，请慢用。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_bubble_mistreated_MessageTextId"
+msgid "I won't be treated like this. I quit!"
+msgstr "我受不了这种对待。我不干了！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_news_1_MessageTextId"
+msgid "I have something to tell you. We're having a baby!"
+msgstr "我有件事要告诉你。我们要有孩子了！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_joy_1_MessageTextId"
+msgid "A baby? This is the best news ever!"
+msgstr "孩子？这是最好的消息！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_joy_2_MessageTextId"
+msgid "I'm so glad this makes you happy."
+msgstr "你这么开心，我真高兴。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_joy_3_MessageTextId"
+msgid "I'll take care of you both, I promise."
+msgstr "我会照顾好你们俩，我保证。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_sup_1_MessageTextId"
+msgid "Wow... okay. I'm here for you."
+msgstr "哇……好吧。我会陪着你。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_sup_2_MessageTextId"
+msgid "Really? Thank you."
+msgstr "真的吗？谢谢你。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_sup_3_MessageTextId"
+msgid "We'll figure it out together."
+msgstr "我们一起想办法。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_sad_1_MessageTextId"
+msgid "I... I don't think I can handle this yet."
+msgstr "我……我觉得我还应付不了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_sad_2_MessageTextId"
+msgid "I thought this would make you happy..."
+msgstr "我以为你会高兴的……"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_sad_3_MessageTextId"
+msgid "I'm sorry. I need some time."
+msgstr "对不起。我需要一点时间。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_arg_1_MessageTextId"
+msgid "What? How could this happen now?"
+msgstr "什么？怎么偏偏是现在？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_arg_2_MessageTextId"
+msgid "Don't you dare blame this on me!"
+msgstr "你敢怪到我头上试试！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_arg_3_MessageTextId"
+msgid "This is a mess, and you know it!"
+msgstr "这简直一团糟，你心里清楚！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_walk_1_MessageTextId"
+msgid "I can't do this. I'm sorry."
+msgstr "我做不到。对不起。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_walk_2_MessageTextId"
+msgid "Wait, where are you going?"
+msgstr "等等，你要去哪？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_walk_3_MessageTextId"
+msgid "Goodbye."
+msgstr "再见。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_prop_1_MessageTextId"
+msgid "Then there's something I've wanted to ask you..."
+msgstr "那我有件事一直想问你……"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_prop_2_MessageTextId"
+msgid "Will you marry me?"
+msgstr "你愿意和我结婚吗？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_prop_3_MessageTextId"
+msgid "Yes! Yes, of course!"
+msgstr "我愿意！当然愿意！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_born_MessageTextId"
+msgid "Welcome to the world, little one."
+msgstr "欢迎来到这个世界，小家伙。"

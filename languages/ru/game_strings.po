@@ -46,3 +46,158 @@ msgctxt "ST_Timeline_031DBC17,mod_Timeline_Majordomo_Stay_Butler_NameTextId"
 msgid "Butler"
 msgstr "Дворецкий"
 
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_1_MessageTextId"
+msgid "It's a pleasure to meet you."
+msgstr "Очень приятно познакомиться."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_2_MessageTextId"
+msgid "Please call me if you need anything. I'm at your service."
+msgstr "Зовите меня, если что-нибудь понадобится. Всегда к вашим услугам."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_3_MessageTextId"
+msgid "Hello! I'll be looking after the house from now on. Delighted to meet you."
+msgstr "Здравствуйте! Теперь я помогаю вам по дому. Очень приятно."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_4_MessageTextId"
+msgid "At your service. I'll take good care of the house."
+msgstr "К вашим услугам. Я позабочусь о доме."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_5_MessageTextId"
+msgid "Nice to meet you! Just let me know if you need a hand."
+msgstr "Приятно познакомиться! Если нужна помощь, только скажите."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_1_MessageTextId"
+msgid "Nice to see you again! I'll be working here from now on."
+msgstr "Рад снова вас видеть! Теперь я работаю здесь."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_2_MessageTextId"
+msgid "Good to see you again. I'm at your service now."
+msgstr "Приятно снова встретиться. Теперь я к вашим услугам."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_3_MessageTextId"
+msgid "Hello again! I'll be looking after the house from today."
+msgstr "Снова здравствуйте! С сегодняшнего дня я присматриваю за домом."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_bubble_nopay_MessageTextId"
+msgid "No pay, no work!"
+msgstr "Нет денег, нет работы!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_first_MessageTextId"
+msgid "Your order is being prepared, it will arrive momentarily."
+msgstr "Ваш заказ готовится и скоро будет подан."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_all_MessageTextId"
+msgid "Your order is complete, please enjoy."
+msgstr "Ваш заказ полностью готов, приятного аппетита."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_meal_MessageTextId"
+msgid "Your meal is ready, please enjoy."
+msgstr "Ваше блюдо готово, приятного аппетита."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_drink_MessageTextId"
+msgid "Your refreshment is ready, please enjoy."
+msgstr "Ваш напиток готов, наслаждайтесь."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_dessert_MessageTextId"
+msgid "Your dessert is ready, please enjoy."
+msgstr "Ваш десерт готов, приятного аппетита."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_bagall_MessageTextId"
+msgid "Here's your order, please enjoy."
+msgstr "Вот ваш заказ, приятного аппетита."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_bagmeal_MessageTextId"
+msgid "Here's your meal, please enjoy."
+msgstr "Вот ваше блюдо, приятного аппетита."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_bagdrink_MessageTextId"
+msgid "Here's your refreshment, please enjoy."
+msgstr "Вот ваш напиток, наслаждайтесь."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_bagdessert_MessageTextId"
+msgid "Here's your dessert, please enjoy."
+msgstr "Вот ваш десерт, приятного аппетита."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_bubble_mistreated_MessageTextId"
+msgid "I won't be treated like this. I quit!"
+msgstr "Я не потерплю такого обращения. Я ухожу!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_news_1_MessageTextId"
+msgid "I have something to tell you. We're having a baby!"
+msgstr "Мне нужно тебе кое-что сказать. У нас будет ребёнок!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_joy_1_MessageTextId"
+msgid "A baby? This is the best news ever!"
+msgstr "Ребёнок? Это лучшая новость на свете!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_joy_2_MessageTextId"
+msgid "I'm so glad this makes you happy."
+msgstr "Как здорово, что тебя это радует."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_joy_3_MessageTextId"
+msgid "I'll take care of you both, I promise."
+msgstr "Я позабочусь о вас обоих, обещаю."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_sup_1_MessageTextId"
+msgid "Wow... okay. I'm here for you."
+msgstr "Ого... Хорошо. Я с тобой."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_sup_2_MessageTextId"
+msgid "Really? Thank you."
+msgstr "Правда? Спасибо."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_sup_3_MessageTextId"
+msgid "We'll figure it out together."
+msgstr "Мы вместе со всем разберёмся."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_sad_1_MessageTextId"
+msgid "I... I don't think I can handle this yet."
+msgstr "Я... мне кажется, это слишком рано для меня."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_sad_2_MessageTextId"
+msgid "I thought this would make you happy..."
+msgstr "Мне казалось, тебя это обрадует..."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_sad_3_MessageTextId"
+msgid "I'm sorry. I need some time."
+msgstr "Прости. Мне нужно время."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_arg_1_MessageTextId"
+msgid "What? How could this happen now?"
+msgstr "Что? Как это могло случиться именно сейчас?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_arg_2_MessageTextId"
+msgid "Don't you dare blame this on me!"
+msgstr "Только не смей винить в этом меня!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_arg_3_MessageTextId"
+msgid "This is a mess, and you know it!"
+msgstr "Это полный бардак, и ты это знаешь!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_walk_1_MessageTextId"
+msgid "I can't do this. I'm sorry."
+msgstr "Я не могу. Прости."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_walk_2_MessageTextId"
+msgid "Wait, where are you going?"
+msgstr "Подожди, куда ты?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_walk_3_MessageTextId"
+msgid "Goodbye."
+msgstr "Прощай."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_prop_1_MessageTextId"
+msgid "Then there's something I've wanted to ask you..."
+msgstr "Тогда у меня есть к тебе давний вопрос..."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_prop_2_MessageTextId"
+msgid "Will you marry me?"
+msgstr "Давай поженимся?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_prop_3_MessageTextId"
+msgid "Yes! Yes, of course!"
+msgstr "Да! Конечно, да!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_born_MessageTextId"
+msgid "Welcome to the world, little one."
+msgstr "Добро пожаловать в этот мир, малыш."
