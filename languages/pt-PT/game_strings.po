@@ -46,3 +46,158 @@ msgctxt "ST_Timeline_031DBC17,mod_Timeline_Majordomo_Stay_Butler_NameTextId"
 msgid "Butler"
 msgstr "Mordomo"
 
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_1_MessageTextId"
+msgid "It's a pleasure to meet you."
+msgstr "Muito prazer em conhecer."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_2_MessageTextId"
+msgid "Please call me if you need anything. I'm at your service."
+msgstr "Chame-me se precisar de alguma coisa. Estou ao seu dispor."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_3_MessageTextId"
+msgid "Hello! I'll be looking after the house from now on. Delighted to meet you."
+msgstr "Olá! A partir de hoje cuido da casa. Muito prazer."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_4_MessageTextId"
+msgid "At your service. I'll take good care of the house."
+msgstr "Ao seu dispor. Vou tratar bem da casa."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_5_MessageTextId"
+msgid "Nice to meet you! Just let me know if you need a hand."
+msgstr "Prazer em conhecer! É só dizer se precisar de ajuda."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_1_MessageTextId"
+msgid "Nice to see you again! I'll be working here from now on."
+msgstr "Que bom vê-lo outra vez! A partir de agora vou trabalhar aqui."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_2_MessageTextId"
+msgid "Good to see you again. I'm at your service now."
+msgstr "É bom voltar a vê-lo. Agora estou ao seu dispor."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_3_MessageTextId"
+msgid "Hello again! I'll be looking after the house from today."
+msgstr "Olá outra vez! A partir de hoje vou cuidar da casa."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_bubble_nopay_MessageTextId"
+msgid "No pay, no work!"
+msgstr "Sem pagamento, sem trabalho!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_first_MessageTextId"
+msgid "Your order is being prepared, it will arrive momentarily."
+msgstr "O seu pedido está a ser preparado e chegará num instante."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_all_MessageTextId"
+msgid "Your order is complete, please enjoy."
+msgstr "O seu pedido está completo, bom apetite."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_meal_MessageTextId"
+msgid "Your meal is ready, please enjoy."
+msgstr "A sua refeição está pronta, bom apetite."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_drink_MessageTextId"
+msgid "Your refreshment is ready, please enjoy."
+msgstr "A sua bebida está pronta, aproveite."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_dessert_MessageTextId"
+msgid "Your dessert is ready, please enjoy."
+msgstr "A sua sobremesa está pronta, bom apetite."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_bagall_MessageTextId"
+msgid "Here's your order, please enjoy."
+msgstr "Aqui tem o seu pedido, bom apetite."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_bagmeal_MessageTextId"
+msgid "Here's your meal, please enjoy."
+msgstr "Aqui tem a sua refeição, bom apetite."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_bagdrink_MessageTextId"
+msgid "Here's your refreshment, please enjoy."
+msgstr "Aqui tem a sua bebida, aproveite."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_bagdessert_MessageTextId"
+msgid "Here's your dessert, please enjoy."
+msgstr "Aqui tem a sua sobremesa, bom apetite."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_bubble_mistreated_MessageTextId"
+msgid "I won't be treated like this. I quit!"
+msgstr "Não aceito este tratamento. Despeço-me!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_news_1_MessageTextId"
+msgid "I have something to tell you. We're having a baby!"
+msgstr "Tenho uma coisa para te contar. Vamos ter um bebé!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_joy_1_MessageTextId"
+msgid "A baby? This is the best news ever!"
+msgstr "Um bebé? É a melhor notícia de sempre!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_joy_2_MessageTextId"
+msgid "I'm so glad this makes you happy."
+msgstr "Que bom que isto te deixa feliz."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_joy_3_MessageTextId"
+msgid "I'll take care of you both, I promise."
+msgstr "Vou cuidar de vocês os dois, prometo."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_sup_1_MessageTextId"
+msgid "Wow... okay. I'm here for you."
+msgstr "Uau... está bem. Estou aqui contigo."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_sup_2_MessageTextId"
+msgid "Really? Thank you."
+msgstr "A sério? Agradeço-te."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_sup_3_MessageTextId"
+msgid "We'll figure it out together."
+msgstr "Vamos resolver isto juntos."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_sad_1_MessageTextId"
+msgid "I... I don't think I can handle this yet."
+msgstr "Eu... acho que ainda não consigo lidar com isto."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_sad_2_MessageTextId"
+msgid "I thought this would make you happy..."
+msgstr "Achei que isto te ia deixar feliz..."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_sad_3_MessageTextId"
+msgid "I'm sorry. I need some time."
+msgstr "Desculpa. Preciso de algum tempo."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_arg_1_MessageTextId"
+msgid "What? How could this happen now?"
+msgstr "O quê? Como é que isto acontece logo agora?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_arg_2_MessageTextId"
+msgid "Don't you dare blame this on me!"
+msgstr "Nem te atrevas a culpar-me!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_arg_3_MessageTextId"
+msgid "This is a mess, and you know it!"
+msgstr "Isto é uma confusão, e tu sabes!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_walk_1_MessageTextId"
+msgid "I can't do this. I'm sorry."
+msgstr "Não consigo. Desculpa."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_walk_2_MessageTextId"
+msgid "Wait, where are you going?"
+msgstr "Espera, onde vais?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_walk_3_MessageTextId"
+msgid "Goodbye."
+msgstr "Adeus."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_prop_1_MessageTextId"
+msgid "Then there's something I've wanted to ask you..."
+msgstr "Então há uma coisa que te queria perguntar..."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_prop_2_MessageTextId"
+msgid "Will you marry me?"
+msgstr "Queres casar comigo?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_prop_3_MessageTextId"
+msgid "Yes! Yes, of course!"
+msgstr "Sim! Claro que sim!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_born_MessageTextId"
+msgid "Welcome to the world, little one."
+msgstr "Olá, bebé! Que alegria ter-te aqui."

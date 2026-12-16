@@ -46,3 +46,158 @@ msgctxt "ST_Timeline_031DBC17,mod_Timeline_Majordomo_Stay_Butler_NameTextId"
 msgid "Butler"
 msgstr "執事"
 
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_1_MessageTextId"
+msgid "It's a pleasure to meet you."
+msgstr "お会いできて光栄です。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_2_MessageTextId"
+msgid "Please call me if you need anything. I'm at your service."
+msgstr "何かあればいつでもお呼びください。喜んでお手伝いします。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_3_MessageTextId"
+msgid "Hello! I'll be looking after the house from now on. Delighted to meet you."
+msgstr "こんにちは！新しく来た執事です。どうぞよろしくお願いします。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_4_MessageTextId"
+msgid "At your service. I'll take good care of the house."
+msgstr "何なりとお申し付けください。お家のことはお任せください。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_5_MessageTextId"
+msgid "Nice to meet you! Just let me know if you need a hand."
+msgstr "はじめまして！手が必要なときは声をかけてくださいね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_1_MessageTextId"
+msgid "Nice to see you again! I'll be working here from now on."
+msgstr "またお会いできてうれしいです！これからここで働きます。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_2_MessageTextId"
+msgid "Good to see you again. I'm at your service now."
+msgstr "またお会いできましたね。これからは何でもお申し付けください。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_3_MessageTextId"
+msgid "Hello again! I'll be looking after the house from today."
+msgstr "こんにちは、また会えましたね！今日からこの家のお世話をします。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_bubble_nopay_MessageTextId"
+msgid "No pay, no work!"
+msgstr "給料なしじゃ、働かないよ！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_first_MessageTextId"
+msgid "Your order is being prepared, it will arrive momentarily."
+msgstr "ご注文を準備しております。まもなくお持ちします。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_all_MessageTextId"
+msgid "Your order is complete, please enjoy."
+msgstr "ご注文の品はすべてお揃いです。どうぞお召し上がりください。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_meal_MessageTextId"
+msgid "Your meal is ready, please enjoy."
+msgstr "お食事の用意ができました。どうぞお召し上がりください。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_drink_MessageTextId"
+msgid "Your refreshment is ready, please enjoy."
+msgstr "お飲み物の用意ができました。どうぞお楽しみください。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_dessert_MessageTextId"
+msgid "Your dessert is ready, please enjoy."
+msgstr "デザートの用意ができました。どうぞお召し上がりください。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_bagall_MessageTextId"
+msgid "Here's your order, please enjoy."
+msgstr "ご注文の品です。どうぞお召し上がりください。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_bagmeal_MessageTextId"
+msgid "Here's your meal, please enjoy."
+msgstr "お食事です。どうぞお召し上がりください。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_bagdrink_MessageTextId"
+msgid "Here's your refreshment, please enjoy."
+msgstr "お飲み物です。どうぞお楽しみください。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_food_bagdessert_MessageTextId"
+msgid "Here's your dessert, please enjoy."
+msgstr "デザートです。どうぞお召し上がりください。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_bubble_mistreated_MessageTextId"
+msgid "I won't be treated like this. I quit!"
+msgstr "こんな扱いには耐えられません。辞めます！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_news_1_MessageTextId"
+msgid "I have something to tell you. We're having a baby!"
+msgstr "話があるの。赤ちゃんができたんだ！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_joy_1_MessageTextId"
+msgid "A baby? This is the best news ever!"
+msgstr "赤ちゃん？最高の知らせだよ！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_joy_2_MessageTextId"
+msgid "I'm so glad this makes you happy."
+msgstr "喜んでくれて本当にうれしい。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_joy_3_MessageTextId"
+msgid "I'll take care of you both, I promise."
+msgstr "二人とも大切にするよ、約束する。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_sup_1_MessageTextId"
+msgid "Wow... okay. I'm here for you."
+msgstr "わあ…そっか。そばにいるよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_sup_2_MessageTextId"
+msgid "Really? Thank you."
+msgstr "本当？ありがとう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_sup_3_MessageTextId"
+msgid "We'll figure it out together."
+msgstr "一緒になんとかしよう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_sad_1_MessageTextId"
+msgid "I... I don't think I can handle this yet."
+msgstr "私…まだ受け止められそうにない。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_sad_2_MessageTextId"
+msgid "I thought this would make you happy..."
+msgstr "喜んでくれると思ってたのに…"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_sad_3_MessageTextId"
+msgid "I'm sorry. I need some time."
+msgstr "ごめん。少し時間が欲しい。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_arg_1_MessageTextId"
+msgid "What? How could this happen now?"
+msgstr "え？どうして今なの？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_arg_2_MessageTextId"
+msgid "Don't you dare blame this on me!"
+msgstr "私のせいにしないで！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_arg_3_MessageTextId"
+msgid "This is a mess, and you know it!"
+msgstr "めちゃくちゃだよ、わかってるでしょ！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_walk_1_MessageTextId"
+msgid "I can't do this. I'm sorry."
+msgstr "無理だよ。ごめん。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_walk_2_MessageTextId"
+msgid "Wait, where are you going?"
+msgstr "待って、どこに行くの？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_walk_3_MessageTextId"
+msgid "Goodbye."
+msgstr "さようなら。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_prop_1_MessageTextId"
+msgid "Then there's something I've wanted to ask you..."
+msgstr "それなら、ずっと聞きたかったことがあるんだ…"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_prop_2_MessageTextId"
+msgid "Will you marry me?"
+msgstr "結婚してくれる？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_prop_3_MessageTextId"
+msgid "Yes! Yes, of course!"
+msgstr "うん！もちろん！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_born_MessageTextId"
+msgid "Welcome to the world, little one."
+msgstr "ようこそ、おちびさん。"
