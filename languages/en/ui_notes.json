@@ -80,6 +80,8 @@
     "away_title": "Title of the cover shown on the Order and Objects pages while the played Zoi is not on its own lot.",
     "away_sub": "Text under that title. {o} is replaced by the name of the Order page and {b} by the name of the Objects page: keep both markers in the translation.",
     "s_far_sub": "Shown under \"How far\": keep \"All the way\" and \"Butler pregnancy\" the same as in s_far3 and s_preg.",
-    "s_preg_q": "Asked in a box over the Butler pregnancy row before it is turned on, with Yes and No."
+    "s_preg_q": "Asked in a box over the Butler pregnancy row before it is turned on, with Yes and No.",
+    "set_food_sub": "Settings page, Food & Drinks section note. 'Call to meal' is the duty name (d_call); use the same words as there.",
+    "s_cmix": "Food & Drinks switches (s_cmix, s_ccof, s_cwat, s_cjui): when on, the butler calls the Zois over to drink that kind of drink once it is served."
   }
 }
