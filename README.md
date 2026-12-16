@@ -43,21 +43,21 @@ The `en` folder also has `ui_notes.json`: it says where each group of keys shows
 <!-- status:start -->
 | Language | Folder | Interface | Guide | Game menus | Review |
 |---|---|---|---|---|---|
-| English (English) | [`languages/en`](languages/en) | 333 / 333 | 154 / 154 | 49 / 49 | source |
-| 한국어 (Korean) | [`languages/ko`](languages/ko) | 333 / 333 | 154 / 154 | 49 / 49 | AI translated, native review wanted |
-| 简体中文 (Chinese (Simplified)) | [`languages/zh-CN`](languages/zh-CN) | 333 / 333 | 154 / 154 | 49 / 49 | AI translated, native review wanted |
-| 繁體中文 (Chinese (Traditional)) | [`languages/zh-TW`](languages/zh-TW) | 333 / 333 | 154 / 154 | 49 / 49 | AI translated, native review wanted |
-| 日本語 (Japanese) | [`languages/ja`](languages/ja) | 333 / 333 | 154 / 154 | 49 / 49 | AI translated, native review wanted |
-| Русский (Russian) | [`languages/ru`](languages/ru) | 333 / 333 | 154 / 154 | 49 / 49 | AI translated, native review wanted |
-| Español (Spanish) | [`languages/es`](languages/es) | 333 / 333 | 154 / 154 | 49 / 49 | AI translated, native review wanted |
-| Português (Brasil) (Portuguese (Brazil)) | [`languages/pt-BR`](languages/pt-BR) | 333 / 333 | 154 / 154 | 49 / 49 | AI translated, native review wanted |
-| Português (Portugal) (Portuguese (Portugal)) | [`languages/pt-PT`](languages/pt-PT) | 333 / 333 | 154 / 154 | 49 / 49 | AI translated, native review wanted |
-| Deutsch (German) | [`languages/de`](languages/de) | 333 / 333 | 154 / 154 | 49 / 49 | AI translated, native review wanted |
-| Français (French) | [`languages/fr`](languages/fr) | 333 / 333 | 154 / 154 | 49 / 49 | AI translated, native review wanted |
-| Italiano (Italian) | [`languages/it`](languages/it) | 333 / 333 | 154 / 154 | 49 / 49 | AI translated, native review wanted |
-| Polski (Polish) | [`languages/pl`](languages/pl) | 333 / 333 | 154 / 154 | 49 / 49 | AI translated, native review wanted |
-| Türkçe (Turkish) | [`languages/tr`](languages/tr) | 333 / 333 | 154 / 154 | 49 / 49 | AI translated, native review wanted |
-| Nederlands (Dutch) | [`languages/nl`](languages/nl) | 333 / 333 | 154 / 154 | 49 / 49 | AI translated, native review wanted |
+| English (English) | [`languages/en`](languages/en) | 339 / 339 | 154 / 154 | 49 / 49 | source |
+| 한국어 (Korean) | [`languages/ko`](languages/ko) | 339 / 339 | 154 / 154 | 49 / 49 | AI translated, native review wanted |
+| 简体中文 (Chinese (Simplified)) | [`languages/zh-CN`](languages/zh-CN) | 339 / 339 | 154 / 154 | 49 / 49 | AI translated, native review wanted |
+| 繁體中文 (Chinese (Traditional)) | [`languages/zh-TW`](languages/zh-TW) | 339 / 339 | 154 / 154 | 49 / 49 | AI translated, native review wanted |
+| 日本語 (Japanese) | [`languages/ja`](languages/ja) | 339 / 339 | 154 / 154 | 49 / 49 | AI translated, native review wanted |
+| Русский (Russian) | [`languages/ru`](languages/ru) | 339 / 339 | 154 / 154 | 49 / 49 | AI translated, native review wanted |
+| Español (Spanish) | [`languages/es`](languages/es) | 339 / 339 | 154 / 154 | 49 / 49 | AI translated, native review wanted |
+| Português (Brasil) (Portuguese (Brazil)) | [`languages/pt-BR`](languages/pt-BR) | 339 / 339 | 154 / 154 | 49 / 49 | AI translated, native review wanted |
+| Português (Portugal) (Portuguese (Portugal)) | [`languages/pt-PT`](languages/pt-PT) | 339 / 339 | 154 / 154 | 49 / 49 | AI translated, native review wanted |
+| Deutsch (German) | [`languages/de`](languages/de) | 339 / 339 | 154 / 154 | 49 / 49 | AI translated, native review wanted |
+| Français (French) | [`languages/fr`](languages/fr) | 339 / 339 | 154 / 154 | 49 / 49 | AI translated, native review wanted |
+| Italiano (Italian) | [`languages/it`](languages/it) | 339 / 339 | 154 / 154 | 49 / 49 | AI translated, native review wanted |
+| Polski (Polish) | [`languages/pl`](languages/pl) | 339 / 339 | 154 / 154 | 49 / 49 | AI translated, native review wanted |
+| Türkçe (Turkish) | [`languages/tr`](languages/tr) | 339 / 339 | 154 / 154 | 49 / 49 | AI translated, native review wanted |
+| Nederlands (Dutch) | [`languages/nl`](languages/nl) | 339 / 339 | 154 / 154 | 49 / 49 | AI translated, native review wanted |
 <!-- status:end -->
 
 The translations are **AI assisted** and have not been reviewed by native speakers yet. Corrections are very welcome. "x / y" is how many texts exist in the language out of the English total; the app shows English for any text that is missing.
