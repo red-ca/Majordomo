@@ -5,7 +5,7 @@ Thank you for helping. You do not need to read code: every text is a line in a J
 ## Where things are
 
 - `languages/<code>/ui.json`: the app. The key (left) never changes. You change the text (right).
-- `languages/<code>/guide.json`: the Guide. Keys look like `food_and_drinks_orders` > `p03`. The English version in `languages/en/guide.json` shows what each paragraph says.
+- `languages/<code>/guide.json`: the Guide. Keys look like `meals_and_cooking` > `p03`. The English version in `languages/en/guide.json` shows what each paragraph says. Topics whose key starts with `checklist_` are the steps of the First steps checklist (`title` is the step, `p01` what to do). In a paragraph, a line starting with `## ` is a sub-title and `**text**` is bold: keep both marks.
 - `languages/<code>/game_strings.po`: the names of the actions in the game's menus. Change only the `msgstr` lines. `msgctxt` and `msgid` must stay as they are.
 - `languages/en/ui_notes.json`: where each key group shows up in the app.
 

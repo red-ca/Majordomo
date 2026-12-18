@@ -122,6 +122,10 @@ msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_
 msgid "I won't be treated like this. I quit!"
 msgstr "Bana böyle davranılmasına izin vermem. İstifa ediyorum!"
 
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_bubble_goodbye_MessageTextId"
+msgid "Thank you for everything. I wish you all the best!"
+msgstr "Her şey için teşekkür ederim. Size en iyisini diliyorum!"
+
 msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_news_1_MessageTextId"
 msgid "I have something to tell you. We're having a baby!"
 msgstr "Sana söylemem gereken bir şey var. Bebeğimiz olacak!"
@@ -201,3 +205,15 @@ msgstr "Evet! Tabii ki evet!"
 msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_born_MessageTextId"
 msgid "Welcome to the world, little one."
 msgstr "Dünyaya hoş geldin, minik."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_served_b_MessageTextId"
+msgid "Breakfast is served!"
+msgstr "Kahvaltı hazır!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_served_l_MessageTextId"
+msgid "Lunch is served!"
+msgstr "Öğle yemeği hazır!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_served_d_MessageTextId"
+msgid "Dinner is served!"
+msgstr "Akşam yemeği hazır!"

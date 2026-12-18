@@ -38,7 +38,10 @@
     "github_": "What's new page: the Contribute! card (button, hint, confirmation)",
     "social_note": "Manage page > Duties: the note under the Interactions switch",
     "set_": "Settings page: page title, tab and group headings",
-    "s_": "Settings page: one row per setting (its name, the line under it, its choices) and the pregnancy question"
+    "s_": "Settings page: one row per setting (its name, the line under it, its choices) and the pregnancy question",
+    "load_": "Loading cover, shown while the mod checks a save after it loads",
+    "first_go": "Butlers page: the button that opens the First steps checklist",
+    "fs_": "Guide page > First steps: the guided tour buttons ({n} of {total} counts the steps done)"
   },
   "keys": {
     "fo_st_wait": "Label that ends with a colon. Keep the colon (or the colon of your language).",
@@ -82,6 +85,8 @@
     "s_far_sub": "Shown under \"How far\": keep \"All the way\" and \"Butler pregnancy\" the same as in s_far3 and s_preg.",
     "s_preg_q": "Asked in a box over the Butler pregnancy row before it is turned on, with Yes and No.",
     "set_food_sub": "Settings page, Food & Drinks section note. 'Call to meal' is the duty name (d_call); use the same words as there.",
-    "s_cmix": "Food & Drinks switches (s_cmix, s_ccof, s_cwat, s_cjui): when on, the butler calls the Zois over to drink that kind of drink once it is served."
+    "s_cmix": "Food & Drinks switches (s_cmix, s_ccof, s_cwat, s_cjui): when on, the butler calls the Zois over to drink that kind of drink once it is served.",
+    "s_use_tab": "Settings > Object Usage: a choice for TVs and radios, 'only in rooms that have a Butler Table'. Both room choices can be on together.",
+    "s_use_bed": "Settings > Object Usage: a choice for TVs and radios, 'only in rooms that have a Butler Bed'."
   }
 }

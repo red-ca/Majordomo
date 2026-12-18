@@ -122,6 +122,10 @@ msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_
 msgid "I won't be treated like this. I quit!"
 msgstr "No pienso aguantar este trato. ¡Renuncio!"
 
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_bubble_goodbye_MessageTextId"
+msgid "Thank you for everything. I wish you all the best!"
+msgstr "Gracias por todo. ¡Te deseo lo mejor!"
+
 msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_news_1_MessageTextId"
 msgid "I have something to tell you. We're having a baby!"
 msgstr "Tengo algo que contarte. ¡Vamos a tener un bebé!"
@@ -201,3 +205,15 @@ msgstr "¡Sí! ¡Claro que sí!"
 msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_drama_born_MessageTextId"
 msgid "Welcome to the world, little one."
 msgstr "¡Hola, bebé! Qué alegría tenerte aquí."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_served_b_MessageTextId"
+msgid "Breakfast is served!"
+msgstr "¡El desayuno está servido!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_served_l_MessageTextId"
+msgid "Lunch is served!"
+msgstr "¡El almuerzo está servido!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_served_d_MessageTextId"
+msgid "Dinner is served!"
+msgstr "¡La cena está servida!"
