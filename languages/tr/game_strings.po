@@ -2313,3 +2313,1119 @@ msgstr "Seni burada özledik."
 msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_ans_v5_MessageTextId"
 msgid "Back again? Great!"
 msgstr "Yine mi buradasın? Harika!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_group_MessageTextId"
+msgid "Hello, everyone! It's a pleasure to meet you all."
+msgstr "Herkese merhaba! Hepinizle tanıştığıma çok sevindim."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_group_v2_MessageTextId"
+msgid "Nice to meet you all! I'll be working here from now on."
+msgstr "Hepinizle tanıştığıma memnun oldum! Artık burada çalışıyorum."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_group_v3_MessageTextId"
+msgid "Hi, everyone! I'll be looking after the house."
+msgstr "Herkese merhaba! Eve ben bakacağım."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_group_v4_MessageTextId"
+msgid "Nice to meet you all. Just call me if you need anything."
+msgstr "Tanıştığımıza memnun oldum. Bir şey lazım olursa seslenin."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_group_v5_MessageTextId"
+msgid "Hello, all! I'm looking forward to working for you."
+msgstr "Herkese merhaba! Sizin için çalışmayı dört gözle bekliyorum."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_group_MessageTextId"
+msgid "Good to see you all again! I'll be working here from now on."
+msgstr "Hepinizi tekrar görmek güzel! Artık burada çalışıyorum."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_group_v2_MessageTextId"
+msgid "Hello again, everyone! It's nice to be back."
+msgstr "Herkese yeniden merhaba! Geri dönmek güzel."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_group_v3_MessageTextId"
+msgid "Look at all of you! It's good to see you again."
+msgstr "Hepiniz buradasınız! Sizi tekrar görmek güzel."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_group_v4_MessageTextId"
+msgid "Hi, everyone! Back to work with you all."
+msgstr "Herkese merhaba! Sizinle yeniden iş başındayım."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_group_v5_MessageTextId"
+msgid "Hello again, all! I've missed this house."
+msgstr "Herkese yeniden merhaba! Bu evi özlemişim."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_flirt_1_MessageTextId"
+msgid "Did you see who was flirting earlier? Scandalous."
+msgstr "Az önce kimin flört ettiğini gördün mü? Skandal."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_flirt_2_MessageTextId"
+msgid "You won't believe who I caught flirting today."
+msgstr "Bugün kimi flört ederken yakaladığıma inanmayacaksın."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_flirt_3_MessageTextId"
+msgid "Someone in this house isn't as faithful as they look."
+msgstr "Bu evde biri göründüğü kadar sadık değil."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_flirt_4_MessageTextId"
+msgid "Between us, there's a little romance going on behind someone's back."
+msgstr "Aramızda kalsın, birinin arkasından bir aşk yaşanıyor."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_affair_1_MessageTextId"
+msgid "I know a secret. Two people here are closer than they should be."
+msgstr "Bir sır biliyorum. Buradaki iki kişi fazla yakın."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_affair_2_MessageTextId"
+msgid "Keep this quiet, but someone's having an affair."
+msgstr "Kimseye söyleme ama birinin gizli ilişkisi var."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_affair_3_MessageTextId"
+msgid "I saw something I wasn't supposed to see."
+msgstr "Görmemem gereken bir şey gördüm."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_rivals_1_MessageTextId"
+msgid "Those two nearly came to blows over the same Zoi."
+msgstr "O ikisi aynı Zoi yüzünden az kalsın kavga ediyordu."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_rivals_2_MessageTextId"
+msgid "The rivalry in this house is getting serious."
+msgstr "Bu evdeki rekabet ciddileşiyor."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_rivals_3_MessageTextId"
+msgid "Have you seen how they glare at each other?"
+msgstr "Birbirlerine nasıl baktıklarını gördün mü?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_feud_1_MessageTextId"
+msgid "Those two aren't speaking anymore. It's a real feud."
+msgstr "O ikisi artık konuşmuyor. Gerçek bir husumet."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_feud_2_MessageTextId"
+msgid "I've never seen a grudge last this long."
+msgstr "Bu kadar uzun süren bir kin görmedim."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_feud_3_MessageTextId"
+msgid "Stay out of their way, they're at war."
+msgstr "Onlardan uzak dur, savaştalar."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_breakup_1_MessageTextId"
+msgid "Did you hear? They broke up."
+msgstr "Duydun mu? Ayrılmışlar."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_breakup_2_MessageTextId"
+msgid "It's over between those two."
+msgstr "O ikisi arasında her şey bitti."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_breakup_3_MessageTextId"
+msgid "Another heart broken in this house."
+msgstr "Bu evde bir kalp daha kırıldı."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_makeup_1_MessageTextId"
+msgid "Good news, those two finally made up."
+msgstr "Güzel haber, o ikisi sonunda barıştı."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_makeup_2_MessageTextId"
+msgid "They hugged it out. About time."
+msgstr "Sarılıp barıştılar. Tam zamanıydı."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_makeup_3_MessageTextId"
+msgid "Peace at last between those two."
+msgstr "Sonunda o ikisi arasında barış var."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_confess_1_MessageTextId"
+msgid "Someone finally confessed their feelings!"
+msgstr "Sonunda biri duygularını itiraf etti!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_confess_2_MessageTextId"
+msgid "You'll never guess who confessed today."
+msgstr "Bugün kimin itiraf ettiğini asla tahmin edemezsin."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_confess_3_MessageTextId"
+msgid "Love is in the air. Someone spoke up at last."
+msgstr "Aşk havada. Sonunda biri konuştu."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_quit_1_MessageTextId"
+msgid "Did you hear someone quit? After all that drama."
+msgstr "Birinin istifa ettiğini duydun mu? O kadar dramdan sonra."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_quit_2_MessageTextId"
+msgid "One of us walked out today."
+msgstr "Bugün aramızdan biri gitti."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_quit_3_MessageTextId"
+msgid "The staff is one short now. What a mess."
+msgstr "Şimdi bir kişi eksiğiz. Ne karmaşa."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_fight_1_MessageTextId"
+msgid "There was a real fight earlier. Shocking."
+msgstr "Az önce gerçek bir kavga oldu. Şok edici."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_fight_2_MessageTextId"
+msgid "Someone got slapped today. Can you believe it?"
+msgstr "Bugün biri tokat yedi. İnanabiliyor musun?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_fight_3_MessageTextId"
+msgid "Things got heated earlier. I saw it all."
+msgstr "Az önce ortam gerildi. Her şeyi gördüm."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_r_MessageTextId"
+msgid "No way! Tell me everything."
+msgstr "Olamaz! Her şeyi anlat."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_r_v2_MessageTextId"
+msgid "I knew it!"
+msgstr "Biliyordum!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_r_v3_MessageTextId"
+msgid "Really? I had no idea."
+msgstr "Gerçekten mi? Hiç haberim yoktu."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_r_v4_MessageTextId"
+msgid "Shh, not so loud."
+msgstr "Şş, o kadar yüksek sesle değil."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_r_v5_MessageTextId"
+msgid "That explains a lot."
+msgstr "Bu çok şeyi açıklıyor."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_r_v6_MessageTextId"
+msgid "This house is better than television."
+msgstr "Bu ev diziden daha iyi."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_bday_toast_MessageTextId"
+msgid "Happy birthday! Here's to another wonderful year."
+msgstr "Doğum günün kutlu olsun! Harika bir yıla daha."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_bday_toast_v2_MessageTextId"
+msgid "A toast to you on your special day!"
+msgstr "Bu özel gününde sana kadeh kaldırıyorum!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_bday_toast_v3_MessageTextId"
+msgid "Happy birthday! The whole staff wishes you the best."
+msgstr "Doğum günün kutlu olsun! Tüm çalışanlar sana en iyisini diliyor."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_bday_toast_v4_MessageTextId"
+msgid "Cheers to you! May this year be the best one yet."
+msgstr "Şerefe! Bu yıl en güzel yılın olsun."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_bday_ans_MessageTextId"
+msgid "Thank you! That means a lot."
+msgstr "Teşekkürler! Bu benim için çok değerli."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_bday_ans_v2_MessageTextId"
+msgid "You remembered! Thank you."
+msgstr "Hatırladın! Teşekkürler."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_bday_ans_v3_MessageTextId"
+msgid "Aw, thanks. What a lovely surprise."
+msgstr "Ah, teşekkürler. Ne güzel bir sürpriz."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_bday_ans_v4_MessageTextId"
+msgid "Thank you, this made my day."
+msgstr "Teşekkürler, günümü güzelleştirdin."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_bday_wish_MessageTextId"
+msgid "Happy birthday!"
+msgstr "Doğum günün kutlu olsun!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_bday_wish_v2_MessageTextId"
+msgid "Happy birthday! Make a wish!"
+msgstr "Doğum günün kutlu olsun! Bir dilek tut!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_bday_wish_v3_MessageTextId"
+msgid "Cheers to you!"
+msgstr "Şerefe!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_MessageTextId"
+msgid "You don't look well. Let me take care of you."
+msgstr "İyi görünmüyorsun. Bırak sana ben bakayım."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_v2_MessageTextId"
+msgid "Rest up, I'll bring you something warm."
+msgstr "Dinlen, sana sıcak bir şey getireceğim."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_v3_MessageTextId"
+msgid "You sound awful. Some soup is on its way."
+msgstr "Sesin çok kötü geliyor. Çorba yolda."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_v4_MessageTextId"
+msgid "Take it easy today. I've got everything covered."
+msgstr "Bugün kendini yorma. Her şeyi ben hallederim."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_ans_MessageTextId"
+msgid "Thanks, that's really kind."
+msgstr "Teşekkürler, çok naziksin."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_ans_v2_MessageTextId"
+msgid "I feel terrible. Thank you."
+msgstr "Kendimi berbat hissediyorum. Teşekkürler."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_ans_v3_MessageTextId"
+msgid "Soup sounds perfect right now."
+msgstr "Şu an çorba tam ilaç gibi gelir."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sad_MessageTextId"
+msgid "Hey, I'm here if you want to talk."
+msgstr "Hey, konuşmak istersen buradayım."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sad_v2_MessageTextId"
+msgid "Rough day? Let me make you something warm."
+msgstr "Zor bir gün mü? Sana sıcak bir şey hazırlayayım."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sad_v3_MessageTextId"
+msgid "Whatever it is, it'll get better. You'll see."
+msgstr "Her ne ise düzelecek. Göreceksin."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sad_v4_MessageTextId"
+msgid "Come here. Things will look brighter soon."
+msgstr "Gel buraya. Yakında her şey daha iyi olacak."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sad_ans_MessageTextId"
+msgid "Thanks. I needed that."
+msgstr "Teşekkürler. Buna ihtiyacım vardı."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sad_ans_v2_MessageTextId"
+msgid "That helps, really."
+msgstr "Gerçekten iyi geldi."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sad_ans_v3_MessageTextId"
+msgid "You always know what to say."
+msgstr "Her zaman ne diyeceğini biliyorsun."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_birthday_MessageTextId"
+msgid "Happy birthday! I saved you a slice of cake."
+msgstr "Doğum günün kutlu olsun! Sana bir dilim pasta ayırdım."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_birthday_v2_MessageTextId"
+msgid "A birthday slice, just for you."
+msgstr "Sadece senin için bir dilim doğum günü pastası."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_birthday_v3_MessageTextId"
+msgid "No birthday without cake. Enjoy!"
+msgstr "Pastasız doğum günü olmaz. Afiyet olsun!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_sick_MessageTextId"
+msgid "Some warm soup to help you feel better."
+msgstr "Daha iyi hissetmen için sıcak bir çorba."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_sick_v2_MessageTextId"
+msgid "Here, soup. Eat it while it's hot."
+msgstr "Al, çorba. Sıcakken iç."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_sick_v3_MessageTextId"
+msgid "This should help you get your strength back."
+msgstr "Bu, gücünü geri kazanmana yardım eder."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kid_story_MessageTextId"
+msgid "Once upon a time, a little dragon was afraid of the dark. Then it found the stars."
+msgstr "Bir varmış bir yokmuş, karanlıktan korkan küçük bir ejderha varmış. Sonra yıldızları bulmuş."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kid_story_v2_MessageTextId"
+msgid "Story time! There once was a brave knight who only wanted a nap."
+msgstr "Masal zamanı! Bir zamanlar sadece kestirmek isteyen cesur bir şövalye varmış."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kid_story_v3_MessageTextId"
+msgid "Long ago, a tiny mouse built a castle out of cheese."
+msgstr "Çok eskiden minicik bir fare peynirden bir şato yapmış."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kid_story_v4_MessageTextId"
+msgid "Once there was a cat who sailed the seas looking for the biggest fish."
+msgstr "Bir zamanlar en büyük balığı bulmak için denizlere açılan bir kedi varmış."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kid_story_v5_MessageTextId"
+msgid "Close your eyes. Far away, a little cloud wants to become a pillow."
+msgstr "Gözlerini kapat. Çok uzaklarda küçük bir bulut yastık olmak istiyor."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kid_story_ans_MessageTextId"
+msgid "One more story, please!"
+msgstr "Bir masal daha, lütfen!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kid_story_ans_v2_MessageTextId"
+msgid "And then what happened?"
+msgstr "Sonra ne oluyor?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kid_story_ans_v3_MessageTextId"
+msgid "That's my favorite."
+msgstr "Bu benim en sevdiğim."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kid_homework_MessageTextId"
+msgid "Homework first, then play."
+msgstr "Önce ödev, sonra oyun."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kid_homework_v2_MessageTextId"
+msgid "How's the homework going? Need a hand?"
+msgstr "Ödevler nasıl gidiyor? Yardım ister misin?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kid_homework_v3_MessageTextId"
+msgid "Books out, please. It's homework time."
+msgstr "Kitapları çıkar lütfen. Ödev zamanı."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kid_homework_v4_MessageTextId"
+msgid "Homework now, and the evening is all yours."
+msgstr "Şimdi ödevini yap, akşam tamamen senin."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kid_homework_ans_MessageTextId"
+msgid "Five more minutes!"
+msgstr "Beş dakika daha!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kid_homework_ans_v2_MessageTextId"
+msgid "Okay, okay. I'm going."
+msgstr "Tamam, tamam. Gidiyorum."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kid_homework_ans_v3_MessageTextId"
+msgid "But it's so boring!"
+msgstr "Ama çok sıkıcı!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kid_homework_ans_v4_MessageTextId"
+msgid "Fine. Can you check it after?"
+msgstr "Peki. Sonra kontrol eder misin?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_kidtreat_MessageTextId"
+msgid "Shh, this one's just between us."
+msgstr "Şşş, bu aramızda kalsın."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_kidtreat_v2_MessageTextId"
+msgid "A little something. Don't tell anyone."
+msgstr "Küçük bir ikram. Kimseye söyleme."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_kidtreat_v3_MessageTextId"
+msgid "Our secret, okay? Enjoy."
+msgstr "Bu bizim sırrımız, tamam mı? Afiyet olsun."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_greet_m_MessageTextId"
+msgid "Good morning! Everything's already ready for you."
+msgstr "Günaydın! Her şey senin için hazır."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_greet_n_MessageTextId"
+msgid "Sleep well. I'll keep an eye on everything tonight."
+msgstr "İyi uykular. Bu gece her şeye ben göz kulak olurum."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_treat_MessageTextId"
+msgid "Made with care, just for you."
+msgstr "Özenle hazırlandı, sadece senin için."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_kind_MessageTextId"
+msgid "If you ever need anything, I'm right here."
+msgstr "Bir şeye ihtiyacın olursa, buradayım."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_gossip_MessageTextId"
+msgid "I don't like spreading stories, but something has me a little worried."
+msgstr "Dedikodu yaymayı sevmem ama bir şey beni biraz endişelendiriyor."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_drama_MessageTextId"
+msgid "Please, let's all calm down and talk about this."
+msgstr "Lütfen, hepimiz sakinleşip konuşalım."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_job_MessageTextId"
+msgid "There, everything's clean and cozy again."
+msgstr "İşte, her yer yine temiz ve sıcacık."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_greet_m_MessageTextId"
+msgid "Good morning! You're looking wonderful today."
+msgstr "Günaydın! Bugün harika görünüyorsun."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_greet_n_MessageTextId"
+msgid "Sweet dreams. Try not to dream about me."
+msgstr "Tatlı rüyalar. Beni rüyanda görmemeye çalış."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_treat_MessageTextId"
+msgid "A little something sweet, from me to you."
+msgstr "Benden sana tatlı bir şey."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_kind_MessageTextId"
+msgid "You always make this house brighter."
+msgstr "Bu evi her zaman daha aydınlık yapıyorsun."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_gossip_MessageTextId"
+msgid "Hearts are fluttering in this house. Want to hear whose?"
+msgstr "Bu evde kalpler hızlı çarpıyor. Kimin olduğunu duymak ister misin?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_drama_MessageTextId"
+msgid "Love makes people do the craziest things."
+msgstr "Aşk insanlara en çılgın şeyleri yaptırır."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_job_MessageTextId"
+msgid "All done, and not a hair out of place."
+msgstr "Bitti, hem de tek bir saç teli bile bozulmadan."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_greet_m_MessageTextId"
+msgid "Morning! Big day today, I can feel it!"
+msgstr "Günaydın! Bugün büyük bir gün olacak, hissediyorum!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_greet_n_MessageTextId"
+msgid "Good night! Tomorrow we catch up on everything, okay?"
+msgstr "İyi geceler! Yarın her şeyi konuşuruz, tamam mı?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_treat_MessageTextId"
+msgid "Here you go! Tell me everything while you enjoy it."
+msgstr "Buyur! Keyfini çıkarırken bana her şeyi anlat."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_kind_MessageTextId"
+msgid "Talking with you is the best part of my day."
+msgstr "Seninle konuşmak günümün en güzel kısmı."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_gossip_MessageTextId"
+msgid "Okay, you have to hear this. Everyone's talking about it."
+msgstr "Bunu duyman lazım. Herkes bunu konuşuyor."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_drama_MessageTextId"
+msgid "Wow, this is better than any party!"
+msgstr "Vay, bu her partiden daha iyi!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_job_MessageTextId"
+msgid "Done! Now, who wants to chat?"
+msgstr "Bitti! Şimdi kim sohbet etmek ister?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_greet_m_MessageTextId"
+msgid "Good morning. The schedule is set and the house is in order."
+msgstr "Günaydın. Program belli, ev düzenli."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_greet_n_MessageTextId"
+msgid "Good night. Lights out at a sensible hour, please."
+msgstr "İyi geceler. Işıklar makul bir saatte kapansın, lütfen."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_treat_MessageTextId"
+msgid "Prepared properly, as it should be."
+msgstr "Olması gerektiği gibi, düzgünce hazırlandı."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_kind_MessageTextId"
+msgid "I don't say this often, but well done."
+msgstr "Bunu sık söylemem ama aferin."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_gossip_MessageTextId"
+msgid "I'm not one for gossip, but some rules are being broken here."
+msgstr "Dedikodu yapmam ama burada kurallar çiğneniyor."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_drama_MessageTextId"
+msgid "This behavior is completely unacceptable."
+msgstr "Bu davranış kesinlikle kabul edilemez."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_job_MessageTextId"
+msgid "Done properly. Nothing less will do."
+msgstr "Düzgünce yapıldı. Daha azı olmaz."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_greet_m_MessageTextId"
+msgid "Good morning. I have a feeling today will be interesting."
+msgstr "Günaydın. Bugünün ilginç geçeceğini hissediyorum."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_greet_n_MessageTextId"
+msgid "Good night. Don't worry, I'll be watching."
+msgstr "İyi geceler. Merak etme, ben izliyorum."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_treat_MessageTextId"
+msgid "Enjoy it. Don't ask what I want in return."
+msgstr "Tadını çıkar. Karşılığında ne istediğimi sorma."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_kind_MessageTextId"
+msgid "You're on my good side. Let's keep it that way."
+msgstr "Benim iyi tarafımdasın. Öyle kalsın."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_gossip_MessageTextId"
+msgid "Oh, I have the juiciest story. You'll love this."
+msgstr "Ah, en sulu hikâye bende. Bayılacaksın."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_drama_MessageTextId"
+msgid "Oh, this is going to be fun to watch."
+msgstr "Ah, bunu izlemek eğlenceli olacak."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_job_MessageTextId"
+msgid "Done. Not that anyone noticed."
+msgstr "Bitti. Kimse fark etmese de."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_greet_m_MessageTextId"
+msgid "Morning. It's quiet. I like it that way."
+msgstr "Günaydın. Sessiz. Böyle seviyorum."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_greet_n_MessageTextId"
+msgid "Good night. Enjoy the quiet."
+msgstr "İyi geceler. Sessizliğin tadını çıkar."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_treat_MessageTextId"
+msgid "Here. I thought you might want this."
+msgstr "Al. Bunu isteyebileceğini düşündüm."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_kind_MessageTextId"
+msgid "I don't talk much, but it's good to have you here."
+msgstr "Çok konuşmam ama burada olman güzel."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_gossip_MessageTextId"
+msgid "I notice things. And I noticed something."
+msgstr "Bazı şeyleri fark ederim. Ve bir şey fark ettim."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_drama_MessageTextId"
+msgid "I'd rather stay out of this."
+msgstr "Ben bunun dışında kalayım."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_job_MessageTextId"
+msgid "Done. Quietly, the way I like it."
+msgstr "Bitti. Sessizce, sevdiğim gibi."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_greet_m_MessageTextId"
+msgid "Good morning! The light today is just beautiful."
+msgstr "Günaydın! Bugün ışık ne kadar güzel."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_greet_n_MessageTextId"
+msgid "Good night. May your dreams be full of stars."
+msgstr "İyi geceler. Rüyaların yıldızlarla dolsun."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_treat_MessageTextId"
+msgid "I made this with a little bit of magic."
+msgstr "Bunu biraz sihirle yaptım."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_kind_MessageTextId"
+msgid "You remind me why the world is wonderful."
+msgstr "Bana dünyanın ne kadar harika olduğunu hatırlatıyorsun."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_gossip_MessageTextId"
+msgid "I heard a story today, like something out of a novel."
+msgstr "Bugün roman gibi bir hikâye duydum."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_drama_MessageTextId"
+msgid "Why can't everyone just get along? It breaks my heart."
+msgstr "Neden herkes iyi geçinemiyor? Kalbim kırılıyor."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_job_MessageTextId"
+msgid "Done. Every corner tells a little story now."
+msgstr "Bitti. Artık her köşe küçük bir hikâye anlatıyor."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_greet_m_MessageTextId"
+msgid "Good morning! Full list today, and I'm already ahead."
+msgstr "Günaydın! Bugün liste dolu ve şimdiden öndeyim."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_greet_n_MessageTextId"
+msgid "Good night. Tomorrow we do even better."
+msgstr "İyi geceler. Yarın daha da iyisini yaparız."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_treat_MessageTextId"
+msgid "Ready in record time. Enjoy!"
+msgstr "Rekor sürede hazır. Afiyet olsun!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_kind_MessageTextId"
+msgid "Keep it up. You're doing great."
+msgstr "Böyle devam. Harika gidiyorsun."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_gossip_MessageTextId"
+msgid "Quick update while I'm on a break: big news."
+msgstr "Molamda kısa bir haber: büyük gelişme."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_drama_MessageTextId"
+msgid "No time for this drama, but here we are."
+msgstr "Bu drama için vaktim yok ama işte buradayız."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_job_MessageTextId"
+msgid "Done, and ahead of schedule."
+msgstr "Bitti, hem de programdan önce."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_greet_m_MessageTextId"
+msgid "Morning. Is it really morning already?"
+msgstr "Günaydın. Gerçekten sabah mı oldu?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_greet_n_MessageTextId"
+msgid "Night! Finally, time to rest."
+msgstr "İyi geceler! Nihayet dinlenme vakti."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_treat_MessageTextId"
+msgid "Here you go. I took the scenic route."
+msgstr "Buyur. Biraz uzun yoldan geldim."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_kind_MessageTextId"
+msgid "You're the best. Seriously, the best."
+msgstr "Sen bir harikasın. Cidden, harika."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_gossip_MessageTextId"
+msgid "Want to hear something? It beats working."
+msgstr "Bir şey duymak ister misin? Çalışmaktan iyidir."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_drama_MessageTextId"
+msgid "Ugh, this is way too much effort."
+msgstr "Of, bu fazla zahmetli."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_job_MessageTextId"
+msgid "Done. Mostly. Good enough, right?"
+msgstr "Bitti. Çoğunlukla. Yeter, değil mi?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_b_warm_MessageTextId"
+msgid "Breakfast is ready, sweetie!"
+msgstr "Kahvaltı hazır, tatlım!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_b_cheer_MessageTextId"
+msgid "Breakfast time, buddy! Come and get it!"
+msgstr "Kahvaltı zamanı, şampiyon! Hadi gel!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_b_strict_MessageTextId"
+msgid "Breakfast is ready. Wash your hands first, please."
+msgstr "Kahvaltı hazır. Önce ellerini yıka lütfen."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_b_formal_m_MessageTextId"
+msgid "Breakfast is served, young master."
+msgstr "Kahvaltınız hazır, küçük bey."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_b_formal_f_MessageTextId"
+msgid "Breakfast is served, young miss."
+msgstr "Kahvaltınız hazır, küçük hanım."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_b_formal_n_MessageTextId"
+msgid "Breakfast is served, little one."
+msgstr "Kahvaltınız hazır, küçük dostum."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_l_warm_MessageTextId"
+msgid "Lunch is ready, sweetie!"
+msgstr "Öğle yemeği hazır, tatlım!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_l_cheer_MessageTextId"
+msgid "Lunchtime, champ! Let's eat!"
+msgstr "Öğle yemeği vakti, şampiyon! Hadi yiyelim!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_l_strict_MessageTextId"
+msgid "Lunch is on the table. Come and sit down, please."
+msgstr "Öğle yemeği masada. Gel otur lütfen."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_l_formal_m_MessageTextId"
+msgid "Lunch is served, young master."
+msgstr "Öğle yemeğiniz hazır, küçük bey."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_l_formal_f_MessageTextId"
+msgid "Lunch is served, young miss."
+msgstr "Öğle yemeğiniz hazır, küçük hanım."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_l_formal_n_MessageTextId"
+msgid "Lunch is served, little one."
+msgstr "Öğle yemeğiniz hazır, küçük dostum."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_d_warm_MessageTextId"
+msgid "Dinner's ready, sweetie!"
+msgstr "Akşam yemeği hazır, tatlım!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_d_cheer_MessageTextId"
+msgid "Dinnertime, buddy! Hope you're hungry!"
+msgstr "Akşam yemeği vakti, şampiyon! Acıktın mı?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_d_strict_MessageTextId"
+msgid "Dinner is ready. Toys away, and come to the table."
+msgstr "Akşam yemeği hazır. Oyuncakları kaldır ve masaya gel."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_d_formal_m_MessageTextId"
+msgid "Dinner is served, young master."
+msgstr "Akşam yemeğiniz hazır, küçük bey."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_d_formal_f_MessageTextId"
+msgid "Dinner is served, young miss."
+msgstr "Akşam yemeğiniz hazır, küçük hanım."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_d_formal_n_MessageTextId"
+msgid "Dinner is served, little one."
+msgstr "Akşam yemeğiniz hazır, küçük dostum."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gm_warm_MessageTextId"
+msgid "Good morning, sweetie! Did you sleep well?"
+msgstr "Günaydın, tatlım! İyi uyudun mu?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gm_cheer_MessageTextId"
+msgid "Morning, champ! Ready for a fun day?"
+msgstr "Günaydın, şampiyon! Eğlenceli bir güne hazır mısın?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gm_strict_MessageTextId"
+msgid "Good morning. Teeth brushed and dressed, please."
+msgstr "Günaydın. Dişlerini fırçala ve giyin lütfen."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gm_formal_m_MessageTextId"
+msgid "Good morning, young master. I hope you slept well."
+msgstr "Günaydın, küçük bey. Umarım iyi uyumuşsunuzdur."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gm_formal_f_MessageTextId"
+msgid "Good morning, young miss. I hope you slept well."
+msgstr "Günaydın, küçük hanım. Umarım iyi uyumuşsunuzdur."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gm_formal_n_MessageTextId"
+msgid "Good morning, little one. I hope you slept well."
+msgstr "Günaydın, küçük dostum. Umarım iyi uyumuşsunuzdur."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gn_warm_MessageTextId"
+msgid "Night night, sweetie. Sweet dreams."
+msgstr "İyi geceler, tatlım. Tatlı rüyalar."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gn_cheer_MessageTextId"
+msgid "Sleep tight, buddy! Big day tomorrow!"
+msgstr "Mışıl mışıl uyu, şampiyon! Yarın büyük gün!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gn_strict_MessageTextId"
+msgid "Bedtime now. Lights out, and sleep well."
+msgstr "Uyku vakti. Işıklar kapanıyor, iyi uykular."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gn_formal_m_MessageTextId"
+msgid "Good night, young master. Sleep well."
+msgstr "İyi geceler, küçük bey. İyi uykular."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gn_formal_f_MessageTextId"
+msgid "Good night, young miss. Sleep well."
+msgstr "İyi geceler, küçük hanım. İyi uykular."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gn_formal_n_MessageTextId"
+msgid "Good night, little one. Sleep well."
+msgstr "İyi geceler, küçük dostum. İyi uykular."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_treat_warm_MessageTextId"
+msgid "A little treat for you, sweetie."
+msgstr "Sana küçük bir ikram, tatlım."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_treat_cheer_MessageTextId"
+msgid "Look what I've got for you, champ!"
+msgstr "Bak sana ne getirdim, şampiyon!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_treat_strict_MessageTextId"
+msgid "A treat, since you've been good. Just one."
+msgstr "Uslu durduğun için bir ödül. Sadece bir tane."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_treat_formal_m_MessageTextId"
+msgid "A small treat for you, young master."
+msgstr "Size küçük bir ikram, küçük bey."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_treat_formal_f_MessageTextId"
+msgid "A small treat for you, young miss."
+msgstr "Size küçük bir ikram, küçük hanım."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_treat_formal_n_MessageTextId"
+msgid "A small treat for you, little one."
+msgstr "Size küçük bir ikram, küçük dostum."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sick_warm_MessageTextId"
+msgid "Oh sweetie, you don't feel well. Soup's on its way."
+msgstr "Ah tatlım, kendini iyi hissetmiyorsun. Çorba hemen geliyor."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sick_cheer_MessageTextId"
+msgid "Hey buddy, let's get you better. Soup's coming!"
+msgstr "Hadi şampiyon, çabucak iyileşelim. Çorba geliyor!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sick_strict_MessageTextId"
+msgid "Into bed and rest, please. I'll bring you some soup."
+msgstr "Yatağa uzan ve dinlen lütfen. Sana çorba getireceğim."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sick_formal_m_MessageTextId"
+msgid "You're unwell, young master. I'll bring you some soup."
+msgstr "Rahatsızsınız, küçük bey. Size çorba getireceğim."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sick_formal_f_MessageTextId"
+msgid "You're unwell, young miss. I'll bring you some soup."
+msgstr "Rahatsızsınız, küçük hanım. Size çorba getireceğim."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sick_formal_n_MessageTextId"
+msgid "You're unwell, little one. I'll bring you some soup."
+msgstr "Rahatsızsınız, küçük dostum. Size çorba getireceğim."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sad_warm_MessageTextId"
+msgid "Aw, sweetie, what's wrong? How about a hot cocoa?"
+msgstr "Ah tatlım, ne oldu? Sıcak bir kakaoya ne dersin?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sad_cheer_MessageTextId"
+msgid "Chin up, champ! Hot cocoa makes everything better."
+msgstr "Moralini bozma, şampiyon! Sıcak kakao her şeyi düzeltir."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sad_strict_MessageTextId"
+msgid "Come here. Dry your eyes, and let's get you a hot cocoa."
+msgstr "Gel buraya. Gözyaşlarını sil, sana sıcak bir kakao yapayım."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sad_formal_m_MessageTextId"
+msgid "Something troubles you, young master. Let me make you a hot cocoa."
+msgstr "Sizi bir şey üzüyor, küçük bey. İzin verin, size sıcak bir kakao hazırlayayım."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sad_formal_f_MessageTextId"
+msgid "Something troubles you, young miss. Let me make you a hot cocoa."
+msgstr "Sizi bir şey üzüyor, küçük hanım. İzin verin, size sıcak bir kakao hazırlayayım."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sad_formal_n_MessageTextId"
+msgid "Something troubles you, little one. Let me make you a hot cocoa."
+msgstr "Sizi bir şey üzüyor, küçük dostum. İzin verin, size sıcak bir kakao hazırlayayım."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_kind_warm_MessageTextId"
+msgid "You're such a good kid, sweetie."
+msgstr "Sen ne iyi bir çocuksun, tatlım."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_kind_cheer_MessageTextId"
+msgid "High five, buddy! You're awesome!"
+msgstr "Çak bir beşlik, şampiyon! Harikasın!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_kind_strict_MessageTextId"
+msgid "Well done today. Keep it up."
+msgstr "Bugün iyi iş çıkardın. Böyle devam."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_kind_formal_m_MessageTextId"
+msgid "You did very well today, young master."
+msgstr "Bugün çok iyiydiniz, küçük bey."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_kind_formal_f_MessageTextId"
+msgid "You did very well today, young miss."
+msgstr "Bugün çok iyiydiniz, küçük hanım."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_kind_formal_n_MessageTextId"
+msgid "You did very well today, little one."
+msgstr "Bugün çok iyiydiniz, küçük dostum."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ask_MessageTextId"
+msgid "Welcome! Can I get you anything?"
+msgstr "Hoş geldiniz! Size bir şey getireyim mi?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ask_v2_MessageTextId"
+msgid "Hello and welcome! Something to drink?"
+msgstr "Merhaba, hoş geldiniz! İçecek bir şey ister misiniz?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ask_v3_MessageTextId"
+msgid "Welcome in! What can I bring you?"
+msgstr "Buyurun, içeri gelin! Ne getireyim?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_coffee_MessageTextId"
+msgid "Yes please, a coffee?"
+msgstr "Evet lütfen, bir kahve?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_coffee_v2_MessageTextId"
+msgid "A coffee would be lovely, thanks."
+msgstr "Bir kahve harika olur, teşekkürler."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_juice_MessageTextId"
+msgid "Yes please, a juice?"
+msgstr "Evet lütfen, bir meyve suyu?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_juice_v2_MessageTextId"
+msgid "Some juice would be great."
+msgstr "Biraz meyve suyu harika olur."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_mixed_MessageTextId"
+msgid "Yes please, can I have a drink?"
+msgstr "Evet lütfen, bir kokteyl alabilir miyim?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_mixed_v2_MessageTextId"
+msgid "A cocktail, if you're making one?"
+msgstr "Kokteyl yapıyorsanız bir tane?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_water_MessageTextId"
+msgid "Just some water, please."
+msgstr "Sadece su, lütfen."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_water_v2_MessageTextId"
+msgid "Water is fine, thank you."
+msgstr "Su yeterli, teşekkürler."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_soda_MessageTextId"
+msgid "Could I have a soda?"
+msgstr "Bir gazlı içecek alabilir miyim?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_soda_v2_MessageTextId"
+msgid "Something fizzy, please!"
+msgstr "Köpüklü bir şey lütfen!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_ade_MessageTextId"
+msgid "A lemonade would be perfect."
+msgstr "Bir limonata harika olur."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_ade_v2_MessageTextId"
+msgid "Ooh, something sweet and cold?"
+msgstr "Ooo, tatlı ve soğuk bir şey?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_oatmilk_MessageTextId"
+msgid "Could I have an oat milk?"
+msgstr "Bir yulaf sütü alabilir miyim?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_oatmilk_v2_MessageTextId"
+msgid "Oat milk, if you have it."
+msgstr "Varsa yulaf sütü."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_beer_MessageTextId"
+msgid "A cold beer, if you have one?"
+msgstr "Varsa soğuk bir bira?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_beer_v2_MessageTextId"
+msgid "I wouldn't say no to a beer."
+msgstr "Biraya hayır demem."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_wine_MessageTextId"
+msgid "A glass of wine would be lovely."
+msgstr "Bir kadeh şarap harika olur."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_wine_v2_MessageTextId"
+msgid "Some wine, please."
+msgstr "Biraz şarap lütfen."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_bubbly_MessageTextId"
+msgid "Something sparkling, maybe?"
+msgstr "Belki köpüklü bir şarap?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_bubbly_v2_MessageTextId"
+msgid "A glass of bubbly, please!"
+msgstr "Bir kadeh köpüklü şarap lütfen!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_no_MessageTextId"
+msgid "No thanks, I'm fine."
+msgstr "Hayır teşekkürler, iyiyim."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_no_v2_MessageTextId"
+msgid "I'm all set, thank you."
+msgstr "Şimdilik bir şey istemem, teşekkürler."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wcoffee_MessageTextId"
+msgid "Here's your coffee, enjoy it."
+msgstr "Kahveniz, afiyet olsun."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wcoffee_v2_MessageTextId"
+msgid "One coffee, just for you."
+msgstr "Bir kahve, sadece sizin için."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wjuice_MessageTextId"
+msgid "Here's your juice, enjoy it."
+msgstr "Meyve suyunuz, afiyet olsun."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wjuice_v2_MessageTextId"
+msgid "Fresh juice for you."
+msgstr "Taze meyve suyu sizin için."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wmixed_MessageTextId"
+msgid "Here you go, enjoy it."
+msgstr "Buyurun, afiyet olsun."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wmixed_v2_MessageTextId"
+msgid "Your drink, made with care."
+msgstr "Kokteyliniz, özenle hazırlandı."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wwater_MessageTextId"
+msgid "Here's your water."
+msgstr "Suyunuz."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wwater_v2_MessageTextId"
+msgid "A glass of water for you."
+msgstr "Size bir bardak su."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wsoda_MessageTextId"
+msgid "Here's your soda."
+msgstr "Gazlı içeceğiniz."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wsoda_v2_MessageTextId"
+msgid "Something fizzy, as you asked."
+msgstr "İstediğiniz gibi köpüklü bir şey."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wade_MessageTextId"
+msgid "Here's your lemonade, enjoy it."
+msgstr "Limonatanız, afiyet olsun."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wade_v2_MessageTextId"
+msgid "Sweet and cold, just for you."
+msgstr "Tatlı ve soğuk, sadece sizin için."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_woatmilk_MessageTextId"
+msgid "Here's your oat milk."
+msgstr "Yulaf sütünüz."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_woatmilk_v2_MessageTextId"
+msgid "Oat milk, as you asked."
+msgstr "İstediğiniz gibi yulaf sütü."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wbeer_MessageTextId"
+msgid "Here's your beer. Cheers!"
+msgstr "Biranız. Şerefe!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wbeer_v2_MessageTextId"
+msgid "One cold beer for you."
+msgstr "Size soğuk bir bira."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wwine_MessageTextId"
+msgid "Your wine. Enjoy it."
+msgstr "Şarabınız. Afiyet olsun."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wwine_v2_MessageTextId"
+msgid "A glass of wine for you."
+msgstr "Size bir kadeh şarap."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wbubbly_MessageTextId"
+msgid "Something sparkling for you. Cheers!"
+msgstr "Size köpüklü bir şey. Şerefe!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wbubbly_v2_MessageTextId"
+msgid "Your bubbly, enjoy it."
+msgstr "Köpüklü şarabınız, afiyet olsun."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_hotchoc_MessageTextId"
+msgid "A hot chocolate, please?"
+msgstr "Bir sıcak çikolata lütfen?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_hotchoc_v2_MessageTextId"
+msgid "Something warm and chocolatey?"
+msgstr "Sıcak ve çikolatalı bir şey?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_whotchoc_MessageTextId"
+msgid "Here's your hot chocolate, enjoy it."
+msgstr "Sıcak çikolatanız, afiyet olsun."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_whotchoc_v2_MessageTextId"
+msgid "Something warm and sweet for you."
+msgstr "Size sıcak ve tatlı bir şey."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_hot_MessageTextId"
+msgid "Rest up, I'll bring you something cold to drink."
+msgstr "Dinlen, sana soğuk bir şeyler getireyim."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_hot_v2_MessageTextId"
+msgid "You don't look well. A cold drink is on its way."
+msgstr "İyi görünmüyorsun. Soğuk bir içecek geliyor."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_ans_hot_MessageTextId"
+msgid "Something cold sounds perfect right now."
+msgstr "Soğuk bir şey şu an harika olur."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sad_hot_MessageTextId"
+msgid "Rough day? Let me get you something cold to drink."
+msgstr "Zor bir gün mü? Sana soğuk bir şeyler getireyim."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_sad_hot_MessageTextId"
+msgid "Want something cold to drink and a little company?"
+msgstr "Soğuk bir şeyler içip biraz sohbet etmeye ne dersin?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_ans_up_MessageTextId"
+msgid "Thanks, I'm hanging in there."
+msgstr "Sağ ol, idare ediyorum."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_ans_up_v2_MessageTextId"
+msgid "Aw, thanks. I'm in a good mood anyway."
+msgstr "Sağ ol. Yine de keyfim yerinde."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sick_warm_hot_MessageTextId"
+msgid "Oh sweetie, you don't feel well. A cold drink is on its way."
+msgstr "Ah tatlım, kendini iyi hissetmiyorsun. Soğuk bir içecek hemen geliyor."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sad_warm_hot_MessageTextId"
+msgid "Aw, sweetie, what's wrong? How about a cold drink?"
+msgstr "Ah tatlım, ne oldu? Soğuk bir içeceğe ne dersin?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sick_cheer_hot_MessageTextId"
+msgid "Hey buddy, let's get you better. A cold drink is coming!"
+msgstr "Hadi şampiyon, çabucak iyileşelim. Soğuk bir içecek geliyor!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sad_cheer_hot_MessageTextId"
+msgid "Chin up, champ! A cold drink makes everything better."
+msgstr "Başını kaldır şampiyon! Soğuk bir içecek her şeyi düzeltir."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sick_strict_hot_MessageTextId"
+msgid "Into bed and rest, please. I'll bring you a cold drink."
+msgstr "Yatağa uzan ve dinlen lütfen. Sana soğuk bir içecek getireceğim."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sad_strict_hot_MessageTextId"
+msgid "Come here. Dry your eyes, and let's get you a cold drink."
+msgstr "Gel buraya. Gözlerini sil, sana soğuk bir içecek alalım."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sick_formal_m_hot_MessageTextId"
+msgid "You're unwell, young master. I'll bring you a cold drink."
+msgstr "Rahatsızsınız, küçük bey. Size soğuk bir içecek getireceğim."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sad_formal_m_hot_MessageTextId"
+msgid "Something troubles you, young master. Let me bring you a cold drink."
+msgstr "Sizi bir şey üzüyor, küçük bey. İzin verin, size soğuk bir içecek getireyim."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sick_formal_f_hot_MessageTextId"
+msgid "You're unwell, young miss. I'll bring you a cold drink."
+msgstr "Rahatsızsınız, küçük hanım. Size soğuk bir içecek getireceğim."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sad_formal_f_hot_MessageTextId"
+msgid "Something troubles you, young miss. Let me bring you a cold drink."
+msgstr "Sizi bir şey üzüyor, küçük hanım. İzin verin, size soğuk bir içecek getireyim."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sick_formal_n_hot_MessageTextId"
+msgid "You're unwell, little one. I'll bring you a cold drink."
+msgstr "Rahatsızsınız, küçük dostum. Size soğuk bir içecek getireceğim."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sad_formal_n_hot_MessageTextId"
+msgid "Something troubles you, little one. Let me bring you a cold drink."
+msgstr "Sizi bir şey üzüyor, küçük dostum. İzin verin, size soğuk bir içecek getireyim."

@@ -127,7 +127,9 @@
     "p04": "Sem nada para fazer, os mordomos relaxam nos cômodos com âncora: TV, livros, música ou academia.",
     "p05": "## Sentimentos e drama",
     "p06": "Os mordomos lembram o que sentem por cada Zoi (veja **Gerenciar > Relacionamentos**). Os sentimentos mudam as conversas e podem virar pequenas histórias de alguns dias.",
-    "p07": "Com **Romance** ligado, os mordomos podem flertar, se apaixonar e sentir ciúme. **Mordomos maldosos** permite discussões e insultos, e em **Até o fim** uma cena pode terminar em um tapa. Com **Pedir demissão se maltratados** ligado, um mordomo pode ir embora depois de uma cena difícil, e uma mensagem conta o motivo. As cenas só acontecem quando todo mundo envolvido está no mesmo cômodo."
+    "p07": "Com **Romance** ligado, os mordomos podem flertar, se apaixonar e sentir ciúme. **Mordomos maldosos** permite discussões e insultos, e em **Até o fim** uma cena pode terminar em um tapa. Com **Pedir demissão se maltratados** ligado, um mordomo pode ir embora depois de uma cena difícil, e uma mensagem conta o motivo. As cenas só acontecem quando todo mundo envolvido está no mesmo cômodo.",
+    "p08": "O botão **Diário** na página principal mostra esses momentos dia a dia. Os mordomos também fofocam sobre eles quando estão a sós, e as novidades podem despertar novos sentimentos.",
+    "p09": "O traço e as características de cada mordomo no jogo definem como age e fala. A aba **Sobre mim** na página mostra a personalidade, e **Personalidade** nas Configurações desliga isso."
   },
   "looks_and_outfits": {
     "title": "Aparência e roupas",
