@@ -53,7 +53,7 @@ def check(code, en_ui, en_guide, en_po):
         except Exception as e:
             errors.append("%s: cannot be read (%s)" % (name, e)); stats[name] = (0, len(en)); continue
         miss = [k for k in en if k not in data]
-        extra = [k for k in data if k not in en]
+        extra = [k for k in data if k not in en and not (name == "ui.json" and k.endswith("_few") and k[:-4] + "_n" in en)]      # <key>_few: the 2 to 4 plural form of <key>_n, only in languages that have one (Russian)
         for k in extra: errors.append("%s: unknown key %s" % (name, k))
         for k, v in data.items():
             if k not in en: continue

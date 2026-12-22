@@ -40,8 +40,9 @@
     "p01": "**Yönet > Görevler** bölümünde her uşak için her işi açıp kapat: Yemek, Barmenlik, Temizlik, Çamaşır, Yemeğe çağır, Onarım, Bahçıvanlık, Bebek bakımı ve Etkileşimler.",
     "p02": "Uşak kapalı olan her görevi atlar. Tüm görevler varsayılan olarak açıktır.",
     "p03": "**Etkileşimler**: boşta olan bir uşak hane üyeleri, misafirler ve diğer uşaklarla sohbet eder, üzgün Zoi'leri neşelendirir. **Ayarlar > Etkileşimler** bölümünden ince ayar yapabilirsin.",
-    "p04": "## Görevler gri mi?",
-    "p05": "Uşağın sabit görevi varken normal görevler kapalıdır."
+    "p04": "Etkileşimler sabah ve yatma vakti ziyaretlerini, ayrıca istenmeden gelen içecek ve ikramları da kapsar: soğukta sıcak, sıcakta soğuk bir şey, mevsim atıştırmalıkları ve bayram ikramları.",
+    "p05": "## Görevler gri mi?",
+    "p06": "Uşağın sabit görevi varken normal görevler kapalıdır."
   },
   "fixed_assignments": {
     "title": "Sabit görevler",
@@ -123,7 +124,10 @@
     "p01": "Uşakların ihtiyaçları vardır. Uşak masasında yemek yer, tuvaleti kullanır, duş alır ve uyurlar.",
     "p02": "Hane uyuduğunda yatarlar (22:00'den önce değil), kahvaltıdan 2 saat önce kalkarlar, sonra duş alıp iş için giyinirler.",
     "p03": "Her uşak kartında **Açlık** ve **Tuvalet** göstergeleri vardır. %50'de turuncuya dönerler. Rozet, uşağın şu anki duygusunu gösterir.",
-    "p04": "Yapacak bir şey olmadığında uşaklar çıpalı odalarında dinlenir: TV, kitap, müzik veya spor salonu."
+    "p04": "Yapacak bir şey olmadığında uşaklar çıpalı odalarında dinlenir: TV, kitap, müzik veya spor salonu.",
+    "p05": "## Duygular ve dram",
+    "p06": "Uşaklar her Zoi'ye karşı ne hissettiklerini hatırlar (bkz. **Yönet > İlişkiler**). Duygular sohbetlerini değiştirir ve birkaç günde küçük hikâyelere dönüşebilir.",
+    "p07": "**Romantizm** açıkken uşaklar flört edebilir, âşık olabilir ve kıskanabilir. **Kaba uşaklar** tartışma ve hakarete izin verir, **Sonuna kadar** ayarında bir sahne tokatla bitebilir. **Kötü davranılırsa istifa** açıkken bir uşak zor bir sahneden sonra gidebilir ve bir mesaj nedenini söyler. Sahneler yalnızca herkes aynı odadayken olur."
   },
   "looks_and_outfits": {
     "title": "Görünüm ve kıyafetler",
@@ -145,7 +149,8 @@
     "title": "Envanter, beceriler ve ilişkiler",
     "p01": "Cebinde eşya olan bir uşağın kartında **Envanter** görünür. **Geri al** eşyaları oynadığın Zoi'ye taşır, **At** onları siler.",
     "p02": "**Yönet > Beceriler** uşağın becerilerini gösterir. Yemek, Kahve Sanatı ve İçecek Hazırlama kullanılmadan önce 10. seviyeye çıkarılır.",
-    "p03": "**Yönet > İlişkiler** uşağın ilişkilerini listeler. **Kaldır** birini, **Herkesi unut** hepsini temizler."
+    "p03": "**Yönet > İlişkiler** uşağın ilişkilerini listeler. **Kaldır** birini, **Herkesi unut** hepsini temizler.",
+    "p04": "Her kartta duygular görünür: **→** uşağın o Zoi'ye karşı hissettiği, **←** o Zoi'nin uşağa karşı hissettiği duygudur. Altın noktalar gücü gösterir (1 ile 3 arası) ve aynı şey tekrar olduğunda artar. Bir duygu **Ayarlar > Tüm kayıtlar** bölümünde belirlenen oyun günü kadar sürer; hoşlanma, aşk ve rekabet oyun bu ilişkiyi gösterdiği sürece kalır. Silmek için bir duyguya tıklayın."
   },
   "troubleshooting": {
     "title": "Sorun giderme",

@@ -42,6 +42,22 @@ msgctxt "ST_Buff_031DBC17,mod_Buff_BuffDisplayInfo_Majordomo_Buff_ReasonTextId"
 msgid "Works for your household as staff."
 msgstr "가정의 직원으로 일합니다."
 
+msgctxt "ST_Buff_031DBC17,mod_Buff_BuffDisplayInfo_Majordomo_Angry_DisplayTextId"
+msgid "Fuming"
+msgstr "분노"
+
+msgctxt "ST_Buff_031DBC17,mod_Buff_BuffDisplayInfo_Majordomo_Angry_ReasonTextId"
+msgid "Something at home made this Zoi angry."
+msgstr "집에서 일어난 일로 화가 났습니다."
+
+msgctxt "ST_Buff_031DBC17,mod_Buff_BuffDisplayInfo_Majordomo_Scared_DisplayTextId"
+msgid "Shaken"
+msgstr "겁먹음"
+
+msgctxt "ST_Buff_031DBC17,mod_Buff_BuffDisplayInfo_Majordomo_Scared_ReasonTextId"
+msgid "Something at home gave this Zoi a scare."
+msgstr "집에서 일어난 일로 겁을 먹었습니다."
+
 msgctxt "ST_Timeline_031DBC17,mod_Timeline_Majordomo_Stay_Butler_NameTextId"
 msgid "Butler"
 msgstr "집사"
@@ -217,3 +233,2083 @@ msgstr "점심 식사가 준비되었습니다!"
 msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_served_d_MessageTextId"
 msgid "Dinner is served!"
 msgstr "저녁 식사가 준비되었습니다!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_formal_MessageTextId"
+msgid "Good morning. I hope you slept well."
+msgstr "좋은 아침입니다. 잘 주무셨길 바라요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_warm_MessageTextId"
+msgid "Good morning! Ready for a great day?"
+msgstr "좋은 아침! 멋진 하루 보낼 준비 됐어?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_love_MessageTextId"
+msgid "Good morning. Seeing you makes my day."
+msgstr "좋은 아침. 너를 보니 하루가 즐거워."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_sad_MessageTextId"
+msgid "Good morning. Rough start? I'm here if you need me."
+msgstr "좋은 아침. 힘든 아침이야? 필요하면 내가 있어."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_formal_MessageTextId"
+msgid "Good night. Rest well."
+msgstr "안녕히 주무세요. 푹 쉬세요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_warm_MessageTextId"
+msgid "Good night! Sleep tight."
+msgstr "잘 자! 좋은 꿈 꿔."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_love_MessageTextId"
+msgid "Good night. I'll be thinking of you."
+msgstr "잘 자. 네 생각 할게."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_sad_MessageTextId"
+msgid "Long day? Get some rest. Tomorrow will be better."
+msgstr "긴 하루였지? 푹 쉬어. 내일은 더 나을 거야."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_formal_MessageTextId"
+msgid "Thank you."
+msgstr "고마워요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_warm_m_MessageTextId"
+msgid "Morning! Let's make it a good one."
+msgstr "좋은 아침! 좋은 하루 만들자."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_warm_n_MessageTextId"
+msgid "Night! See you tomorrow."
+msgstr "잘 자! 내일 봐."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_love_MessageTextId"
+msgid "You always make me smile."
+msgstr "넌 언제나 날 웃게 해."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_sad_MessageTextId"
+msgid "Thanks. I needed that."
+msgstr "고마워. 그 말이 필요했어."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_job_clean_1_MessageTextId"
+msgid "A tidy home is a happy home."
+msgstr "깨끗한 집이 행복한 집이죠."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_job_clean_2_MessageTextId"
+msgid "Let me make this place shine."
+msgstr "이곳을 반짝반짝하게 만들어 볼게요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_job_laundry_MessageTextId"
+msgid "Fresh, clean clothes coming right up."
+msgstr "깨끗한 옷, 곧 준비할게요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_job_garden_MessageTextId"
+msgid "The garden could use a little love today."
+msgstr "오늘은 정원을 좀 돌봐야겠어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_job_repair_MessageTextId"
+msgid "Leave it to me. I'll have this fixed in no time."
+msgstr "저한테 맡기세요. 금방 고쳐 놓을게요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_served_reply_1_MessageTextId"
+msgid "Smells wonderful!"
+msgstr "냄새 정말 좋다!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_served_reply_2_MessageTextId"
+msgid "This looks delicious. Thank you!"
+msgstr "정말 맛있어 보여. 고마워!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_served_reply_3_MessageTextId"
+msgid "Perfect timing. Thank you!"
+msgstr "딱 좋은 타이밍이야. 고마워!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_guest_MessageTextId"
+msgid "Welcome! Please make yourself at home."
+msgstr "어서 오세요! 편하게 계세요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rival_1_MessageTextId"
+msgid "Don't get too comfortable. I saw them first."
+msgstr "너무 편하게 굴지 마. 내가 먼저 봤으니까."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rival_2_MessageTextId"
+msgid "We'll see who gets chosen."
+msgstr "누가 선택받을지 두고 보자고."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rival_3_MessageTextId"
+msgid "Stay away from them. I mean it."
+msgstr "그 사람한테서 떨어져. 진심이야."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rival_4_MessageTextId"
+msgid "Or what? You're staff, same as me."
+msgstr "아니면 뭐? 너도 나랑 똑같은 고용인이잖아."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rival_5_MessageTextId"
+msgid "Enough, both of you. I've made my choice."
+msgstr "그만해, 둘 다. 난 이미 결정했어."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rival_6_MessageTextId"
+msgid "So that's how it is. Fine."
+msgstr "그렇게 된 거구나. 좋아."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ex_1_MessageTextId"
+msgid "Oh. It's you. Do you need anything?"
+msgstr "아. 너구나. 필요한 거 있어?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ex_2_MessageTextId"
+msgid "No. This is fine. Totally fine."
+msgstr "아니. 괜찮아. 완전 괜찮아."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ex_3_MessageTextId"
+msgid "I can't stop thinking about us."
+msgstr "우리 생각을 멈출 수가 없어."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ex_4_MessageTextId"
+msgid "Neither can I. Don't tell anyone."
+msgstr "나도 그래. 아무한테도 말하지 마."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ex_5_MessageTextId"
+msgid "Some people don't know what they lost."
+msgstr "자기가 뭘 잃었는지 모르는 사람들도 있지."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ex_6_MessageTextId"
+msgid "Seriously? Right in front of me?"
+msgstr "진심이야? 내 눈앞에서?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_affair_1_MessageTextId"
+msgid "We have the house to ourselves for hours."
+msgstr "몇 시간 동안은 집에 우리 둘뿐이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_affair_2_MessageTextId"
+msgid "Then let's not waste a minute."
+msgstr "그럼 1분도 낭비하지 말자."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_caught_1_MessageTextId"
+msgid "Excuse me?! What is going on here?"
+msgstr "잠깐만?! 지금 여기서 뭐 하는 거야?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_caught_2_MessageTextId"
+msgid "This isn't what it looks like."
+msgstr "보이는 것과 달라요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_caught_3_MessageTextId"
+msgid "I can explain, I swear."
+msgstr "설명할 수 있어, 맹세해."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_caught_4_MessageTextId"
+msgid "Save it for the lawyers."
+msgstr "변명은 변호사한테나 해."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_jeal_1_MessageTextId"
+msgid "Wow. I'm standing right here."
+msgstr "와. 나 여기 서 있거든."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_jeal_2_MessageTextId"
+msgid "It's not what you think."
+msgstr "생각하는 그런 거 아니야."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_jeal_3_MessageTextId"
+msgid "Enjoy it while it lasts."
+msgstr "즐길 수 있을 때 즐겨 둬."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_formal_v2_MessageTextId"
+msgid "Good morning. Breakfast can be ready whenever you are."
+msgstr "좋은 아침이에요. 아침 식사는 언제든 준비해 드릴게요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_formal_v3_MessageTextId"
+msgid "Good morning. Everything is in order today."
+msgstr "좋은 아침이에요. 오늘도 모든 게 준비되어 있어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_warm_v2_MessageTextId"
+msgid "Morning, sunshine! Sleep well?"
+msgstr "좋은 아침, 햇살 같은 사람! 잘 잤어?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_warm_v3_MessageTextId"
+msgid "Rise and shine! Today's going to be a good one."
+msgstr "일어나세요! 오늘은 좋은 날이 될 거예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_love_v2_MessageTextId"
+msgid "Morning. I was hoping you'd be up soon."
+msgstr "좋은 아침. 빨리 일어나길 기다리고 있었어."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_love_v3_MessageTextId"
+msgid "Good morning. You look wonderful today."
+msgstr "좋은 아침. 오늘 정말 멋져 보여."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_sad_v2_MessageTextId"
+msgid "Morning. Take it slow today, okay?"
+msgstr "좋은 아침. 오늘은 천천히 해, 알았지?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_sad_v3_MessageTextId"
+msgid "Good morning. Whatever it is, we'll get through it."
+msgstr "좋은 아침이에요. 무슨 일이든 같이 이겨내요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_formal_v2_MessageTextId"
+msgid "Good night. Everything is taken care of."
+msgstr "안녕히 주무세요. 모든 일은 다 처리해 두었어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_formal_v3_MessageTextId"
+msgid "Sleep well. I'll keep the house in order."
+msgstr "푹 주무세요. 집은 제가 잘 챙길게요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_warm_v2_MessageTextId"
+msgid "Night! Sweet dreams."
+msgstr "잘 자! 좋은 꿈 꿔."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_warm_v3_MessageTextId"
+msgid "Good night! Today was a good one."
+msgstr "잘 자! 오늘 정말 좋은 하루였어."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_love_v2_MessageTextId"
+msgid "Good night. I'll miss you until morning."
+msgstr "잘 자. 아침까지 보고 싶을 거야."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_love_v3_MessageTextId"
+msgid "Sleep well. Dream of something nice. Maybe me."
+msgstr "잘 자. 좋은 꿈 꿔. 내 꿈이면 더 좋고."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_sad_v2_MessageTextId"
+msgid "Rest now. Things look brighter in the morning."
+msgstr "이제 쉬어요. 아침이 되면 훨씬 나아질 거예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_sad_v3_MessageTextId"
+msgid "Good night. You did your best today."
+msgstr "잘 자요. 오늘 정말 최선을 다했어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_formal_v2_MessageTextId"
+msgid "Thanks, I appreciate it."
+msgstr "고마워요, 정말요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_formal_v3_MessageTextId"
+msgid "Very kind of you."
+msgstr "정말 친절하시네요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_warm_m_v2_MessageTextId"
+msgid "Morning! I slept like a log."
+msgstr "좋은 아침! 완전 푹 잤어."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_warm_m_v3_MessageTextId"
+msgid "Morning! Let's do this."
+msgstr "좋은 아침! 오늘도 힘내자."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_warm_n_v2_MessageTextId"
+msgid "Night! Thanks for everything today."
+msgstr "잘 자! 오늘 다 고마웠어."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_warm_n_v3_MessageTextId"
+msgid "Sleep well too!"
+msgstr "너도 잘 자!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_love_v2_MessageTextId"
+msgid "You're the best part of my day."
+msgstr "넌 내 하루의 가장 좋은 부분이야."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_love_v3_MessageTextId"
+msgid "Stop it, you're making me blush."
+msgstr "그만해, 얼굴 빨개지잖아."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_sad_v2_MessageTextId"
+msgid "You always know what to say."
+msgstr "넌 항상 딱 필요한 말을 해 주네."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_sad_v3_MessageTextId"
+msgid "Thank you. That helps."
+msgstr "고마워. 힘이 돼."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_guest_v2_MessageTextId"
+msgid "Welcome! Can I get you anything?"
+msgstr "어서 오세요! 뭐 좀 드릴까요?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_guest_v3_MessageTextId"
+msgid "So glad you could come. Make yourself comfortable."
+msgstr "와 주셔서 정말 기뻐요. 편하게 계세요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_job_laundry_v2_MessageTextId"
+msgid "Laundry day. Nothing beats the smell of clean sheets."
+msgstr "빨래하는 날. 깨끗한 이불 냄새만 한 게 없죠."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_job_laundry_v3_MessageTextId"
+msgid "Time to tackle that laundry pile."
+msgstr "이제 저 빨래 더미를 처리할 시간이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_job_garden_v2_MessageTextId"
+msgid "A little water, a little care."
+msgstr "물 조금, 정성 조금."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_job_garden_v3_MessageTextId"
+msgid "These plants won't tend themselves."
+msgstr "식물들이 알아서 자라진 않으니까요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_job_repair_v2_MessageTextId"
+msgid "Let's see what's broken here."
+msgstr "어디가 고장 났는지 볼까요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_job_repair_v3_MessageTextId"
+msgid "Nothing a little elbow grease can't fix."
+msgstr "조금만 손보면 금방 고쳐져요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_caught_1_v2_MessageTextId"
+msgid "What on earth is happening here?!"
+msgstr "대체 여기서 무슨 일이 벌어지고 있는 거야?!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_caught_2_v2_MessageTextId"
+msgid "I can explain everything!"
+msgstr "다 설명할 수 있어요!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_jeal_1_v2_MessageTextId"
+msgid "Don't mind me. I'll just stand here."
+msgstr "신경 쓰지 마. 난 여기 그냥 서 있을게."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_jeal_2_v2_MessageTextId"
+msgid "We were just talking!"
+msgstr "그냥 얘기만 하고 있었어!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rival_1_v2_MessageTextId"
+msgid "Back off. You don't stand a chance."
+msgstr "물러서. 넌 상대가 안 돼."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rival_2_v2_MessageTextId"
+msgid "May the best one win."
+msgstr "누가 이기는지 보자고."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ex_1_v2_MessageTextId"
+msgid "Oh. Hi. This is awkward."
+msgstr "아. 안녕. 좀 어색하네."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ex_2_v2_MessageTextId"
+msgid "Yeah. Very awkward."
+msgstr "응. 많이 어색하네."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_affair_1_v2_MessageTextId"
+msgid "Finally, we're alone."
+msgstr "드디어 둘만 있네."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_affair_2_v2_MessageTextId"
+msgid "I've been waiting all day for this."
+msgstr "하루 종일 이 순간만 기다렸어."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_friend_MessageTextId"
+msgid "It's always nice talking with you."
+msgstr "너랑 얘기하는 건 언제나 즐거워."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_friend_v2_MessageTextId"
+msgid "You've got a great sense of humor."
+msgstr "넌 유머 감각이 정말 좋아."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_friend_v3_MessageTextId"
+msgid "I'm glad we're getting to know each other."
+msgstr "우리가 서로 알아가고 있어서 기뻐."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_close_MessageTextId"
+msgid "You're one of my favorite people, you know."
+msgstr "너는 내가 제일 좋아하는 사람 중 하나야, 알지?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_close_v2_MessageTextId"
+msgid "Honestly, this house is brighter with you in it."
+msgstr "솔직히 네가 있어서 이 집이 더 밝아."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_close_v3_MessageTextId"
+msgid "I'm lucky to have a friend like you."
+msgstr "너 같은 친구가 있어서 난 운이 좋아."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_love_MessageTextId"
+msgid "Every moment with you feels special."
+msgstr "너와 함께하는 모든 순간이 특별해."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_love_v2_MessageTextId"
+msgid "Have I told you how wonderful you are?"
+msgstr "네가 얼마나 멋진지 말한 적 있던가?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_love_v3_MessageTextId"
+msgid "I could listen to you all day."
+msgstr "하루 종일 네 얘기를 들을 수 있어."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_sad_MessageTextId"
+msgid "Hey, you're not alone. I'm right here."
+msgstr "있잖아, 넌 혼자가 아니야. 내가 바로 여기 있어."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_sad_v2_MessageTextId"
+msgid "Want a cup of tea and a little company?"
+msgstr "차 한 잔이랑 말동무 어때?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_sad_v3_MessageTextId"
+msgid "It's okay to have a bad day. I've got you."
+msgstr "힘든 날도 있는 거야. 내가 있잖아."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gift_1_MessageTextId"
+msgid "I saw this and thought of you."
+msgstr "이걸 보고 네 생각이 났어."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gift_1_v2_MessageTextId"
+msgid "A little something, just for you."
+msgstr "작은 선물이야, 너만을 위한."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gift_1_v3_MessageTextId"
+msgid "Here, I hope you like it."
+msgstr "자, 마음에 들었으면 좋겠다."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gift_reply_MessageTextId"
+msgid "For me? That's so sweet!"
+msgstr "나한테? 정말 다정하다!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gift_reply_v2_MessageTextId"
+msgid "Aww, thank you! I love it."
+msgstr "와, 고마워! 너무 좋아."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zj_1_MessageTextId"
+msgid "How could you?!"
+msgstr "어떻게 그럴 수가 있어?!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zj_1_v2_MessageTextId"
+msgid "I trusted you!"
+msgstr "널 믿었는데!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zj_1_v3_MessageTextId"
+msgid "So this is what you do behind my back?!"
+msgstr "내 뒤에서 이런 짓을 하고 있었던 거야?!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zj_2_MessageTextId"
+msgid "It's not what it seems!"
+msgstr "보이는 거랑 달라!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zj_2_v2_MessageTextId"
+msgid "Wait, I can explain!"
+msgstr "잠깐, 설명할 수 있어!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zj_3_MessageTextId"
+msgid "I had no idea!"
+msgstr "난 전혀 몰랐어!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zj_3_v2_MessageTextId"
+msgid "Whoa, I'm out of here."
+msgstr "으악, 난 빠질게."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_tired_MessageTextId"
+msgid "You look like you need a break. I made you a coffee."
+msgstr "좀 쉬어야 할 것 같아요. 커피 한 잔 만들었어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_tired_v2_MessageTextId"
+msgid "A coffee for you. It might help you get through the day."
+msgstr "커피 드세요. 오늘 하루 버티는 데 도움이 될 거예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_tired_v3_MessageTextId"
+msgid "I thought you could use a pick-me-up."
+msgstr "기운 좀 나시라고 가져왔어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cheer_MessageTextId"
+msgid "Here, something to cheer you up."
+msgstr "자, 기분 좀 풀리라고 가져왔어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cheer_v2_MessageTextId"
+msgid "I brought you a little something. I hope it helps."
+msgstr "작은 거 하나 가져왔어요. 도움이 되면 좋겠어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cheer_v3_MessageTextId"
+msgid "A drink for you. Things will look better soon."
+msgstr "한 잔 드세요. 곧 나아질 거예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_guest_MessageTextId"
+msgid "Something to drink while you're here."
+msgstr "계시는 동안 드실 음료예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_guest_v2_MessageTextId"
+msgid "I brought you a drink. Make yourself comfortable."
+msgstr "음료 가져왔어요. 편하게 계세요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_guest_v3_MessageTextId"
+msgid "A little refreshment, with pleasure."
+msgstr "시원한 음료 한 잔 드릴게요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_rain_MessageTextId"
+msgid "It's pouring out there. Something warm for you."
+msgstr "밖에 비가 쏟아져요. 따뜻한 거 드세요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_rain_v2_MessageTextId"
+msgid "A warm drink for a rainy day."
+msgstr "비 오는 날엔 따뜻한 음료죠."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_rain_v3_MessageTextId"
+msgid "Rain like this calls for something hot."
+msgstr "이런 비엔 뜨거운 게 최고예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cold_MessageTextId"
+msgid "It's freezing today. This should warm you up."
+msgstr "오늘 정말 추워요. 이거 드시면 몸이 녹을 거예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cold_v2_MessageTextId"
+msgid "Something hot to keep the cold away."
+msgstr "추위를 날려 줄 따뜻한 음료예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cold_v3_MessageTextId"
+msgid "Wrap your hands around this, it's cold out."
+msgstr "밖이 추워요. 이걸로 손 좀 녹이세요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hot_MessageTextId"
+msgid "It's so hot today. Here's something cold."
+msgstr "오늘 너무 덥네요. 시원한 거 드세요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hot_v2_MessageTextId"
+msgid "Something cool to beat the heat."
+msgstr "더위를 날려 줄 시원한 음료예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hot_v3_MessageTextId"
+msgid "Stay cool. Here's something icy."
+msgstr "더위 조심하세요. 차가운 거 가져왔어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cake_MessageTextId"
+msgid "I saved you a slice of cake."
+msgstr "케이크 한 조각 남겨 뒀어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cake_v2_MessageTextId"
+msgid "A piece of cake, just how you like it."
+msgstr "좋아하시는 케이크 한 조각이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cake_v3_MessageTextId"
+msgid "I know you love cake. Enjoy."
+msgstr "케이크 좋아하시잖아요. 맛있게 드세요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cookie_MessageTextId"
+msgid "A little snack to get you through the afternoon."
+msgstr "오후를 버틸 작은 간식이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cookie_v2_MessageTextId"
+msgid "Fresh cookies. I couldn't resist."
+msgstr "갓 구운 쿠키예요. 참을 수가 없었어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cookie_v3_MessageTextId"
+msgid "Something sweet for the afternoon."
+msgstr "오후엔 달콤한 거 하나 드세요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_icecream_MessageTextId"
+msgid "An ice cream to beat the heat."
+msgstr "더위를 날려 줄 아이스크림이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_icecream_v2_MessageTextId"
+msgid "Quick, eat it before it melts!"
+msgstr "녹기 전에 얼른 드세요!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_icecream_v3_MessageTextId"
+msgid "It's too hot for anything but ice cream."
+msgstr "이렇게 더울 땐 아이스크림밖에 없죠."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_popcorn_MessageTextId"
+msgid "What's a show without popcorn?"
+msgstr "팝콘 없는 방송은 상상도 못 하죠."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_popcorn_v2_MessageTextId"
+msgid "Popcorn for the show."
+msgstr "보시면서 드실 팝콘이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_popcorn_v3_MessageTextId"
+msgid "I thought you might want a snack while you watch."
+msgstr "보시는 동안 간식이 필요하실 것 같아서요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_angry_1_MessageTextId"
+msgid "I haven't forgotten what happened."
+msgstr "그 일, 아직 안 잊었어."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_angry_1_v2_MessageTextId"
+msgid "Don't think I'm over it."
+msgstr "다 풀렸다고 생각하지 마."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_angry_2_MessageTextId"
+msgid "You've got some nerve showing your face."
+msgstr "뻔뻔하게 잘도 나타나네."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_angry_2_v2_MessageTextId"
+msgid "I'm still angry with you."
+msgstr "아직도 너한테 화나 있어."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_jealous_MessageTextId"
+msgid "Stay away from them."
+msgstr "그 사람한테서 떨어져."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_jealous_v2_MessageTextId"
+msgid "I saw what you were doing."
+msgstr "네가 뭐 했는지 다 봤어."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_rival_MessageTextId"
+msgid "Don't get your hopes up."
+msgstr "너무 기대하지 마."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_rival_v2_MessageTextId"
+msgid "You're not as charming as you think."
+msgstr "네 생각만큼 매력적이진 않아."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_ex_MessageTextId"
+msgid "Hey. It's still strange seeing you."
+msgstr "안녕. 아직도 널 보면 기분이 이상해."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_ex_v2_MessageTextId"
+msgid "We should talk sometime. Or not."
+msgstr "언제 얘기 좀 하자. 아니면 말고."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_love_MessageTextId"
+msgid "I can't stop smiling around you."
+msgstr "너랑 있으면 자꾸 웃음이 나."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_love_v2_MessageTextId"
+msgid "Every day is better with you here."
+msgstr "네가 있어서 하루하루가 더 좋아."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_crush_MessageTextId"
+msgid "You look really nice today."
+msgstr "오늘 정말 멋져 보여."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_crush_v2_MessageTextId"
+msgid "I hope this isn't weird, but I like talking to you."
+msgstr "이상하게 들릴지 몰라도, 너랑 얘기하는 게 좋아."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_grateful_MessageTextId"
+msgid "I'm still thankful for what you did."
+msgstr "그때 해 준 거, 아직도 고마워."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_grateful_v2_MessageTextId"
+msgid "Thank you for being so kind to me."
+msgstr "늘 친절하게 대해 줘서 고마워."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_cold_MessageTextId"
+msgid "Whatever."
+msgstr "어쩌라고."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_cold_v2_MessageTextId"
+msgid "Not now."
+msgstr "지금은 아니야."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_warm_MessageTextId"
+msgid "You always know what to say."
+msgstr "넌 항상 딱 맞는 말을 해."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_warm_v2_MessageTextId"
+msgid "That's sweet of you."
+msgstr "말이라도 고마워."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_hurt_MessageTextId"
+msgid "Wow. That hurt."
+msgstr "와. 그 말 좀 아프다."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_hurt_v2_MessageTextId"
+msgid "What did I ever do to you?"
+msgstr "내가 너한테 뭘 그렇게 잘못했는데?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_shy_MessageTextId"
+msgid "Oh! Um, thank you."
+msgstr "어! 음, 고마워."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_shy_v2_MessageTextId"
+msgid "You're making me blush."
+msgstr "얼굴 빨개지잖아."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_mixed_MessageTextId"
+msgid "Something special for the evening."
+msgstr "저녁을 위한 특별한 한 잔이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_mixed_v2_MessageTextId"
+msgid "A little cocktail to start the night."
+msgstr "밤을 시작하는 작은 칵테일이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_mixed_v3_MessageTextId"
+msgid "Let's make tonight a bit fancy."
+msgstr "오늘 밤은 조금 근사하게 보내요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_winter_MessageTextId"
+msgid "A little holiday treat for you."
+msgstr "작은 연말 간식이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_winter_v2_MessageTextId"
+msgid "It's the season for sweets. Enjoy."
+msgstr "달콤한 게 당기는 계절이죠. 맛있게 드세요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_winter_v3_MessageTextId"
+msgid "Something festive to brighten your day."
+msgstr "하루를 밝혀 줄 축제 간식이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_spring_MessageTextId"
+msgid "Something sweet for spring."
+msgstr "봄을 위한 달콤한 간식이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_spring_v2_MessageTextId"
+msgid "The blossoms are out, so here's a spring treat."
+msgstr "꽃이 피었으니 봄 간식 하나 드세요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_spring_v3_MessageTextId"
+msgid "A little taste of spring for you."
+msgstr "봄의 맛을 조금 가져왔어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_summer_MessageTextId"
+msgid "A taste of summer for you."
+msgstr "여름의 맛이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_summer_v2_MessageTextId"
+msgid "Something fresh for a summer afternoon."
+msgstr "여름 오후에 어울리는 상큼한 간식이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_summer_v3_MessageTextId"
+msgid "Summer calls for a treat like this."
+msgstr "여름엔 이런 간식이 딱이죠."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_fall_MessageTextId"
+msgid "A slice of autumn for you."
+msgstr "가을 한 조각 드세요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_fall_v2_MessageTextId"
+msgid "Autumn is the best season for pie."
+msgstr "가을은 파이가 제일 맛있는 계절이죠."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_fall_v3_MessageTextId"
+msgid "Something cozy for a fall afternoon."
+msgstr "가을 오후에 어울리는 포근한 간식이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_spring_MessageTextId"
+msgid "Happy Spring Celebration! A little something for you."
+msgstr "즐거운 봄 축제예요! 작은 선물이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_spring_v2_MessageTextId"
+msgid "It's the Spring Celebration, so here's a treat."
+msgstr "봄 축제니까 간식 하나 드세요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_spring_v3_MessageTextId"
+msgid "Spring Celebration calls for something sweet."
+msgstr "봄 축제엔 달콤한 게 필요하죠."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_halloween_MessageTextId"
+msgid "Happy Halloween! No tricks, just a treat."
+msgstr "해피 할로윈! 장난 말고 간식만 드릴게요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_halloween_v2_MessageTextId"
+msgid "Trick or treat? I brought the treat."
+msgstr "트릭 오어 트릿? 간식 가져왔어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_halloween_v3_MessageTextId"
+msgid "A spooky little treat for Halloween."
+msgstr "할로윈을 위한 으스스한 간식이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_christmas_MessageTextId"
+msgid "Merry Christmas! A little holiday treat for you."
+msgstr "메리 크리스마스! 작은 연말 간식이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_christmas_v2_MessageTextId"
+msgid "It's Christmas, so here's something sweet."
+msgstr "크리스마스니까 달콤한 거 드세요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_christmas_v3_MessageTextId"
+msgid "Happy holidays! This one's for you."
+msgstr "즐거운 연휴 보내세요! 이건 당신 거예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_yearend_MessageTextId"
+msgid "To the end of the year! Something to celebrate with."
+msgstr "한 해의 끝을 위하여! 축하할 거리를 가져왔어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_yearend_v2_MessageTextId"
+msgid "One last treat before the year is over."
+msgstr "올해가 가기 전 마지막 간식이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_yearend_v3_MessageTextId"
+msgid "Let's send the year off in style."
+msgstr "멋지게 한 해를 보내 봐요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_festival_MessageTextId"
+msgid "It's festival day! Here's a treat."
+msgstr "축제 날이에요! 간식 드세요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_festival_v2_MessageTextId"
+msgid "A little something to enjoy the festival."
+msgstr "축제를 즐길 작은 간식이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_festival_v3_MessageTextId"
+msgid "Festival days call for a treat."
+msgstr "축제 날엔 간식이 빠질 수 없죠."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_greet_spring_MessageTextId"
+msgid "Happy Spring Celebration! The whole town is in bloom."
+msgstr "즐거운 봄 축제예요! 온 동네에 꽃이 폈어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_greet_spring_v2_MessageTextId"
+msgid "Happy Spring Celebration! Did you see the flowers outside?"
+msgstr "즐거운 봄 축제예요! 밖에 꽃 보셨어요?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_greet_halloween_MessageTextId"
+msgid "Happy Halloween! Have you picked a costume yet?"
+msgstr "해피 할로윈! 의상은 정하셨어요?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_greet_halloween_v2_MessageTextId"
+msgid "Happy Halloween! The house looks spookier every year."
+msgstr "해피 할로윈! 집이 해마다 더 으스스해지네요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_greet_christmas_MessageTextId"
+msgid "Merry Christmas! I hope today is full of good things."
+msgstr "메리 크리스마스! 오늘 좋은 일만 가득하길 바라요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_greet_christmas_v2_MessageTextId"
+msgid "Merry Christmas! It finally feels like the holidays."
+msgstr "메리 크리스마스! 드디어 연말 기분이 나네요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_greet_yearend_MessageTextId"
+msgid "Happy Year End Celebration! What a year it's been."
+msgstr "즐거운 연말 축제예요! 정말 대단한 한 해였죠."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_greet_yearend_v2_MessageTextId"
+msgid "It's the last celebration of the year. Let's make it a good one."
+msgstr "올해 마지막 축제예요. 즐겁게 보내요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_greet_festival_MessageTextId"
+msgid "It's festival day! The streets are so lively."
+msgstr "축제 날이에요! 거리가 정말 활기차요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_greet_festival_v2_MessageTextId"
+msgid "Happy festival! Are you going to see it later?"
+msgstr "즐거운 축제예요! 이따 보러 가실 거예요?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_greet_reply_MessageTextId"
+msgid "Happy holidays to you too!"
+msgstr "당신도 즐거운 연휴 보내요!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_greet_reply_v2_MessageTextId"
+msgid "Thank you, same to you!"
+msgstr "고마워요, 당신도요!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_angry_1_v3_MessageTextId"
+msgid "Don't expect a smile from me today."
+msgstr "오늘은 웃어 줄 기분 아니에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_angry_1_v4_MessageTextId"
+msgid "I'm being polite. Barely."
+msgstr "예의는 지키는 중이에요. 간신히요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_angry_1_v5_MessageTextId"
+msgid "We're not okay, just so you know."
+msgstr "우리 괜찮은 거 아니에요. 알아 두세요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_angry_1_v6_MessageTextId"
+msgid "I remember everything. Everything."
+msgstr "다 기억해요. 전부 다요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_angry_2_v3_MessageTextId"
+msgid "Get out of my sight before I say what I really think."
+msgstr "진심인 말 하기 전에 눈앞에서 사라져요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_angry_2_v4_MessageTextId"
+msgid "Every time I see you, it gets worse."
+msgstr "볼 때마다 더 화가 나요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_angry_2_v5_MessageTextId"
+msgid "Do yourself a favor and stay out of my way."
+msgstr "좋은 말 할 때 제 앞에서 비켜요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_angry_2_v6_MessageTextId"
+msgid "Unbelievable. You still think this is fine?"
+msgstr "기가 막히네요. 아직도 괜찮다고 생각해요?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_jealous_v3_MessageTextId"
+msgid "Funny how you're always around them."
+msgstr "그 사람 곁엔 항상 당신이 있네요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_jealous_v4_MessageTextId"
+msgid "Keep your hands to yourself."
+msgstr "손 조심하세요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_jealous_v5_MessageTextId"
+msgid "Don't think I didn't notice."
+msgstr "제가 못 본 줄 알았어요?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_jealous_v6_MessageTextId"
+msgid "Try that again and see what happens."
+msgstr "한 번만 더 해 봐요. 어떻게 되나."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_rival_v3_MessageTextId"
+msgid "Nice try. It won't work."
+msgstr "좋은 시도네요. 안 통할 거예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_rival_v4_MessageTextId"
+msgid "You're wasting your time here."
+msgstr "여기서 시간 낭비하는 거예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_rival_v5_MessageTextId"
+msgid "Cute. Really cute. Still not enough."
+msgstr "귀엽네요. 정말 귀여워요. 그래도 부족해요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_rival_v6_MessageTextId"
+msgid "Some of us actually have a chance."
+msgstr "누구는 진짜 가능성이 있거든요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_ex_v3_MessageTextId"
+msgid "So. How have you been? Really."
+msgstr "그래서, 잘 지냈어요? 진짜로요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_ex_v4_MessageTextId"
+msgid "I'm fine. Don't ask."
+msgstr "괜찮아요. 묻지 마요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_ex_v5_MessageTextId"
+msgid "Do you ever think about us?"
+msgstr "우리 생각 가끔 해요?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_ex_v6_MessageTextId"
+msgid "Let's just keep this simple."
+msgstr "그냥 간단하게 가요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_love_v3_MessageTextId"
+msgid "My heart skips every time you walk in."
+msgstr "당신이 들어올 때마다 심장이 뛰어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_love_v4_MessageTextId"
+msgid "You're the best thing that ever happened to me."
+msgstr "당신은 내게 일어난 최고의 일이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_love_v5_MessageTextId"
+msgid "I'd stay right here with you forever."
+msgstr "여기서 당신이랑 영원히 있고 싶어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_love_v6_MessageTextId"
+msgid "Just seeing you makes everything lighter."
+msgstr "당신을 보기만 해도 마음이 가벼워져요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_crush_v3_MessageTextId"
+msgid "Is it warm in here, or is it just you?"
+msgstr "여기 더운 거예요, 아니면 당신 때문이에요?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_crush_v4_MessageTextId"
+msgid "I always look forward to seeing you."
+msgstr "당신 만나는 게 늘 기다려져요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_crush_v5_MessageTextId"
+msgid "You have a really nice laugh."
+msgstr "웃음소리가 정말 좋아요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_crush_v6_MessageTextId"
+msgid "I keep finding reasons to talk to you."
+msgstr "자꾸 말 걸 핑계를 찾게 돼요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_grateful_v3_MessageTextId"
+msgid "I won't forget how you helped me."
+msgstr "도와준 거 절대 잊지 않을게요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_grateful_v4_MessageTextId"
+msgid "You made a hard day so much easier."
+msgstr "힘든 하루를 훨씬 수월하게 만들어 줬어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_grateful_v5_MessageTextId"
+msgid "I owe you one. Maybe more than one."
+msgstr "신세 졌어요. 한 번이 아니라요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_grateful_v6_MessageTextId"
+msgid "People like you make this job worth it."
+msgstr "당신 같은 사람 덕분에 이 일이 보람 있어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_cold_v3_MessageTextId"
+msgid "Not interested."
+msgstr "관심 없어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_cold_v4_MessageTextId"
+msgid "Are we done here?"
+msgstr "이제 끝났어요?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_cold_v5_MessageTextId"
+msgid "Save it."
+msgstr "그만해요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_cold_v6_MessageTextId"
+msgid "I have better things to do."
+msgstr "더 중요한 일 있어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_warm_v3_MessageTextId"
+msgid "You just made my whole day."
+msgstr "덕분에 하루가 다 행복해졌어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_warm_v4_MessageTextId"
+msgid "Aww, come here."
+msgstr "아이고, 이리 와요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_warm_v5_MessageTextId"
+msgid "I feel the same way."
+msgstr "저도 같은 마음이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_warm_v6_MessageTextId"
+msgid "Keep talking like that."
+msgstr "계속 그렇게 말해 줘요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_hurt_v3_MessageTextId"
+msgid "I didn't deserve that."
+msgstr "그런 말 들을 이유 없어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_hurt_v4_MessageTextId"
+msgid "Fine. I'll stay out of your way."
+msgstr "알겠어요. 안 끼어들게요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_hurt_v5_MessageTextId"
+msgid "Okay. That stung."
+msgstr "네. 좀 아프네요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_hurt_v6_MessageTextId"
+msgid "You really mean that?"
+msgstr "진심이에요?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_shy_v3_MessageTextId"
+msgid "I, um, don't know what to say."
+msgstr "저, 음, 뭐라고 해야 할지."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_shy_v4_MessageTextId"
+msgid "Stop, I'm turning red."
+msgstr "그만해요, 얼굴 빨개져요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_shy_v5_MessageTextId"
+msgid "That's really nice to hear."
+msgstr "그런 말 들으니 정말 좋네요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_shy_v6_MessageTextId"
+msgid "That's too kind of you. Really."
+msgstr "정말 친절하시네요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_burn_1_MessageTextId"
+msgid "I asked for your favorite to be made today. Don't tell anyone."
+msgstr "오늘 당신이 좋아하는 걸로 만들어 달라고 했어요. 비밀이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_burn_1_v2_MessageTextId"
+msgid "I noticed you like your coffee strong. I remembered."
+msgstr "커피 진하게 드시는 거 봤어요. 기억해 뒀죠."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_burn_1r_MessageTextId"
+msgid "You remembered? That's sweet."
+msgstr "그걸 기억했어요? 다정하네요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_burn_1r_v2_MessageTextId"
+msgid "Wait, you noticed that?"
+msgstr "잠깐, 그걸 알아챘어요?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_burn_2_MessageTextId"
+msgid "I keep rehearsing what to say to you."
+msgstr "당신한테 할 말을 계속 연습하고 있어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_burn_2_v2_MessageTextId"
+msgid "Every time you walk by, I forget what I was doing."
+msgstr "당신이 지나갈 때마다 뭘 하던 중이었는지 잊어버려요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_burn_2r_MessageTextId"
+msgid "Then just say it."
+msgstr "그럼 그냥 말해요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_burn_2r_v2_MessageTextId"
+msgid "Funny. Same here."
+msgstr "신기하네요. 저도 그래요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_burn_3_MessageTextId"
+msgid "I can't keep it in anymore. I'm in love with you."
+msgstr "더는 못 참겠어요. 당신을 사랑해요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_burn_3_v2_MessageTextId"
+msgid "I've tried to hide it. I can't. It's you. It's always been you."
+msgstr "숨기려고 했는데 안 돼요. 당신이에요. 처음부터 당신이었어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_burn_yes_MessageTextId"
+msgid "Finally! I thought you'd never say it."
+msgstr "드디어! 영영 말 안 하는 줄 알았어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_burn_yes_v2_MessageTextId"
+msgid "I feel the same. I have for a while."
+msgstr "저도 같은 마음이에요. 꽤 오래전부터요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_burn_no_MessageTextId"
+msgid "I'm sorry. I don't feel the same way."
+msgstr "미안해요. 저는 같은 마음이 아니에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_burn_no_v2_MessageTextId"
+msgid "You mean a lot to me, just not like that."
+msgstr "당신은 제게 소중해요. 그런 의미는 아니지만요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_grudge_1_MessageTextId"
+msgid "I'm not ready to talk about it."
+msgstr "아직 그 얘기 할 준비가 안 됐어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_grudge_1_v2_MessageTextId"
+msgid "Give me some space. Please."
+msgstr "시간을 좀 줘요. 부탁이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_grudge_1r_MessageTextId"
+msgid "Fine. Take your time."
+msgstr "알겠어요. 천천히 해요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_grudge_1r_v2_MessageTextId"
+msgid "You can't avoid me forever."
+msgstr "영원히 피할 순 없어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_sorry_1_MessageTextId"
+msgid "I was wrong. I'm sorry. Can we start over?"
+msgstr "제가 잘못했어요. 미안해요. 다시 시작할 수 있을까요?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_sorry_1_v2_MessageTextId"
+msgid "I've been thinking. I owe you an apology."
+msgstr "생각해 봤어요. 사과할게요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_sorry_yes_MessageTextId"
+msgid "Apology accepted. Come here."
+msgstr "사과 받아 줄게요. 이리 와요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_sorry_yes_v2_MessageTextId"
+msgid "Thank you. That means a lot."
+msgstr "고마워요. 그 말이 큰 힘이 돼요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_sorry_no_MessageTextId"
+msgid "Sorry doesn't fix it."
+msgstr "미안하다고 다 해결되진 않아요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_sorry_no_v2_MessageTextId"
+msgid "Words are easy. Show me."
+msgstr "말은 쉽죠. 행동으로 보여 줘요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_makeup_1_MessageTextId"
+msgid "I hate fighting with you."
+msgstr "당신이랑 싸우는 거 정말 싫어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_makeup_1_v2_MessageTextId"
+msgid "Can we stop? I miss us."
+msgstr "그만할까요? 우리가 그리워요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_makeup_r_MessageTextId"
+msgid "Me too. Let's never do that again."
+msgstr "저도요. 다신 그러지 말아요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_makeup_r_v2_MessageTextId"
+msgid "I missed you. Come here."
+msgstr "보고 싶었어요. 이리 와요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_admirer_MessageTextId"
+msgid "Someone asked me to bring you this. They wouldn't say who."
+msgstr "누가 이걸 전해 달래요. 누군지는 말 안 했어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_admirer_v2_MessageTextId"
+msgid "A little something from a secret admirer."
+msgstr "비밀 팬이 보낸 작은 선물이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_admirer_v3_MessageTextId"
+msgid "For you. No, I'm not allowed to say who sent it."
+msgstr "당신 거예요. 누가 보냈는지는 말하면 안 돼요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_admirer_reveal_MessageTextId"
+msgid "Those little surprises? They were from me."
+msgstr "그 작은 선물들요? 제가 보낸 거예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_admirer_reveal_v2_MessageTextId"
+msgid "I have a confession. The secret admirer is me."
+msgstr "고백할 게 있어요. 비밀 팬이 바로 저예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_admirer_r_MessageTextId"
+msgid "It was you? I was hoping it was."
+msgstr "당신이었어요? 그랬으면 했어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_admirer_r_v2_MessageTextId"
+msgid "No way! You sneak!"
+msgstr "말도 안 돼! 능청스럽긴!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_rival_1_MessageTextId"
+msgid "Bet I can make a better cup of coffee than you."
+msgstr "제가 당신보다 커피 더 잘 내릴걸요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_rival_1_v2_MessageTextId"
+msgid "This house only needs one star. Me."
+msgstr "이 집에 스타는 한 명이면 돼요. 바로 저요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_rival_1r_MessageTextId"
+msgid "You're on."
+msgstr "좋아요, 붙어 보죠."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_rival_1r_v2_MessageTextId"
+msgid "Dream on."
+msgstr "꿈 깨요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_truce_1_MessageTextId"
+msgid "Okay, fine. You're good at this."
+msgstr "좋아요, 인정할게요. 잘하네요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_truce_1_v2_MessageTextId"
+msgid "I hate to admit it, but we make a good team."
+msgstr "인정하기 싫지만 우리 꽤 좋은 팀이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_truce_r_MessageTextId"
+msgid "Truce? Truce."
+msgstr "휴전? 휴전."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_truce_r_v2_MessageTextId"
+msgid "Took you long enough. Friends?"
+msgstr "이제야? 화해할까요?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_formal_v4_MessageTextId"
+msgid "Good morning. Your day is ready when you are."
+msgstr "좋은 아침이에요. 준비되시면 하루를 시작하세요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_formal_v5_MessageTextId"
+msgid "Good morning. The coffee is fresh."
+msgstr "좋은 아침이에요. 커피 막 내렸어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_warm_v4_MessageTextId"
+msgid "Morning! Big plans today?"
+msgstr "좋은 아침! 오늘 큰 계획 있어요?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_warm_v5_MessageTextId"
+msgid "Hey, good morning! Let's make today count."
+msgstr "안녕, 좋은 아침! 오늘도 알차게 보내요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_love_v4_MessageTextId"
+msgid "Good morning. I saved you the best seat at breakfast."
+msgstr "좋은 아침이에요. 아침 식사 제일 좋은 자리 맡아 뒀어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_love_v5_MessageTextId"
+msgid "Morning. I missed you while you slept."
+msgstr "좋은 아침. 자는 동안 보고 싶었어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_sad_v4_MessageTextId"
+msgid "Morning. One step at a time today."
+msgstr "좋은 아침이에요. 오늘은 한 걸음씩 가요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_sad_v5_MessageTextId"
+msgid "Good morning. I'm right here if today gets heavy."
+msgstr "좋은 아침이에요. 오늘 힘들면 제가 바로 옆에 있어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_formal_v4_MessageTextId"
+msgid "Good night. The doors are locked and all is well."
+msgstr "안녕히 주무세요. 문단속 다 했고 다 괜찮아요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_formal_v5_MessageTextId"
+msgid "Rest well. Tomorrow is taken care of."
+msgstr "푹 쉬세요. 내일 일은 다 챙겨 뒀어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_warm_v4_MessageTextId"
+msgid "Night night! Sleep like a baby."
+msgstr "잘 자요! 아기처럼 푹 자요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_warm_v5_MessageTextId"
+msgid "Sleep well! Big hug from me."
+msgstr "잘 자요! 꼭 안아 줄게요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_love_v4_MessageTextId"
+msgid "Good night. I'll count the hours until morning."
+msgstr "잘 자요. 아침까지 시간을 셀게요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_love_v5_MessageTextId"
+msgid "Sweet dreams. I'll be right here."
+msgstr "좋은 꿈 꿔요. 여기 있을게요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_sad_v4_MessageTextId"
+msgid "Get some sleep. You've earned it."
+msgstr "푹 자요. 그럴 자격 있어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_sad_v5_MessageTextId"
+msgid "Tomorrow is a fresh start. Good night."
+msgstr "내일은 새로운 시작이에요. 잘 자요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_formal_v4_MessageTextId"
+msgid "Thanks, that's kind."
+msgstr "고마워요, 친절하시네요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_formal_v5_MessageTextId"
+msgid "I appreciate that."
+msgstr "감사해요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_warm_m_v4_MessageTextId"
+msgid "Morning! Coffee first, then plans."
+msgstr "좋은 아침! 커피 먼저, 계획은 그다음."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_warm_m_v5_MessageTextId"
+msgid "Morning! I feel great today."
+msgstr "좋은 아침! 오늘 기분 최고예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_warm_n_v4_MessageTextId"
+msgid "Night! See you in the morning."
+msgstr "잘 자요! 아침에 봐요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_warm_n_v5_MessageTextId"
+msgid "Good night! Rest well too."
+msgstr "잘 자요! 당신도 푹 쉬어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_love_v4_MessageTextId"
+msgid "You spoil me, you know that?"
+msgstr "너무 잘해 주는 거 알아요?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_love_v5_MessageTextId"
+msgid "Stay a little longer?"
+msgstr "조금만 더 있다 갈래요?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_sad_v4_MessageTextId"
+msgid "I'll try. Thanks for being here."
+msgstr "노력해 볼게요. 곁에 있어 줘서 고마워요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_sad_v5_MessageTextId"
+msgid "That means more than you know."
+msgstr "그 말이 생각보다 큰 힘이 돼요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_guest_v4_MessageTextId"
+msgid "Welcome in! Let me know if you need anything."
+msgstr "어서 오세요! 필요한 거 있으면 말씀하세요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_guest_v5_MessageTextId"
+msgid "Hello and welcome! The house is all yours."
+msgstr "안녕하세요, 환영해요! 편하게 계세요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_tired_v4_MessageTextId"
+msgid "Long day? This coffee is on me."
+msgstr "긴 하루였죠? 이 커피는 제가 쏠게요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_tired_v5_MessageTextId"
+msgid "A little pick-me-up for you."
+msgstr "기운 나게 해 줄 작은 선물이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cheer_v4_MessageTextId"
+msgid "I can't fix everything, but this might help."
+msgstr "다 해결해 줄 순 없지만 이건 도움이 될 거예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cheer_v5_MessageTextId"
+msgid "Something sweet for a better day."
+msgstr "더 좋은 하루를 위한 달콤한 거예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_guest_v4_MessageTextId"
+msgid "Here, something to sip while you visit."
+msgstr "여기요, 계시는 동안 마실 거예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_guest_v5_MessageTextId"
+msgid "You're home here. This is for you."
+msgstr "편하게 계세요. 이건 당신 거예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_rain_v4_MessageTextId"
+msgid "Listen to that rain. Something warm for you."
+msgstr "빗소리 좋네요. 따뜻한 거 드세요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_rain_v5_MessageTextId"
+msgid "Perfect weather for a hot drink."
+msgstr "따뜻한 음료 마시기 딱 좋은 날씨예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cold_v4_MessageTextId"
+msgid "Bundle up and have something warm."
+msgstr "따뜻하게 껴입고 이거 드세요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cold_v5_MessageTextId"
+msgid "Hands cold? This will help."
+msgstr "손 시리죠? 이게 도움이 될 거예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hot_v4_MessageTextId"
+msgid "Stay cool. This one's ice cold."
+msgstr "시원하게 지내요. 얼음처럼 차가워요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hot_v5_MessageTextId"
+msgid "Too hot to think? Have something cold."
+msgstr "너무 더워서 생각도 안 나죠? 시원한 거 드세요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cake_v4_MessageTextId"
+msgid "A slice of cake, just because."
+msgstr "그냥 드리고 싶어서요, 케이크 한 조각이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cake_v5_MessageTextId"
+msgid "I set aside a piece of cake for you."
+msgstr "케이크 한 조각 따로 챙겨 뒀어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cookie_v4_MessageTextId"
+msgid "Fresh cookie, still warm."
+msgstr "갓 구운 쿠키예요, 아직 따뜻해요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cookie_v5_MessageTextId"
+msgid "One cookie for the road."
+msgstr "가는 길에 쿠키 하나 드세요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_icecream_v4_MessageTextId"
+msgid "Quick, before it melts!"
+msgstr "빨리요, 녹기 전에!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_icecream_v5_MessageTextId"
+msgid "Nothing beats ice cream on a day like this."
+msgstr "이런 날엔 아이스크림이 최고죠."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_popcorn_v4_MessageTextId"
+msgid "Movie time calls for popcorn."
+msgstr "영화엔 팝콘이죠."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_popcorn_v5_MessageTextId"
+msgid "Popcorn for the show. Enjoy!"
+msgstr "보시는 동안 팝콘 드세요!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_mixed_v4_MessageTextId"
+msgid "Cheers! Something special for tonight."
+msgstr "건배! 오늘 밤을 위한 특별한 거예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_mixed_v5_MessageTextId"
+msgid "A little something to toast the evening."
+msgstr "저녁을 위해 건배할 만한 거예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_winter_v4_MessageTextId"
+msgid "A winter treat to keep you cozy."
+msgstr "포근하게 해 줄 겨울 간식이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_winter_v5_MessageTextId"
+msgid "Something festive for a cold day."
+msgstr "추운 날을 위한 축제 분위기 간식이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_spring_v4_MessageTextId"
+msgid "Spring is in the air. Try this."
+msgstr "봄기운이 가득하네요. 이거 드셔 보세요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_spring_v5_MessageTextId"
+msgid "A little taste of spring for you."
+msgstr "작은 봄의 맛이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_summer_v4_MessageTextId"
+msgid "Summer in a bite. Enjoy!"
+msgstr "한 입에 담은 여름이에요. 맛있게 드세요!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_summer_v5_MessageTextId"
+msgid "Something fresh for a sunny day."
+msgstr "화창한 날을 위한 상큼한 거예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_fall_v4_MessageTextId"
+msgid "Autumn calls for a slice of pie."
+msgstr "가을엔 파이 한 조각이죠."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_fall_v5_MessageTextId"
+msgid "A cozy fall treat for you."
+msgstr "포근한 가을 간식이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_spring_v4_MessageTextId"
+msgid "Happy Spring Celebration! This one's for you."
+msgstr "즐거운 봄 축제예요! 이건 당신 거예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_spring_v5_MessageTextId"
+msgid "Flowers outside, a treat inside. Happy Spring Celebration!"
+msgstr "밖엔 꽃, 안엔 간식. 즐거운 봄 축제예요!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_halloween_v4_MessageTextId"
+msgid "Happy Halloween! I promise it's not cursed."
+msgstr "해피 할로윈! 저주 같은 건 없어요, 약속해요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_halloween_v5_MessageTextId"
+msgid "Trick or treat? Treat, of course."
+msgstr "트릭 오어 트릿? 당연히 트릿이죠."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_christmas_v4_MessageTextId"
+msgid "Merry Christmas! A sweet treat for you."
+msgstr "메리 크리스마스! 달콤한 간식이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_christmas_v5_MessageTextId"
+msgid "A little Christmas cheer, just for you."
+msgstr "당신만을 위한 작은 크리스마스 선물이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_yearend_v4_MessageTextId"
+msgid "To a wonderful new year! Here you go."
+msgstr "멋진 새해를 위하여! 여기요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_yearend_v5_MessageTextId"
+msgid "One last treat before the year ends."
+msgstr "한 해가 끝나기 전 마지막 간식이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_festival_v4_MessageTextId"
+msgid "Festival treats are the best treats."
+msgstr "축제 간식이 최고의 간식이죠."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_festival_v5_MessageTextId"
+msgid "Enjoy the festival! This is for you."
+msgstr "축제 즐기세요! 이건 당신 거예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_caught_1_v3_MessageTextId"
+msgid "Are you kidding me right now?!"
+msgstr "지금 장난해요?!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_caught_1_v4_MessageTextId"
+msgid "Wow. Just wow. In my own home?"
+msgstr "와. 진짜 대단하네요. 그것도 우리 집에서?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_caught_2_v3_MessageTextId"
+msgid "Please, let me explain!"
+msgstr "제발, 설명할게요!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_caught_2_v4_MessageTextId"
+msgid "It was nothing, I promise!"
+msgstr "아무것도 아니었어요, 맹세해요!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_jeal_1_v3_MessageTextId"
+msgid "Oh, so that's how it is."
+msgstr "아, 그런 거였군요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_jeal_1_v4_MessageTextId"
+msgid "Don't let me interrupt."
+msgstr "저는 신경 쓰지 마세요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_jeal_2_v3_MessageTextId"
+msgid "You're overreacting!"
+msgstr "너무 과민 반응이에요!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_jeal_2_v4_MessageTextId"
+msgid "It didn't mean anything!"
+msgstr "아무 의미 없었어요!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rival_1_v3_MessageTextId"
+msgid "Hands off. I was here first."
+msgstr "손 떼요. 제가 먼저였어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rival_1_v4_MessageTextId"
+msgid "Find someone else to charm."
+msgstr "다른 사람한테 가서 매력 부려요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rival_2_v3_MessageTextId"
+msgid "Let them decide, then."
+msgstr "그럼 그 사람이 결정하게 해요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rival_2_v4_MessageTextId"
+msgid "We'll see who they smile at."
+msgstr "누구한테 웃어 주는지 두고 보죠."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ex_1_v3_MessageTextId"
+msgid "Hey. Long time no see."
+msgstr "어, 오랜만이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ex_1_v4_MessageTextId"
+msgid "Oh. You're still around."
+msgstr "아. 아직 여기 있었네요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ex_2_v3_MessageTextId"
+msgid "Sure. Totally normal."
+msgstr "그럼요. 완전 평범하죠."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ex_2_v4_MessageTextId"
+msgid "Let's not make this weird."
+msgstr "이상하게 만들지 말아요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_affair_1_v3_MessageTextId"
+msgid "Nobody will be back for hours."
+msgstr "몇 시간 동안 아무도 안 돌아와요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_affair_1_v4_MessageTextId"
+msgid "Quick, while no one's looking."
+msgstr "빨리요, 아무도 안 볼 때."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_affair_2_v3_MessageTextId"
+msgid "I thought you'd never ask."
+msgstr "언제 말하나 했어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_affair_2_v4_MessageTextId"
+msgid "You're trouble, you know that?"
+msgstr "당신 위험한 사람인 거 알아요?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_caught_3_v2_MessageTextId"
+msgid "Please, calm down. We can talk about this."
+msgstr "제발 진정해요. 얘기로 풀 수 있어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_caught_4_v2_MessageTextId"
+msgid "Don't bother. I've seen enough."
+msgstr "됐어요. 볼 만큼 봤어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_jeal_3_v2_MessageTextId"
+msgid "Don't come crying to me later."
+msgstr "나중에 울면서 오지 마요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rival_3_v2_MessageTextId"
+msgid "Back off before this gets ugly."
+msgstr "일 커지기 전에 물러나요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rival_4_v2_MessageTextId"
+msgid "Make me."
+msgstr "어디 해 봐요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rival_5_v2_MessageTextId"
+msgid "Stop it, both of you. This is embarrassing."
+msgstr "둘 다 그만해요. 창피하잖아요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rival_6_v2_MessageTextId"
+msgid "Fine. Your loss."
+msgstr "좋아요. 당신 손해예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ex_3_v2_MessageTextId"
+msgid "Do you ever miss what we had?"
+msgstr "우리 그때가 그리울 때 있어요?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ex_4_v2_MessageTextId"
+msgid "Every day. Keep it between us."
+msgstr "매일요. 우리끼리 비밀이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ex_5_v2_MessageTextId"
+msgid "Moved on fast, didn't you?"
+msgstr "금방 잊었네요, 그렇죠?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ex_6_v2_MessageTextId"
+msgid "Unbelievable. Couldn't even wait a week?"
+msgstr "기가 막혀서. 일주일도 못 기다려요?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zj_1_v4_MessageTextId"
+msgid "After everything, this is what you do?"
+msgstr "그렇게 함께했는데 이럴 수 있어요?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zj_2_v3_MessageTextId"
+msgid "It meant nothing, I swear!"
+msgstr "아무 의미 없었어요, 맹세해요!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zj_3_v3_MessageTextId"
+msgid "Oops. Wrong time, wrong place."
+msgstr "아이고. 때와 장소를 잘못 골랐네."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_friend_v4_MessageTextId"
+msgid "You always brighten the room."
+msgstr "당신이 있으면 방이 환해져요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_close_v4_MessageTextId"
+msgid "I'd be lost without you around here."
+msgstr "당신 없으면 여기서 어쩔 줄 모를 거예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_love_v4_MessageTextId"
+msgid "You make my heart race, you know."
+msgstr "당신 때문에 심장이 뛰어요, 알아요?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_sad_v4_MessageTextId"
+msgid "Whatever it is, you don't have to face it alone."
+msgstr "무슨 일이든 혼자 감당하지 않아도 돼요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gift_1_v4_MessageTextId"
+msgid "I picked this out just for you."
+msgstr "당신을 위해 직접 골랐어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gift_reply_v3_MessageTextId"
+msgid "You didn't have to! Thank you."
+msgstr "안 그래도 되는데! 고마워요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_job_laundry_v4_MessageTextId"
+msgid "Folding, sorting, done before you know it."
+msgstr "개고, 분류하고, 금방 끝나요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_job_garden_v4_MessageTextId"
+msgid "A happy garden makes a happy home."
+msgstr "행복한 정원이 행복한 집을 만들죠."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_job_repair_v4_MessageTextId"
+msgid "Give me a minute and it'll be good as new."
+msgstr "잠깐만요, 새것처럼 만들어 놓을게요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_xmas_gift_MessageTextId"
+msgid "I made this for you. Merry Christmas!"
+msgstr "당신을 위해 만들었어요. 메리 크리스마스!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_xmas_gift_v2_MessageTextId"
+msgid "It's not much, but I carved it myself. Merry Christmas!"
+msgstr "별건 아니지만 제가 직접 깎았어요. 메리 크리스마스!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_xmas_gift_v3_MessageTextId"
+msgid "Merry Christmas! I hope this makes you smile."
+msgstr "메리 크리스마스! 이걸 보고 웃었으면 좋겠어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_xmas_gift_love_MessageTextId"
+msgid "I made this with you in mind. Merry Christmas, my love."
+msgstr "당신을 생각하며 만들었어요. 메리 크리스마스, 내 사랑."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_xmas_gift_love_v2_MessageTextId"
+msgid "Every cut was for you. Merry Christmas."
+msgstr "한 조각 한 조각 다 당신을 위한 거예요. 메리 크리스마스."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_xmas_gift_r_MessageTextId"
+msgid "You made this? I love it!"
+msgstr "이걸 만들었어요? 너무 좋아요!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_xmas_gift_r_v2_MessageTextId"
+msgid "It's beautiful. Thank you so much!"
+msgstr "정말 아름다워요. 정말 고마워요!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_eve_spring_MessageTextId"
+msgid "Good morning! The Spring Celebration is tomorrow."
+msgstr "좋은 아침이에요! 내일이 봄 축제예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_eve_spring_v2_MessageTextId"
+msgid "Morning! Only one more day until the Spring Celebration."
+msgstr "좋은 아침! 봄 축제까지 하루 남았어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_eve_halloween_MessageTextId"
+msgid "Good morning! Halloween is tomorrow. Costume ready?"
+msgstr "좋은 아침이에요! 내일이 할로윈이에요. 의상 준비됐어요?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_eve_halloween_v2_MessageTextId"
+msgid "Morning! One more night until Halloween."
+msgstr "좋은 아침! 할로윈까지 하룻밤 남았어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_eve_christmas_MessageTextId"
+msgid "Good morning! It's Christmas Eve."
+msgstr "좋은 아침이에요! 오늘은 크리스마스이브예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_eve_christmas_v2_MessageTextId"
+msgid "Morning! Christmas is tomorrow. Can you feel it?"
+msgstr "좋은 아침! 내일이 크리스마스예요. 느껴져요?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_eve_yearend_MessageTextId"
+msgid "Good morning! The Year End Celebration is tomorrow."
+msgstr "좋은 아침이에요! 내일이 연말 축제예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_eve_yearend_v2_MessageTextId"
+msgid "Morning! One last day before the big celebration."
+msgstr "좋은 아침! 큰 축제 전 마지막 날이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_eve_reply_MessageTextId"
+msgid "I can't wait!"
+msgstr "너무 기대돼요!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_eve_reply_v2_MessageTextId"
+msgid "Tomorrow already? Time flies."
+msgstr "벌써 내일이에요? 시간 빠르네요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_eve_MessageTextId"
+msgid "A little treat to get ready for tomorrow."
+msgstr "내일을 준비하는 작은 간식이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_eve_v2_MessageTextId"
+msgid "Something sweet before the big day."
+msgstr "큰 날을 앞두고 달콤한 거예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_eve_v3_MessageTextId"
+msgid "A taste of tomorrow's celebration."
+msgstr "내일 축제의 맛을 미리 보세요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gn_bed_MessageTextId"
+msgid "Off to bed? Sweet dreams!"
+msgstr "주무시러 가요? 좋은 꿈 꿔요!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gn_bed_v2_MessageTextId"
+msgid "Good night! I'll keep the house quiet."
+msgstr "잘 자요! 집은 조용히 해 둘게요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gn_bed_v3_MessageTextId"
+msgid "Sleep well. See you in the morning."
+msgstr "푹 자요. 아침에 봐요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gn_bed_love_MessageTextId"
+msgid "Good night. Dream of me?"
+msgstr "잘 자요. 제 꿈 꿀래요?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gn_bed_love_v2_MessageTextId"
+msgid "Sleep well. I'll be thinking of you."
+msgstr "푹 자요. 당신 생각할게요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gn_bed_r_MessageTextId"
+msgid "Mm. Good night."
+msgstr "음. 잘 자요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gn_bed_r_v2_MessageTextId"
+msgid "Night. Thanks."
+msgstr "잘 자요. 고마워요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zr_jealous_MessageTextId"
+msgid "You could at least do that somewhere else."
+msgstr "적어도 다른 데서 하면 안 돼요?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zr_jealous_v2_MessageTextId"
+msgid "Wow. I see how it is."
+msgstr "와. 그런 거였군요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zr_jealous_v3_MessageTextId"
+msgid "And here I thought I could trust you."
+msgstr "믿을 수 있는 사람인 줄 알았는데."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zr_jealous_r_MessageTextId"
+msgid "It's not what it looks like!"
+msgstr "보이는 거랑 달라요!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zr_jealous_r_v2_MessageTextId"
+msgid "Why are you watching us?"
+msgstr "왜 우리를 보고 있어요?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zr_secret_MessageTextId"
+msgid "I didn't see anything. Nothing at all."
+msgstr "저는 아무것도 못 봤어요. 정말 아무것도요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zr_secret_v2_MessageTextId"
+msgid "Oh dear. This won't end well."
+msgstr "아이고. 이거 좋게 끝나진 않겠네."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zr_secret_v3_MessageTextId"
+msgid "My lips are sealed. Probably."
+msgstr "입 꾹 다물게요. 아마도요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zr_aww_MessageTextId"
+msgid "Aww. Get a room, you two."
+msgstr "어머. 둘이 방 잡아요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zr_aww_v2_MessageTextId"
+msgid "Young love. How sweet."
+msgstr "풋풋한 사랑이네요. 귀여워라."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zr_aww_v3_MessageTextId"
+msgid "Don't mind me. Just passing through."
+msgstr "저는 신경 쓰지 마세요. 지나가는 중이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_feud_1_MessageTextId"
+msgid "We need to talk. Now."
+msgstr "우리 얘기 좀 해요. 지금."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_feud_1_v2_MessageTextId"
+msgid "I'm done pretending everything's fine."
+msgstr "아무 일 없는 척하는 거 이제 그만할래요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_feud_1r_MessageTextId"
+msgid "Then say it to my face."
+msgstr "그럼 내 앞에서 말해요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_feud_1r_v2_MessageTextId"
+msgid "You want a fight? Fine."
+msgstr "싸우자는 거예요? 좋아요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_feud_end_MessageTextId"
+msgid "From now on, stay out of my way."
+msgstr "이제부터 내 앞에 나타나지 마요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_feud_end_v2_MessageTextId"
+msgid "We're done. Completely done."
+msgstr "우린 끝이에요. 완전히요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_feud_end_r_MessageTextId"
+msgid "Suits me just fine."
+msgstr "저도 그게 좋아요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_feud_end_r_v2_MessageTextId"
+msgid "Gladly."
+msgstr "기꺼이요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_warm_MessageTextId"
+msgid "Aww, thank you. You're the best."
+msgstr "어머, 고마워요. 최고예요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_warm_v2_MessageTextId"
+msgid "You always know just what I need."
+msgstr "제가 뭐가 필요한지 항상 아시네요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_warm_v3_MessageTextId"
+msgid "That's so thoughtful. Thank you."
+msgstr "정말 세심하네요. 고마워요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_warm_v4_MessageTextId"
+msgid "You spoil me. I love it."
+msgstr "절 너무 챙겨 주시네요. 좋아요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_warm_v5_MessageTextId"
+msgid "This made my day. Thank you."
+msgstr "덕분에 하루가 행복해졌어요. 고마워요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_shy_MessageTextId"
+msgid "Oh! For me? Um, thank you."
+msgstr "어! 저한테요? 음, 고마워요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_shy_v2_MessageTextId"
+msgid "You didn't have to. But thank you."
+msgstr "안 그러셔도 되는데. 그래도 고마워요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_shy_v3_MessageTextId"
+msgid "I, uh, thank you. That's really nice."
+msgstr "저, 어, 고마워요. 정말 좋네요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_shy_v4_MessageTextId"
+msgid "Thanks. You caught me off guard."
+msgstr "고마워요. 갑자기라 놀랐어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_shy_v5_MessageTextId"
+msgid "That's sweet of you. Really."
+msgstr "다정하시네요. 정말로요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_cold_MessageTextId"
+msgid "Just leave it there."
+msgstr "그냥 거기 둬요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_cold_v2_MessageTextId"
+msgid "Fine. Thanks, I guess."
+msgstr "됐어요. 고맙긴 하네요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_cold_v3_MessageTextId"
+msgid "I didn't ask for this."
+msgstr "이런 거 부탁한 적 없어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_cold_v4_MessageTextId"
+msgid "Okay. You can go now."
+msgstr "네. 이제 가 봐도 돼요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_cold_v5_MessageTextId"
+msgid "Hm. Noted."
+msgstr "흠. 알겠어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_low_MessageTextId"
+msgid "Thanks. I needed that."
+msgstr "고마워요. 필요했어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_low_v2_MessageTextId"
+msgid "That helps a little. Thank you."
+msgstr "조금 낫네요. 고마워요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_low_v3_MessageTextId"
+msgid "Thanks. It's been a long day."
+msgstr "고마워요. 긴 하루였어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_low_v4_MessageTextId"
+msgid "You noticed? Thank you."
+msgstr "알아채셨어요? 고마워요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_low_v5_MessageTextId"
+msgid "Thank you. Really."
+msgstr "고마워요. 진심으로요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_plain_MessageTextId"
+msgid "Oh, thank you!"
+msgstr "아, 고마워요!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_plain_v2_MessageTextId"
+msgid "Thanks, that looks great."
+msgstr "고마워요, 맛있어 보여요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_plain_v3_MessageTextId"
+msgid "Perfect timing. Thanks!"
+msgstr "딱 좋은 타이밍이에요. 고마워요!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_plain_v4_MessageTextId"
+msgid "Ooh, nice. Thank you."
+msgstr "오, 좋다. 고마워요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_plain_v5_MessageTextId"
+msgid "Thanks, I appreciate it."
+msgstr "고마워요, 감사히 먹을게요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_admirer_MessageTextId"
+msgid "Who sent this? Come on, tell me!"
+msgstr "누가 보낸 거예요? 말해 줘요!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_admirer_v2_MessageTextId"
+msgid "A secret admirer? Now I'm curious."
+msgstr "비밀 팬이요? 궁금해지네요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_admirer_v3_MessageTextId"
+msgid "Someone's thinking of me? Who?"
+msgstr "누가 제 생각을 해요? 누구죠?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_admirer_v4_MessageTextId"
+msgid "You really won't say who? Hmm."
+msgstr "정말 누군지 안 알려 줘요? 흠."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_admirer_v5_MessageTextId"
+msgid "I bet I know who it is."
+msgstr "누군지 알 것 같아요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_warm_MessageTextId"
+msgid "That means a lot coming from you."
+msgstr "그 말을 들으니 정말 힘이 나요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_warm_v2_MessageTextId"
+msgid "You always make me smile."
+msgstr "항상 저를 웃게 해 주시네요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_warm_v3_MessageTextId"
+msgid "Aww. Right back at you."
+msgstr "어머. 저도 같은 마음이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_warm_v4_MessageTextId"
+msgid "You're too kind. Thank you."
+msgstr "너무 친절하세요. 고마워요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_warm_v5_MessageTextId"
+msgid "I'm lucky to have you around."
+msgstr "곁에 있어 줘서 다행이에요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_shy_MessageTextId"
+msgid "Oh. Um. Thank you."
+msgstr "아. 음. 고마워요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_shy_v2_MessageTextId"
+msgid "Stop it, you're making me blush."
+msgstr "그만해요, 얼굴 빨개지잖아요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_shy_v3_MessageTextId"
+msgid "You really think so?"
+msgstr "정말 그렇게 생각해요?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_shy_v4_MessageTextId"
+msgid "I don't know what to say. Thanks."
+msgstr "뭐라고 해야 할지 모르겠네요. 고마워요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_shy_v5_MessageTextId"
+msgid "That's really nice to hear."
+msgstr "그런 말 들으니 정말 좋네요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_cold_MessageTextId"
+msgid "Sure. Whatever."
+msgstr "네. 그러든가요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_cold_v2_MessageTextId"
+msgid "Save it."
+msgstr "됐어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_cold_v3_MessageTextId"
+msgid "Don't think that fixes anything."
+msgstr "그런다고 달라지는 건 없어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_cold_v4_MessageTextId"
+msgid "Mm-hm."
+msgstr "으흠."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_cold_v5_MessageTextId"
+msgid "Nice words. Doesn't change much."
+msgstr "말은 좋네요. 별로 달라지진 않지만."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_low_MessageTextId"
+msgid "Thanks. I needed to hear that."
+msgstr "고마워요. 그 말이 필요했어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_low_v2_MessageTextId"
+msgid "That helps. Really."
+msgstr "힘이 되네요. 정말로요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_low_v3_MessageTextId"
+msgid "You're sweet. Thank you."
+msgstr "다정하네요. 고마워요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_low_v4_MessageTextId"
+msgid "Thanks for noticing."
+msgstr "알아봐 줘서 고마워요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_low_v5_MessageTextId"
+msgid "I'll be okay. Thank you."
+msgstr "괜찮아질 거예요. 고마워요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_plain_MessageTextId"
+msgid "Thanks! That's nice of you."
+msgstr "고마워요! 친절하시네요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_plain_v2_MessageTextId"
+msgid "Ha, thank you."
+msgstr "하하, 고마워요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_plain_v3_MessageTextId"
+msgid "Aw, thanks."
+msgstr "어머, 고마워요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_plain_v4_MessageTextId"
+msgid "That's kind of you to say."
+msgstr "그렇게 말해 줘서 고마워요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_plain_v5_MessageTextId"
+msgid "Thank you, really."
+msgstr "정말 고마워요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_ans_MessageTextId"
+msgid "Nice to meet you too!"
+msgstr "저도 만나서 반가워요!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_ans_v2_MessageTextId"
+msgid "Glad to have you here."
+msgstr "와 주셔서 기뻐요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_ans_v3_MessageTextId"
+msgid "Hi! Make yourself at home."
+msgstr "안녕하세요! 편하게 지내요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_ans_v4_MessageTextId"
+msgid "Welcome aboard!"
+msgstr "잘 부탁해요!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_ans_v5_MessageTextId"
+msgid "Great to meet you."
+msgstr "만나서 정말 반가워요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_ans_MessageTextId"
+msgid "Welcome back!"
+msgstr "다시 온 걸 환영해요!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_ans_v2_MessageTextId"
+msgid "Good to have you back."
+msgstr "다시 와 줘서 좋아요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_ans_v3_MessageTextId"
+msgid "Look who's back!"
+msgstr "누가 돌아왔나 봐요!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_ans_v4_MessageTextId"
+msgid "We missed you around here."
+msgstr "다들 보고 싶어 했어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_ans_v5_MessageTextId"
+msgid "Back again? Great!"
+msgstr "또 왔네요? 좋아요!"

@@ -40,8 +40,9 @@
     "p01": "Dans **Gérer > Tâches**, activez ou désactivez chaque tâche pour chaque majordome : Cuisine, Boissons, Ménage, Lessive, Appeler à table, Réparations, Jardinage, Garde d'enfants et Interactions.",
     "p02": "Un majordome ignore toute tâche désactivée. Toutes les tâches sont activées par défaut.",
     "p03": "**Interactions** : un majordome sans occupation discute avec le foyer, les invités et les autres majordomes, et réconforte les Zois tristes. Réglez les détails dans **Paramètres > Interactions**.",
-    "p04": "## Tâches grisées ?",
-    "p05": "Les tâches habituelles sont désactivées tant que le majordome a un poste fixe."
+    "p04": "Interactions couvre aussi les visites du matin et du coucher, et les boissons et attentions sans demande : quelque chose de chaud par le froid, de frais par la chaleur, des goûters de saison et des attentions pour les fêtes.",
+    "p05": "## Tâches grisées ?",
+    "p06": "Les tâches habituelles sont désactivées tant que le majordome a un poste fixe."
   },
   "fixed_assignments": {
     "title": "Postes fixes",
@@ -123,7 +124,10 @@
     "p01": "Comme tout Zoi, les majordomes ont des besoins : repas à leur table du majordome, toilettes, douche et sommeil.",
     "p02": "Le coucher a lieu quand votre foyer dort (pas avant 22:00) et le réveil 2 heures avant le petit-déjeuner, suivi d'une douche et de la tenue de travail.",
     "p03": "Chaque carte de majordome affiche les jauges **Faim** et **Toilettes**, qui passent à l'orange à 50%. Le badge montre l'émotion actuelle du majordome.",
-    "p04": "Sans rien à faire, les majordomes se détendent dans leurs pièces ancrées : télé, livres, musique ou sport."
+    "p04": "Sans rien à faire, les majordomes se détendent dans leurs pièces ancrées : télé, livres, musique ou sport.",
+    "p05": "## Sentiments et drames",
+    "p06": "Les majordomes se souviennent de ce qu'ils ressentent pour chaque Zoi (voir **Gérer > Relations**). Les sentiments changent leurs discussions et peuvent devenir de petites histoires sur quelques jours.",
+    "p07": "Avec **Romance** activé, les majordomes peuvent flirter, tomber sous le charme et ressentir de la jalousie. **Majordomes méchants** permet disputes et insultes, et avec **Jusqu'au bout** une scène peut finir par une gifle. Avec **Démissionner si maltraités** activé, un majordome peut partir après une scène difficile, et un message t'en donne la raison. Les scènes n'ont lieu que si tout le monde est dans la même pièce."
   },
   "looks_and_outfits": {
     "title": "Apparence et tenues",
@@ -145,7 +149,8 @@
     "title": "Inventaire, compétences et relations",
     "p01": "Quand un majordome a des objets en poche, sa carte affiche **Inventaire**. **Récupérer** transfère les objets au Zoi que vous jouez, **Jeter** les supprime.",
     "p02": "**Gérer > Compétences** montre les compétences du majordome. Cuisine, Art du café et Préparation de boissons passent au niveau 10 avant d'être utilisées.",
-    "p03": "**Gérer > Relations** liste les relations du majordome. **Retirer** en efface une, **Tout oublier** les efface toutes."
+    "p03": "**Gérer > Relations** liste les relations du majordome. **Retirer** en efface une, **Tout oublier** les efface toutes.",
+    "p04": "Les sentiments apparaissent sur chaque carte : **→** est ce que le majordome ressent pour ce Zoi, **←** ce que ce Zoi ressent pour le majordome. Les points dorés indiquent l'intensité (de 1 à 3) et augmentent chaque fois que la situation se répète. Un sentiment dure le nombre de jours de jeu réglé dans **Paramètres > Toutes les sauvegardes** ; le coup de cœur, l'amour et la rivalité durent tant que le jeu affiche cette relation. Cliquez sur un sentiment pour l'effacer."
   },
   "troubleshooting": {
     "title": "Dépannage",

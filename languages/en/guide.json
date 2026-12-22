@@ -40,8 +40,9 @@
     "p01": "On **Manage > Duties**, switch each job on or off for each butler: Cooking, Bartending, Cleaning, Laundry, Call to meal, Repairs, Gardening, Babysitting and Interactions.",
     "p02": "A butler skips every duty that's off. All duties are on by default.",
     "p03": "**Interactions**: an idle butler chats with the household, guests and other butlers, and cheers up sad Zois. Fine-tune it in **Settings > Interactions**.",
-    "p04": "## Duties greyed out?",
-    "p05": "Regular duties are off while the butler has a fixed assignment."
+    "p04": "Interactions also covers morning and bedtime visits, and drinks and treats brought unasked: something warm in the cold, something cold in the heat, seasonal snacks and holiday treats.",
+    "p05": "## Duties greyed out?",
+    "p06": "Regular duties are off while the butler has a fixed assignment."
   },
   "fixed_assignments": {
     "title": "Fixed assignments",
@@ -123,7 +124,10 @@
     "p01": "Butlers have needs. They eat at their butler table, use the bathroom, shower and sleep.",
     "p02": "They go to bed when your household sleeps (not before 22:00) and wake up 2 hours before breakfast, then shower and dress for work.",
     "p03": "Each butler card shows **Hunger** and **Bathroom** gauges. They turn orange at 50%. The badge shows the butler's current emotion.",
-    "p04": "With nothing to do, butlers relax in their anchored rooms: TV, books, music or the gym."
+    "p04": "With nothing to do, butlers relax in their anchored rooms: TV, books, music or the gym.",
+    "p05": "## Feelings and drama",
+    "p06": "Butlers remember how they feel about each Zoi (see **Manage > Relationships**). Feelings shape their chats and can grow into small stories over a few days.",
+    "p07": "With **Romance** on, butlers can flirt, fall in love and get jealous. **Mean butlers** lets them argue and insult, and at **All the way** a scene can end in a slap. With **Quit when treated badly** on, a butler may walk out after a hard scene, and a message tells you why. Scenes only happen when everyone in them is in the same room."
   },
   "looks_and_outfits": {
     "title": "Looks and outfits",
@@ -145,7 +149,8 @@
     "title": "Inventory, skills and relationships",
     "p01": "A butler with items in their pocket shows **Inventory** on their card. **Retrieve** moves items to the Zoi you play, **Discard** deletes them.",
     "p02": "**Manage > Skills** shows the butler's skills. Cooking, Coffee Art and Beverage Craft are raised to level 10 before they're used.",
-    "p03": "**Manage > Relationships** lists the butler's relationships. **Remove** clears one, **Forget everyone** clears them all."
+    "p03": "**Manage > Relationships** lists the butler's relationships. **Remove** clears one, **Forget everyone** clears them all.",
+    "p04": "Feelings show on each card: **→** is what the butler feels toward that Zoi, **←** is what that Zoi feels toward the butler. The gold dots show how strong it is (1 to 3) and grow each time it happens again. A feeling lasts the number of game days set in **Settings > All saves**; crush, love and rivalry last as long as the game shows that relationship. Click a feeling to clear it."
   },
   "troubleshooting": {
     "title": "Troubleshooting",

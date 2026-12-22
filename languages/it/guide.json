@@ -40,8 +40,9 @@
     "p01": "In **Gestisci > Compiti** attiva o disattiva ogni compito per ogni maggiordomo: Cucina, Bartending, Pulizie, Bucato, Chiamare a tavola, Riparazioni, Giardinaggio, Babysitting e Interazioni.",
     "p02": "Un maggiordomo salta ogni compito disattivato. Tutti i compiti sono attivi di base.",
     "p03": "**Interazioni**: un maggiordomo senza nulla da fare chiacchiera con la famiglia, gli ospiti e gli altri maggiordomi, e tira su di morale gli Zoi tristi. Regola i dettagli in **Impostazioni > Interazioni**.",
-    "p04": "## Compiti in grigio?",
-    "p05": "I compiti normali sono disattivati mentre il maggiordomo ha un incarico fisso."
+    "p04": "Interazioni comprende anche le visite del mattino e della buonanotte, e bevande e coccole senza richiesta: qualcosa di caldo col freddo, di fresco col caldo, merende di stagione e coccole per le feste.",
+    "p05": "## Compiti in grigio?",
+    "p06": "I compiti normali sono disattivati mentre il maggiordomo ha un incarico fisso."
   },
   "fixed_assignments": {
     "title": "Incarichi fissi",
@@ -123,7 +124,10 @@
     "p01": "I maggiordomi hanno bisogni: mangiano al loro tavolo del maggiordomo, vanno in bagno, fanno la doccia e dormono.",
     "p02": "Vanno a letto quando la tua famiglia dorme (non prima delle 22:00) e si svegliano 2 ore prima della colazione, poi fanno la doccia e si vestono per il lavoro.",
     "p03": "Ogni carta di maggiordomo mostra gli indicatori **Fame** e **Bagno**, che diventano arancioni al 50%. Il badge mostra l'emozione attuale del maggiordomo.",
-    "p04": "Senza nulla da fare, i maggiordomi si rilassano nelle stanze con ancora: TV, libri, musica o palestra."
+    "p04": "Senza nulla da fare, i maggiordomi si rilassano nelle stanze con ancora: TV, libri, musica o palestra.",
+    "p05": "## Sentimenti e drammi",
+    "p06": "I maggiordomi ricordano cosa provano per ogni Zoi (vedi **Gestisci > Relazioni**). I sentimenti cambiano le loro chiacchiere e possono diventare piccole storie di qualche giorno.",
+    "p07": "Con **Romanticismo** attivo, i maggiordomi possono flirtare, perdere la testa per qualcuno e provare gelosia. **Maggiordomi cattivi** permette litigi e insulti, e con **Fino in fondo** una scena può finire con uno schiaffo. Con **Licenziarsi se maltrattati** attivo, un maggiordomo può andarsene dopo una scena dura, e un messaggio ti dice il motivo. Le scene avvengono solo quando tutte le persone coinvolte sono nella stessa stanza."
   },
   "looks_and_outfits": {
     "title": "Aspetto e abiti",
@@ -145,7 +149,8 @@
     "title": "Inventario, abilità e relazioni",
     "p01": "Se un maggiordomo ha oggetti in tasca, la sua carta mostra **Inventario**. **Ritira** sposta gli oggetti allo Zoi che controlli, **Scarta** li elimina.",
     "p02": "**Gestisci > Abilità** mostra le abilità del maggiordomo. Cucina, Arte del caffè e Preparazione di bevande salgono al livello 10 prima dell'uso.",
-    "p03": "**Gestisci > Relazioni** elenca le relazioni del maggiordomo. **Rimuovi** ne cancella una, **Dimentica tutti** le cancella tutte."
+    "p03": "**Gestisci > Relazioni** elenca le relazioni del maggiordomo. **Rimuovi** ne cancella una, **Dimentica tutti** le cancella tutte.",
+    "p04": "I sentimenti compaiono su ogni scheda: **→** è ciò che il maggiordomo prova per quel Zoi, **←** ciò che quel Zoi prova per il maggiordomo. I punti dorati mostrano l'intensità (da 1 a 3) e aumentano ogni volta che la cosa si ripete. Un sentimento dura i giorni di gioco impostati in **Impostazioni > Tutti i salvataggi**; cotta, amore e rivalità durano finché il gioco mostra quella relazione. Clicca su un sentimento per cancellarlo."
   },
   "troubleshooting": {
     "title": "Risoluzione dei problemi",

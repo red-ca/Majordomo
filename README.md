@@ -34,7 +34,7 @@ Each language has its own folder with the same files. Pick yours:
 |---|---|
 | `ui.json` | The app: buttons, labels, messages. One line per text, `"key": "text"`. |
 | `guide.json` | The in-game Guide. Each topic has a `title` and numbered paragraphs (`p01`, `p02`, ...). |
-| `game_strings.po` | The names of the actions the mod adds to the game's own menus (for example "Butler Table: Assign / Unassign"). |
+| `game_strings.po` | The texts the game itself shows: the names of the actions the mod adds to the game's menus (for example "Butler Table: Assign / Unassign") and the lines butlers and Zois say in speech bubbles. |
 
 The `en` folder also has `ui_notes.json`: it says where each group of keys shows up in the app and adds notes for tricky texts.
 
@@ -43,21 +43,21 @@ The `en` folder also has `ui_notes.json`: it says where each group of keys shows
 <!-- status:start -->
 | Language | Folder | Interface | Guide | Game menus | Review |
 |---|---|---|---|---|---|
-| English (English) | [`languages/en`](languages/en) | 356 / 356 | 135 / 135 | 53 / 53 | source |
-| 한국어 (Korean) | [`languages/ko`](languages/ko) | 356 / 356 | 135 / 135 | 53 / 53 | AI translated, native review wanted |
-| 简体中文 (Chinese (Simplified)) | [`languages/zh-CN`](languages/zh-CN) | 356 / 356 | 135 / 135 | 53 / 53 | AI translated, native review wanted |
-| 繁體中文 (Chinese (Traditional)) | [`languages/zh-TW`](languages/zh-TW) | 356 / 356 | 135 / 135 | 53 / 53 | AI translated, native review wanted |
-| 日本語 (Japanese) | [`languages/ja`](languages/ja) | 356 / 356 | 135 / 135 | 53 / 53 | AI translated, native review wanted |
-| Русский (Russian) | [`languages/ru`](languages/ru) | 356 / 356 | 135 / 135 | 53 / 53 | AI translated, native review wanted |
-| Español (Spanish) | [`languages/es`](languages/es) | 356 / 356 | 135 / 135 | 53 / 53 | AI translated, native review wanted |
-| Português (Brasil) (Portuguese (Brazil)) | [`languages/pt-BR`](languages/pt-BR) | 356 / 356 | 135 / 135 | 53 / 53 | AI translated, native review wanted |
-| Português (Portugal) (Portuguese (Portugal)) | [`languages/pt-PT`](languages/pt-PT) | 356 / 356 | 135 / 135 | 53 / 53 | AI translated, native review wanted |
-| Deutsch (German) | [`languages/de`](languages/de) | 356 / 356 | 135 / 135 | 53 / 53 | AI translated, native review wanted |
-| Français (French) | [`languages/fr`](languages/fr) | 356 / 356 | 135 / 135 | 53 / 53 | AI translated, native review wanted |
-| Italiano (Italian) | [`languages/it`](languages/it) | 356 / 356 | 135 / 135 | 53 / 53 | AI translated, native review wanted |
-| Polski (Polish) | [`languages/pl`](languages/pl) | 356 / 356 | 135 / 135 | 53 / 53 | AI translated, native review wanted |
-| Türkçe (Turkish) | [`languages/tr`](languages/tr) | 356 / 356 | 135 / 135 | 53 / 53 | AI translated, native review wanted |
-| Nederlands (Dutch) | [`languages/nl`](languages/nl) | 356 / 356 | 135 / 135 | 53 / 53 | AI translated, native review wanted |
+| English (English) | [`languages/en`](languages/en) | 388 / 388 | 140 / 140 | 577 / 577 | source |
+| 한국어 (Korean) | [`languages/ko`](languages/ko) | 388 / 388 | 140 / 140 | 577 / 577 | AI translated, native review wanted |
+| 简体中文 (Chinese (Simplified)) | [`languages/zh-CN`](languages/zh-CN) | 388 / 388 | 140 / 140 | 577 / 577 | AI translated, native review wanted |
+| 繁體中文 (Chinese (Traditional)) | [`languages/zh-TW`](languages/zh-TW) | 388 / 388 | 140 / 140 | 577 / 577 | AI translated, native review wanted |
+| 日本語 (Japanese) | [`languages/ja`](languages/ja) | 388 / 388 | 140 / 140 | 577 / 577 | AI translated, native review wanted |
+| Русский (Russian) | [`languages/ru`](languages/ru) | 388 / 388 | 140 / 140 | 577 / 577 | AI translated, native review wanted |
+| Español (Spanish) | [`languages/es`](languages/es) | 388 / 388 | 140 / 140 | 577 / 577 | AI translated, native review wanted |
+| Português (Brasil) (Portuguese (Brazil)) | [`languages/pt-BR`](languages/pt-BR) | 388 / 388 | 140 / 140 | 577 / 577 | AI translated, native review wanted |
+| Português (Portugal) (Portuguese (Portugal)) | [`languages/pt-PT`](languages/pt-PT) | 388 / 388 | 140 / 140 | 577 / 577 | AI translated, native review wanted |
+| Deutsch (German) | [`languages/de`](languages/de) | 388 / 388 | 140 / 140 | 577 / 577 | AI translated, native review wanted |
+| Français (French) | [`languages/fr`](languages/fr) | 388 / 388 | 140 / 140 | 577 / 577 | AI translated, native review wanted |
+| Italiano (Italian) | [`languages/it`](languages/it) | 388 / 388 | 140 / 140 | 577 / 577 | AI translated, native review wanted |
+| Polski (Polish) | [`languages/pl`](languages/pl) | 388 / 388 | 140 / 140 | 577 / 577 | AI translated, native review wanted |
+| Türkçe (Turkish) | [`languages/tr`](languages/tr) | 388 / 388 | 140 / 140 | 577 / 577 | AI translated, native review wanted |
+| Nederlands (Dutch) | [`languages/nl`](languages/nl) | 388 / 388 | 140 / 140 | 577 / 577 | AI translated, native review wanted |
 <!-- status:end -->
 
 The translations are **AI assisted** and have not been reviewed by native speakers yet. Corrections are very welcome. "x / y" is how many texts exist in the language out of the English total; the app shows English for any text that is missing.
