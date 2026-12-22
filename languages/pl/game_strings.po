@@ -2313,3 +2313,1119 @@ msgstr "Brakowało nam ciebie."
 msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_ans_v5_MessageTextId"
 msgid "Back again? Great!"
 msgstr "Znowu tutaj? Super!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_group_MessageTextId"
+msgid "Hello, everyone! It's a pleasure to meet you all."
+msgstr "Dzień dobry wszystkim! Miło was poznać."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_group_v2_MessageTextId"
+msgid "Nice to meet you all! I'll be working here from now on."
+msgstr "Miło was poznać! Od teraz tu pracuję."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_group_v3_MessageTextId"
+msgid "Hi, everyone! I'll be looking after the house."
+msgstr "Cześć wszystkim! Zajmę się domem."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_group_v4_MessageTextId"
+msgid "Nice to meet you all. Just call me if you need anything."
+msgstr "Miło was poznać. Wołajcie, jeśli coś trzeba."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_group_v5_MessageTextId"
+msgid "Hello, all! I'm looking forward to working for you."
+msgstr "Cześć wszystkim! Nie mogę się doczekać pracy u was."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_group_MessageTextId"
+msgid "Good to see you all again! I'll be working here from now on."
+msgstr "Miło was znowu widzieć! Od teraz tu pracuję."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_group_v2_MessageTextId"
+msgid "Hello again, everyone! It's nice to be back."
+msgstr "Cześć wszystkim, znowu! Dobrze tu wrócić."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_group_v3_MessageTextId"
+msgid "Look at all of you! It's good to see you again."
+msgstr "Cała rodzina w komplecie! Miło was znowu widzieć."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_group_v4_MessageTextId"
+msgid "Hi, everyone! Back to work with you all."
+msgstr "Cześć wszystkim! Z powrotem do pracy z wami."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_group_v5_MessageTextId"
+msgid "Hello again, all! I've missed this house."
+msgstr "Cześć wszystkim, znowu! Brakowało mi tego domu."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_flirt_1_MessageTextId"
+msgid "Did you see who was flirting earlier? Scandalous."
+msgstr "Wiesz, kto wcześniej flirtował? Skandal."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_flirt_2_MessageTextId"
+msgid "You won't believe who I caught flirting today."
+msgstr "Nie uwierzysz, kto dziś flirtował na moich oczach."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_flirt_3_MessageTextId"
+msgid "Someone in this house isn't as faithful as they look."
+msgstr "Ktoś w tym domu nie jest tak wierny, jak się wydaje."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_flirt_4_MessageTextId"
+msgid "Between us, there's a little romance going on behind someone's back."
+msgstr "Między nami, ktoś ma romans za czyimiś plecami."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_affair_1_MessageTextId"
+msgid "I know a secret. Two people here are closer than they should be."
+msgstr "Znam pewien sekret. Dwie osoby tutaj są sobie zbyt bliskie."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_affair_2_MessageTextId"
+msgid "Keep this quiet, but someone's having an affair."
+msgstr "Nikomu ani słowa, ale ktoś ma romans."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_affair_3_MessageTextId"
+msgid "I saw something I wasn't supposed to see."
+msgstr "Coś mi wpadło w oko, a nie powinno."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_rivals_1_MessageTextId"
+msgid "Those two nearly came to blows over the same Zoi."
+msgstr "Tych dwoje prawie się pobiło o tego samego Zoi."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_rivals_2_MessageTextId"
+msgid "The rivalry in this house is getting serious."
+msgstr "Rywalizacja w tym domu robi się poważna."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_rivals_3_MessageTextId"
+msgid "Have you seen how they glare at each other?"
+msgstr "Zauważasz, jak na siebie patrzą?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_feud_1_MessageTextId"
+msgid "Those two aren't speaking anymore. It's a real feud."
+msgstr "Ci dwoje już ze sobą nie rozmawiają. Prawdziwa waśń."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_feud_2_MessageTextId"
+msgid "I've never seen a grudge last this long."
+msgstr "Tak długiej urazy jeszcze tu nie było."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_feud_3_MessageTextId"
+msgid "Stay out of their way, they're at war."
+msgstr "Trzymaj się od nich z daleka, mają wojnę."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_breakup_1_MessageTextId"
+msgid "Did you hear? They broke up."
+msgstr "Wiesz co? To już rozstanie."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_breakup_2_MessageTextId"
+msgid "It's over between those two."
+msgstr "Między nimi koniec."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_breakup_3_MessageTextId"
+msgid "Another heart broken in this house."
+msgstr "Kolejne złamane serce w tym domu."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_makeup_1_MessageTextId"
+msgid "Good news, those two finally made up."
+msgstr "Dobre wieści, tych dwoje wreszcie się pogodziło."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_makeup_2_MessageTextId"
+msgid "They hugged it out. About time."
+msgstr "Jeden uścisk i po sprawie. Najwyższy czas."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_makeup_3_MessageTextId"
+msgid "Peace at last between those two."
+msgstr "Wreszcie pokój między tą dwójką."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_confess_1_MessageTextId"
+msgid "Someone finally confessed their feelings!"
+msgstr "Ktoś wreszcie wyznał swoje uczucia!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_confess_2_MessageTextId"
+msgid "You'll never guess who confessed today."
+msgstr "Nigdy nie zgadniesz, kto dziś wyznał miłość."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_confess_3_MessageTextId"
+msgid "Love is in the air. Someone spoke up at last."
+msgstr "Miłość wisi w powietrzu. Ktoś wreszcie się odezwał."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_quit_1_MessageTextId"
+msgid "Did you hear someone quit? After all that drama."
+msgstr "Wiesz, że ktoś odszedł? Po całym tym dramacie."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_quit_2_MessageTextId"
+msgid "One of us walked out today."
+msgstr "Dziś ktoś z nas odszedł."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_quit_3_MessageTextId"
+msgid "The staff is one short now. What a mess."
+msgstr "Teraz brakuje jednej osoby. Co za bałagan."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_fight_1_MessageTextId"
+msgid "There was a real fight earlier. Shocking."
+msgstr "Wcześniej była prawdziwa bójka. Szok."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_fight_2_MessageTextId"
+msgid "Someone got slapped today. Can you believe it?"
+msgstr "Ktoś dziś dostał w twarz. Uwierzysz?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_fight_3_MessageTextId"
+msgid "Things got heated earlier. I saw it all."
+msgstr "Wcześniej było gorąco. Wszystko działo się na moich oczach."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_r_MessageTextId"
+msgid "No way! Tell me everything."
+msgstr "Niemożliwe! Opowiadaj wszystko."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_r_v2_MessageTextId"
+msgid "I knew it!"
+msgstr "Od razu było to widać!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_r_v3_MessageTextId"
+msgid "Really? I had no idea."
+msgstr "Serio? Pierwsze słyszę."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_r_v4_MessageTextId"
+msgid "Shh, not so loud."
+msgstr "Ćśś, nie tak głośno."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_r_v5_MessageTextId"
+msgid "That explains a lot."
+msgstr "To wiele wyjaśnia."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gossip_r_v6_MessageTextId"
+msgid "This house is better than television."
+msgstr "Ten dom jest lepszy niż serial."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_bday_toast_MessageTextId"
+msgid "Happy birthday! Here's to another wonderful year."
+msgstr "Wszystkiego najlepszego! Za kolejny wspaniały rok."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_bday_toast_v2_MessageTextId"
+msgid "A toast to you on your special day!"
+msgstr "Toast za ciebie w ten wyjątkowy dzień!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_bday_toast_v3_MessageTextId"
+msgid "Happy birthday! The whole staff wishes you the best."
+msgstr "Wszystkiego najlepszego! Cały personel życzy ci wszystkiego dobrego."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_bday_toast_v4_MessageTextId"
+msgid "Cheers to you! May this year be the best one yet."
+msgstr "Na zdrowie! Niech ten rok będzie najlepszy."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_bday_ans_MessageTextId"
+msgid "Thank you! That means a lot."
+msgstr "Dziękuję! To wiele dla mnie znaczy."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_bday_ans_v2_MessageTextId"
+msgid "You remembered! Thank you."
+msgstr "Pamiętasz! Dziękuję."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_bday_ans_v3_MessageTextId"
+msgid "Aw, thanks. What a lovely surprise."
+msgstr "Och, dziękuję. Co za miła niespodzianka."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_bday_ans_v4_MessageTextId"
+msgid "Thank you, this made my day."
+msgstr "Dziękuję, to najlepsza chwila dnia."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_bday_wish_MessageTextId"
+msgid "Happy birthday!"
+msgstr "Wszystkiego najlepszego!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_bday_wish_v2_MessageTextId"
+msgid "Happy birthday! Make a wish!"
+msgstr "Wszystkiego najlepszego! Pomyśl życzenie!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_bday_wish_v3_MessageTextId"
+msgid "Cheers to you!"
+msgstr "Na zdrowie!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_MessageTextId"
+msgid "You don't look well. Let me take care of you."
+msgstr "Nie wyglądasz najlepiej. Pozwól, że się tobą zajmę."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_v2_MessageTextId"
+msgid "Rest up, I'll bring you something warm."
+msgstr "Odpoczywaj, przyniosę ci coś ciepłego."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_v3_MessageTextId"
+msgid "You sound awful. Some soup is on its way."
+msgstr "Ten głos brzmi okropnie. Zupa już jest w drodze."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_v4_MessageTextId"
+msgid "Take it easy today. I've got everything covered."
+msgstr "Dziś odpoczywaj. Zajmę się wszystkim."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_ans_MessageTextId"
+msgid "Thanks, that's really kind."
+msgstr "Dziękuję, to bardzo miłe."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_ans_v2_MessageTextId"
+msgid "I feel terrible. Thank you."
+msgstr "Czuję się okropnie. Dziękuję."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_ans_v3_MessageTextId"
+msgid "Soup sounds perfect right now."
+msgstr "Zupa to teraz idealna rzecz."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sad_MessageTextId"
+msgid "Hey, I'm here if you want to talk."
+msgstr "Hej, jestem tutaj, jeśli chcesz pogadać."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sad_v2_MessageTextId"
+msgid "Rough day? Let me make you something warm."
+msgstr "Ciężki dzień? Zrobię ci coś ciepłego."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sad_v3_MessageTextId"
+msgid "Whatever it is, it'll get better. You'll see."
+msgstr "Cokolwiek to jest, będzie lepiej. Zobaczysz."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sad_v4_MessageTextId"
+msgid "Come here. Things will look brighter soon."
+msgstr "Chodź tutaj. Wkrótce wszystko będzie wyglądać lepiej."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sad_ans_MessageTextId"
+msgid "Thanks. I needed that."
+msgstr "Dziękuję. Tego było trzeba."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sad_ans_v2_MessageTextId"
+msgid "That helps, really."
+msgstr "To naprawdę pomaga."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sad_ans_v3_MessageTextId"
+msgid "You always know what to say."
+msgstr "Zawsze wiesz, co powiedzieć."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_birthday_MessageTextId"
+msgid "Happy birthday! I saved you a slice of cake."
+msgstr "Wszystkiego najlepszego! Kawałek tortu dla ciebie."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_birthday_v2_MessageTextId"
+msgid "A birthday slice, just for you."
+msgstr "Kawałek urodzinowego tortu, tylko dla ciebie."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_birthday_v3_MessageTextId"
+msgid "No birthday without cake. Enjoy!"
+msgstr "Nie ma urodzin bez tortu. Smacznego!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_sick_MessageTextId"
+msgid "Some warm soup to help you feel better."
+msgstr "Ciepła zupa, żeby było ci lepiej."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_sick_v2_MessageTextId"
+msgid "Here, soup. Eat it while it's hot."
+msgstr "Proszę, zupa. Jedz, póki gorąca."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_sick_v3_MessageTextId"
+msgid "This should help you get your strength back."
+msgstr "To pomoże ci odzyskać siły."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kid_story_MessageTextId"
+msgid "Once upon a time, a little dragon was afraid of the dark. Then it found the stars."
+msgstr "W pewnej bajce mały smok boi się ciemności, aż odnajduje gwiazdy."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kid_story_v2_MessageTextId"
+msgid "Story time! There once was a brave knight who only wanted a nap."
+msgstr "Czas na bajkę! W dalekim królestwie dzielny rycerz marzy tylko o drzemce."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kid_story_v3_MessageTextId"
+msgid "Long ago, a tiny mouse built a castle out of cheese."
+msgstr "Dawno, dawno temu malutka myszka buduje zamek z sera."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kid_story_v4_MessageTextId"
+msgid "Once there was a cat who sailed the seas looking for the biggest fish."
+msgstr "W pewnej bajce kot żegluje po morzach i szuka największej ryby."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kid_story_v5_MessageTextId"
+msgid "Close your eyes. Far away, a little cloud wants to become a pillow."
+msgstr "Zamknij oczy. Daleko stąd mała chmurka chce zostać poduszką."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kid_story_ans_MessageTextId"
+msgid "One more story, please!"
+msgstr "Jeszcze jedną bajkę, proszę!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kid_story_ans_v2_MessageTextId"
+msgid "And then what happened?"
+msgstr "I co było dalej?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kid_story_ans_v3_MessageTextId"
+msgid "That's my favorite."
+msgstr "To moja ulubiona."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kid_homework_MessageTextId"
+msgid "Homework first, then play."
+msgstr "Najpierw lekcje, potem zabawa."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kid_homework_v2_MessageTextId"
+msgid "How's the homework going? Need a hand?"
+msgstr "Jak idą lekcje? Pomóc ci?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kid_homework_v3_MessageTextId"
+msgid "Books out, please. It's homework time."
+msgstr "Wyciągaj książki. Czas na lekcje."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kid_homework_v4_MessageTextId"
+msgid "Homework now, and the evening is all yours."
+msgstr "Zrób lekcje, a cały wieczór jest twój."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kid_homework_ans_MessageTextId"
+msgid "Five more minutes!"
+msgstr "Jeszcze pięć minutek!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kid_homework_ans_v2_MessageTextId"
+msgid "Okay, okay. I'm going."
+msgstr "Dobra, dobra. Już idę."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kid_homework_ans_v3_MessageTextId"
+msgid "But it's so boring!"
+msgstr "Ale to takie nudne!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kid_homework_ans_v4_MessageTextId"
+msgid "Fine. Can you check it after?"
+msgstr "No dobrze. Sprawdzisz potem?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_kidtreat_MessageTextId"
+msgid "Shh, this one's just between us."
+msgstr "Ćśś, to zostaje między nami."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_kidtreat_v2_MessageTextId"
+msgid "A little something. Don't tell anyone."
+msgstr "Mały smakołyk. Nikomu nie mów."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_kidtreat_v3_MessageTextId"
+msgid "Our secret, okay? Enjoy."
+msgstr "To nasz sekret, dobrze? Smacznego."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_greet_m_MessageTextId"
+msgid "Good morning! Everything's already ready for you."
+msgstr "Dzień dobry! Wszystko już na ciebie czeka."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_greet_n_MessageTextId"
+msgid "Sleep well. I'll keep an eye on everything tonight."
+msgstr "Śpij dobrze. Tej nocy wszystkiego dopilnuję."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_treat_MessageTextId"
+msgid "Made with care, just for you."
+msgstr "Zrobione z troską, specjalnie dla ciebie."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_kind_MessageTextId"
+msgid "If you ever need anything, I'm right here."
+msgstr "Jeśli czegoś potrzebujesz, jestem obok."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_gossip_MessageTextId"
+msgid "I don't like spreading stories, but something has me a little worried."
+msgstr "Nie lubię plotek, ale coś mnie trochę martwi."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_drama_MessageTextId"
+msgid "Please, let's all calm down and talk about this."
+msgstr "Proszę, uspokójmy się wszyscy i porozmawiajmy."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_job_MessageTextId"
+msgid "There, everything's clean and cozy again."
+msgstr "Proszę, znów jest czysto i przytulnie."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_greet_m_MessageTextId"
+msgid "Good morning! You're looking wonderful today."
+msgstr "Dzień dobry! Wyglądasz dziś cudownie."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_greet_n_MessageTextId"
+msgid "Sweet dreams. Try not to dream about me."
+msgstr "Słodkich snów. Postaraj się mi nie śnić."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_treat_MessageTextId"
+msgid "A little something sweet, from me to you."
+msgstr "Coś słodkiego, ode mnie dla ciebie."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_kind_MessageTextId"
+msgid "You always make this house brighter."
+msgstr "Dzięki tobie ten dom zawsze jest jaśniejszy."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_gossip_MessageTextId"
+msgid "Hearts are fluttering in this house. Want to hear whose?"
+msgstr "W tym domu ktoś ma motyle w brzuchu. Chcesz wiedzieć kto?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_drama_MessageTextId"
+msgid "Love makes people do the craziest things."
+msgstr "Miłość popycha ludzi do największych szaleństw."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_job_MessageTextId"
+msgid "All done, and not a hair out of place."
+msgstr "Gotowe, i żaden włos nie jest nie na miejscu."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_greet_m_MessageTextId"
+msgid "Morning! Big day today, I can feel it!"
+msgstr "Dzień dobry! Czuję, że to będzie wielki dzień!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_greet_n_MessageTextId"
+msgid "Good night! Tomorrow we catch up on everything, okay?"
+msgstr "Dobranoc! Jutro wszystko sobie opowiemy, dobrze?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_treat_MessageTextId"
+msgid "Here you go! Tell me everything while you enjoy it."
+msgstr "Proszę! Opowiadaj wszystko, kiedy jesz."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_kind_MessageTextId"
+msgid "Talking with you is the best part of my day."
+msgstr "Rozmowa z tobą to najlepsza część mojego dnia."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_gossip_MessageTextId"
+msgid "Okay, you have to hear this. Everyone's talking about it."
+msgstr "Musisz to usłyszeć. Wszyscy o tym mówią."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_drama_MessageTextId"
+msgid "Wow, this is better than any party!"
+msgstr "Wow, to lepsze niż każda impreza!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_job_MessageTextId"
+msgid "Done! Now, who wants to chat?"
+msgstr "Gotowe! No to kto chce pogadać?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_greet_m_MessageTextId"
+msgid "Good morning. The schedule is set and the house is in order."
+msgstr "Dzień dobry. Plan ustalony, a w domu porządek."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_greet_n_MessageTextId"
+msgid "Good night. Lights out at a sensible hour, please."
+msgstr "Dobranoc. Proszę zgasić światło o rozsądnej porze."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_treat_MessageTextId"
+msgid "Prepared properly, as it should be."
+msgstr "Przygotowane porządnie, jak należy."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_kind_MessageTextId"
+msgid "I don't say this often, but well done."
+msgstr "Nie mówię tego często, ale dobra robota."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_gossip_MessageTextId"
+msgid "I'm not one for gossip, but some rules are being broken here."
+msgstr "Nie plotkuję, ale ktoś tu łamie zasady."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_drama_MessageTextId"
+msgid "This behavior is completely unacceptable."
+msgstr "Takie zachowanie jest zupełnie niedopuszczalne."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_job_MessageTextId"
+msgid "Done properly. Nothing less will do."
+msgstr "Zrobione porządnie. Inaczej się nie da."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_greet_m_MessageTextId"
+msgid "Good morning. I have a feeling today will be interesting."
+msgstr "Dzień dobry. Mam przeczucie, że dzisiaj będzie ciekawie."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_greet_n_MessageTextId"
+msgid "Good night. Don't worry, I'll be watching."
+msgstr "Dobranoc. Spokojnie, mam wszystko na oku."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_treat_MessageTextId"
+msgid "Enjoy it. Don't ask what I want in return."
+msgstr "Smacznego. Nie pytaj, czego chcę w zamian."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_kind_MessageTextId"
+msgid "You're on my good side. Let's keep it that way."
+msgstr "Jesteś po mojej stronie. Niech tak zostanie."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_gossip_MessageTextId"
+msgid "Oh, I have the juiciest story. You'll love this."
+msgstr "Och, mam najsoczystszą historię. Spodoba ci się."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_drama_MessageTextId"
+msgid "Oh, this is going to be fun to watch."
+msgstr "Och, to będzie ciekawe widowisko."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_job_MessageTextId"
+msgid "Done. Not that anyone noticed."
+msgstr "Gotowe. Nie żeby ktoś to zauważał."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_greet_m_MessageTextId"
+msgid "Morning. It's quiet. I like it that way."
+msgstr "Dzień dobry. Cisza. Tak lubię."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_greet_n_MessageTextId"
+msgid "Good night. Enjoy the quiet."
+msgstr "Dobranoc. Ciesz się ciszą."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_treat_MessageTextId"
+msgid "Here. I thought you might want this."
+msgstr "Proszę. To ci się pewnie przyda."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_kind_MessageTextId"
+msgid "I don't talk much, but it's good to have you here."
+msgstr "Nie mówię dużo, ale dobrze, że tu jesteś."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_gossip_MessageTextId"
+msgid "I notice things. And I noticed something."
+msgstr "Zauważam różne rzeczy. I coś zauważam teraz."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_drama_MessageTextId"
+msgid "I'd rather stay out of this."
+msgstr "Wolę się w to nie mieszać."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_job_MessageTextId"
+msgid "Done. Quietly, the way I like it."
+msgstr "Gotowe. Po cichu, tak jak lubię."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_greet_m_MessageTextId"
+msgid "Good morning! The light today is just beautiful."
+msgstr "Dzień dobry! Światło jest dziś przepiękne."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_greet_n_MessageTextId"
+msgid "Good night. May your dreams be full of stars."
+msgstr "Dobranoc. Niech twoje sny będą pełne gwiazd."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_treat_MessageTextId"
+msgid "I made this with a little bit of magic."
+msgstr "Jest w tym odrobina magii."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_kind_MessageTextId"
+msgid "You remind me why the world is wonderful."
+msgstr "Przypominasz mi, jak cudowny jest świat."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_gossip_MessageTextId"
+msgid "I heard a story today, like something out of a novel."
+msgstr "Dziś opowiedziano mi historię jak z powieści."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_drama_MessageTextId"
+msgid "Why can't everyone just get along? It breaks my heart."
+msgstr "Dlaczego nie możemy się wszyscy dogadać? Serce mi pęka."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_job_MessageTextId"
+msgid "Done. Every corner tells a little story now."
+msgstr "Gotowe. Teraz każdy kąt opowiada małą historię."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_greet_m_MessageTextId"
+msgid "Good morning! Full list today, and I'm already ahead."
+msgstr "Dzień dobry! Pełna lista na dziś, a praca już idzie przed czasem."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_greet_n_MessageTextId"
+msgid "Good night. Tomorrow we do even better."
+msgstr "Dobranoc. Jutro zrobimy to jeszcze lepiej."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_treat_MessageTextId"
+msgid "Ready in record time. Enjoy!"
+msgstr "Gotowe w rekordowym czasie. Smacznego!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_kind_MessageTextId"
+msgid "Keep it up. You're doing great."
+msgstr "Tak trzymaj. Świetnie ci idzie."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_gossip_MessageTextId"
+msgid "Quick update while I'm on a break: big news."
+msgstr "Szybka wiadomość w przerwie: wielkie nowiny."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_drama_MessageTextId"
+msgid "No time for this drama, but here we are."
+msgstr "Nie ma czasu na ten dramat, a jednak jesteśmy tutaj."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_job_MessageTextId"
+msgid "Done, and ahead of schedule."
+msgstr "Gotowe, i przed czasem."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_greet_m_MessageTextId"
+msgid "Morning. Is it really morning already?"
+msgstr "Dzień dobry. Czy to naprawdę już rano?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_greet_n_MessageTextId"
+msgid "Night! Finally, time to rest."
+msgstr "Dobranoc! Wreszcie czas na odpoczynek."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_treat_MessageTextId"
+msgid "Here you go. I took the scenic route."
+msgstr "Proszę. Droga była widokowa."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_kind_MessageTextId"
+msgid "You're the best. Seriously, the best."
+msgstr "Jesteś super. Serio, super."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_gossip_MessageTextId"
+msgid "Want to hear something? It beats working."
+msgstr "Chcesz coś usłyszeć? Lepsze to niż praca."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_drama_MessageTextId"
+msgid "Ugh, this is way too much effort."
+msgstr "Uch, to o wiele za dużo wysiłku."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_job_MessageTextId"
+msgid "Done. Mostly. Good enough, right?"
+msgstr "Gotowe. Prawie. Wystarczy, prawda?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_b_warm_MessageTextId"
+msgid "Breakfast is ready, sweetie!"
+msgstr "Śniadanie gotowe, skarbie!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_b_cheer_MessageTextId"
+msgid "Breakfast time, buddy! Come and get it!"
+msgstr "Czas na śniadanie, maluchu! Chodź szybko!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_b_strict_MessageTextId"
+msgid "Breakfast is ready. Wash your hands first, please."
+msgstr "Śniadanie gotowe. Najpierw umyj ręce, proszę."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_b_formal_m_MessageTextId"
+msgid "Breakfast is served, young master."
+msgstr "Śniadanie podane, paniczu."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_b_formal_f_MessageTextId"
+msgid "Breakfast is served, young miss."
+msgstr "Śniadanie podane, panienko."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_b_formal_n_MessageTextId"
+msgid "Breakfast is served, little one."
+msgstr "Śniadanie podane, drogie dziecko."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_l_warm_MessageTextId"
+msgid "Lunch is ready, sweetie!"
+msgstr "Obiad gotowy, skarbie!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_l_cheer_MessageTextId"
+msgid "Lunchtime, champ! Let's eat!"
+msgstr "Pora obiadu, maluchu! Jemy!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_l_strict_MessageTextId"
+msgid "Lunch is on the table. Come and sit down, please."
+msgstr "Obiad na stole. Chodź usiąść, proszę."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_l_formal_m_MessageTextId"
+msgid "Lunch is served, young master."
+msgstr "Obiad podany, paniczu."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_l_formal_f_MessageTextId"
+msgid "Lunch is served, young miss."
+msgstr "Obiad podany, panienko."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_l_formal_n_MessageTextId"
+msgid "Lunch is served, little one."
+msgstr "Obiad podany, drogie dziecko."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_d_warm_MessageTextId"
+msgid "Dinner's ready, sweetie!"
+msgstr "Kolacja gotowa, skarbie!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_d_cheer_MessageTextId"
+msgid "Dinnertime, buddy! Hope you're hungry!"
+msgstr "Czas na kolację, maluchu! Głodny brzuszek?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_d_strict_MessageTextId"
+msgid "Dinner is ready. Toys away, and come to the table."
+msgstr "Kolacja gotowa. Odłóż zabawki i chodź do stołu."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_d_formal_m_MessageTextId"
+msgid "Dinner is served, young master."
+msgstr "Kolacja podana, paniczu."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_d_formal_f_MessageTextId"
+msgid "Dinner is served, young miss."
+msgstr "Kolacja podana, panienko."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_d_formal_n_MessageTextId"
+msgid "Dinner is served, little one."
+msgstr "Kolacja podana, drogie dziecko."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gm_warm_MessageTextId"
+msgid "Good morning, sweetie! Did you sleep well?"
+msgstr "Dzień dobry, skarbie! Dobrze się spało?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gm_cheer_MessageTextId"
+msgid "Morning, champ! Ready for a fun day?"
+msgstr "Dzień dobry, maluchu! Super dzień przed nami!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gm_strict_MessageTextId"
+msgid "Good morning. Teeth brushed and dressed, please."
+msgstr "Dzień dobry. Umyj zęby i ubierz się, proszę."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gm_formal_m_MessageTextId"
+msgid "Good morning, young master. I hope you slept well."
+msgstr "Dzień dobry, paniczu. Mam nadzieję, że dobrze się spało."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gm_formal_f_MessageTextId"
+msgid "Good morning, young miss. I hope you slept well."
+msgstr "Dzień dobry, panienko. Mam nadzieję, że dobrze się spało."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gm_formal_n_MessageTextId"
+msgid "Good morning, little one. I hope you slept well."
+msgstr "Dzień dobry, drogie dziecko. Mam nadzieję, że dobrze się spało."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gn_warm_MessageTextId"
+msgid "Night night, sweetie. Sweet dreams."
+msgstr "Dobranoc, skarbie. Słodkich snów."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gn_cheer_MessageTextId"
+msgid "Sleep tight, buddy! Big day tomorrow!"
+msgstr "Śpij smacznie, maluchu! Jutro wielki dzień!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gn_strict_MessageTextId"
+msgid "Bedtime now. Lights out, and sleep well."
+msgstr "Pora spać. Gasimy światło i dobranoc."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gn_formal_m_MessageTextId"
+msgid "Good night, young master. Sleep well."
+msgstr "Dobranoc, paniczu. Spokojnego snu."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gn_formal_f_MessageTextId"
+msgid "Good night, young miss. Sleep well."
+msgstr "Dobranoc, panienko. Spokojnego snu."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gn_formal_n_MessageTextId"
+msgid "Good night, little one. Sleep well."
+msgstr "Dobranoc, drogie dziecko. Spokojnego snu."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_treat_warm_MessageTextId"
+msgid "A little treat for you, sweetie."
+msgstr "Mały smakołyk dla ciebie, skarbie."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_treat_cheer_MessageTextId"
+msgid "Look what I've got for you, champ!"
+msgstr "Zobacz, co dla ciebie mam, maluchu!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_treat_strict_MessageTextId"
+msgid "A treat, since you've been good. Just one."
+msgstr "Nagroda za grzeczność. Tylko jedna."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_treat_formal_m_MessageTextId"
+msgid "A small treat for you, young master."
+msgstr "Mały smakołyk dla ciebie, paniczu."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_treat_formal_f_MessageTextId"
+msgid "A small treat for you, young miss."
+msgstr "Mały smakołyk dla ciebie, panienko."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_treat_formal_n_MessageTextId"
+msgid "A small treat for you, little one."
+msgstr "Mały smakołyk dla ciebie, drogie dziecko."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sick_warm_MessageTextId"
+msgid "Oh sweetie, you don't feel well. Soup's on its way."
+msgstr "Ojej, skarbie, źle się czujesz. Zupka już się robi."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sick_cheer_MessageTextId"
+msgid "Hey buddy, let's get you better. Soup's coming!"
+msgstr "Maluchu, szybko wracamy do zdrowia. Zupa już idzie!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sick_strict_MessageTextId"
+msgid "Into bed and rest, please. I'll bring you some soup."
+msgstr "Do łóżka i odpoczywaj, proszę. Przyniosę ci zupę."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sick_formal_m_MessageTextId"
+msgid "You're unwell, young master. I'll bring you some soup."
+msgstr "Źle się czujesz, paniczu. Przyniosę zupę."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sick_formal_f_MessageTextId"
+msgid "You're unwell, young miss. I'll bring you some soup."
+msgstr "Źle się czujesz, panienko. Przyniosę zupę."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sick_formal_n_MessageTextId"
+msgid "You're unwell, little one. I'll bring you some soup."
+msgstr "Źle się czujesz, drogie dziecko. Przyniosę zupę."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sad_warm_MessageTextId"
+msgid "Aw, sweetie, what's wrong? How about a hot cocoa?"
+msgstr "Skarbie, co się stało? Może gorące kakao?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sad_cheer_MessageTextId"
+msgid "Chin up, champ! Hot cocoa makes everything better."
+msgstr "Głowa do góry, maluchu! Z gorącym kakao wszystko będzie lepiej."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sad_strict_MessageTextId"
+msgid "Come here. Dry your eyes, and let's get you a hot cocoa."
+msgstr "Chodź tu. Otrzyj łzy, a zrobię ci gorące kakao."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sad_formal_m_MessageTextId"
+msgid "Something troubles you, young master. Let me make you a hot cocoa."
+msgstr "Coś cię trapi, paniczu? Pozwól, że zrobię gorące kakao."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sad_formal_f_MessageTextId"
+msgid "Something troubles you, young miss. Let me make you a hot cocoa."
+msgstr "Coś cię trapi, panienko? Pozwól, że zrobię gorące kakao."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sad_formal_n_MessageTextId"
+msgid "Something troubles you, little one. Let me make you a hot cocoa."
+msgstr "Coś cię trapi, drogie dziecko? Pozwól, że zrobię gorące kakao."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_kind_warm_MessageTextId"
+msgid "You're such a good kid, sweetie."
+msgstr "Jesteś cudownym dzieckiem, skarbie."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_kind_cheer_MessageTextId"
+msgid "High five, buddy! You're awesome!"
+msgstr "Przybij piątkę, maluchu! Jesteś super!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_kind_strict_MessageTextId"
+msgid "Well done today. Keep it up."
+msgstr "Dobra robota dzisiaj. Tak trzymaj."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_kind_formal_m_MessageTextId"
+msgid "You did very well today, young master."
+msgstr "Świetnie ci dziś poszło, paniczu."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_kind_formal_f_MessageTextId"
+msgid "You did very well today, young miss."
+msgstr "Świetnie ci dziś poszło, panienko."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_kind_formal_n_MessageTextId"
+msgid "You did very well today, little one."
+msgstr "Świetnie ci dziś poszło, drogie dziecko."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ask_MessageTextId"
+msgid "Welcome! Can I get you anything?"
+msgstr "Witamy! Podać coś?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ask_v2_MessageTextId"
+msgid "Hello and welcome! Something to drink?"
+msgstr "Dzień dobry, witamy! Coś do picia?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ask_v3_MessageTextId"
+msgid "Welcome in! What can I bring you?"
+msgstr "Proszę wejść! Co mogę podać?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_coffee_MessageTextId"
+msgid "Yes please, a coffee?"
+msgstr "Tak, poproszę kawę?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_coffee_v2_MessageTextId"
+msgid "A coffee would be lovely, thanks."
+msgstr "Kawa byłaby świetna, dziękuję."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_juice_MessageTextId"
+msgid "Yes please, a juice?"
+msgstr "Tak, poproszę sok?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_juice_v2_MessageTextId"
+msgid "Some juice would be great."
+msgstr "Sok byłby super."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_mixed_MessageTextId"
+msgid "Yes please, can I have a drink?"
+msgstr "Tak, poproszę drinka?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_mixed_v2_MessageTextId"
+msgid "A cocktail, if you're making one?"
+msgstr "Koktajl, jeśli akurat robisz?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_water_MessageTextId"
+msgid "Just some water, please."
+msgstr "Tylko wodę, poproszę."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_water_v2_MessageTextId"
+msgid "Water is fine, thank you."
+msgstr "Woda wystarczy, dziękuję."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_soda_MessageTextId"
+msgid "Could I have a soda?"
+msgstr "Mogę prosić o napój gazowany?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_soda_v2_MessageTextId"
+msgid "Something fizzy, please!"
+msgstr "Coś z bąbelkami, poproszę!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_ade_MessageTextId"
+msgid "A lemonade would be perfect."
+msgstr "Lemoniada byłaby idealna."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_ade_v2_MessageTextId"
+msgid "Ooh, something sweet and cold?"
+msgstr "Och, coś słodkiego i zimnego?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_oatmilk_MessageTextId"
+msgid "Could I have an oat milk?"
+msgstr "Mogę prosić o mleko owsiane?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_oatmilk_v2_MessageTextId"
+msgid "Oat milk, if you have it."
+msgstr "Mleko owsiane, jeśli jest."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_beer_MessageTextId"
+msgid "A cold beer, if you have one?"
+msgstr "Zimne piwo, jeśli jest?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_beer_v2_MessageTextId"
+msgid "I wouldn't say no to a beer."
+msgstr "Nie odmówię piwa."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_wine_MessageTextId"
+msgid "A glass of wine would be lovely."
+msgstr "Kieliszek wina byłby cudowny."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_wine_v2_MessageTextId"
+msgid "Some wine, please."
+msgstr "Poproszę wino."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_bubbly_MessageTextId"
+msgid "Something sparkling, maybe?"
+msgstr "Może coś musującego?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_bubbly_v2_MessageTextId"
+msgid "A glass of bubbly, please!"
+msgstr "Kieliszek szampana, poproszę!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_no_MessageTextId"
+msgid "No thanks, I'm fine."
+msgstr "Nie, dziękuję, wszystko w porządku."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_no_v2_MessageTextId"
+msgid "I'm all set, thank you."
+msgstr "Niczego mi nie trzeba, dziękuję."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wcoffee_MessageTextId"
+msgid "Here's your coffee, enjoy it."
+msgstr "Oto kawa, smacznego."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wcoffee_v2_MessageTextId"
+msgid "One coffee, just for you."
+msgstr "Kawa, specjalnie dla ciebie."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wjuice_MessageTextId"
+msgid "Here's your juice, enjoy it."
+msgstr "Oto sok, smacznego."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wjuice_v2_MessageTextId"
+msgid "Fresh juice for you."
+msgstr "Świeży sok dla ciebie."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wmixed_MessageTextId"
+msgid "Here you go, enjoy it."
+msgstr "Proszę bardzo, smacznego."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wmixed_v2_MessageTextId"
+msgid "Your drink, made with care."
+msgstr "Twój drink, zrobiony z sercem."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wwater_MessageTextId"
+msgid "Here's your water."
+msgstr "Oto woda."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wwater_v2_MessageTextId"
+msgid "A glass of water for you."
+msgstr "Szklanka wody dla ciebie."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wsoda_MessageTextId"
+msgid "Here's your soda."
+msgstr "Oto napój gazowany."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wsoda_v2_MessageTextId"
+msgid "Something fizzy, as you asked."
+msgstr "Coś z bąbelkami, jak prosiłeś."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wade_MessageTextId"
+msgid "Here's your lemonade, enjoy it."
+msgstr "Oto lemoniada, smacznego."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wade_v2_MessageTextId"
+msgid "Sweet and cold, just for you."
+msgstr "Słodka i zimna, specjalnie dla ciebie."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_woatmilk_MessageTextId"
+msgid "Here's your oat milk."
+msgstr "Oto mleko owsiane."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_woatmilk_v2_MessageTextId"
+msgid "Oat milk, as you asked."
+msgstr "Mleko owsiane, jak prosiłeś."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wbeer_MessageTextId"
+msgid "Here's your beer. Cheers!"
+msgstr "Oto piwo. Na zdrowie!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wbeer_v2_MessageTextId"
+msgid "One cold beer for you."
+msgstr "Zimne piwo dla ciebie."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wwine_MessageTextId"
+msgid "Your wine. Enjoy it."
+msgstr "Twoje wino. Smacznego."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wwine_v2_MessageTextId"
+msgid "A glass of wine for you."
+msgstr "Kieliszek wina dla ciebie."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wbubbly_MessageTextId"
+msgid "Something sparkling for you. Cheers!"
+msgstr "Coś musującego dla ciebie. Na zdrowie!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_wbubbly_v2_MessageTextId"
+msgid "Your bubbly, enjoy it."
+msgstr "Twój szampan, smacznego."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_hotchoc_MessageTextId"
+msgid "A hot chocolate, please?"
+msgstr "Gorącą czekoladę, poproszę?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_hotchoc_v2_MessageTextId"
+msgid "Something warm and chocolatey?"
+msgstr "Coś ciepłego i czekoladowego?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_whotchoc_MessageTextId"
+msgid "Here's your hot chocolate, enjoy it."
+msgstr "Oto gorąca czekolada, smacznego."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_whotchoc_v2_MessageTextId"
+msgid "Something warm and sweet for you."
+msgstr "Coś ciepłego i słodkiego dla ciebie."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_hot_MessageTextId"
+msgid "Rest up, I'll bring you something cold to drink."
+msgstr "Odpoczywaj, przyniosę ci coś zimnego do picia."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_hot_v2_MessageTextId"
+msgid "You don't look well. A cold drink is on its way."
+msgstr "Nie wyglądasz najlepiej. Zimny napój już idzie."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_ans_hot_MessageTextId"
+msgid "Something cold sounds perfect right now."
+msgstr "Coś zimnego to teraz idealny pomysł."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sad_hot_MessageTextId"
+msgid "Rough day? Let me get you something cold to drink."
+msgstr "Ciężki dzień? Przyniosę ci coś zimnego do picia."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_sad_hot_MessageTextId"
+msgid "Want something cold to drink and a little company?"
+msgstr "Może coś zimnego do picia i trochę towarzystwa?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_ans_up_MessageTextId"
+msgid "Thanks, I'm hanging in there."
+msgstr "Dzięki, jakoś się trzymam."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_ans_up_v2_MessageTextId"
+msgid "Aw, thanks. I'm in a good mood anyway."
+msgstr "Dzięki. I tak mam dobry humor."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sick_warm_hot_MessageTextId"
+msgid "Oh sweetie, you don't feel well. A cold drink is on its way."
+msgstr "Ojej, skarbie, źle się czujesz. Zimny napój już idzie."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sad_warm_hot_MessageTextId"
+msgid "Aw, sweetie, what's wrong? How about a cold drink?"
+msgstr "Skarbie, co się stało? Może coś zimnego do picia?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sick_cheer_hot_MessageTextId"
+msgid "Hey buddy, let's get you better. A cold drink is coming!"
+msgstr "Maluchu, szybko wracamy do zdrowia. Zimny napój już idzie!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sad_cheer_hot_MessageTextId"
+msgid "Chin up, champ! A cold drink makes everything better."
+msgstr "Głowa do góry, maluchu! Z zimnym napojem wszystko jest lepsze."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sick_strict_hot_MessageTextId"
+msgid "Into bed and rest, please. I'll bring you a cold drink."
+msgstr "Do łóżka i odpoczywaj, proszę. Przyniosę ci zimny napój."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sad_strict_hot_MessageTextId"
+msgid "Come here. Dry your eyes, and let's get you a cold drink."
+msgstr "Chodź tu. Otrzyj łzy i chodźmy po coś zimnego do picia."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sick_formal_m_hot_MessageTextId"
+msgid "You're unwell, young master. I'll bring you a cold drink."
+msgstr "Źle się czujesz, paniczu. Przyniosę zimny napój."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sad_formal_m_hot_MessageTextId"
+msgid "Something troubles you, young master. Let me bring you a cold drink."
+msgstr "Coś cię trapi, paniczu? Pozwól, że przyniosę zimny napój."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sick_formal_f_hot_MessageTextId"
+msgid "You're unwell, young miss. I'll bring you a cold drink."
+msgstr "Źle się czujesz, panienko. Przyniosę zimny napój."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sad_formal_f_hot_MessageTextId"
+msgid "Something troubles you, young miss. Let me bring you a cold drink."
+msgstr "Coś cię trapi, panienko? Pozwól, że przyniosę zimny napój."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sick_formal_n_hot_MessageTextId"
+msgid "You're unwell, little one. I'll bring you a cold drink."
+msgstr "Źle się czujesz, drogie dziecko. Przyniosę zimny napój."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sad_formal_n_hot_MessageTextId"
+msgid "Something troubles you, little one. Let me bring you a cold drink."
+msgstr "Coś cię trapi, drogie dziecko? Pozwól, że przyniosę zimny napój."

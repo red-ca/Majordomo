@@ -127,7 +127,9 @@
     "p04": "Sin nada que hacer, los mayordomos se relajan en sus habitaciones con ancla: tele, libros, música o gimnasio.",
     "p05": "## Sentimientos y drama",
     "p06": "Los mayordomos recuerdan lo que sienten por cada Zoi (ver **Gestionar > Relaciones**). Los sentimientos cambian sus charlas y pueden convertirse en pequeñas historias de varios días.",
-    "p07": "Con **Romance** activado, los mayordomos pueden coquetear, enamorarse y sentir celos. **Mayordomos groseros** permite discusiones e insultos, y con **Hasta el final** una escena puede acabar en una bofetada. Con **Renunciar si los maltratan** activado, un mayordomo puede irse tras una escena dura, y un mensaje te dice por qué. Las escenas solo ocurren cuando todas las personas implicadas están en la misma habitación."
+    "p07": "Con **Romance** activado, los mayordomos pueden coquetear, enamorarse y sentir celos. **Mayordomos groseros** permite discusiones e insultos, y con **Hasta el final** una escena puede acabar en una bofetada. Con **Renunciar si los maltratan** activado, un mayordomo puede irse tras una escena dura, y un mensaje te dice por qué. Las escenas solo ocurren cuando todas las personas implicadas están en la misma habitación.",
+    "p08": "El botón **Diario** de la página principal muestra estos momentos día a día. Los mayordomos también cotillean sobre ellos cuando están a solas, y las noticias pueden despertar nuevos sentimientos.",
+    "p09": "El rasgo y las características de cada mayordomo en el juego definen cómo actúa y habla. La pestaña **Sobre mí** de su página lo muestra, y **Personalidad** en Ajustes lo desactiva."
   },
   "looks_and_outfits": {
     "title": "Aspecto y atuendos",

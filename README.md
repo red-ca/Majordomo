@@ -26,7 +26,7 @@ Each language has its own folder with the same files. Pick yours:
 | Türkçe | Turkish | [`languages/tr`](languages/tr) |
 | Nederlands | Dutch | [`languages/nl`](languages/nl) |
 
-`en` is the source: every other language is a translation of it. The texts here match **Majordomo 2.2.0**.
+`en` is the source: every other language is a translation of it. The texts here match **Majordomo 2.3.0**.
 
 ## What is in a language folder
 
@@ -45,21 +45,21 @@ Not in this repository: the What's New page and the short messages the mod shows
 <!-- status:start -->
 | Language | Folder | Interface | Guide | Game texts | Review |
 |---|---|---|---|---|---|
-| English (English) | [`languages/en`](languages/en) | 388 / 388 | 140 / 140 | 577 / 577 | source |
-| 한국어 (Korean) | [`languages/ko`](languages/ko) | 388 / 388 | 140 / 140 | 577 / 577 | AI translated, native review wanted |
-| 简体中文 (Chinese (Simplified)) | [`languages/zh-CN`](languages/zh-CN) | 388 / 388 | 140 / 140 | 577 / 577 | AI translated, native review wanted |
-| 繁體中文 (Chinese (Traditional)) | [`languages/zh-TW`](languages/zh-TW) | 388 / 388 | 140 / 140 | 577 / 577 | AI translated, native review wanted |
-| 日本語 (Japanese) | [`languages/ja`](languages/ja) | 388 / 388 | 140 / 140 | 577 / 577 | AI translated, native review wanted |
-| Русский (Russian) | [`languages/ru`](languages/ru) | 388 / 388 | 140 / 140 | 577 / 577 | AI translated, native review wanted |
-| Español (Spanish) | [`languages/es`](languages/es) | 388 / 388 | 140 / 140 | 577 / 577 | AI translated, native review wanted |
-| Português (Brasil) (Portuguese (Brazil)) | [`languages/pt-BR`](languages/pt-BR) | 388 / 388 | 140 / 140 | 577 / 577 | AI translated, native review wanted |
-| Português (Portugal) (Portuguese (Portugal)) | [`languages/pt-PT`](languages/pt-PT) | 388 / 388 | 140 / 140 | 577 / 577 | AI translated, native review wanted |
-| Deutsch (German) | [`languages/de`](languages/de) | 388 / 388 | 140 / 140 | 577 / 577 | AI translated, native review wanted |
-| Français (French) | [`languages/fr`](languages/fr) | 388 / 388 | 140 / 140 | 577 / 577 | AI translated, native review wanted |
-| Italiano (Italian) | [`languages/it`](languages/it) | 388 / 388 | 140 / 140 | 577 / 577 | AI translated, native review wanted |
-| Polski (Polish) | [`languages/pl`](languages/pl) | 388 / 388 | 140 / 140 | 577 / 577 | AI translated, native review wanted |
-| Türkçe (Turkish) | [`languages/tr`](languages/tr) | 388 / 388 | 140 / 140 | 577 / 577 | AI translated, native review wanted |
-| Nederlands (Dutch) | [`languages/nl`](languages/nl) | 388 / 388 | 140 / 140 | 577 / 577 | AI translated, native review wanted |
+| English (English) | [`languages/en`](languages/en) | 586 / 586 | 142 / 142 | 856 / 856 | source |
+| 한국어 (Korean) | [`languages/ko`](languages/ko) | 586 / 586 | 142 / 142 | 856 / 856 | AI translated, native review wanted |
+| 简体中文 (Chinese (Simplified)) | [`languages/zh-CN`](languages/zh-CN) | 586 / 586 | 142 / 142 | 856 / 856 | AI translated, native review wanted |
+| 繁體中文 (Chinese (Traditional)) | [`languages/zh-TW`](languages/zh-TW) | 586 / 586 | 142 / 142 | 856 / 856 | AI translated, native review wanted |
+| 日本語 (Japanese) | [`languages/ja`](languages/ja) | 586 / 586 | 142 / 142 | 856 / 856 | AI translated, native review wanted |
+| Русский (Russian) | [`languages/ru`](languages/ru) | 586 / 586 | 142 / 142 | 856 / 856 | AI translated, native review wanted |
+| Español (Spanish) | [`languages/es`](languages/es) | 586 / 586 | 142 / 142 | 856 / 856 | AI translated, native review wanted |
+| Português (Brasil) (Portuguese (Brazil)) | [`languages/pt-BR`](languages/pt-BR) | 586 / 586 | 142 / 142 | 856 / 856 | AI translated, native review wanted |
+| Português (Portugal) (Portuguese (Portugal)) | [`languages/pt-PT`](languages/pt-PT) | 586 / 586 | 142 / 142 | 856 / 856 | AI translated, native review wanted |
+| Deutsch (German) | [`languages/de`](languages/de) | 586 / 586 | 142 / 142 | 856 / 856 | AI translated, native review wanted |
+| Français (French) | [`languages/fr`](languages/fr) | 586 / 586 | 142 / 142 | 856 / 856 | AI translated, native review wanted |
+| Italiano (Italian) | [`languages/it`](languages/it) | 586 / 586 | 142 / 142 | 856 / 856 | AI translated, native review wanted |
+| Polski (Polish) | [`languages/pl`](languages/pl) | 586 / 586 | 142 / 142 | 856 / 856 | AI translated, native review wanted |
+| Türkçe (Turkish) | [`languages/tr`](languages/tr) | 586 / 586 | 142 / 142 | 856 / 856 | AI translated, native review wanted |
+| Nederlands (Dutch) | [`languages/nl`](languages/nl) | 586 / 586 | 142 / 142 | 856 / 856 | AI translated, native review wanted |
 <!-- status:end -->
 
 The translations are **AI assisted** and have not been reviewed by native speakers yet. Corrections are very welcome. "x / y" is how many texts exist in the language out of the English total; the app shows English for any text that is missing.

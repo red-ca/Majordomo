@@ -127,7 +127,9 @@
     "p04": "Yapacak bir şey olmadığında uşaklar çıpalı odalarında dinlenir: TV, kitap, müzik veya spor salonu.",
     "p05": "## Duygular ve dram",
     "p06": "Uşaklar her Zoi'ye karşı ne hissettiklerini hatırlar (bkz. **Yönet > İlişkiler**). Duygular sohbetlerini değiştirir ve birkaç günde küçük hikâyelere dönüşebilir.",
-    "p07": "**Romantizm** açıkken uşaklar flört edebilir, âşık olabilir ve kıskanabilir. **Kaba uşaklar** tartışma ve hakarete izin verir, **Sonuna kadar** ayarında bir sahne tokatla bitebilir. **Kötü davranılırsa istifa** açıkken bir uşak zor bir sahneden sonra gidebilir ve bir mesaj nedenini söyler. Sahneler yalnızca herkes aynı odadayken olur."
+    "p07": "**Romantizm** açıkken uşaklar flört edebilir, âşık olabilir ve kıskanabilir. **Kaba uşaklar** tartışma ve hakarete izin verir, **Sonuna kadar** ayarında bir sahne tokatla bitebilir. **Kötü davranılırsa istifa** açıkken bir uşak zor bir sahneden sonra gidebilir ve bir mesaj nedenini söyler. Sahneler yalnızca herkes aynı odadayken olur.",
+    "p08": "Ana sayfadaki **Günlük** düğmesi bu anları gün gün listeler. Uşaklar baş başa kaldıklarında bunlar hakkında dedikodu da yapar ve haberler yeni duygular uyandırabilir.",
+    "p09": "Her uşağın oyundaki özelliği ve karakteri, davranışını ve konuşmasını belirler. Sayfasındaki **Hakkımda** sekmesi kişiliğini gösterir, Ayarlar'daki **Kişilik** bunu kapatır."
   },
   "looks_and_outfits": {
     "title": "Görünüm ve kıyafetler",

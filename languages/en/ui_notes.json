@@ -44,7 +44,11 @@
     "fs_": "Guide page > First steps: the guided tour buttons ({n} of {total} counts the steps done)",
     "f_": "Manage > Relationships: names of feelings (crush, love, anger...)",
     "day_": "Settings > All saves: how many game days a feeling lasts",
-    "feel_clear": "Settings > All saves"
+    "feel_clear": "Settings > All saves",
+    "am_": "Butler page > About Me tab (personality, characteristics, recent moments)",
+    "j_": "Journal page (the household story; {a} and {b} are Zoi names)",
+    "dn_": "Orders page > Personal Performance: dances",
+    "ai_": "Settings > AI service: test connection messages"
   },
   "keys": {
     "fo_st_wait": "Label that ends with a colon. Keep the colon (or the colon of your language).",
