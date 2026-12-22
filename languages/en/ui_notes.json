@@ -41,7 +41,10 @@
     "s_": "Settings page: one row per setting (its name, the line under it, its choices) and the pregnancy question",
     "load_": "Loading cover, shown while the mod checks a save after it loads",
     "first_go": "Butlers page: the button that opens the First steps checklist",
-    "fs_": "Guide page > First steps: the guided tour buttons ({n} of {total} counts the steps done)"
+    "fs_": "Guide page > First steps: the guided tour buttons ({n} of {total} counts the steps done)",
+    "f_": "Manage > Relationships: names of feelings (crush, love, anger...)",
+    "day_": "Settings > All saves: how many game days a feeling lasts",
+    "feel_clear": "Settings > All saves"
   },
   "keys": {
     "fo_st_wait": "Label that ends with a colon. Keep the colon (or the colon of your language).",
@@ -87,6 +90,9 @@
     "set_food_sub": "Settings page, Food & Drinks section note. 'Call to meal' is the duty name (d_call); use the same words as there.",
     "s_cmix": "Food & Drinks switches (s_cmix, s_ccof, s_cwat, s_cjui): when on, the butler calls the Zois over to drink that kind of drink once it is served.",
     "s_use_tab": "Settings > Object Usage: a choice for TVs and radios, 'only in rooms that have a Butler Table'. Both room choices can be on together.",
-    "s_use_bed": "Settings > Object Usage: a choice for TVs and radios, 'only in rooms that have a Butler Bed'."
+    "s_use_bed": "Settings > Object Usage: a choice for TVs and radios, 'only in rooms that have a Butler Bed'.",
+    "day_n": "{n} is a number of game days (2 or more). Russian also has day_few, the form for 2 to 4.",
+    "s_tmarry": "A test switch, only shown when the hidden developer tools are on.",
+    "rel_feel_hint": "The arrows are shown on the card: → points from the butler to the Zoi, ← from the Zoi to the butler."
   }
 }

@@ -40,8 +40,9 @@
     "p01": "Zet op **Beheren > Taken** elke taak per butler aan of uit: Koken, Bartending, Schoonmaken, Wassen, Roepen om te eten, Reparaties, Tuinieren, Babysitten en Interacties.",
     "p02": "Een butler slaat elke taak over die uit staat. Alle taken staan standaard aan.",
     "p03": "**Interacties**: een butler zonder werk kletst met het huishouden, gasten en andere butlers en vrolijkt verdrietige Zois op. Stel het verder af in **Instellingen > Interacties**.",
-    "p04": "## Taken grijs?",
-    "p05": "Gewone taken staan uit zolang de butler een vaste taak heeft."
+    "p04": "Interacties omvat ook bezoekjes 's ochtends en voor het slapen, en drankjes en lekkers zonder te vragen: iets warms bij kou, iets kouds bij hitte, seizoenssnacks en feestdaglekkernijen.",
+    "p05": "## Taken grijs?",
+    "p06": "Gewone taken staan uit zolang de butler een vaste taak heeft."
   },
   "fixed_assignments": {
     "title": "Vaste taken",
@@ -123,7 +124,10 @@
     "p01": "Butlers hebben behoeften. Ze eten aan hun butlertafel, gaan naar de wc, douchen en slapen.",
     "p02": "Ze gaan naar bed als je huishouden slaapt (niet voor 22:00), worden 2 uur voor het ontbijt wakker en douchen en kleden zich dan aan voor het werk.",
     "p03": "Elke butlerkaart toont meters voor **Honger** en **Toilet**. Ze worden oranje bij 50%. De badge toont de huidige emotie van de butler.",
-    "p04": "Zonder iets te doen ontspannen butlers in hun kamers met ankerpunt: tv, boeken, muziek of de sportschool."
+    "p04": "Zonder iets te doen ontspannen butlers in hun kamers met ankerpunt: tv, boeken, muziek of de sportschool.",
+    "p05": "## Gevoelens en drama",
+    "p06": "Butlers onthouden wat ze voor elke Zoi voelen (zie **Beheren > Relaties**). Gevoelens veranderen hun gesprekken en kunnen in een paar dagen uitgroeien tot kleine verhalen.",
+    "p07": "Met **Romantiek** aan kunnen butlers flirten, verliefd worden en jaloers zijn. **Gemene butlers** staat ruzie en beledigingen toe, en bij **Helemaal** kan een scène eindigen met een klap. Met **Ontslag bij slechte behandeling** aan kan een butler vertrekken na een zware scène, en een bericht vertelt je waarom. Scènes gebeuren alleen als iedereen erin in dezelfde kamer is."
   },
   "looks_and_outfits": {
     "title": "Uiterlijk en outfits",
@@ -145,7 +149,8 @@
     "title": "Inventaris, vaardigheden en relaties",
     "p01": "Een butler met spullen in de zak toont **Inventaris** op de kaart. **Ophalen** verplaatst spullen naar de Zoi die je speelt, **Weggooien** verwijdert ze.",
     "p02": "**Beheren > Vaardigheden** toont de vaardigheden van de butler. Koken, Koffiekunst en Dranken maken worden naar niveau 10 verhoogd voordat ze worden gebruikt.",
-    "p03": "**Beheren > Relaties** toont de relaties van de butler. **Verwijderen** wist er één, **Iedereen vergeten** wist ze allemaal."
+    "p03": "**Beheren > Relaties** toont de relaties van de butler. **Verwijderen** wist er één, **Iedereen vergeten** wist ze allemaal.",
+    "p04": "Op elke kaart staan de gevoelens: **→** is wat de butler voor die Zoi voelt, **←** wat die Zoi voor de butler voelt. De gouden stippen tonen hoe sterk het is (1 tot 3) en nemen toe als hetzelfde weer gebeurt. Een gevoel duurt zo veel speldagen als ingesteld bij **Instellingen > Alle opslagen**; verliefdheid, liefde en rivaliteit duren zolang het spel die relatie toont. Klik op een gevoel om het te wissen."
   },
   "troubleshooting": {
     "title": "Problemen oplossen",

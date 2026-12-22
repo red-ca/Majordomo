@@ -40,8 +40,9 @@
     "p01": "W **Zarządzaj > Obowiązki** włączasz lub wyłączasz każdą pracę dla każdego kamerdynera: Gotowanie, Barmaństwo, Sprzątanie, Pranie, Wołaj na posiłek, Naprawy, Ogrodnictwo, Opieka nad dziećmi i Interakcje.",
     "p02": "Kamerdyner pomija każdy wyłączony obowiązek. Domyślnie włączone jest wszystko.",
     "p03": "**Interakcje**: wolny kamerdyner rozmawia z domownikami, gośćmi i innymi kamerdynerami oraz pociesza smutnych Zoi. Dostosujesz to w **Ustawienia > Interakcje**.",
-    "p04": "## Obowiązki są szare?",
-    "p05": "Zwykłe obowiązki są wyłączone, gdy kamerdyner ma stałe stanowisko."
+    "p04": "Interakcje obejmują też poranne i wieczorne wizyty oraz napoje i smakołyki bez proszenia: coś ciepłego w zimno, coś zimnego w upał, sezonowe przekąski i świąteczne smakołyki.",
+    "p05": "## Obowiązki są szare?",
+    "p06": "Zwykłe obowiązki są wyłączone, gdy kamerdyner ma stałe stanowisko."
   },
   "fixed_assignments": {
     "title": "Stałe stanowiska",
@@ -123,7 +124,10 @@
     "p01": "Kamerdynerzy mają potrzeby. Jedzą przy stole kamerdynera, korzystają z toalety, biorą prysznic i śpią.",
     "p02": "Kładą się spać, gdy śpią domownicy (nie przed 22:00), i wstają 2 godziny przed śniadaniem, a potem biorą prysznic i ubierają się do pracy.",
     "p03": "Każda karta kamerdynera ma wskaźniki **Głód** i **Toaleta**. Przy 50% robią się pomarańczowe. Plakietka pokazuje bieżącą emocję kamerdynera.",
-    "p04": "Gdy nie mają nic do roboty, kamerdynerzy odpoczywają w pokojach z kotwicami: telewizor, książki, muzyka lub siłownia."
+    "p04": "Gdy nie mają nic do roboty, kamerdynerzy odpoczywają w pokojach z kotwicami: telewizor, książki, muzyka lub siłownia.",
+    "p05": "## Uczucia i dramaty",
+    "p06": "Kamerdynerzy pamiętają, co czują do każdego Zoi (zob. **Zarządzaj > Relacje**). Uczucia zmieniają ich rozmowy i w ciągu kilku dni mogą zamienić się w małe historie.",
+    "p07": "Gdy **Romans** jest wł., kamerdynerzy mogą flirtować, zakochiwać się i odczuwać zazdrość. **Złośliwi kamerdynerzy** pozwalają na kłótnie i obelgi, a przy **Do końca** scena może skończyć się policzkiem. Gdy **Odejście przy złym traktowaniu** jest wł., kamerdyner może odejść po trudnej scenie, a wiadomość powie ci dlaczego. Sceny dzieją się tylko wtedy, gdy wszyscy uczestnicy są w tym samym pokoju."
   },
   "looks_and_outfits": {
     "title": "Wygląd i stroje",
@@ -145,7 +149,8 @@
     "title": "Ekwipunek, umiejętności i relacje",
     "p01": "Gdy kamerdyner ma przedmioty w kieszeni, na karcie pojawia się **Ekwipunek**. **Odbierz** przenosi przedmioty do Zoi, którym grasz, **Wyrzuć** je usuwa.",
     "p02": "**Zarządzaj > Umiejętności** pokazuje umiejętności kamerdynera. Gotowanie, Sztuka kawy i Przygotowywanie napojów są podnoszone do poziomu 10 przed użyciem.",
-    "p03": "**Zarządzaj > Relacje** pokazuje relacje kamerdynera. **Usuń** czyści jedną, **Zapomnij wszystkich** czyści wszystkie."
+    "p03": "**Zarządzaj > Relacje** pokazuje relacje kamerdynera. **Usuń** czyści jedną, **Zapomnij wszystkich** czyści wszystkie.",
+    "p04": "Na każdej karcie widać uczucia: **→** to, co kamerdyner czuje do tego Zoi, **←** to, co ten Zoi czuje do kamerdynera. Złote kropki pokazują siłę (od 1 do 3) i przybywa ich, gdy to samo się powtarza. Uczucie trwa tyle dni gry, ile ustawiono w **Ustawienia > Wszystkie zapisy**; zauroczenie, miłość i rywalizacja trwają, dopóki gra pokazuje tę relację. Kliknij uczucie, aby je usunąć."
   },
   "troubleshooting": {
     "title": "Rozwiązywanie problemów",

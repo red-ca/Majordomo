@@ -40,8 +40,9 @@
     "p01": "Unter **Verwalten > Aufgaben** schaltest du jede Aufgabe für jeden Butler ein oder aus: Kochen, Getränke, Putzen, Wäsche, Zum Essen rufen, Reparaturen, Gartenarbeit, Babysitting und Interaktionen.",
     "p02": "Ein Butler überspringt jede ausgeschaltete Aufgabe. Standardmäßig sind alle Aufgaben an.",
     "p03": "**Interaktionen**: Ein Butler ohne Beschäftigung plaudert mit dem Haushalt, mit Gästen und anderen Butlern und muntert traurige Zois auf. Feineinstellungen findest du unter **Einstellungen > Interaktionen**.",
-    "p04": "## Aufgaben ausgegraut?",
-    "p05": "Die normalen Aufgaben sind aus, solange der Butler eine feste Zuweisung hat."
+    "p04": "Interaktionen umfasst auch Besuche am Morgen und vor dem Schlafen sowie ungefragte Getränke und Leckereien: etwas Warmes bei Kälte, etwas Kaltes bei Hitze, Snacks der Saison und Feiertagsleckereien.",
+    "p05": "## Aufgaben ausgegraut?",
+    "p06": "Die normalen Aufgaben sind aus, solange der Butler eine feste Zuweisung hat."
   },
   "fixed_assignments": {
     "title": "Feste Zuweisungen",
@@ -123,7 +124,10 @@
     "p01": "Butler haben Bedürfnisse. Sie essen an ihrem Butlertisch, gehen auf die Toilette, duschen und schlafen.",
     "p02": "Sie gehen ins Bett, wenn dein Haushalt schläft (nicht vor 22:00), stehen 2 Stunden vor dem Frühstück auf, duschen und ziehen sich für die Arbeit an.",
     "p03": "Jede Butler-Karte zeigt die Anzeigen **Hunger** und **Toilette**. Sie werden bei 50% orange. Das Abzeichen zeigt die aktuelle Emotion des Butlers.",
-    "p04": "Ohne Beschäftigung entspannen Butler in ihren verankerten Räumen: Fernsehen, Bücher, Musik oder Sport."
+    "p04": "Ohne Beschäftigung entspannen Butler in ihren verankerten Räumen: Fernsehen, Bücher, Musik oder Sport.",
+    "p05": "## Gefühle und Drama",
+    "p06": "Butler merken sich, was sie für jeden Zoi empfinden (siehe **Verwalten > Beziehungen**). Gefühle prägen ihre Gespräche und können über ein paar Tage zu kleinen Geschichten werden.",
+    "p07": "Mit **Romantik** an können Butler flirten, sich verlieben und eifersüchtig werden. **Gemeine Butler** erlaubt Streit und Beleidigungen, und bei **Ganz** kann eine Szene mit einer Ohrfeige enden. Mit **Kündigen bei schlechter Behandlung** an kann ein Butler nach einer harten Szene gehen, und eine Nachricht sagt dir, warum. Szenen finden nur statt, wenn alle Beteiligten im selben Raum sind."
   },
   "looks_and_outfits": {
     "title": "Aussehen und Outfits",
@@ -145,7 +149,8 @@
     "title": "Inventar, Fähigkeiten und Beziehungen",
     "p01": "Hat ein Butler Gegenstände in der Tasche, zeigt die Karte **Inventar**. **Abholen** verschiebt Gegenstände zu dem Zoi, den du spielst, **Wegwerfen** löscht sie.",
     "p02": "**Verwalten > Fähigkeiten** zeigt die Fähigkeiten des Butlers. Kochen, Kaffeekunst und Getränkezubereitung werden vor der Nutzung auf Stufe 10 gesteigert.",
-    "p03": "**Verwalten > Beziehungen** listet die Beziehungen des Butlers auf. **Entfernen** löscht eine, **Alle vergessen** löscht alle."
+    "p03": "**Verwalten > Beziehungen** listet die Beziehungen des Butlers auf. **Entfernen** löscht eine, **Alle vergessen** löscht alle.",
+    "p04": "Auf jeder Karte stehen die Gefühle: **→** ist, was der Butler für diesen Zoi fühlt, **←** ist, was dieser Zoi für den Butler fühlt. Die goldenen Punkte zeigen die Stärke (1 bis 3) und werden mehr, wenn das Gleiche wieder passiert. Ein Gefühl hält so viele Spieltage an, wie unter **Einstellungen > Alle Spielstände** eingestellt; Schwärmerei, Liebe und Rivalität halten, solange das Spiel diese Beziehung zeigt. Ein Klick auf ein Gefühl löscht es."
   },
   "troubleshooting": {
     "title": "Fehlerbehebung",

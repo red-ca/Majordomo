@@ -40,8 +40,9 @@
     "p01": "Em **Gerir > Tarefas**, ligue ou desligue cada tarefa para cada mordomo: Cozinhar, Barman, Limpeza, Roupa, Chamar para comer, Reparações, Jardinagem, Cuidar de bebés e Interações.",
     "p02": "Um mordomo ignora todas as tarefas desligadas. Vêm todas ligadas por predefinição.",
     "p03": "**Interações**: um mordomo livre conversa com o agregado, as visitas e outros mordomos, e anima os Zois tristes. Ajuste em **Definições > Interações**.",
-    "p04": "## Tarefas a cinzento?",
-    "p05": "As tarefas normais ficam desligadas enquanto o mordomo tiver um posto fixo."
+    "p04": "Interações também inclui as visitas de manhã e à hora de deitar, e bebidas e mimos sem pedir: algo quente com frio, algo fresco com calor, lanches da época e mimos de feriado.",
+    "p05": "## Tarefas a cinzento?",
+    "p06": "As tarefas normais ficam desligadas enquanto o mordomo tiver um posto fixo."
   },
   "fixed_assignments": {
     "title": "Postos fixos",
@@ -123,7 +124,10 @@
     "p01": "Os mordomos têm necessidades. Comem na mesa do mordomo, usam a casa de banho, tomam duche e dormem.",
     "p02": "Deitam-se quando o seu agregado dorme (não antes das 22:00) e acordam 2 horas antes do pequeno-almoço; depois tomam duche e vestem-se para trabalhar.",
     "p03": "Cada cartão de mordomo mostra os indicadores de **Fome** e **Casa de banho**. Ficam cor de laranja aos 50%. O emblema mostra a emoção atual do mordomo.",
-    "p04": "Sem nada para fazer, os mordomos descansam nas divisões com âncora: TV, livros, música ou ginásio."
+    "p04": "Sem nada para fazer, os mordomos descansam nas divisões com âncora: TV, livros, música ou ginásio.",
+    "p05": "## Sentimentos e drama",
+    "p06": "Os mordomos lembram-se do que sentem por cada Zoi (ver **Gerir > Relações**). Os sentimentos mudam as conversas e podem tornar-se pequenas histórias de alguns dias.",
+    "p07": "Com **Romance** ligado, os mordomos podem namoriscar, apaixonar-se e ter ciúmes. **Mordomos maldosos** permite discussões e insultos, e em **Até ao fim** uma cena pode acabar numa bofetada. Com **Despedir-se se maltratados** ligado, um mordomo pode ir embora depois de uma cena difícil, e uma mensagem diz porquê. As cenas só acontecem quando todas as pessoas envolvidas estão na mesma divisão."
   },
   "looks_and_outfits": {
     "title": "Aspeto e trajes",
@@ -145,7 +149,8 @@
     "title": "Inventário, competências e relações",
     "p01": "Um mordomo com itens no bolso mostra **Inventário** no cartão. **Recuperar** passa os itens para o Zoi que joga e **Descartar** apaga-os.",
     "p02": "**Gerir > Competências** mostra as competências do mordomo. Culinária, Arte do café e Preparação de bebidas sobem ao nível 10 antes de serem usadas.",
-    "p03": "**Gerir > Relações** lista as relações do mordomo. **Remover** apaga uma e **Esquecer todos** apaga todas."
+    "p03": "**Gerir > Relações** lista as relações do mordomo. **Remover** apaga uma e **Esquecer todos** apaga todas.",
+    "p04": "Os sentimentos aparecem em cada cartão: **→** é o que o mordomo sente por esse Zoi e **←** é o que esse Zoi sente pelo mordomo. Os pontos dourados mostram a intensidade (de 1 a 3) e aumentam sempre que a situação se repete. Um sentimento dura os dias de jogo definidos em **Definições > Todos os jogos guardados**; paixão, amor e rivalidade duram enquanto o jogo mostrar essa relação. Clique num sentimento para o apagar."
   },
   "troubleshooting": {
     "title": "Resolução de problemas",

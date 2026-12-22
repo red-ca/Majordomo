@@ -42,6 +42,22 @@ msgctxt "ST_Buff_031DBC17,mod_Buff_BuffDisplayInfo_Majordomo_Buff_ReasonTextId"
 msgid "Works for your household as staff."
 msgstr "作为员工为你的家庭工作。"
 
+msgctxt "ST_Buff_031DBC17,mod_Buff_BuffDisplayInfo_Majordomo_Angry_DisplayTextId"
+msgid "Fuming"
+msgstr "怒气冲冲"
+
+msgctxt "ST_Buff_031DBC17,mod_Buff_BuffDisplayInfo_Majordomo_Angry_ReasonTextId"
+msgid "Something at home made this Zoi angry."
+msgstr "家里发生的事让这位 Zoi 很生气。"
+
+msgctxt "ST_Buff_031DBC17,mod_Buff_BuffDisplayInfo_Majordomo_Scared_DisplayTextId"
+msgid "Shaken"
+msgstr "心有余悸"
+
+msgctxt "ST_Buff_031DBC17,mod_Buff_BuffDisplayInfo_Majordomo_Scared_ReasonTextId"
+msgid "Something at home gave this Zoi a scare."
+msgstr "家里发生的事让这位 Zoi 受了惊吓。"
+
 msgctxt "ST_Timeline_031DBC17,mod_Timeline_Majordomo_Stay_Butler_NameTextId"
 msgid "Butler"
 msgstr "管家"
@@ -217,3 +233,2083 @@ msgstr "午餐准备好了！"
 msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_served_d_MessageTextId"
 msgid "Dinner is served!"
 msgstr "晚餐准备好了！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_formal_MessageTextId"
+msgid "Good morning. I hope you slept well."
+msgstr "早上好。希望你睡得好。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_warm_MessageTextId"
+msgid "Good morning! Ready for a great day?"
+msgstr "早上好！准备好迎接美好的一天了吗？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_love_MessageTextId"
+msgid "Good morning. Seeing you makes my day."
+msgstr "早上好。见到你，我一整天都开心。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_sad_MessageTextId"
+msgid "Good morning. Rough start? I'm here if you need me."
+msgstr "早上好。今天开头不太顺？需要的话我在。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_formal_MessageTextId"
+msgid "Good night. Rest well."
+msgstr "晚安。好好休息。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_warm_MessageTextId"
+msgid "Good night! Sleep tight."
+msgstr "晚安！睡个好觉。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_love_MessageTextId"
+msgid "Good night. I'll be thinking of you."
+msgstr "晚安。我会想你的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_sad_MessageTextId"
+msgid "Long day? Get some rest. Tomorrow will be better."
+msgstr "今天很累吧？好好休息，明天会更好。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_formal_MessageTextId"
+msgid "Thank you."
+msgstr "谢谢。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_warm_m_MessageTextId"
+msgid "Morning! Let's make it a good one."
+msgstr "早上好！让今天过得精彩吧。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_warm_n_MessageTextId"
+msgid "Night! See you tomorrow."
+msgstr "晚安！明天见。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_love_MessageTextId"
+msgid "You always make me smile."
+msgstr "你总能让我微笑。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_sad_MessageTextId"
+msgid "Thanks. I needed that."
+msgstr "谢谢，我正需要这句话。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_job_clean_1_MessageTextId"
+msgid "A tidy home is a happy home."
+msgstr "干净的家才是快乐的家。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_job_clean_2_MessageTextId"
+msgid "Let me make this place shine."
+msgstr "让我把这里收拾得闪闪发亮。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_job_laundry_MessageTextId"
+msgid "Fresh, clean clothes coming right up."
+msgstr "干净的衣服马上就好。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_job_garden_MessageTextId"
+msgid "The garden could use a little love today."
+msgstr "今天花园需要一点照顾了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_job_repair_MessageTextId"
+msgid "Leave it to me. I'll have this fixed in no time."
+msgstr "交给我吧，很快就能修好。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_served_reply_1_MessageTextId"
+msgid "Smells wonderful!"
+msgstr "好香啊！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_served_reply_2_MessageTextId"
+msgid "This looks delicious. Thank you!"
+msgstr "看起来真好吃，谢谢！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_served_reply_3_MessageTextId"
+msgid "Perfect timing. Thank you!"
+msgstr "来得正是时候，谢谢！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_guest_MessageTextId"
+msgid "Welcome! Please make yourself at home."
+msgstr "欢迎！请把这里当成自己家。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rival_1_MessageTextId"
+msgid "Don't get too comfortable. I saw them first."
+msgstr "别太得意了。是我先看上的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rival_2_MessageTextId"
+msgid "We'll see who gets chosen."
+msgstr "走着瞧，看谁会被选中。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rival_3_MessageTextId"
+msgid "Stay away from them. I mean it."
+msgstr "离那个人远点。我是认真的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rival_4_MessageTextId"
+msgid "Or what? You're staff, same as me."
+msgstr "不然呢？你也不过是个佣人，跟我一样。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rival_5_MessageTextId"
+msgid "Enough, both of you. I've made my choice."
+msgstr "够了，你们两个。我已经做出选择了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rival_6_MessageTextId"
+msgid "So that's how it is. Fine."
+msgstr "原来是这样。好吧。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ex_1_MessageTextId"
+msgid "Oh. It's you. Do you need anything?"
+msgstr "哦，是你啊。需要什么吗？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ex_2_MessageTextId"
+msgid "No. This is fine. Totally fine."
+msgstr "不用。没事。完全没事。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ex_3_MessageTextId"
+msgid "I can't stop thinking about us."
+msgstr "我一直忘不了我们之间的事。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ex_4_MessageTextId"
+msgid "Neither can I. Don't tell anyone."
+msgstr "我也是。别告诉任何人。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ex_5_MessageTextId"
+msgid "Some people don't know what they lost."
+msgstr "有些人根本不知道自己失去了什么。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ex_6_MessageTextId"
+msgid "Seriously? Right in front of me?"
+msgstr "真的假的？就在我面前？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_affair_1_MessageTextId"
+msgid "We have the house to ourselves for hours."
+msgstr "接下来几个小时，这个家只有我们两个。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_affair_2_MessageTextId"
+msgid "Then let's not waste a minute."
+msgstr "那就一分钟也别浪费。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_caught_1_MessageTextId"
+msgid "Excuse me?! What is going on here?"
+msgstr "什么？！这里到底在干什么？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_caught_2_MessageTextId"
+msgid "This isn't what it looks like."
+msgstr "事情不是你看到的那样。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_caught_3_MessageTextId"
+msgid "I can explain, I swear."
+msgstr "我能解释，我发誓。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_caught_4_MessageTextId"
+msgid "Save it for the lawyers."
+msgstr "留着跟律师说吧。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_jeal_1_MessageTextId"
+msgid "Wow. I'm standing right here."
+msgstr "哇，我就站在这儿呢。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_jeal_2_MessageTextId"
+msgid "It's not what you think."
+msgstr "不是你想的那样。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_jeal_3_MessageTextId"
+msgid "Enjoy it while it lasts."
+msgstr "趁现在好好享受吧。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_formal_v2_MessageTextId"
+msgid "Good morning. Breakfast can be ready whenever you are."
+msgstr "早上好。早餐随时都可以为您准备。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_formal_v3_MessageTextId"
+msgid "Good morning. Everything is in order today."
+msgstr "早上好。今天一切都安排妥当了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_warm_v2_MessageTextId"
+msgid "Morning, sunshine! Sleep well?"
+msgstr "早安，小太阳！睡得好吗？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_warm_v3_MessageTextId"
+msgid "Rise and shine! Today's going to be a good one."
+msgstr "起床啦！今天会是美好的一天。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_love_v2_MessageTextId"
+msgid "Morning. I was hoping you'd be up soon."
+msgstr "早上好。我正盼着你快点起来呢。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_love_v3_MessageTextId"
+msgid "Good morning. You look wonderful today."
+msgstr "早上好。你今天看起来棒极了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_sad_v2_MessageTextId"
+msgid "Morning. Take it slow today, okay?"
+msgstr "早上好。今天慢慢来，好吗？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_sad_v3_MessageTextId"
+msgid "Good morning. Whatever it is, we'll get through it."
+msgstr "早上好。不管发生什么，我们一起度过。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_formal_v2_MessageTextId"
+msgid "Good night. Everything is taken care of."
+msgstr "晚安。一切都已经处理好了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_formal_v3_MessageTextId"
+msgid "Sleep well. I'll keep the house in order."
+msgstr "睡个好觉。家里有我照看。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_warm_v2_MessageTextId"
+msgid "Night! Sweet dreams."
+msgstr "晚安！做个好梦。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_warm_v3_MessageTextId"
+msgid "Good night! Today was a good one."
+msgstr "晚安！今天真是美好的一天。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_love_v2_MessageTextId"
+msgid "Good night. I'll miss you until morning."
+msgstr "晚安。我会想你一直到早上。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_love_v3_MessageTextId"
+msgid "Sleep well. Dream of something nice. Maybe me."
+msgstr "睡个好觉。梦见美好的东西吧，也许是我。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_sad_v2_MessageTextId"
+msgid "Rest now. Things look brighter in the morning."
+msgstr "休息吧。到了早上一切都会好起来的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_sad_v3_MessageTextId"
+msgid "Good night. You did your best today."
+msgstr "晚安。你今天已经尽力了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_formal_v2_MessageTextId"
+msgid "Thanks, I appreciate it."
+msgstr "谢谢，真的很感激。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_formal_v3_MessageTextId"
+msgid "Very kind of you."
+msgstr "你真好心。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_warm_m_v2_MessageTextId"
+msgid "Morning! I slept like a log."
+msgstr "早上好！我睡得像块木头一样沉。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_warm_m_v3_MessageTextId"
+msgid "Morning! Let's do this."
+msgstr "早上好！今天也加油吧。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_warm_n_v2_MessageTextId"
+msgid "Night! Thanks for everything today."
+msgstr "晚安！今天谢谢你做的一切。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_warm_n_v3_MessageTextId"
+msgid "Sleep well too!"
+msgstr "你也睡个好觉！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_love_v2_MessageTextId"
+msgid "You're the best part of my day."
+msgstr "你是我一天中最美好的部分。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_love_v3_MessageTextId"
+msgid "Stop it, you're making me blush."
+msgstr "别说了，我都脸红了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_sad_v2_MessageTextId"
+msgid "You always know what to say."
+msgstr "你总是知道该说什么。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_sad_v3_MessageTextId"
+msgid "Thank you. That helps."
+msgstr "谢谢你。这很有帮助。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_guest_v2_MessageTextId"
+msgid "Welcome! Can I get you anything?"
+msgstr "欢迎！需要我为你准备点什么吗？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_guest_v3_MessageTextId"
+msgid "So glad you could come. Make yourself comfortable."
+msgstr "很高兴你能来。请随意。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_job_laundry_v2_MessageTextId"
+msgid "Laundry day. Nothing beats the smell of clean sheets."
+msgstr "洗衣日。没有什么比干净床单的味道更好了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_job_laundry_v3_MessageTextId"
+msgid "Time to tackle that laundry pile."
+msgstr "该解决那堆衣服了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_job_garden_v2_MessageTextId"
+msgid "A little water, a little care."
+msgstr "一点水，一点用心。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_job_garden_v3_MessageTextId"
+msgid "These plants won't tend themselves."
+msgstr "这些植物可不会自己照顾自己。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_job_repair_v2_MessageTextId"
+msgid "Let's see what's broken here."
+msgstr "来看看这里哪里坏了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_job_repair_v3_MessageTextId"
+msgid "Nothing a little elbow grease can't fix."
+msgstr "稍微修一修就好了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_caught_1_v2_MessageTextId"
+msgid "What on earth is happening here?!"
+msgstr "这里到底在搞什么？！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_caught_2_v2_MessageTextId"
+msgid "I can explain everything!"
+msgstr "我可以解释一切！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_jeal_1_v2_MessageTextId"
+msgid "Don't mind me. I'll just stand here."
+msgstr "别管我。我就在这儿站着。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_jeal_2_v2_MessageTextId"
+msgid "We were just talking!"
+msgstr "我们只是在聊天！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rival_1_v2_MessageTextId"
+msgid "Back off. You don't stand a chance."
+msgstr "退后。你根本没机会。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rival_2_v2_MessageTextId"
+msgid "May the best one win."
+msgstr "就看谁赢吧。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ex_1_v2_MessageTextId"
+msgid "Oh. Hi. This is awkward."
+msgstr "哦。嗨。真尴尬。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ex_2_v2_MessageTextId"
+msgid "Yeah. Very awkward."
+msgstr "是啊。非常尴尬。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_affair_1_v2_MessageTextId"
+msgid "Finally, we're alone."
+msgstr "终于只有我们两个了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_affair_2_v2_MessageTextId"
+msgid "I've been waiting all day for this."
+msgstr "我等这一刻等了一整天。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_friend_MessageTextId"
+msgid "It's always nice talking with you."
+msgstr "和你聊天总是很开心。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_friend_v2_MessageTextId"
+msgid "You've got a great sense of humor."
+msgstr "你真有幽默感。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_friend_v3_MessageTextId"
+msgid "I'm glad we're getting to know each other."
+msgstr "很高兴我们越来越了解彼此。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_close_MessageTextId"
+msgid "You're one of my favorite people, you know."
+msgstr "你是我最喜欢的人之一，你知道吗？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_close_v2_MessageTextId"
+msgid "Honestly, this house is brighter with you in it."
+msgstr "说真的，有你在这个家都亮堂了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_close_v3_MessageTextId"
+msgid "I'm lucky to have a friend like you."
+msgstr "有你这样的朋友，我真幸运。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_love_MessageTextId"
+msgid "Every moment with you feels special."
+msgstr "和你在一起的每一刻都很特别。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_love_v2_MessageTextId"
+msgid "Have I told you how wonderful you are?"
+msgstr "我有没有告诉过你，你有多棒？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_love_v3_MessageTextId"
+msgid "I could listen to you all day."
+msgstr "我可以听你说一整天。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_sad_MessageTextId"
+msgid "Hey, you're not alone. I'm right here."
+msgstr "嘿，你不是一个人。我就在这里。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_sad_v2_MessageTextId"
+msgid "Want a cup of tea and a little company?"
+msgstr "要不要来杯茶，我陪你聊聊？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_sad_v3_MessageTextId"
+msgid "It's okay to have a bad day. I've got you."
+msgstr "有糟糕的日子也没关系。有我呢。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gift_1_MessageTextId"
+msgid "I saw this and thought of you."
+msgstr "我看到这个就想到了你。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gift_1_v2_MessageTextId"
+msgid "A little something, just for you."
+msgstr "一点小心意，只给你的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gift_1_v3_MessageTextId"
+msgid "Here, I hope you like it."
+msgstr "给你，希望你喜欢。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gift_reply_MessageTextId"
+msgid "For me? That's so sweet!"
+msgstr "给我的？你真贴心！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gift_reply_v2_MessageTextId"
+msgid "Aww, thank you! I love it."
+msgstr "哇，谢谢你！我太喜欢了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zj_1_MessageTextId"
+msgid "How could you?!"
+msgstr "你怎么能这样？！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zj_1_v2_MessageTextId"
+msgid "I trusted you!"
+msgstr "我那么信任你！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zj_1_v3_MessageTextId"
+msgid "So this is what you do behind my back?!"
+msgstr "原来你背着我做这种事？！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zj_2_MessageTextId"
+msgid "It's not what it seems!"
+msgstr "不是你看到的那样！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zj_2_v2_MessageTextId"
+msgid "Wait, I can explain!"
+msgstr "等等，我可以解释！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zj_3_MessageTextId"
+msgid "I had no idea!"
+msgstr "我完全不知道！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zj_3_v2_MessageTextId"
+msgid "Whoa, I'm out of here."
+msgstr "哇，我先走了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_tired_MessageTextId"
+msgid "You look like you need a break. I made you a coffee."
+msgstr "你看起来需要歇一歇。我给你做了杯咖啡。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_tired_v2_MessageTextId"
+msgid "A coffee for you. It might help you get through the day."
+msgstr "给你一杯咖啡，帮你撑过今天。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_tired_v3_MessageTextId"
+msgid "I thought you could use a pick-me-up."
+msgstr "我想你需要提提神。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cheer_MessageTextId"
+msgid "Here, something to cheer you up."
+msgstr "来，喝点东西打起精神。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cheer_v2_MessageTextId"
+msgid "I brought you a little something. I hope it helps."
+msgstr "我给你带了点小东西，希望能帮上忙。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cheer_v3_MessageTextId"
+msgid "A drink for you. Things will look better soon."
+msgstr "给你一杯饮品。很快就会好起来的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_guest_MessageTextId"
+msgid "Something to drink while you're here."
+msgstr "来的时候喝点东西吧。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_guest_v2_MessageTextId"
+msgid "I brought you a drink. Make yourself comfortable."
+msgstr "给你带了杯饮品，请随意放松。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_guest_v3_MessageTextId"
+msgid "A little refreshment, with pleasure."
+msgstr "一点小饮品，请慢用。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_rain_MessageTextId"
+msgid "It's pouring out there. Something warm for you."
+msgstr "外面下大雨了。给你来点热的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_rain_v2_MessageTextId"
+msgid "A warm drink for a rainy day."
+msgstr "下雨天就该喝点暖的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_rain_v3_MessageTextId"
+msgid "Rain like this calls for something hot."
+msgstr "这么大的雨，来杯热饮最好。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cold_MessageTextId"
+msgid "It's freezing today. This should warm you up."
+msgstr "今天冷死了。喝了这个能暖和点。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cold_v2_MessageTextId"
+msgid "Something hot to keep the cold away."
+msgstr "来点热的，把寒气赶走。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cold_v3_MessageTextId"
+msgid "Wrap your hands around this, it's cold out."
+msgstr "外面冷，捧着这杯暖暖手吧。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hot_MessageTextId"
+msgid "It's so hot today. Here's something cold."
+msgstr "今天好热。给你来点冰的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hot_v2_MessageTextId"
+msgid "Something cool to beat the heat."
+msgstr "来点凉的，消消暑。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hot_v3_MessageTextId"
+msgid "Stay cool. Here's something icy."
+msgstr "别中暑了。这杯冰的给你。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cake_MessageTextId"
+msgid "I saved you a slice of cake."
+msgstr "我给你留了一块蛋糕。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cake_v2_MessageTextId"
+msgid "A piece of cake, just how you like it."
+msgstr "一块蛋糕，正合你的口味。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cake_v3_MessageTextId"
+msgid "I know you love cake. Enjoy."
+msgstr "我知道你爱吃蛋糕。请慢用。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cookie_MessageTextId"
+msgid "A little snack to get you through the afternoon."
+msgstr "来点小零食，撑过这个下午。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cookie_v2_MessageTextId"
+msgid "Fresh cookies. I couldn't resist."
+msgstr "刚出炉的饼干，我忍不住了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cookie_v3_MessageTextId"
+msgid "Something sweet for the afternoon."
+msgstr "下午来点甜的吧。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_icecream_MessageTextId"
+msgid "An ice cream to beat the heat."
+msgstr "来个冰淇淋消消暑。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_icecream_v2_MessageTextId"
+msgid "Quick, eat it before it melts!"
+msgstr "快吃，要化了！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_icecream_v3_MessageTextId"
+msgid "It's too hot for anything but ice cream."
+msgstr "这么热，只能吃冰淇淋了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_popcorn_MessageTextId"
+msgid "What's a show without popcorn?"
+msgstr "看节目怎么能没有爆米花？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_popcorn_v2_MessageTextId"
+msgid "Popcorn for the show."
+msgstr "看节目配的爆米花。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_popcorn_v3_MessageTextId"
+msgid "I thought you might want a snack while you watch."
+msgstr "我想你边看边吃点零食吧。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_angry_1_MessageTextId"
+msgid "I haven't forgotten what happened."
+msgstr "那件事我可没忘。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_angry_1_v2_MessageTextId"
+msgid "Don't think I'm over it."
+msgstr "别以为我已经释怀了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_angry_2_MessageTextId"
+msgid "You've got some nerve showing your face."
+msgstr "你还真好意思露面。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_angry_2_v2_MessageTextId"
+msgid "I'm still angry with you."
+msgstr "我还在生你的气。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_jealous_MessageTextId"
+msgid "Stay away from them."
+msgstr "离那个人远点。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_jealous_v2_MessageTextId"
+msgid "I saw what you were doing."
+msgstr "你做了什么我都看见了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_rival_MessageTextId"
+msgid "Don't get your hopes up."
+msgstr "别抱太大希望。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_rival_v2_MessageTextId"
+msgid "You're not as charming as you think."
+msgstr "你没自己想的那么有魅力。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_ex_MessageTextId"
+msgid "Hey. It's still strange seeing you."
+msgstr "嗨。看到你还是觉得怪怪的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_ex_v2_MessageTextId"
+msgid "We should talk sometime. Or not."
+msgstr "找时间聊聊吧。或者算了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_love_MessageTextId"
+msgid "I can't stop smiling around you."
+msgstr "跟你在一起我就忍不住笑。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_love_v2_MessageTextId"
+msgid "Every day is better with you here."
+msgstr "有你在，每天都更好。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_crush_MessageTextId"
+msgid "You look really nice today."
+msgstr "你今天看起来真不错。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_crush_v2_MessageTextId"
+msgid "I hope this isn't weird, but I like talking to you."
+msgstr "希望这不奇怪，但我喜欢跟你聊天。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_grateful_MessageTextId"
+msgid "I'm still thankful for what you did."
+msgstr "你那时帮我的事，我一直很感激。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_grateful_v2_MessageTextId"
+msgid "Thank you for being so kind to me."
+msgstr "谢谢你一直对我这么好。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_cold_MessageTextId"
+msgid "Whatever."
+msgstr "随便。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_cold_v2_MessageTextId"
+msgid "Not now."
+msgstr "现在不行。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_warm_MessageTextId"
+msgid "You always know what to say."
+msgstr "你总是知道该说什么。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_warm_v2_MessageTextId"
+msgid "That's sweet of you."
+msgstr "你真贴心。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_hurt_MessageTextId"
+msgid "Wow. That hurt."
+msgstr "哇，这话真伤人。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_hurt_v2_MessageTextId"
+msgid "What did I ever do to you?"
+msgstr "我到底哪里得罪你了？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_shy_MessageTextId"
+msgid "Oh! Um, thank you."
+msgstr "啊！嗯，谢谢。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_shy_v2_MessageTextId"
+msgid "You're making me blush."
+msgstr "你让我脸红了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_mixed_MessageTextId"
+msgid "Something special for the evening."
+msgstr "给今晚准备的特别饮品。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_mixed_v2_MessageTextId"
+msgid "A little cocktail to start the night."
+msgstr "来杯小鸡尾酒，开启今晚。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_mixed_v3_MessageTextId"
+msgid "Let's make tonight a bit fancy."
+msgstr "今晚就来点讲究的吧。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_winter_MessageTextId"
+msgid "A little holiday treat for you."
+msgstr "给你一份节日小点心。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_winter_v2_MessageTextId"
+msgid "It's the season for sweets. Enjoy."
+msgstr "正是吃甜点的季节，请慢用。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_winter_v3_MessageTextId"
+msgid "Something festive to brighten your day."
+msgstr "来点节日的味道，让今天更开心。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_spring_MessageTextId"
+msgid "Something sweet for spring."
+msgstr "给春天来点甜的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_spring_v2_MessageTextId"
+msgid "The blossoms are out, so here's a spring treat."
+msgstr "花都开了，来份春日点心吧。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_spring_v3_MessageTextId"
+msgid "A little taste of spring for you."
+msgstr "给你一点春天的味道。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_summer_MessageTextId"
+msgid "A taste of summer for you."
+msgstr "给你尝尝夏天的味道。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_summer_v2_MessageTextId"
+msgid "Something fresh for a summer afternoon."
+msgstr "夏日午后来点清爽的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_summer_v3_MessageTextId"
+msgid "Summer calls for a treat like this."
+msgstr "夏天就该来点这样的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_fall_MessageTextId"
+msgid "A slice of autumn for you."
+msgstr "给你一块秋天的味道。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_fall_v2_MessageTextId"
+msgid "Autumn is the best season for pie."
+msgstr "秋天是吃派最好的季节。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_fall_v3_MessageTextId"
+msgid "Something cozy for a fall afternoon."
+msgstr "秋日午后来点暖心的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_spring_MessageTextId"
+msgid "Happy Spring Celebration! A little something for you."
+msgstr "春日庆典快乐！给你一点小心意。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_spring_v2_MessageTextId"
+msgid "It's the Spring Celebration, so here's a treat."
+msgstr "春日庆典到了，来份点心吧。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_spring_v3_MessageTextId"
+msgid "Spring Celebration calls for something sweet."
+msgstr "春日庆典就该来点甜的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_halloween_MessageTextId"
+msgid "Happy Halloween! No tricks, just a treat."
+msgstr "万圣节快乐！不捣蛋，只给糖。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_halloween_v2_MessageTextId"
+msgid "Trick or treat? I brought the treat."
+msgstr "不给糖就捣蛋？我带糖来了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_halloween_v3_MessageTextId"
+msgid "A spooky little treat for Halloween."
+msgstr "给你一份万圣节小点心。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_christmas_MessageTextId"
+msgid "Merry Christmas! A little holiday treat for you."
+msgstr "圣诞快乐！给你一份节日小点心。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_christmas_v2_MessageTextId"
+msgid "It's Christmas, so here's something sweet."
+msgstr "圣诞节到了，来点甜的吧。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_christmas_v3_MessageTextId"
+msgid "Happy holidays! This one's for you."
+msgstr "节日快乐！这份是给你的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_yearend_MessageTextId"
+msgid "To the end of the year! Something to celebrate with."
+msgstr "敬这一年的尾声！来点东西一起庆祝。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_yearend_v2_MessageTextId"
+msgid "One last treat before the year is over."
+msgstr "这一年结束前的最后一份点心。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_yearend_v3_MessageTextId"
+msgid "Let's send the year off in style."
+msgstr "让我们风风光光地送走这一年。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_festival_MessageTextId"
+msgid "It's festival day! Here's a treat."
+msgstr "今天是节庆日！来份点心吧。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_festival_v2_MessageTextId"
+msgid "A little something to enjoy the festival."
+msgstr "来点小东西，好好享受节庆。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_festival_v3_MessageTextId"
+msgid "Festival days call for a treat."
+msgstr "节庆日怎么能少了点心。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_greet_spring_MessageTextId"
+msgid "Happy Spring Celebration! The whole town is in bloom."
+msgstr "春日庆典快乐！整个小镇都开满了花。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_greet_spring_v2_MessageTextId"
+msgid "Happy Spring Celebration! Did you see the flowers outside?"
+msgstr "春日庆典快乐！你看到外面的花了吗？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_greet_halloween_MessageTextId"
+msgid "Happy Halloween! Have you picked a costume yet?"
+msgstr "万圣节快乐！你选好装扮了吗？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_greet_halloween_v2_MessageTextId"
+msgid "Happy Halloween! The house looks spookier every year."
+msgstr "万圣节快乐！这房子一年比一年吓人。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_greet_christmas_MessageTextId"
+msgid "Merry Christmas! I hope today is full of good things."
+msgstr "圣诞快乐！希望今天充满好事。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_greet_christmas_v2_MessageTextId"
+msgid "Merry Christmas! It finally feels like the holidays."
+msgstr "圣诞快乐！终于有过节的感觉了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_greet_yearend_MessageTextId"
+msgid "Happy Year End Celebration! What a year it's been."
+msgstr "年终庆典快乐！这一年真不容易。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_greet_yearend_v2_MessageTextId"
+msgid "It's the last celebration of the year. Let's make it a good one."
+msgstr "这是今年最后一个庆典，好好过吧。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_greet_festival_MessageTextId"
+msgid "It's festival day! The streets are so lively."
+msgstr "今天是节庆日！街上好热闹。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_greet_festival_v2_MessageTextId"
+msgid "Happy festival! Are you going to see it later?"
+msgstr "节庆快乐！你待会儿要去看看吗？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_greet_reply_MessageTextId"
+msgid "Happy holidays to you too!"
+msgstr "你也节日快乐！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_greet_reply_v2_MessageTextId"
+msgid "Thank you, same to you!"
+msgstr "谢谢，你也是！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_angry_1_v3_MessageTextId"
+msgid "Don't expect a smile from me today."
+msgstr "今天别指望我对你笑。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_angry_1_v4_MessageTextId"
+msgid "I'm being polite. Barely."
+msgstr "我在保持礼貌，勉强而已。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_angry_1_v5_MessageTextId"
+msgid "We're not okay, just so you know."
+msgstr "我们之间可不好，你知道就行。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_angry_1_v6_MessageTextId"
+msgid "I remember everything. Everything."
+msgstr "我全都记得，一清二楚。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_angry_2_v3_MessageTextId"
+msgid "Get out of my sight before I say what I really think."
+msgstr "趁我还没说出真心话，快从我眼前消失。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_angry_2_v4_MessageTextId"
+msgid "Every time I see you, it gets worse."
+msgstr "每次看到你，我就更生气。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_angry_2_v5_MessageTextId"
+msgid "Do yourself a favor and stay out of my way."
+msgstr "帮自己个忙，别挡我的路。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_angry_2_v6_MessageTextId"
+msgid "Unbelievable. You still think this is fine?"
+msgstr "真不敢相信。你还觉得没问题？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_jealous_v3_MessageTextId"
+msgid "Funny how you're always around them."
+msgstr "真巧，你总在那个人身边。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_jealous_v4_MessageTextId"
+msgid "Keep your hands to yourself."
+msgstr "手放规矩点。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_jealous_v5_MessageTextId"
+msgid "Don't think I didn't notice."
+msgstr "别以为我没注意到。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_jealous_v6_MessageTextId"
+msgid "Try that again and see what happens."
+msgstr "再来一次试试看。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_rival_v3_MessageTextId"
+msgid "Nice try. It won't work."
+msgstr "想得美，没用的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_rival_v4_MessageTextId"
+msgid "You're wasting your time here."
+msgstr "你在这里是白费时间。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_rival_v5_MessageTextId"
+msgid "Cute. Really cute. Still not enough."
+msgstr "挺可爱的，真的。可惜还不够。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_rival_v6_MessageTextId"
+msgid "Some of us actually have a chance."
+msgstr "有些人才真的有机会。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_ex_v3_MessageTextId"
+msgid "So. How have you been? Really."
+msgstr "所以，你过得怎么样？说真的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_ex_v4_MessageTextId"
+msgid "I'm fine. Don't ask."
+msgstr "我很好，别问。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_ex_v5_MessageTextId"
+msgid "Do you ever think about us?"
+msgstr "你有没有想过我们？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_ex_v6_MessageTextId"
+msgid "Let's just keep this simple."
+msgstr "我们就简单点吧。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_love_v3_MessageTextId"
+msgid "My heart skips every time you walk in."
+msgstr "你一走进来，我的心就漏跳一拍。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_love_v4_MessageTextId"
+msgid "You're the best thing that ever happened to me."
+msgstr "你是我遇到过最好的事。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_love_v5_MessageTextId"
+msgid "I'd stay right here with you forever."
+msgstr "我愿意一直和你待在这里。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_love_v6_MessageTextId"
+msgid "Just seeing you makes everything lighter."
+msgstr "只要看到你，一切都轻松了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_crush_v3_MessageTextId"
+msgid "Is it warm in here, or is it just you?"
+msgstr "是这里太热，还是因为你？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_crush_v4_MessageTextId"
+msgid "I always look forward to seeing you."
+msgstr "我总是期待见到你。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_crush_v5_MessageTextId"
+msgid "You have a really nice laugh."
+msgstr "你的笑声真好听。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_crush_v6_MessageTextId"
+msgid "I keep finding reasons to talk to you."
+msgstr "我总在找理由跟你说话。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_grateful_v3_MessageTextId"
+msgid "I won't forget how you helped me."
+msgstr "你帮过我，我不会忘。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_grateful_v4_MessageTextId"
+msgid "You made a hard day so much easier."
+msgstr "你让难熬的一天轻松多了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_grateful_v5_MessageTextId"
+msgid "I owe you one. Maybe more than one."
+msgstr "我欠你一次，可能不止一次。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_grateful_v6_MessageTextId"
+msgid "People like you make this job worth it."
+msgstr "有你这样的人，这份工作才值得。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_cold_v3_MessageTextId"
+msgid "Not interested."
+msgstr "没兴趣。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_cold_v4_MessageTextId"
+msgid "Are we done here?"
+msgstr "说完了吗？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_cold_v5_MessageTextId"
+msgid "Save it."
+msgstr "省省吧。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_cold_v6_MessageTextId"
+msgid "I have better things to do."
+msgstr "我有更重要的事。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_warm_v3_MessageTextId"
+msgid "You just made my whole day."
+msgstr "你让我一整天都开心。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_warm_v4_MessageTextId"
+msgid "Aww, come here."
+msgstr "哎呀，过来。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_warm_v5_MessageTextId"
+msgid "I feel the same way."
+msgstr "我也是这么想的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_warm_v6_MessageTextId"
+msgid "Keep talking like that."
+msgstr "继续这样说吧。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_hurt_v3_MessageTextId"
+msgid "I didn't deserve that."
+msgstr "我不该被这样说。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_hurt_v4_MessageTextId"
+msgid "Fine. I'll stay out of your way."
+msgstr "好吧，我不碍你的事。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_hurt_v5_MessageTextId"
+msgid "Okay. That stung."
+msgstr "好吧，这话真刺人。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_hurt_v6_MessageTextId"
+msgid "You really mean that?"
+msgstr "你是认真的吗？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_shy_v3_MessageTextId"
+msgid "I, um, don't know what to say."
+msgstr "我，嗯，不知道该说什么。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_shy_v4_MessageTextId"
+msgid "Stop, I'm turning red."
+msgstr "别说了，我脸都红了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_shy_v5_MessageTextId"
+msgid "That's really nice to hear."
+msgstr "听到这话真开心。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_feel_reply_shy_v6_MessageTextId"
+msgid "That's too kind of you. Really."
+msgstr "你真是太客气了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_burn_1_MessageTextId"
+msgid "I asked for your favorite to be made today. Don't tell anyone."
+msgstr "我让人今天做了你最爱吃的。别告诉别人。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_burn_1_v2_MessageTextId"
+msgid "I noticed you like your coffee strong. I remembered."
+msgstr "我注意到你喜欢浓咖啡，我记住了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_burn_1r_MessageTextId"
+msgid "You remembered? That's sweet."
+msgstr "你还记得？真贴心。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_burn_1r_v2_MessageTextId"
+msgid "Wait, you noticed that?"
+msgstr "等等，你注意到了？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_burn_2_MessageTextId"
+msgid "I keep rehearsing what to say to you."
+msgstr "我一直在练习要对你说的话。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_burn_2_v2_MessageTextId"
+msgid "Every time you walk by, I forget what I was doing."
+msgstr "你每次经过，我都忘了自己在做什么。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_burn_2r_MessageTextId"
+msgid "Then just say it."
+msgstr "那就直说吧。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_burn_2r_v2_MessageTextId"
+msgid "Funny. Same here."
+msgstr "真巧，我也是。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_burn_3_MessageTextId"
+msgid "I can't keep it in anymore. I'm in love with you."
+msgstr "我再也藏不住了。我爱上你了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_burn_3_v2_MessageTextId"
+msgid "I've tried to hide it. I can't. It's you. It's always been you."
+msgstr "我试过隐藏，可是做不到。是你，一直都是你。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_burn_yes_MessageTextId"
+msgid "Finally! I thought you'd never say it."
+msgstr "终于！我还以为你永远不会说。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_burn_yes_v2_MessageTextId"
+msgid "I feel the same. I have for a while."
+msgstr "我也一样，已经很久了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_burn_no_MessageTextId"
+msgid "I'm sorry. I don't feel the same way."
+msgstr "对不起，我对你没有那种感觉。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_burn_no_v2_MessageTextId"
+msgid "You mean a lot to me, just not like that."
+msgstr "你对我很重要，只是不是那种意思。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_grudge_1_MessageTextId"
+msgid "I'm not ready to talk about it."
+msgstr "我还没准备好谈这件事。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_grudge_1_v2_MessageTextId"
+msgid "Give me some space. Please."
+msgstr "给我一点空间，拜托了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_grudge_1r_MessageTextId"
+msgid "Fine. Take your time."
+msgstr "好吧，慢慢来。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_grudge_1r_v2_MessageTextId"
+msgid "You can't avoid me forever."
+msgstr "你不能永远躲着我。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_sorry_1_MessageTextId"
+msgid "I was wrong. I'm sorry. Can we start over?"
+msgstr "是我错了，对不起。我们能重新开始吗？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_sorry_1_v2_MessageTextId"
+msgid "I've been thinking. I owe you an apology."
+msgstr "我想了很久，我欠你一句道歉。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_sorry_yes_MessageTextId"
+msgid "Apology accepted. Come here."
+msgstr "道歉接受了，过来吧。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_sorry_yes_v2_MessageTextId"
+msgid "Thank you. That means a lot."
+msgstr "谢谢你，这对我意义重大。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_sorry_no_MessageTextId"
+msgid "Sorry doesn't fix it."
+msgstr "一句对不起解决不了问题。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_sorry_no_v2_MessageTextId"
+msgid "Words are easy. Show me."
+msgstr "说起来容易，做给我看。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_makeup_1_MessageTextId"
+msgid "I hate fighting with you."
+msgstr "我讨厌和你吵架。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_makeup_1_v2_MessageTextId"
+msgid "Can we stop? I miss us."
+msgstr "我们别吵了好吗？我想念我们。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_makeup_r_MessageTextId"
+msgid "Me too. Let's never do that again."
+msgstr "我也是。以后别再这样了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_makeup_r_v2_MessageTextId"
+msgid "I missed you. Come here."
+msgstr "我好想你，过来。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_admirer_MessageTextId"
+msgid "Someone asked me to bring you this. They wouldn't say who."
+msgstr "有人让我把这个带给你，但不肯说是谁。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_admirer_v2_MessageTextId"
+msgid "A little something from a secret admirer."
+msgstr "一位神秘爱慕者送你的小礼物。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_admirer_v3_MessageTextId"
+msgid "For you. No, I'm not allowed to say who sent it."
+msgstr "给你的。不，我不能说是谁送的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_admirer_reveal_MessageTextId"
+msgid "Those little surprises? They were from me."
+msgstr "那些小惊喜？都是我送的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_admirer_reveal_v2_MessageTextId"
+msgid "I have a confession. The secret admirer is me."
+msgstr "我要坦白一件事，那个神秘爱慕者就是我。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_admirer_r_MessageTextId"
+msgid "It was you? I was hoping it was."
+msgstr "是你？我就希望是你。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_admirer_r_v2_MessageTextId"
+msgid "No way! You sneak!"
+msgstr "不会吧！你藏得真深！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_rival_1_MessageTextId"
+msgid "Bet I can make a better cup of coffee than you."
+msgstr "我敢打赌我泡的咖啡比你好。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_rival_1_v2_MessageTextId"
+msgid "This house only needs one star. Me."
+msgstr "这个家只需要一颗明星，就是我。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_rival_1r_MessageTextId"
+msgid "You're on."
+msgstr "放马过来。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_rival_1r_v2_MessageTextId"
+msgid "Dream on."
+msgstr "做梦吧。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_truce_1_MessageTextId"
+msgid "Okay, fine. You're good at this."
+msgstr "好吧，我承认，你很厉害。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_truce_1_v2_MessageTextId"
+msgid "I hate to admit it, but we make a good team."
+msgstr "虽然不想承认，但我们是个好搭档。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_truce_r_MessageTextId"
+msgid "Truce? Truce."
+msgstr "休战？休战。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_truce_r_v2_MessageTextId"
+msgid "Took you long enough. Friends?"
+msgstr "总算说出口了。和好吧？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_formal_v4_MessageTextId"
+msgid "Good morning. Your day is ready when you are."
+msgstr "早上好。等你准备好，今天就开始吧。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_formal_v5_MessageTextId"
+msgid "Good morning. The coffee is fresh."
+msgstr "早上好。咖啡刚煮好。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_warm_v4_MessageTextId"
+msgid "Morning! Big plans today?"
+msgstr "早！今天有什么大计划？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_warm_v5_MessageTextId"
+msgid "Hey, good morning! Let's make today count."
+msgstr "嘿，早上好！今天也要过得充实。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_love_v4_MessageTextId"
+msgid "Good morning. I saved you the best seat at breakfast."
+msgstr "早上好。我给你留了早餐最好的位子。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_love_v5_MessageTextId"
+msgid "Morning. I missed you while you slept."
+msgstr "早。你睡着的时候我好想你。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_sad_v4_MessageTextId"
+msgid "Morning. One step at a time today."
+msgstr "早上好。今天一步一步来。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_m_sad_v5_MessageTextId"
+msgid "Good morning. I'm right here if today gets heavy."
+msgstr "早上好。今天要是太累，我就在这里。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_formal_v4_MessageTextId"
+msgid "Good night. The doors are locked and all is well."
+msgstr "晚安。门都锁好了，一切都好。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_formal_v5_MessageTextId"
+msgid "Rest well. Tomorrow is taken care of."
+msgstr "好好休息。明天的事都安排好了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_warm_v4_MessageTextId"
+msgid "Night night! Sleep like a baby."
+msgstr "晚安晚安！睡得像个宝宝。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_warm_v5_MessageTextId"
+msgid "Sleep well! Big hug from me."
+msgstr "睡个好觉！给你一个大大的拥抱。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_love_v4_MessageTextId"
+msgid "Good night. I'll count the hours until morning."
+msgstr "晚安。我会数着时间等天亮。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_love_v5_MessageTextId"
+msgid "Sweet dreams. I'll be right here."
+msgstr "做个好梦。我就在这里。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_sad_v4_MessageTextId"
+msgid "Get some sleep. You've earned it."
+msgstr "去睡吧。这是你应得的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_n_sad_v5_MessageTextId"
+msgid "Tomorrow is a fresh start. Good night."
+msgstr "明天是新的开始。晚安。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_formal_v4_MessageTextId"
+msgid "Thanks, that's kind."
+msgstr "谢谢，你真好。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_formal_v5_MessageTextId"
+msgid "I appreciate that."
+msgstr "我很感激。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_warm_m_v4_MessageTextId"
+msgid "Morning! Coffee first, then plans."
+msgstr "早！先喝咖啡，再说计划。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_warm_m_v5_MessageTextId"
+msgid "Morning! I feel great today."
+msgstr "早！我今天感觉好极了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_warm_n_v4_MessageTextId"
+msgid "Night! See you in the morning."
+msgstr "晚安！明早见。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_warm_n_v5_MessageTextId"
+msgid "Good night! Rest well too."
+msgstr "晚安！你也好好休息。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_love_v4_MessageTextId"
+msgid "You spoil me, you know that?"
+msgstr "你太宠我了，知道吗？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_love_v5_MessageTextId"
+msgid "Stay a little longer?"
+msgstr "再多待一会儿？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_sad_v4_MessageTextId"
+msgid "I'll try. Thanks for being here."
+msgstr "我会试试。谢谢你陪着我。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_reply_sad_v5_MessageTextId"
+msgid "That means more than you know."
+msgstr "这句话对我意义重大。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_guest_v4_MessageTextId"
+msgid "Welcome in! Let me know if you need anything."
+msgstr "欢迎！需要什么尽管说。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_greet_guest_v5_MessageTextId"
+msgid "Hello and welcome! The house is all yours."
+msgstr "你好，欢迎！就当是自己家。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_tired_v4_MessageTextId"
+msgid "Long day? This coffee is on me."
+msgstr "累了一天？这杯咖啡我请。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_tired_v5_MessageTextId"
+msgid "A little pick-me-up for you."
+msgstr "给你提提神的小东西。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cheer_v4_MessageTextId"
+msgid "I can't fix everything, but this might help."
+msgstr "我没法解决所有事，但这个也许有帮助。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cheer_v5_MessageTextId"
+msgid "Something sweet for a better day."
+msgstr "来点甜的，让今天更好。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_guest_v4_MessageTextId"
+msgid "Here, something to sip while you visit."
+msgstr "给，坐着的时候喝点东西。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_guest_v5_MessageTextId"
+msgid "You're home here. This is for you."
+msgstr "就当是自己家。这是给你的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_rain_v4_MessageTextId"
+msgid "Listen to that rain. Something warm for you."
+msgstr "听这雨声。来点热的吧。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_rain_v5_MessageTextId"
+msgid "Perfect weather for a hot drink."
+msgstr "最适合喝热饮的天气。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cold_v4_MessageTextId"
+msgid "Bundle up and have something warm."
+msgstr "穿暖和点，喝点热的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cold_v5_MessageTextId"
+msgid "Hands cold? This will help."
+msgstr "手冷吗？这个会有帮助。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hot_v4_MessageTextId"
+msgid "Stay cool. This one's ice cold."
+msgstr "保持凉爽，这杯冰得很。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hot_v5_MessageTextId"
+msgid "Too hot to think? Have something cold."
+msgstr "热得没法思考？喝点冰的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cake_v4_MessageTextId"
+msgid "A slice of cake, just because."
+msgstr "一块蛋糕，没什么理由。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cake_v5_MessageTextId"
+msgid "I set aside a piece of cake for you."
+msgstr "我给你留了一块蛋糕。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cookie_v4_MessageTextId"
+msgid "Fresh cookie, still warm."
+msgstr "刚出炉的饼干，还热着呢。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_cookie_v5_MessageTextId"
+msgid "One cookie for the road."
+msgstr "带块饼干路上吃。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_icecream_v4_MessageTextId"
+msgid "Quick, before it melts!"
+msgstr "快，趁它还没化！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_icecream_v5_MessageTextId"
+msgid "Nothing beats ice cream on a day like this."
+msgstr "这种天气，冰淇淋最棒了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_popcorn_v4_MessageTextId"
+msgid "Movie time calls for popcorn."
+msgstr "看电影就得配爆米花。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_popcorn_v5_MessageTextId"
+msgid "Popcorn for the show. Enjoy!"
+msgstr "看节目的爆米花，好好享受！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_mixed_v4_MessageTextId"
+msgid "Cheers! Something special for tonight."
+msgstr "干杯！今晚的特别饮品。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_mixed_v5_MessageTextId"
+msgid "A little something to toast the evening."
+msgstr "来点东西为今晚干杯。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_winter_v4_MessageTextId"
+msgid "A winter treat to keep you cozy."
+msgstr "让你暖洋洋的冬日点心。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_winter_v5_MessageTextId"
+msgid "Something festive for a cold day."
+msgstr "寒冷天气里的节日点心。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_spring_v4_MessageTextId"
+msgid "Spring is in the air. Try this."
+msgstr "春天来了，尝尝这个。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_spring_v5_MessageTextId"
+msgid "A little taste of spring for you."
+msgstr "一点春天的味道。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_summer_v4_MessageTextId"
+msgid "Summer in a bite. Enjoy!"
+msgstr "一口就是夏天，好好享受！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_summer_v5_MessageTextId"
+msgid "Something fresh for a sunny day."
+msgstr "晴天来点清爽的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_fall_v4_MessageTextId"
+msgid "Autumn calls for a slice of pie."
+msgstr "秋天就该来块派。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_fall_v5_MessageTextId"
+msgid "A cozy fall treat for you."
+msgstr "暖暖的秋日点心。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_spring_v4_MessageTextId"
+msgid "Happy Spring Celebration! This one's for you."
+msgstr "春日庆典快乐！这是给你的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_spring_v5_MessageTextId"
+msgid "Flowers outside, a treat inside. Happy Spring Celebration!"
+msgstr "外面有花，里面有点心。春日庆典快乐！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_halloween_v4_MessageTextId"
+msgid "Happy Halloween! I promise it's not cursed."
+msgstr "万圣节快乐！我保证没被诅咒。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_halloween_v5_MessageTextId"
+msgid "Trick or treat? Treat, of course."
+msgstr "不给糖就捣蛋？当然是给糖。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_christmas_v4_MessageTextId"
+msgid "Merry Christmas! A sweet treat for you."
+msgstr "圣诞快乐！一份甜点给你。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_christmas_v5_MessageTextId"
+msgid "A little Christmas cheer, just for you."
+msgstr "一点圣诞的心意，只给你。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_yearend_v4_MessageTextId"
+msgid "To a wonderful new year! Here you go."
+msgstr "敬美好的新年！给你。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_yearend_v5_MessageTextId"
+msgid "One last treat before the year ends."
+msgstr "年底前的最后一份点心。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_festival_v4_MessageTextId"
+msgid "Festival treats are the best treats."
+msgstr "节庆点心是最棒的点心。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_hol_festival_v5_MessageTextId"
+msgid "Enjoy the festival! This is for you."
+msgstr "好好享受节庆！这是给你的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_caught_1_v3_MessageTextId"
+msgid "Are you kidding me right now?!"
+msgstr "你现在是在开玩笑吗？！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_caught_1_v4_MessageTextId"
+msgid "Wow. Just wow. In my own home?"
+msgstr "哇，真行啊。还是在我家里？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_caught_2_v3_MessageTextId"
+msgid "Please, let me explain!"
+msgstr "求你了，让我解释！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_caught_2_v4_MessageTextId"
+msgid "It was nothing, I promise!"
+msgstr "什么都没有，我保证！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_jeal_1_v3_MessageTextId"
+msgid "Oh, so that's how it is."
+msgstr "哦，原来是这样。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_jeal_1_v4_MessageTextId"
+msgid "Don't let me interrupt."
+msgstr "别管我，你们继续。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_jeal_2_v3_MessageTextId"
+msgid "You're overreacting!"
+msgstr "你反应过度了！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_jeal_2_v4_MessageTextId"
+msgid "It didn't mean anything!"
+msgstr "那没有任何意义！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rival_1_v3_MessageTextId"
+msgid "Hands off. I was here first."
+msgstr "放手。是我先来的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rival_1_v4_MessageTextId"
+msgid "Find someone else to charm."
+msgstr "去找别人献殷勤吧。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rival_2_v3_MessageTextId"
+msgid "Let them decide, then."
+msgstr "那就让那个人自己选。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rival_2_v4_MessageTextId"
+msgid "We'll see who they smile at."
+msgstr "走着瞧，看那个人对谁笑。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ex_1_v3_MessageTextId"
+msgid "Hey. Long time no see."
+msgstr "嘿，好久不见。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ex_1_v4_MessageTextId"
+msgid "Oh. You're still around."
+msgstr "哦，你还在这儿啊。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ex_2_v3_MessageTextId"
+msgid "Sure. Totally normal."
+msgstr "当然，完全正常。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ex_2_v4_MessageTextId"
+msgid "Let's not make this weird."
+msgstr "别搞得这么尴尬。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_affair_1_v3_MessageTextId"
+msgid "Nobody will be back for hours."
+msgstr "好几个小时都不会有人回来。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_affair_1_v4_MessageTextId"
+msgid "Quick, while no one's looking."
+msgstr "快，趁没人看见。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_affair_2_v3_MessageTextId"
+msgid "I thought you'd never ask."
+msgstr "我还以为你永远不会开口。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_affair_2_v4_MessageTextId"
+msgid "You're trouble, you know that?"
+msgstr "你就是个麻烦，知道吗？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_caught_3_v2_MessageTextId"
+msgid "Please, calm down. We can talk about this."
+msgstr "求你冷静点，我们可以谈谈。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_caught_4_v2_MessageTextId"
+msgid "Don't bother. I've seen enough."
+msgstr "不用了，我看够了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_jeal_3_v2_MessageTextId"
+msgid "Don't come crying to me later."
+msgstr "以后别哭着来找我。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rival_3_v2_MessageTextId"
+msgid "Back off before this gets ugly."
+msgstr "趁事情还没闹大，退后。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rival_4_v2_MessageTextId"
+msgid "Make me."
+msgstr "有本事你试试。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rival_5_v2_MessageTextId"
+msgid "Stop it, both of you. This is embarrassing."
+msgstr "你们俩都别闹了，太丢人了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rival_6_v2_MessageTextId"
+msgid "Fine. Your loss."
+msgstr "好吧，是你的损失。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ex_3_v2_MessageTextId"
+msgid "Do you ever miss what we had?"
+msgstr "你会怀念我们以前吗？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ex_4_v2_MessageTextId"
+msgid "Every day. Keep it between us."
+msgstr "每天都会。别告诉别人。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ex_5_v2_MessageTextId"
+msgid "Moved on fast, didn't you?"
+msgstr "你忘得可真快啊？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ex_6_v2_MessageTextId"
+msgid "Unbelievable. Couldn't even wait a week?"
+msgstr "难以置信。连一个星期都等不了？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zj_1_v4_MessageTextId"
+msgid "After everything, this is what you do?"
+msgstr "经历了这么多，你就这样对我？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zj_2_v3_MessageTextId"
+msgid "It meant nothing, I swear!"
+msgstr "那没有任何意义，我发誓！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zj_3_v3_MessageTextId"
+msgid "Oops. Wrong time, wrong place."
+msgstr "哎呀，时间地点都不对。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_friend_v4_MessageTextId"
+msgid "You always brighten the room."
+msgstr "有你在，屋子都亮了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_close_v4_MessageTextId"
+msgid "I'd be lost without you around here."
+msgstr "这里要是没有你，我真不知道怎么办。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_love_v4_MessageTextId"
+msgid "You make my heart race, you know."
+msgstr "你让我心跳加速，知道吗？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_sweet_sad_v4_MessageTextId"
+msgid "Whatever it is, you don't have to face it alone."
+msgstr "不管是什么事，你都不用独自面对。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gift_1_v4_MessageTextId"
+msgid "I picked this out just for you."
+msgstr "这是我特地为你挑的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gift_reply_v3_MessageTextId"
+msgid "You didn't have to! Thank you."
+msgstr "不用这样的！谢谢你。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_job_laundry_v4_MessageTextId"
+msgid "Folding, sorting, done before you know it."
+msgstr "叠好、分类，转眼就完成。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_job_garden_v4_MessageTextId"
+msgid "A happy garden makes a happy home."
+msgstr "快乐的花园成就快乐的家。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_job_repair_v4_MessageTextId"
+msgid "Give me a minute and it'll be good as new."
+msgstr "给我一分钟，马上修好如新。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_xmas_gift_MessageTextId"
+msgid "I made this for you. Merry Christmas!"
+msgstr "这是我为你做的。圣诞快乐！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_xmas_gift_v2_MessageTextId"
+msgid "It's not much, but I carved it myself. Merry Christmas!"
+msgstr "不算什么，但这是我亲手雕的。圣诞快乐！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_xmas_gift_v3_MessageTextId"
+msgid "Merry Christmas! I hope this makes you smile."
+msgstr "圣诞快乐！希望这能让你开心。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_xmas_gift_love_MessageTextId"
+msgid "I made this with you in mind. Merry Christmas, my love."
+msgstr "我做的时候一直想着你。圣诞快乐，亲爱的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_xmas_gift_love_v2_MessageTextId"
+msgid "Every cut was for you. Merry Christmas."
+msgstr "每一刀都是为了你。圣诞快乐。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_xmas_gift_r_MessageTextId"
+msgid "You made this? I love it!"
+msgstr "这是你做的？我好喜欢！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_xmas_gift_r_v2_MessageTextId"
+msgid "It's beautiful. Thank you so much!"
+msgstr "太美了。真的谢谢你！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_eve_spring_MessageTextId"
+msgid "Good morning! The Spring Celebration is tomorrow."
+msgstr "早上好！明天就是春日庆典了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_eve_spring_v2_MessageTextId"
+msgid "Morning! Only one more day until the Spring Celebration."
+msgstr "早！离春日庆典只剩一天了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_eve_halloween_MessageTextId"
+msgid "Good morning! Halloween is tomorrow. Costume ready?"
+msgstr "早上好！明天就是万圣节了。装扮准备好了吗？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_eve_halloween_v2_MessageTextId"
+msgid "Morning! One more night until Halloween."
+msgstr "早！再过一晚就是万圣节了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_eve_christmas_MessageTextId"
+msgid "Good morning! It's Christmas Eve."
+msgstr "早上好！今天是平安夜。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_eve_christmas_v2_MessageTextId"
+msgid "Morning! Christmas is tomorrow. Can you feel it?"
+msgstr "早！明天就是圣诞节了。感觉到了吗？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_eve_yearend_MessageTextId"
+msgid "Good morning! The Year End Celebration is tomorrow."
+msgstr "早上好！明天就是年终庆典了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_eve_yearend_v2_MessageTextId"
+msgid "Morning! One last day before the big celebration."
+msgstr "早！大庆典前的最后一天。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_eve_reply_MessageTextId"
+msgid "I can't wait!"
+msgstr "我等不及了！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hol_eve_reply_v2_MessageTextId"
+msgid "Tomorrow already? Time flies."
+msgstr "明天就到了？时间过得真快。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_eve_MessageTextId"
+msgid "A little treat to get ready for tomorrow."
+msgstr "一点小点心，为明天做准备。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_eve_v2_MessageTextId"
+msgid "Something sweet before the big day."
+msgstr "大日子前来点甜的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_treat_eve_v3_MessageTextId"
+msgid "A taste of tomorrow's celebration."
+msgstr "先尝尝明天庆典的味道。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gn_bed_MessageTextId"
+msgid "Off to bed? Sweet dreams!"
+msgstr "要去睡了？做个好梦！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gn_bed_v2_MessageTextId"
+msgid "Good night! I'll keep the house quiet."
+msgstr "晚安！我会让屋里安静的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gn_bed_v3_MessageTextId"
+msgid "Sleep well. See you in the morning."
+msgstr "好好睡。明早见。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gn_bed_love_MessageTextId"
+msgid "Good night. Dream of me?"
+msgstr "晚安。会梦到我吗？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gn_bed_love_v2_MessageTextId"
+msgid "Sleep well. I'll be thinking of you."
+msgstr "好好睡。我会想你的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gn_bed_r_MessageTextId"
+msgid "Mm. Good night."
+msgstr "嗯。晚安。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gn_bed_r_v2_MessageTextId"
+msgid "Night. Thanks."
+msgstr "晚安。谢谢。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zr_jealous_MessageTextId"
+msgid "You could at least do that somewhere else."
+msgstr "至少换个地方吧。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zr_jealous_v2_MessageTextId"
+msgid "Wow. I see how it is."
+msgstr "哇。原来是这样。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zr_jealous_v3_MessageTextId"
+msgid "And here I thought I could trust you."
+msgstr "我还以为可以信任你。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zr_jealous_r_MessageTextId"
+msgid "It's not what it looks like!"
+msgstr "不是你看到的那样！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zr_jealous_r_v2_MessageTextId"
+msgid "Why are you watching us?"
+msgstr "你干嘛看着我们？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zr_secret_MessageTextId"
+msgid "I didn't see anything. Nothing at all."
+msgstr "我什么都没看见。什么都没有。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zr_secret_v2_MessageTextId"
+msgid "Oh dear. This won't end well."
+msgstr "哎呀。这不会有好结果的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zr_secret_v3_MessageTextId"
+msgid "My lips are sealed. Probably."
+msgstr "我会守口如瓶。大概吧。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zr_aww_MessageTextId"
+msgid "Aww. Get a room, you two."
+msgstr "哎哟。你们俩去开个房间吧。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zr_aww_v2_MessageTextId"
+msgid "Young love. How sweet."
+msgstr "年轻人的爱情，真甜。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_zr_aww_v3_MessageTextId"
+msgid "Don't mind me. Just passing through."
+msgstr "别管我，我只是路过。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_feud_1_MessageTextId"
+msgid "We need to talk. Now."
+msgstr "我们得谈谈。现在。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_feud_1_v2_MessageTextId"
+msgid "I'm done pretending everything's fine."
+msgstr "我不想再假装一切都好了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_feud_1r_MessageTextId"
+msgid "Then say it to my face."
+msgstr "那就当着我的面说。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_feud_1r_v2_MessageTextId"
+msgid "You want a fight? Fine."
+msgstr "想吵架？好啊。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_feud_end_MessageTextId"
+msgid "From now on, stay out of my way."
+msgstr "从现在起，别挡我的路。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_feud_end_v2_MessageTextId"
+msgid "We're done. Completely done."
+msgstr "我们完了。彻底完了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_feud_end_r_MessageTextId"
+msgid "Suits me just fine."
+msgstr "正合我意。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_arc_feud_end_r_v2_MessageTextId"
+msgid "Gladly."
+msgstr "乐意之至。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_warm_MessageTextId"
+msgid "Aww, thank you. You're the best."
+msgstr "哎呀，谢谢你。你最好了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_warm_v2_MessageTextId"
+msgid "You always know just what I need."
+msgstr "你总是知道我需要什么。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_warm_v3_MessageTextId"
+msgid "That's so thoughtful. Thank you."
+msgstr "真贴心。谢谢你。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_warm_v4_MessageTextId"
+msgid "You spoil me. I love it."
+msgstr "你太宠我了。我喜欢。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_warm_v5_MessageTextId"
+msgid "This made my day. Thank you."
+msgstr "你让我今天都开心了。谢谢。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_shy_MessageTextId"
+msgid "Oh! For me? Um, thank you."
+msgstr "哦！给我的？嗯，谢谢。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_shy_v2_MessageTextId"
+msgid "You didn't have to. But thank you."
+msgstr "你不用这样的。不过谢谢。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_shy_v3_MessageTextId"
+msgid "I, uh, thank you. That's really nice."
+msgstr "我，呃，谢谢。真好。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_shy_v4_MessageTextId"
+msgid "Thanks. You caught me off guard."
+msgstr "谢谢。有点措手不及。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_shy_v5_MessageTextId"
+msgid "That's sweet of you. Really."
+msgstr "你真贴心。真的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_cold_MessageTextId"
+msgid "Just leave it there."
+msgstr "放那儿就行。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_cold_v2_MessageTextId"
+msgid "Fine. Thanks, I guess."
+msgstr "好吧。算是谢谢吧。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_cold_v3_MessageTextId"
+msgid "I didn't ask for this."
+msgstr "我又没要这个。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_cold_v4_MessageTextId"
+msgid "Okay. You can go now."
+msgstr "好了。你可以走了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_cold_v5_MessageTextId"
+msgid "Hm. Noted."
+msgstr "嗯。知道了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_low_MessageTextId"
+msgid "Thanks. I needed that."
+msgstr "谢谢。我正需要。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_low_v2_MessageTextId"
+msgid "That helps a little. Thank you."
+msgstr "好受一点了。谢谢你。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_low_v3_MessageTextId"
+msgid "Thanks. It's been a long day."
+msgstr "谢谢。今天好累。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_low_v4_MessageTextId"
+msgid "You noticed? Thank you."
+msgstr "你注意到了？谢谢。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_low_v5_MessageTextId"
+msgid "Thank you. Really."
+msgstr "谢谢你。真的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_plain_MessageTextId"
+msgid "Oh, thank you!"
+msgstr "哦，谢谢！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_plain_v2_MessageTextId"
+msgid "Thanks, that looks great."
+msgstr "谢谢，看起来真不错。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_plain_v3_MessageTextId"
+msgid "Perfect timing. Thanks!"
+msgstr "来得正好。谢谢！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_plain_v4_MessageTextId"
+msgid "Ooh, nice. Thank you."
+msgstr "哇，好棒。谢谢。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_plain_v5_MessageTextId"
+msgid "Thanks, I appreciate it."
+msgstr "谢谢，我很感激。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_admirer_MessageTextId"
+msgid "Who sent this? Come on, tell me!"
+msgstr "谁送的？快告诉我！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_admirer_v2_MessageTextId"
+msgid "A secret admirer? Now I'm curious."
+msgstr "神秘的仰慕者？我好奇了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_admirer_v3_MessageTextId"
+msgid "Someone's thinking of me? Who?"
+msgstr "有人在想我？是谁？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_admirer_v4_MessageTextId"
+msgid "You really won't say who? Hmm."
+msgstr "你真的不说是谁？嗯。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_tr_ans_admirer_v5_MessageTextId"
+msgid "I bet I know who it is."
+msgstr "我猜我知道是谁。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_warm_MessageTextId"
+msgid "That means a lot coming from you."
+msgstr "这话从你口中说出来意义不一样。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_warm_v2_MessageTextId"
+msgid "You always make me smile."
+msgstr "你总能让我笑。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_warm_v3_MessageTextId"
+msgid "Aww. Right back at you."
+msgstr "哎呀。我也一样。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_warm_v4_MessageTextId"
+msgid "You're too kind. Thank you."
+msgstr "你太好了。谢谢。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_warm_v5_MessageTextId"
+msgid "I'm lucky to have you around."
+msgstr "有你在真好。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_shy_MessageTextId"
+msgid "Oh. Um. Thank you."
+msgstr "哦。嗯。谢谢。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_shy_v2_MessageTextId"
+msgid "Stop it, you're making me blush."
+msgstr "别说了，我都脸红了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_shy_v3_MessageTextId"
+msgid "You really think so?"
+msgstr "你真这么想？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_shy_v4_MessageTextId"
+msgid "I don't know what to say. Thanks."
+msgstr "我不知道说什么好。谢谢。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_shy_v5_MessageTextId"
+msgid "That's really nice to hear."
+msgstr "听到这话真开心。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_cold_MessageTextId"
+msgid "Sure. Whatever."
+msgstr "好吧。随便。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_cold_v2_MessageTextId"
+msgid "Save it."
+msgstr "省省吧。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_cold_v3_MessageTextId"
+msgid "Don't think that fixes anything."
+msgstr "别以为这样就没事了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_cold_v4_MessageTextId"
+msgid "Mm-hm."
+msgstr "嗯哼。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_cold_v5_MessageTextId"
+msgid "Nice words. Doesn't change much."
+msgstr "话说得好听。没什么用。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_low_MessageTextId"
+msgid "Thanks. I needed to hear that."
+msgstr "谢谢。我正需要听这个。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_low_v2_MessageTextId"
+msgid "That helps. Really."
+msgstr "有帮助。真的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_low_v3_MessageTextId"
+msgid "You're sweet. Thank you."
+msgstr "你真好。谢谢。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_low_v4_MessageTextId"
+msgid "Thanks for noticing."
+msgstr "谢谢你注意到。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_low_v5_MessageTextId"
+msgid "I'll be okay. Thank you."
+msgstr "我会好起来的。谢谢。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_plain_MessageTextId"
+msgid "Thanks! That's nice of you."
+msgstr "谢谢！你真好。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_plain_v2_MessageTextId"
+msgid "Ha, thank you."
+msgstr "哈，谢谢。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_plain_v3_MessageTextId"
+msgid "Aw, thanks."
+msgstr "哎，谢谢。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_plain_v4_MessageTextId"
+msgid "That's kind of you to say."
+msgstr "谢谢你这么说。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kw_ans_plain_v5_MessageTextId"
+msgid "Thank you, really."
+msgstr "真的谢谢你。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_ans_MessageTextId"
+msgid "Nice to meet you too!"
+msgstr "我也很高兴认识你！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_ans_v2_MessageTextId"
+msgid "Glad to have you here."
+msgstr "很高兴你来了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_ans_v3_MessageTextId"
+msgid "Hi! Make yourself at home."
+msgstr "你好！别客气，当自己家。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_ans_v4_MessageTextId"
+msgid "Welcome aboard!"
+msgstr "欢迎加入！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_ans_v5_MessageTextId"
+msgid "Great to meet you."
+msgstr "认识你真好。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_ans_MessageTextId"
+msgid "Welcome back!"
+msgstr "欢迎回来！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_ans_v2_MessageTextId"
+msgid "Good to have you back."
+msgstr "你回来真好。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_ans_v3_MessageTextId"
+msgid "Look who's back!"
+msgstr "看看谁回来了！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_ans_v4_MessageTextId"
+msgid "We missed you around here."
+msgstr "大家都想你了。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rejoin_ans_v5_MessageTextId"
+msgid "Back again? Great!"
+msgstr "又回来了？太好了！"

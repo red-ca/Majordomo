@@ -40,8 +40,9 @@
     "p01": "En **Gestionar > Tareas**, activa o desactiva cada tarea para cada mayordomo: Cocinar, Coctelería, Limpieza, Colada, Llamar a comer, Reparaciones, Jardinería, Cuidado de bebés e Interacciones.",
     "p02": "Un mayordomo omite toda tarea desactivada. Todas están activadas por defecto.",
     "p03": "**Interacciones**: un mayordomo libre charla con el hogar, los invitados y otros mayordomos, y anima a los Zoi tristes. Ajústalo en **Ajustes > Interacciones**.",
-    "p04": "## ¿Tareas en gris?",
-    "p05": "Las tareas habituales se desactivan mientras el mayordomo tiene un puesto fijo."
+    "p04": "Interacciones también incluye las visitas de la mañana y de la hora de dormir, y bebidas y caprichos sin pedirlos: algo caliente con frío, algo frío con calor, meriendas de temporada y caprichos de los festivos.",
+    "p05": "## ¿Tareas en gris?",
+    "p06": "Las tareas habituales se desactivan mientras el mayordomo tiene un puesto fijo."
   },
   "fixed_assignments": {
     "title": "Puestos fijos",
@@ -123,7 +124,10 @@
     "p01": "Los mayordomos tienen necesidades. Comen en su mesa del mayordomo, usan el baño, se duchan y duermen.",
     "p02": "Se acuestan cuando duerme tu hogar (no antes de las 22:00) y se levantan 2 horas antes del desayuno; luego se duchan y se visten para trabajar.",
     "p03": "Cada tarjeta de mayordomo muestra los indicadores de **Hambre** y **Baño**. Se vuelven naranjas al 50%. La insignia muestra la emoción actual del mayordomo.",
-    "p04": "Sin nada que hacer, los mayordomos se relajan en sus habitaciones con ancla: tele, libros, música o gimnasio."
+    "p04": "Sin nada que hacer, los mayordomos se relajan en sus habitaciones con ancla: tele, libros, música o gimnasio.",
+    "p05": "## Sentimientos y drama",
+    "p06": "Los mayordomos recuerdan lo que sienten por cada Zoi (ver **Gestionar > Relaciones**). Los sentimientos cambian sus charlas y pueden convertirse en pequeñas historias de varios días.",
+    "p07": "Con **Romance** activado, los mayordomos pueden coquetear, enamorarse y sentir celos. **Mayordomos groseros** permite discusiones e insultos, y con **Hasta el final** una escena puede acabar en una bofetada. Con **Renunciar si los maltratan** activado, un mayordomo puede irse tras una escena dura, y un mensaje te dice por qué. Las escenas solo ocurren cuando todas las personas implicadas están en la misma habitación."
   },
   "looks_and_outfits": {
     "title": "Aspecto y atuendos",
@@ -145,7 +149,8 @@
     "title": "Inventario, habilidades y relaciones",
     "p01": "Un mayordomo con objetos en el bolsillo muestra **Inventario** en su tarjeta. **Recuperar** pasa los objetos al Zoi que juegas y **Descartar** los elimina.",
     "p02": "**Gestionar > Habilidades** muestra las habilidades del mayordomo. Cocina, Arte del café y Elaboración de bebidas suben al nivel 10 antes de usarse.",
-    "p03": "**Gestionar > Relaciones** muestra las relaciones del mayordomo. **Quitar** borra una y **Olvidar a todos** las borra todas."
+    "p03": "**Gestionar > Relaciones** muestra las relaciones del mayordomo. **Quitar** borra una y **Olvidar a todos** las borra todas.",
+    "p04": "Los sentimientos aparecen en cada tarjeta: **→** es lo que el mayordomo siente hacia ese Zoi y **←** lo que ese Zoi siente hacia el mayordomo. Los puntos dorados muestran la intensidad (de 1 a 3) y suben cada vez que vuelve a pasar. Un sentimiento dura los días de juego fijados en **Ajustes > Todas las partidas**; el flechazo, el amor y la rivalidad duran mientras el juego muestre esa relación. Haz clic en un sentimiento para borrarlo."
   },
   "troubleshooting": {
     "title": "Solución de problemas",
