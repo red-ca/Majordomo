@@ -79,7 +79,7 @@ def check(code, en_ui, en_guide, en_po):
 
 
 def table(results):
-    rows = ["| Language | Folder | Interface | Guide | Game menus | Review |", "|---|---|---|---|---|---|"]
+    rows = ["| Language | Folder | Interface | Guide | Game texts | Review |", "|---|---|---|---|---|---|"]
     for L in LANGS:
         c = L["code"]; s = results[c][2]
         def pc(t): return "%d / %d" % (t[0], t[1])
