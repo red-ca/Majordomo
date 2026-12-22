@@ -26,7 +26,7 @@ Each language has its own folder with the same files. Pick yours:
 | Türkçe | Turkish | [`languages/tr`](languages/tr) |
 | Nederlands | Dutch | [`languages/nl`](languages/nl) |
 
-`en` is the source: every other language is a translation of it.
+`en` is the source: every other language is a translation of it. The texts here match **Majordomo 2.2.0**.
 
 ## What is in a language folder
 
@@ -38,10 +38,12 @@ Each language has its own folder with the same files. Pick yours:
 
 The `en` folder also has `ui_notes.json`: it says where each group of keys shows up in the app and adds notes for tricky texts.
 
+Not in this repository: the What's New page and the short messages the mod shows on screen (for example when a butler quits).
+
 ## Status
 
 <!-- status:start -->
-| Language | Folder | Interface | Guide | Game menus | Review |
+| Language | Folder | Interface | Guide | Game texts | Review |
 |---|---|---|---|---|---|
 | English (English) | [`languages/en`](languages/en) | 388 / 388 | 140 / 140 | 577 / 577 | source |
 | 한국어 (Korean) | [`languages/ko`](languages/ko) | 388 / 388 | 140 / 140 | 577 / 577 | AI translated, native review wanted |
