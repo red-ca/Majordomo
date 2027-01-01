@@ -5985,3 +5985,119 @@ msgstr "いらない。いいよ、ちょっとだけ。"
 msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kc_bprickly_kind_MessageTextId"
 msgid "Hmph. Okay. Thanks."
 msgstr "ふん。いいよ。ありがと。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_MessageTextId"
+msgid "Alright, thanks for inviting me. I've got to go now."
+msgstr "じゃあ、招待してくれてありがとう。そろそろ行かなきゃ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_v2_MessageTextId"
+msgid "This was nice. Thanks for having me, I should head out."
+msgstr "楽しかった。呼んでくれてありがとう、そろそろ帰るね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_caretaker_MessageTextId"
+msgid "Thank you for having me. Get some rest, all right?"
+msgstr "招いてくれてありがとう。ちゃんと休んでね？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_caretaker_v2_MessageTextId"
+msgid "I should go, but call me if you need anything."
+msgstr "もう行くけど、何かあったら連絡してね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_charmer_MessageTextId"
+msgid "Leaving already? Fine, but only if you invite me again."
+msgstr "もう帰れって？いいよ、また招待してくれるならね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_charmer_v2_MessageTextId"
+msgid "Thanks for today. I'll be thinking about it."
+msgstr "今日はありがとう。きっとずっと思い出しちゃう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_social_MessageTextId"
+msgid "I have so much to tell everyone! Thanks for inviting me."
+msgstr "みんなに話したいことがいっぱい！招待してくれてありがとう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_social_v2_MessageTextId"
+msgid "Let's do this again soon. I'll text you!"
+msgstr "また近いうちにやろうね。メッセージ送るね！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_strict_MessageTextId"
+msgid "Thank you for the invitation. I must be going."
+msgstr "お招きいただきありがとうございます。そろそろ失礼します。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_strict_v2_MessageTextId"
+msgid "It was a pleasant visit. Good day."
+msgstr "楽しい訪問でした。では、ごきげんよう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_schemer_MessageTextId"
+msgid "Thanks for the visit. That was very interesting."
+msgstr "招待ありがとう。とても興味深かったよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_schemer_v2_MessageTextId"
+msgid "I'll see myself out. Try not to miss me too much."
+msgstr "見送りはいらないよ。あまり寂しがらないでね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_loner_MessageTextId"
+msgid "Thanks. I'm heading home now."
+msgstr "ありがとう。もう帰るよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_loner_v2_MessageTextId"
+msgid "That was nice. I need some quiet time now."
+msgstr "よかった。そろそろ静かに過ごしたいな。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_dreamer_MessageTextId"
+msgid "What a lovely visit. I'll remember it."
+msgstr "素敵な訪問だった。ずっと覚えておくね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_dreamer_v2_MessageTextId"
+msgid "Thanks for having me. This place has such a nice feel."
+msgstr "招いてくれてありがとう。ここは本当に居心地がいいね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_gogetter_MessageTextId"
+msgid "Great catching up. I've got things to get to."
+msgstr "話せてよかった。やることがあるから行くね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_gogetter_v2_MessageTextId"
+msgid "Thanks for having me. Back to work for me!"
+msgstr "招いてくれてありがとう。さあ、仕事に戻らなきゃ！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_slacker_MessageTextId"
+msgid "Okay, I'm heading out before I fall asleep on your couch."
+msgstr "ソファで寝ちゃう前に帰るね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_slacker_v2_MessageTextId"
+msgid "Thanks for the snacks and stuff. See you around."
+msgstr "おやつとか色々ありがとう。またね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hbye_fun_MessageTextId"
+msgid "That was fun, thanks for coming!"
+msgstr "楽しかった、来てくれてありがとう！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hbye_fun_v2_MessageTextId"
+msgid "Come back anytime, really!"
+msgstr "いつでもまた来てね、本当に！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hbye_ok_MessageTextId"
+msgid "Thanks for stopping by. Take care."
+msgstr "寄ってくれてありがとう。気をつけてね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hbye_ok_v2_MessageTextId"
+msgid "Good to see you. Get home safe."
+msgstr "会えてよかった。気をつけて帰ってね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hbye_bad_MessageTextId"
+msgid "Right. Thanks for coming, I guess."
+msgstr "まあ、来てくれてありがとう、かな。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hbye_bad_v2_MessageTextId"
+msgid "Well, that was something. See you."
+msgstr "うーん、なんというか…。じゃあね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_young_MessageTextId"
+msgid "My mom just texted me. I have to go!"
+msgstr "ママからメッセージ来た。帰らなきゃ！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_young_v2_MessageTextId"
+msgid "Oh no, it's late. My parents are going to freak out. Bye!"
+msgstr "やば、もうこんな時間。親にめっちゃ怒られる。バイバイ！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_young_v3_MessageTextId"
+msgid "Gotta go, I still have homework. Ugh."
+msgstr "宿題がまだ残ってるから帰るね。はぁ。"
