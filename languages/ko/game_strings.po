@@ -5985,3 +5985,119 @@ msgstr "안 먹어. 알았어, 조금만."
 msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kc_bprickly_kind_MessageTextId"
 msgid "Hmph. Okay. Thanks."
 msgstr "흥. 알았어. 고마워."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_MessageTextId"
+msgid "Alright, thanks for inviting me. I've got to go now."
+msgstr "좋아요, 초대해 줘서 고마워요. 이제 가 봐야겠어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_v2_MessageTextId"
+msgid "This was nice. Thanks for having me, I should head out."
+msgstr "즐거웠어요. 불러 줘서 고마워요, 이만 가 볼게요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_caretaker_MessageTextId"
+msgid "Thank you for having me. Get some rest, all right?"
+msgstr "초대해 줘서 고마워요. 푹 쉬어요, 알았죠?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_caretaker_v2_MessageTextId"
+msgid "I should go, but call me if you need anything."
+msgstr "이제 가야 하지만, 필요한 거 있으면 연락해요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_charmer_MessageTextId"
+msgid "Leaving already? Fine, but only if you invite me again."
+msgstr "벌써 가냐고요? 좋아요, 다시 초대해 준다면요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_charmer_v2_MessageTextId"
+msgid "Thanks for today. I'll be thinking about it."
+msgstr "오늘 고마웠어요. 계속 생각날 것 같아요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_social_MessageTextId"
+msgid "I have so much to tell everyone! Thanks for inviting me."
+msgstr "다들한테 할 얘기가 산더미예요! 초대해 줘서 고마워요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_social_v2_MessageTextId"
+msgid "Let's do this again soon. I'll text you!"
+msgstr "조만간 또 해요. 문자할게요!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_strict_MessageTextId"
+msgid "Thank you for the invitation. I must be going."
+msgstr "초대에 감사드립니다. 이만 실례하겠습니다."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_strict_v2_MessageTextId"
+msgid "It was a pleasant visit. Good day."
+msgstr "즐거운 방문이었습니다. 좋은 하루 되세요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_schemer_MessageTextId"
+msgid "Thanks for the visit. That was very interesting."
+msgstr "초대 고마워요. 아주 흥미로웠어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_schemer_v2_MessageTextId"
+msgid "I'll see myself out. Try not to miss me too much."
+msgstr "배웅은 괜찮아요. 너무 보고 싶어하진 말고요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_loner_MessageTextId"
+msgid "Thanks. I'm heading home now."
+msgstr "고마워요. 이제 집에 갈게요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_loner_v2_MessageTextId"
+msgid "That was nice. I need some quiet time now."
+msgstr "좋았어요. 이제 조용히 좀 쉬어야겠어요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_dreamer_MessageTextId"
+msgid "What a lovely visit. I'll remember it."
+msgstr "정말 멋진 방문이었어요. 오래 기억할게요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_dreamer_v2_MessageTextId"
+msgid "Thanks for having me. This place has such a nice feel."
+msgstr "초대해 줘서 고마워요. 이곳은 분위기가 참 좋네요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_gogetter_MessageTextId"
+msgid "Great catching up. I've got things to get to."
+msgstr "얘기 나눠서 좋았어요. 할 일이 있어서 가 볼게요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_gogetter_v2_MessageTextId"
+msgid "Thanks for having me. Back to work for me!"
+msgstr "초대해 줘서 고마워요. 이제 다시 일하러 가야죠!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_slacker_MessageTextId"
+msgid "Okay, I'm heading out before I fall asleep on your couch."
+msgstr "소파에서 잠들기 전에 이만 갈게요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_slacker_v2_MessageTextId"
+msgid "Thanks for the snacks and stuff. See you around."
+msgstr "간식이랑 이것저것 고마워요. 또 봐요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hbye_fun_MessageTextId"
+msgid "That was fun, thanks for coming!"
+msgstr "재밌었어요, 와 줘서 고마워요!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hbye_fun_v2_MessageTextId"
+msgid "Come back anytime, really!"
+msgstr "언제든지 또 와요, 진심이에요!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hbye_ok_MessageTextId"
+msgid "Thanks for stopping by. Take care."
+msgstr "들러 줘서 고마워요. 잘 가요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hbye_ok_v2_MessageTextId"
+msgid "Good to see you. Get home safe."
+msgstr "만나서 반가웠어요. 조심히 들어가요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hbye_bad_MessageTextId"
+msgid "Right. Thanks for coming, I guess."
+msgstr "그래요. 와 줘서 고맙네요, 뭐."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hbye_bad_v2_MessageTextId"
+msgid "Well, that was something. See you."
+msgstr "음, 참 별일이었네요. 또 봐요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_young_MessageTextId"
+msgid "My mom just texted me. I have to go!"
+msgstr "엄마한테 방금 문자 왔어요. 가야 해요!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_young_v2_MessageTextId"
+msgid "Oh no, it's late. My parents are going to freak out. Bye!"
+msgstr "헉, 벌써 이렇게 늦었네. 부모님한테 혼나겠다. 안녕!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_young_v3_MessageTextId"
+msgid "Gotta go, I still have homework. Ugh."
+msgstr "숙제가 아직 남아서 가야 돼요. 으악."

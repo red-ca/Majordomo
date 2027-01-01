@@ -5985,3 +5985,119 @@ msgstr "Nie chcę. Dobra, troszkę."
 msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kc_bprickly_kind_MessageTextId"
 msgid "Hmph. Okay. Thanks."
 msgstr "Hmpf. Dobra. Dzięki."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_MessageTextId"
+msgid "Alright, thanks for inviting me. I've got to go now."
+msgstr "No dobra, dzięki za zaproszenie. Muszę już iść."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_v2_MessageTextId"
+msgid "This was nice. Thanks for having me, I should head out."
+msgstr "Było miło. Dzięki za gościnę, już się zbieram."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_caretaker_MessageTextId"
+msgid "Thank you for having me. Get some rest, all right?"
+msgstr "Dziękuję za gościnę. Odpocznij, dobrze?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_caretaker_v2_MessageTextId"
+msgid "I should go, but call me if you need anything."
+msgstr "Muszę iść, ale dzwoń, jeśli będziesz czegoś potrzebować."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_charmer_MessageTextId"
+msgid "Leaving already? Fine, but only if you invite me again."
+msgstr "Już mnie wyganiasz? Dobrze, ale tylko jeśli znowu mnie zaprosisz."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_charmer_v2_MessageTextId"
+msgid "Thanks for today. I'll be thinking about it."
+msgstr "Dzięki za dziś. Będę o tym myśleć."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_social_MessageTextId"
+msgid "I have so much to tell everyone! Thanks for inviting me."
+msgstr "Mam tyle do opowiedzenia wszystkim! Dzięki za zaproszenie."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_social_v2_MessageTextId"
+msgid "Let's do this again soon. I'll text you!"
+msgstr "Powtórzmy to niedługo. Napiszę do ciebie!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_strict_MessageTextId"
+msgid "Thank you for the invitation. I must be going."
+msgstr "Dziękuję za zaproszenie. Muszę się pożegnać."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_strict_v2_MessageTextId"
+msgid "It was a pleasant visit. Good day."
+msgstr "To była przyjemna wizyta. Miłego dnia."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_schemer_MessageTextId"
+msgid "Thanks for the visit. That was very interesting."
+msgstr "Dzięki za spotkanie. To było bardzo ciekawe."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_schemer_v2_MessageTextId"
+msgid "I'll see myself out. Try not to miss me too much."
+msgstr "Nie trzeba mnie odprowadzać. Postaraj się za bardzo nie tęsknić."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_loner_MessageTextId"
+msgid "Thanks. I'm heading home now."
+msgstr "Dzięki. Idę już do domu."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_loner_v2_MessageTextId"
+msgid "That was nice. I need some quiet time now."
+msgstr "Było miło. Teraz potrzebuję trochę ciszy."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_dreamer_MessageTextId"
+msgid "What a lovely visit. I'll remember it."
+msgstr "Co za piękna wizyta. Zapamiętam ją."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_dreamer_v2_MessageTextId"
+msgid "Thanks for having me. This place has such a nice feel."
+msgstr "Dzięki za gościnę. To miejsce ma taki przyjemny klimat."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_gogetter_MessageTextId"
+msgid "Great catching up. I've got things to get to."
+msgstr "Fajnie było pogadać. Mam sprawy do załatwienia."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_gogetter_v2_MessageTextId"
+msgid "Thanks for having me. Back to work for me!"
+msgstr "Dzięki za gościnę. Wracam do pracy!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_slacker_MessageTextId"
+msgid "Okay, I'm heading out before I fall asleep on your couch."
+msgstr "Dobra, idę, zanim zasnę na twojej kanapie."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_slacker_v2_MessageTextId"
+msgid "Thanks for the snacks and stuff. See you around."
+msgstr "Dzięki za przekąski i w ogóle. Do zobaczenia."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hbye_fun_MessageTextId"
+msgid "That was fun, thanks for coming!"
+msgstr "Było super, dzięki za wizytę!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hbye_fun_v2_MessageTextId"
+msgid "Come back anytime, really!"
+msgstr "Wpadaj, kiedy chcesz, serio!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hbye_ok_MessageTextId"
+msgid "Thanks for stopping by. Take care."
+msgstr "Dzięki za odwiedziny. Trzymaj się."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hbye_ok_v2_MessageTextId"
+msgid "Good to see you. Get home safe."
+msgstr "Miło było cię widzieć. Bezpiecznego powrotu."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hbye_bad_MessageTextId"
+msgid "Right. Thanks for coming, I guess."
+msgstr "No tak. Dzięki za wizytę, chyba."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hbye_bad_v2_MessageTextId"
+msgid "Well, that was something. See you."
+msgstr "Cóż, to było coś. Do zobaczenia."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_young_MessageTextId"
+msgid "My mom just texted me. I have to go!"
+msgstr "Mama właśnie do mnie napisała. Muszę lecieć!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_young_v2_MessageTextId"
+msgid "Oh no, it's late. My parents are going to freak out. Bye!"
+msgstr "O nie, już późno. Rodzice będą panikować. Pa!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_young_v3_MessageTextId"
+msgid "Gotta go, I still have homework. Ugh."
+msgstr "Muszę iść, mam jeszcze lekcje do odrobienia. Eh."
