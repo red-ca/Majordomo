@@ -190,9 +190,10 @@
     "p05": "**Essen & Getränke**: zu welchen Getränken Butler die Zois rufen, **Leckereien sofort genießen** und wie oft Butler Leckereien bringen (Aus, Selten, Manchmal, Oft).",
     "p06": "**Interaktionen**: wie oft Butler plaudern und ob sie mit Gästen und anderen Butlern reden, auf Stimmungen achten und schlechte Beziehungen kitten.",
     "p07": "**Romantik und Drama** (standardmäßig alles aus): Romantik und wie weit sie geht, Fremdgehen, Trennungen, gemeine Butler, Groll, Kündigung bei schlechter Behandlung sowie Butler-Schwangerschaft und Drama.",
-    "p08": "**Alle Spielstände**: das Tastenkürzel, wie lange Gefühle anhalten, und **Benachrichtigungen**: die Sprechblasen, ihre Farben (auch die des Erzählers) und wie lange sie bleiben (5 bis 20 Sekunden).",
-    "p09": "Unter **Benachrichtigungen zeigen** schalten **Alltagsgespräche** und **Sätze der Geschichte** die alltäglichen Sprechblasen oder die Sätze der Geschichte aus. Der Erzähler erscheint immer, solange eine Geschichte läuft.",
-    "p10": "**KI**: Verbinde einen KI-Dienst (Gemini, OpenAI, Claude, OpenRouter oder ein lokales Modell über Ollama oder LM Studio), prüfe ihn mit **Verbindung testen** und schalte **KI-Szenen** ein, wo die KI neue Sätze für die Szenen der Butler schreibt. Bei Gemini und OpenRouter wählt Majordomo mit **Kostenlos (empfohlen)** für jede Aufgabe das beste kostenlose Modell."
+    "p08": "Mit **Trennungen** an beendet eine Trennung in der Geschichte die Romanze wirklich, und ein Ehepaar lässt sich scheiden. **Trennungen können einen Zoi ausziehen lassen** lässt außerdem den, der Schluss macht, in einen eigenen Haushalt ziehen, mit bis zu 20 % des Geldes: mehr nach einer hässlichen Trennung, wenig oder nichts nach einer ruhigen.",
+    "p09": "**Alle Spielstände**: das Tastenkürzel, wie lange Gefühle anhalten, und **Benachrichtigungen**: die Sprechblasen, ihre Farben (auch die des Erzählers) und wie lange sie bleiben (5 bis 20 Sekunden).",
+    "p10": "Unter **Benachrichtigungen zeigen** schalten **Alltagsgespräche** und **Sätze der Geschichte** die alltäglichen Sprechblasen oder die Sätze der Geschichte aus. Der Erzähler erscheint immer, solange eine Geschichte läuft.",
+    "p11": "**KI**: Verbinde einen KI-Dienst (Gemini, OpenAI, Claude, OpenRouter oder ein lokales Modell über Ollama oder LM Studio), prüfe ihn mit **Verbindung testen** und schalte **KI-Szenen** ein, wo die KI neue Sätze für die Szenen der Butler schreibt. Bei Gemini und OpenRouter wählt Majordomo mit **Kostenlos (empfohlen)** für jede Aufgabe das beste kostenlose Modell."
   },
   "inventory_skills_and_relationships": {
     "title": "Inventar, Fähigkeiten und Beziehungen",

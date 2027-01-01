@@ -190,9 +190,10 @@
     "p05": "**Repas et boissons** : les boissons auxquelles les majordomes appellent les Zois, **Profiter des douceurs tout de suite**, et la fréquence des gourmandises (Désactivé, Rarement, Parfois, Souvent).",
     "p06": "**Interactions** : la fréquence des échanges, et si les majordomes parlent aux invités et aux autres majordomes, tiennent compte de l'humeur et réparent les relations.",
     "p07": "**Romance et drames** (tout désactivé par défaut) : la romance et jusqu'où elle va, l'infidélité, les ruptures, les majordomes méchants, les rancunes, la démission en cas de maltraitance, ainsi que la grossesse des majordomes et les drames.",
-    "p08": "**Toutes les sauvegardes** : le raccourci clavier, la durée des sentiments et **Notifications** : les bulles, leurs couleurs (celle du Conteur aussi) et leur durée d'affichage (de 5 à 20 secondes).",
-    "p09": "Sous **Afficher les notifications**, **Conversation courante** et **Répliques de l'histoire** désactivent les bulles du quotidien ou les répliques de l'histoire. Le Conteur s'affiche toujours pendant une histoire.",
-    "p10": "**IA** : connectez un service d'IA (Gemini, OpenAI, Claude, OpenRouter, ou un modèle local via Ollama ou LM Studio), vérifiez-le avec **Tester la connexion** et activez **Scènes IA**, où l'IA écrit de nouvelles répliques pour les scènes des majordomes. Pour Gemini et OpenRouter, **Gratuit (recommandé)** laisse Majordomo choisir le meilleur modèle gratuit pour chaque tâche."
+    "p08": "Avec **Ruptures** activé, une rupture dans l'histoire met vraiment fin à la romance, et un couple marié divorce. **Une rupture peut faire déménager un Zoi** fait aussi partir celui qui rompt dans un foyer à lui, avec jusqu'à 20 % de l'argent : davantage après une rupture violente, peu ou rien après une rupture calme.",
+    "p09": "**Toutes les sauvegardes** : le raccourci clavier, la durée des sentiments et **Notifications** : les bulles, leurs couleurs (celle du Conteur aussi) et leur durée d'affichage (de 5 à 20 secondes).",
+    "p10": "Sous **Afficher les notifications**, **Conversation courante** et **Répliques de l'histoire** désactivent les bulles du quotidien ou les répliques de l'histoire. Le Conteur s'affiche toujours pendant une histoire.",
+    "p11": "**IA** : connectez un service d'IA (Gemini, OpenAI, Claude, OpenRouter, ou un modèle local via Ollama ou LM Studio), vérifiez-le avec **Tester la connexion** et activez **Scènes IA**, où l'IA écrit de nouvelles répliques pour les scènes des majordomes. Pour Gemini et OpenRouter, **Gratuit (recommandé)** laisse Majordomo choisir le meilleur modèle gratuit pour chaque tâche."
   },
   "inventory_skills_and_relationships": {
     "title": "Inventaire, compétences et relations",

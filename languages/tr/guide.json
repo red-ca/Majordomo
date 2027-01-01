@@ -190,9 +190,10 @@
     "p05": "**Yiyecek ve İçecek**: uşakların Zoi'leri hangi içeceklere çağırdığı, **İkramların tadını hemen çıkar** ve uşakların ne sıklıkla ikram getirdiği (Kapalı, Nadiren, Bazen, Sık sık).",
     "p06": "**Etkileşimler**: uşakların ne sıklıkla sosyalleştiği; misafirler ve diğer uşaklarla konuşup konuşmadıkları, ruh hallerini önemseyip önemsemedikleri ve kötü ilişkileri düzeltip düzeltmedikleri.",
     "p07": "**Romantizm ve drama** (varsayılan olarak hepsi kapalı): romantizm ve ne kadar ileri gittiği, aldatma, ayrılıklar, kaba uşaklar, kin tutma, kötü davranılınca işi bırakma, uşak hamileliği ve drama.",
-    "p08": "**Tüm kayıtlar**: kısayol tuşu, duyguların ne kadar sürdüğü ve **Bildirimler**: konuşma balonları, renkleri (Anlatıcı rengi de) ve ne kadar kaldıkları (5 ile 20 saniye arası).",
-    "p09": "**Bildirimleri göster** altında **Günlük sohbet** ve **Hikâye replikleri** günlük balonları ya da hikâyenin repliklerini kapatır. Bir hikâye sürerken Anlatıcı her zaman görünür.",
-    "p10": "**YZ**: bir yapay zekâ hizmeti bağla (Gemini, OpenAI, Claude, OpenRouter ya da Ollama veya LM Studio ile yerel bir model), **Bağlantı testi** ile dene ve yapay zekânın uşak sahneleri için yeni replikler yazdığı **Yapay zekâ sahneleri** seçeneğini aç. Gemini ve OpenRouter'da **Ücretsiz (önerilen)** seçilince Majordomo her iş için en uygun ücretsiz modeli seçer."
+    "p08": "**Ayrılıklar** açıkken hikâyedeki bir ayrılık ilişkiyi gerçekten bitirir, evli bir çift boşanır. **Ayrılıkta bir Zoi taşınabilir** ayrıca ilişkiyi bitireni kendi hanesine taşır ve paranın en fazla %20'sini alır: çirkin bir ayrılıkta daha fazla, sakin bir ayrılıkta az ya da hiç.",
+    "p09": "**Tüm kayıtlar**: kısayol tuşu, duyguların ne kadar sürdüğü ve **Bildirimler**: konuşma balonları, renkleri (Anlatıcı rengi de) ve ne kadar kaldıkları (5 ile 20 saniye arası).",
+    "p10": "**Bildirimleri göster** altında **Günlük sohbet** ve **Hikâye replikleri** günlük balonları ya da hikâyenin repliklerini kapatır. Bir hikâye sürerken Anlatıcı her zaman görünür.",
+    "p11": "**YZ**: bir yapay zekâ hizmeti bağla (Gemini, OpenAI, Claude, OpenRouter ya da Ollama veya LM Studio ile yerel bir model), **Bağlantı testi** ile dene ve yapay zekânın uşak sahneleri için yeni replikler yazdığı **Yapay zekâ sahneleri** seçeneğini aç. Gemini ve OpenRouter'da **Ücretsiz (önerilen)** seçilince Majordomo her iş için en uygun ücretsiz modeli seçer."
   },
   "inventory_skills_and_relationships": {
     "title": "Envanter, beceriler ve ilişkiler",

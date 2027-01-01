@@ -414,6 +414,8 @@
   "s_cheat_sub": "Butler können mit Zois flirten, die schon vergeben sind.",
   "s_brk": "Trennungen",
   "s_brk_sub": "Eine Romanze, die kippt, kann enden.",
+  "s_bmove": "Trennungen können einen Zoi ausziehen lassen",
+  "s_bmove_sub": "Bei einer Trennung in der Geschichte zieht wer Schluss macht in einen eigenen Haushalt und nimmt einen Teil des Geldes mit (höchstens 20 %). Nie dein gespielter Zoi, ein Kind oder Teen oder der letzte Erwachsene.",
   "s_mean": "Gemeine Butler",
   "s_mean_sub": "Zerstrittene Butler antworten manchmal unhöflich.",
   "s_grudge": "Groll",

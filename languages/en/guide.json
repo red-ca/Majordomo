@@ -190,9 +190,10 @@
     "p05": "**Food & Drinks**: which drinks butlers call Zois to, **Enjoy treats right away**, and how often butlers bring treats (Off, Rarely, Sometimes, Often).",
     "p06": "**Interactions**: how often butlers socialize, and whether they talk with guests and other butlers, care about moods and mend bad relationships.",
     "p07": "**Romance and drama** (all off by default): romance and how far it goes, cheating, breakups, mean butlers, grudges, quitting when treated badly, and butler pregnancy and drama.",
-    "p08": "**All saves**: the hotkey, how long feelings last, and **Notifications**: the chat bubbles, their colors (the Storyteller's too) and how long they stay (5 to 20 seconds).",
-    "p09": "Under **Show notifications**, **General conversation** and **Story lines** turn the everyday bubbles or the story's lines off. The Storyteller always shows while a story plays.",
-    "p10": "**AI**: connect an AI service (Gemini, OpenAI, Claude, OpenRouter, or a local model through Ollama or LM Studio), check it with **Test connection**, and turn on **AI scenes**, where the AI writes fresh lines for the butlers' scenes. For Gemini and OpenRouter, **Free (recommended)** lets Majordomo pick the best free model for each job."
+    "p08": "With **Breakups** on, a breakup in a story really ends the romance, and a married couple divorces. **Breakups can move a Zoi out** also moves the one who ended it into a household of their own, taking up to 20% of the money: more after a nasty split, little or nothing after a calm one.",
+    "p09": "**All saves**: the hotkey, how long feelings last, and **Notifications**: the chat bubbles, their colors (the Storyteller's too) and how long they stay (5 to 20 seconds).",
+    "p10": "Under **Show notifications**, **General conversation** and **Story lines** turn the everyday bubbles or the story's lines off. The Storyteller always shows while a story plays.",
+    "p11": "**AI**: connect an AI service (Gemini, OpenAI, Claude, OpenRouter, or a local model through Ollama or LM Studio), check it with **Test connection**, and turn on **AI scenes**, where the AI writes fresh lines for the butlers' scenes. For Gemini and OpenRouter, **Free (recommended)** lets Majordomo pick the best free model for each job."
   },
   "inventory_skills_and_relationships": {
     "title": "Inventory, skills and relationships",

@@ -190,9 +190,10 @@
     "p05": "**Jedzenie i napoje**: do jakich napojów kamerdynerzy wołają Zoi, **Od razu ciesz się poczęstunkiem** oraz jak często przynoszą smakołyki (Wył., Rzadko, Czasem, Często).",
     "p06": "**Interakcje**: jak często kamerdynerzy się udzielają, czy rozmawiają z gośćmi i innymi kamerdynerami, czy dbają o nastroje i czy naprawiają złe relacje.",
     "p07": "**Romans i dramaty** (domyślnie wszystko wyłączone): romanse i jak daleko sięgają, zdrady, rozstania, złośliwi kamerdynerzy, urazy, odejście przy złym traktowaniu oraz ciąża kamerdynerów i dramaty.",
-    "p08": "**Wszystkie zapisy**: skrót klawiszowy, jak długo trwają uczucia oraz **Powiadomienia**: dymki z rozmowami, ich kolory (także kolor narratora) i jak długo są widoczne (od 5 do 20 sekund).",
-    "p09": "W **Pokazuj powiadomienia** przełączniki **Codzienne rozmowy** i **Kwestie z historii** wyłączają codzienne dymki albo kwestie z historii. Narrator zawsze się pokazuje, gdy trwa historia.",
-    "p10": "**SI**: połącz usługę SI (Gemini, OpenAI, Claude, OpenRouter albo model lokalny przez Ollamę lub LM Studio), sprawdź ją przyciskiem **Sprawdź połączenie** i włącz **Sceny z AI**, gdzie SI pisze nowe kwestie do scen kamerdynerów. W Gemini i OpenRouter opcja **Darmowe (zalecane)** pozwala Majordomo wybrać najlepszy darmowy model do każdego zadania."
+    "p08": "Gdy **Rozstania** są włączone, rozstanie w historii naprawdę kończy romans, a małżeństwo się rozwodzi. **Rozstanie może wyprowadzić Zoi** dodatkowo przenosi tego, kto je zakończył, do własnego gospodarstwa z najwyżej 20% pieniędzy: więcej po paskudnym rozstaniu, mało albo nic po spokojnym.",
+    "p09": "**Wszystkie zapisy**: skrót klawiszowy, jak długo trwają uczucia oraz **Powiadomienia**: dymki z rozmowami, ich kolory (także kolor narratora) i jak długo są widoczne (od 5 do 20 sekund).",
+    "p10": "W **Pokazuj powiadomienia** przełączniki **Codzienne rozmowy** i **Kwestie z historii** wyłączają codzienne dymki albo kwestie z historii. Narrator zawsze się pokazuje, gdy trwa historia.",
+    "p11": "**SI**: połącz usługę SI (Gemini, OpenAI, Claude, OpenRouter albo model lokalny przez Ollamę lub LM Studio), sprawdź ją przyciskiem **Sprawdź połączenie** i włącz **Sceny z AI**, gdzie SI pisze nowe kwestie do scen kamerdynerów. W Gemini i OpenRouter opcja **Darmowe (zalecane)** pozwala Majordomo wybrać najlepszy darmowy model do każdego zadania."
   },
   "inventory_skills_and_relationships": {
     "title": "Ekwipunek, umiejętności i relacje",

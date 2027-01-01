@@ -414,6 +414,8 @@
   "s_cheat_sub": "Zaten ilişkisi olan Zoilerle flört edebilirler.",
   "s_brk": "Ayrılıklar",
   "s_brk_sub": "Kötüleşen bir ilişki bitebilir.",
+  "s_bmove": "Ayrılıkta bir Zoi taşınabilir",
+  "s_bmove_sub": "Hikâyede bir ayrılıkta ilişkiyi bitiren kendi hanesine taşınır ve paranın bir kısmını (en fazla %20) alır. Oynadığın Zoi, çocuk ya da genç veya son yetişkin asla taşınmaz.",
   "s_mean": "Kaba uşaklar",
   "s_mean_sub": "Arası bozuk olduğu bir Zoi'ye bazen kaba davranırlar.",
   "s_grudge": "Kin",

@@ -414,6 +414,8 @@
   "s_cheat_sub": "Butlers may flirt with Zois who are already in a romance.",
   "s_brk": "Breakups",
   "s_brk_sub": "A romance that turns sour can end.",
+  "s_bmove": "Breakups can move a Zoi out",
+  "s_bmove_sub": "In a story breakup, the one who ends it moves into a household of their own and takes some of the money (at most 20%). Never the Zoi you play, a child or teen, or the last grown-up.",
   "s_mean": "Mean butlers",
   "s_mean_sub": "Butlers on bad terms with a Zoi sometimes answer rudely.",
   "s_grudge": "Grudges",

@@ -414,6 +414,8 @@
   "s_cheat_sub": "Ils peuvent flirter avec des Zois déjà en couple.",
   "s_brk": "Ruptures",
   "s_brk_sub": "Une romance qui tourne mal peut prendre fin.",
+  "s_bmove": "Une rupture peut faire déménager un Zoi",
+  "s_bmove_sub": "Lors d'une rupture dans l'histoire, celui qui rompt part dans un foyer à lui et emporte une partie de l'argent (20 % au plus). Jamais le Zoi que vous jouez, un enfant ou un ado, ni le dernier adulte.",
   "s_mean": "Majordomes méchants",
   "s_mean_sub": "Brouillés avec un Zoi, ils répondent parfois sèchement.",
   "s_grudge": "Rancunes",
