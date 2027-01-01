@@ -170,10 +170,11 @@
     "p20": "## Bir hikâye neler yapabilir, neler yapamaz",
     "p21": "Bir hikâye anı Zoi'ler arasında bir sohbet ya da eylem olabilir, ya da diğer modların nesneleri dahil, oyunun bir nesnede sunduğu herhangi bir şey. Birine yiyecek, içecek ya da bir eşya getirebilir, bir Zoi'ye bir şey aldırabilir ya da attırabilir, bir nesneyi bozabilir ya da yangın çıkarabilir, elektrik çarpması ya da yağmurda dışarıda yıldırım gibi bir kaza yaratabilir, havayı değiştirebilir ya da bir Zoi'nin arkadaşlarını veya düşmanlarını getirebilir; parti, Noel ya da doğum gününde hediyeyle gelirler.",
     "p22": "**Şimdi olsun** ile birkaç Zoi'yi ya da herkesi bir Zoi'nin yanına toplayabilirsin; örneğin \"herkes Kyle'ın etrafında toplanır\". Birlikte yürürler; meşgul bir uşak önce işini bitirir. Adını yazdığın ve hikâyede olmayan bir uşak ya da Zoi hikâyeye katılır ve sonraki sahnelerde de görünebilir.",
-    "p23": "Bir ölüm anahtarı açıksa bir kaza ölümle bitebilir, **Hikâye felaketleri** açıksa **Şimdi olsun** tüm şehre sıcak hava dalgası, şiddetli yağmur veya toz fırtınası getirebilir. Hikâyeler kıyafet değiştiremez, taşınamaz ve uşak işe alamaz.",
-    "p24": "Bir hikâyede asla kanlı şiddet, cinayet, nefret, kendine zarar verme ya da bir çocuk veya gençle romantik bir şey olmaz.",
-    "p25": "## Hangi yapay zekâ en iyisi?",
-    "p26": "Hikâyeler için çevrimiçi bir hizmet ya da 12B veya daha büyük bir yerel model gerekir; daha küçük yerel modeller günlük replikleri yazmaya devam eder. Ücretsiz bir planda meşgul bir model hikâyeyi biraz bekletebilir, Majordomo bir süre sonra yeniden dener."
+    "p23": "Birkaç Zoi birlikte bir şey de yapabilir: \"Kyle arkadaşlarını öğle yemeğine çağırır\", \"aile film izler\", \"Elle ve Winston birer kadeh şarap paylaşır\", \"herkes yüzmeye gider\". Yiyecek ve içecekleri her birine bir uşak getirir. Sohbette hepsi bir araya gelip konuşur. Bir etkinliği ilk Zoi başlatır, diğerleri aynı ya da benzer bir nesnede katılır; oyunun kendi grup eylemleri (yüzme, banklar, piknik masaları, çay, sauna, güneşlenme, hamaklar) de onları çeker. Ziyarete gelen arkadaşlar ziyaret boyunca hikâyeye katılır, evlerine dönünce ayrılır. Çoğul da sayılır: \"tuvaletler bozulur\" birkaçını bozar, \"bütün lambalar\" hepsi demektir.",
+    "p24": "Bir ölüm anahtarı açıksa bir kaza ölümle bitebilir, **Hikâye felaketleri** açıksa **Şimdi olsun** tüm şehre sıcak hava dalgası, şiddetli yağmur veya toz fırtınası getirebilir. Hikâyeler kıyafet değiştiremez, taşınamaz ve uşak işe alamaz.",
+    "p25": "Bir hikâyede asla kanlı şiddet, cinayet, nefret, kendine zarar verme ya da bir çocuk veya gençle romantik bir şey olmaz.",
+    "p26": "## Hangi yapay zekâ en iyisi?",
+    "p27": "Hikâyeler için çevrimiçi bir hizmet ya da 12B veya daha büyük bir yerel model gerekir; daha küçük yerel modeller günlük replikleri yazmaya devam eder. Ücretsiz bir planda meşgul bir model hikâyeyi biraz bekletebilir, Majordomo bir süre sonra yeniden dener."
   },
   "looks_and_outfits": {
     "title": "Görünüm ve kıyafetler",

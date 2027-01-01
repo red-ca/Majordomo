@@ -170,10 +170,11 @@
     "p20": "## O que uma história pode e não pode fazer",
     "p21": "Um momento da história pode ser uma conversa ou uma ação entre Zois, ou qualquer coisa que o jogo ofereça num objeto, incluindo objetos de outros mods. Também pode levar comida, uma bebida ou um objeto a alguém, fazer um Zoi pegar ou atirar algo, partir um objeto ou começar um incêndio, causar um acidente como um choque ou um raio ao ar livre à chuva, mudar o tempo ou trazer amigos ou inimigos de um Zoi, com presentes para uma festa, o Natal ou um aniversário.",
     "p22": "Em **Acontecer já** podes reunir vários Zois, ou todos, junto de um Zoi, como \"todos se juntam à volta do Kyle\". Vão juntos; um mordomo ocupado termina primeiro o que está a fazer. Um mordomo ou Zoi que nomeies e que não estava na história entra nela e pode aparecer em cenas seguintes.",
-    "p23": "Com uma opção de mortes ligada, um acidente pode acabar em morte, e com **Desastres da história** ligado, **Acontecer já** pode provocar uma onda de calor, chuva forte ou uma tempestade de poeira na cidade inteira. As histórias não podem mudar a roupa, mudar de casa nem contratar mordomos.",
-    "p24": "Uma história nunca inclui violência explícita, homicídio, ódio, automutilação nem nada romântico com uma criança ou adolescente.",
-    "p25": "## Que IA funciona melhor?",
-    "p26": "As histórias precisam de um serviço online ou de um modelo local de 12B ou mais; modelos locais mais pequenos continuam a escrever as falas do dia a dia. Num plano gratuito, um modelo ocupado pode fazer a história esperar um pouco, e o Majordomo tenta de novo passado algum tempo."
+    "p23": "Vários Zois também podem fazer algo juntos: \"o Kyle convida os amigos para almoçar\", \"a família vê um filme\", \"a Elle e o Winston partilham um copo de vinho\", \"todos vão nadar\". Um mordomo serve a comida e a bebida a cada um. Numa conversa, juntam-se e conversam. Numa atividade, o primeiro Zoi começa e os outros juntam-se no mesmo objeto ou num parecido; as ações de grupo do próprio jogo (natação, bancos, mesas de piquenique, chá, sauna, bronzeado, redes) também os chamam. Os amigos que vêm de visita entram na história enquanto lá estão e saem quando vão para casa. O plural conta: \"as sanitas avariam\" avaria várias, e \"todos os candeeiros\" quer dizer todos.",
+    "p24": "Com uma opção de mortes ligada, um acidente pode acabar em morte, e com **Desastres da história** ligado, **Acontecer já** pode provocar uma onda de calor, chuva forte ou uma tempestade de poeira na cidade inteira. As histórias não podem mudar a roupa, mudar de casa nem contratar mordomos.",
+    "p25": "Uma história nunca inclui violência explícita, homicídio, ódio, automutilação nem nada romântico com uma criança ou adolescente.",
+    "p26": "## Que IA funciona melhor?",
+    "p27": "As histórias precisam de um serviço online ou de um modelo local de 12B ou mais; modelos locais mais pequenos continuam a escrever as falas do dia a dia. Num plano gratuito, um modelo ocupado pode fazer a história esperar um pouco, e o Majordomo tenta de novo passado algum tempo."
   },
   "looks_and_outfits": {
     "title": "Aspeto e trajes",
