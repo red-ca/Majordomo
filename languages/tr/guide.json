@@ -2,8 +2,9 @@
   "what_is_majordomo": {
     "title": "Majordomo nedir?",
     "p01": "Majordomo, arsanda yaşayan ve haneyi yöneten uşaklar tutmanı sağlar: yemek, içecekler, temizlik, çamaşır, onarım, bahçıvanlık, bebek bakımı ve eğlence.",
-    "p02": "Uşaklar aile üyesi değil, personeldir. Her Zoi gibi ihtiyaçları vardır, işe alındıkları arsada kalırlar ve her gün maaş alırlar.",
-    "p03": "Yeni misin? **İlk adımlar** bölümünü aç ve listeyi takip et."
+    "p02": "Bir yapay zekâ hizmetiyle uşaklar kendilerine özgü yeni repliklar söyleyebilir ve hane için yazdığın bir hikâyeyi canlandırabilir (bkz. **Hikâye**).",
+    "p03": "Uşaklar aile üyesi değil, personeldir. Her Zoi gibi ihtiyaçları vardır, işe alındıkları arsada kalırlar ve her gün maaş alırlar.",
+    "p04": "Yeni misin? **İlk adımlar** bölümünü aç ve listeyi takip et."
   },
   "first_steps": {
     "title": "İlk adımlar",
@@ -41,8 +42,9 @@
     "p02": "Uşak kapalı olan her görevi atlar. Tüm görevler varsayılan olarak açıktır.",
     "p03": "**Etkileşimler**: boşta olan bir uşak hane üyeleri, misafirler ve diğer uşaklarla sohbet eder, üzgün Zoi'leri neşelendirir. **Ayarlar > Etkileşimler** bölümünden ince ayar yapabilirsin.",
     "p04": "Etkileşimler sabah ve yatma vakti ziyaretlerini, ayrıca istenmeden gelen içecek ve ikramları da kapsar: soğukta sıcak, sıcakta soğuk bir şey, mevsim atıştırmalıkları ve bayram ikramları.",
-    "p05": "## Görevler gri mi?",
-    "p06": "Uşağın sabit görevi varken normal görevler kapalıdır."
+    "p05": "Bunlar bir bekleme süresinden sonra rastgele gelir. **Ayarlar > Yiyecek ve İçecek > Uşakların ne sıklıkla ikram getirdiği** ne sıklıkla geleceklerini ayarlar ya da kapatır.",
+    "p06": "## Görevler gri mi?",
+    "p07": "Uşağın sabit görevi varken normal görevler kapalıdır."
   },
   "fixed_assignments": {
     "title": "Sabit görevler",
@@ -73,28 +75,38 @@
     "title": "Yemekler ve pişirme",
     "p01": "**Program** sayfasında **Kahvaltı**, **Öğle yemeği** ve **Akşam yemeği** saatlerini ayarla ve her öğünü aç ya da kapat.",
     "p02": "**Tarifler** sayfasında uşakların pişirebileceği aile yemeklerini işaretle. Her öğün için bunlardan biri rastgele seçilir.",
-    "p03": "Pişirme kahvaltıdan 2 saat, öğle ve akşam yemeğinden 1 saat önce başlar. Bu sürede uşaklar tek tek acıkan Zoi'ler için yemek yapmaz ve sipariş verilemez.",
-    "p04": "Açlığı %60 veya altında olan bir hane üyesi, sevdiği bir şeyden tek porsiyon alır.",
-    "p05": "Uşakların yaptığı her şey Superb kalitededir.",
-    "p06": "## Hiçbir şey pişmiyor mu?",
-    "p07": "Uşağın **Yemek** görevini, hane masasında yer olup olmadığını ve mutfakta ocak, buzdolabı ve lavabo bulunduğunu kontrol et."
+    "p03": "Hiçbiri işaretli değilse uşaklar öğüne uyan bir aile yemeği pişirir; masadaki birinin sevmediği yemekler seçilmez.",
+    "p04": "Pişirme kahvaltıdan 2 saat, öğle ve akşam yemeğinden 1 saat önce başlar. Bu sürede uşaklar tek tek acıkan Zoi'ler için yemek yapmaz ve sipariş verilemez.",
+    "p05": "Açlığı %60 veya altında olan bir hane üyesi, sevdiği bir şeyden tek porsiyon alır.",
+    "p06": "Uşaklar hem öğünler hem de acıkan Zoi'ler için günün saatine uyan yemekler seçer, yani kahvaltıda kahvaltılık gelir.",
+    "p07": "Aile yemeği hane masasına konur ve her Zoi bir yerde porsiyonunu alır. Masa doluysa diğer hane masaları ya da aynı odadaki sandalyeli bir masa kullanılır.",
+    "p08": "Uşakların yaptığı her şey Superb kalitededir.",
+    "p09": "## Yeni tarifler",
+    "p10": "Oyunda ya da modlarında Majordomo'nun henüz pişirmediği tarifler varsa, kayıt yüklendikten birkaç dakika sonra **Tarifler** sayfasında **Yeni tarifler** düğmesi görünür.",
+    "p11": "Bir tarifi noktasından aç. Seçenekler senin için doldurulur: **Tür**, **Öğünler**, **İkram**, bir ikramın **Mevsim**i ve **Kimin için** (herkes, sadece yetişkinler ya da sadece çocuklar). Yanan çipler açıktır; kapatmak için birine dokun ya da + olan bir çipe dokunarak listeden seç.",
+    "p12": "Açtığın tarifler yemeklere, **Sipariş** menülerine ve ikramlara eklenir. Şimdilik uşaklar yemeği pişirmek yerine hazır yemeği koyar.",
+    "p13": "## Hiçbir şey pişmiyor mu?",
+    "p14": "Uşağın **Yemek** görevini, hane masasında yer olup olmadığını ve mutfakta ocak, buzdolabı ve lavabo bulunduğunu kontrol et."
   },
   "drinks": {
     "title": "İçecekler",
-    "p01": "Yemeklerin yanında içecek gelir: kahve severlere kahve, vejetaryenlere meyve suyu, diğer herkese su. Hangi içeceklerin yapılabileceğini **Tarifler** sayfasındaki menülerden seç.",
-    "p02": "**Program** sayfasındaki **İçecek servis et** ayrı bir turdur: Genç Yetişkin ve üstüne karışık içecek, daha küçük Zoi'lere su. Bir uşak barı yönetirken bu tur atlanır.",
-    "p03": "**Yemeğe çağır** açıkken uşak, Zoi'leri pişirdiği yemeğe ve **Ayarlar > Yiyecek ve İçecek** bölümünde açılan içeceklere çağırır.",
-    "p04": "Su en yakın İçecek Dağıtıcısından, sonra buzdolaplarından, sonra lavabolardan alınır."
+    "p01": "Yemeklerin yanında her Zoi'ye ve günün saatine göre seçilen bir içecek gelir: kahvaltıda kahve, meyve suyu ya da yulaf sütü, öğlede limonata ya da gazlı içecek, akşam yemeğinde şarap ya da kafeinsiz kahve, arada bir de bir hamur tatlısı ya da tatlı. Çocuklar meyve suyu ya da çikolatalı içecek alır, asla kahve almaz. Yalnızca Zoi'nin sevmediği şeyler çıkarılır. Hangi içeceklerin yapılabileceğini **Tarifler** sayfasındaki menülerden seç.",
+    "p02": "Yemeğin yanındaki hamur işi ya da tatlıyı bir uşak servis eder: yemek masasına en yakın ocağın yanındaki tezgâhta belirir ve uşak onu masaya taşır.",
+    "p03": "İstenmeden gelen içecek ve ikramlar bir bekleme süresinden sonra rastgele gelir, arsada makinesi olmasa bile getirilir. Bir süre meşgul olacak bir Zoi onu en yakın yüzeyde bulur. **İkramların tadını hemen çıkar** açıkken Zoi'ler kendilerine verileni hemen yer ya da içer.",
+    "p04": "**Program** sayfasındaki **İçecek servis et** ayrı bir turdur: Genç Yetişkin ve üstüne karışık içecek, daha küçük Zoi'lere su. Bir uşak barı yönetirken bu tur atlanır.",
+    "p05": "**Yemeğe çağır** açıkken uşak, Zoi'leri pişirdiği yemeğe ve **Ayarlar > Yiyecek ve İçecek** bölümünde açılan içeceklere çağırır.",
+    "p06": "Su en yakın İçecek Dağıtıcısından, sonra buzdolaplarından, sonra lavabolardan alınır."
   },
   "cleaning_laundry_and_repairs": {
     "title": "Temizlik, çamaşır ve onarım",
     "p01": "**Temizlik** görevi açık olan uşaklar arsanın içini ve dışını temizler: toz, zeminler, bulaşık, çöp ve bozulmuş yiyecekler, en yakından başlayarak.",
     "p02": "**Çamaşır** ve **Onarım** ayrı görevlerdir. Bozuk ve yıpranmış nesneler en yakından başlayarak onarılır.",
-    "p03": "2 saat ortada kalan tabaklar ve içecekler buzdolabına konur ya da toplanır.",
-    "p04": "## Uşakların temizlik yapmıyor mu?",
-    "p05": "Yeterince **Düz Paspas** ve **Süpürge** yoksa temizlik yapmayabilirler. İnşa modunda her birinden en az bir tane yerleştir.",
-    "p06": "## Çöp mü birikiyor?",
-    "p07": "Dışarıya, uşakların çöp torbalarını bırakabileceği büyük bir **Çöp Kutusu** koy."
+    "p03": "Bazı klozetler gibi bazı nesneler bozulabilir ama oyunda onarma eylemi yoktur. Uşaklar bunları da onarır: yanlarına gidip yeniden çalışır hâle getirirler.",
+    "p04": "2 saat ortada kalan tabaklar ve içecekler buzdolabına konur ya da toplanır.",
+    "p05": "## Uşakların temizlik yapmıyor mu?",
+    "p06": "Yeterince **Düz Paspas** ve **Süpürge** yoksa temizlik yapmayabilirler. İnşa modunda her birinden en az bir tane yerleştir.",
+    "p07": "## Çöp mü birikiyor?",
+    "p08": "Dışarıya, uşakların çöp torbalarını bırakabileceği büyük bir **Çöp Kutusu** koy."
   },
   "gardening": {
     "title": "Bahçıvanlık",
@@ -128,8 +140,40 @@
     "p05": "## Duygular ve dram",
     "p06": "Uşaklar her Zoi'ye karşı ne hissettiklerini hatırlar (bkz. **Yönet > İlişkiler**). Duygular sohbetlerini değiştirir ve birkaç günde küçük hikâyelere dönüşebilir.",
     "p07": "**Romantizm** açıkken uşaklar flört edebilir, âşık olabilir ve kıskanabilir. **Kaba uşaklar** tartışma ve hakarete izin verir, **Sonuna kadar** ayarında bir sahne tokatla bitebilir. **Kötü davranılırsa istifa** açıkken bir uşak zor bir sahneden sonra gidebilir ve bir mesaj nedenini söyler. Sahneler yalnızca herkes aynı odadayken olur.",
-    "p08": "Ana sayfadaki **Günlük** düğmesi bu anları gün gün listeler. Uşaklar baş başa kaldıklarında bunlar hakkında dedikodu da yapar ve haberler yeni duygular uyandırabilir.",
-    "p09": "Her uşağın oyundaki özelliği ve karakteri, davranışını ve konuşmasını belirler. Sayfasındaki **Hakkımda** sekmesi kişiliğini gösterir, Ayarlar'daki **Kişilik** bunu kapatır."
+    "p08": "**Uşaklar evlenebilir** açıkken derinden âşık bir uşak o Zoi ile evlenip o haneye aile olarak katılabilir. Artık uşak olmaz; senin uşağınsa yerine yenisi işe alınır.",
+    "p09": "Ana sayfadaki **Günlük** düğmesi bu anları gün gün listeler. Uşaklar baş başa kaldıklarında bunlar hakkında dedikodu da yapar ve haberler yeni duygular uyandırabilir.",
+    "p10": "**Hikâyeler** sekmesi, oynanan bir hikâye varsa hanenin hikâyesini takip eder (bkz. **Hikâye**).",
+    "p11": "Her uşağın oyundaki özelliği ve karakteri, davranışını ve konuşmasını belirler. Sayfasındaki **Hakkımda** sekmesi kişiliğini gösterir, Ayarlar'daki **Kişilik** bunu kapatır.",
+    "p12": "Bazı uşaklar koşar: hızlı tempolu olanlar enerji doluyken ya da kahvelerini yeni içmişken, yangında ya da biri yaralandığında ise tüm uşaklar. Tembel uşaklar asla koşmaz."
+  },
+  "storytelling": {
+    "title": "Hikâye",
+    "p01": "**Hikâye** ile yapay zekâ hanen için bir hikâye yönetir; hikâye oyununda birkaç gün boyunca uşaklar, hane ve istersen misafirlerle oynanır.",
+    "p02": "Bunun için bir yapay zekâ hizmeti ve **Ayarlar > YZ** içinde **Yapay zekâ sahneleri** açık olmalıdır. **Hikâye** sekmesi yapay zekâ hizmeti açıldığında görünür.",
+    "p03": "## Hikâye fikrin",
+    "p04": "Bunu yapay zekâya verilen kısa bir görev gibi düşün: Zoi'lerin adlarını yaz, içlerinden birinin ne istediğini ya da neyin ters gittiğini ve istediğin havayı söyle. Örneğin: “Kyle, Weston'la evlenmek istiyor ama ailesi karşı.” ya da “Biri buzdolabındaki pastayı sürekli yiyor ve uşaklar kim olduğunu bulmak istiyor.”",
+    "p05": "Fantastik fikirler de olur, örneğin evde hayaletler ya da cüceler. Oyun büyüyü gösteremez, bu yüzden Zoi'ler ona inanır, onu arar ya da birbirlerine bununla şaka yapar.",
+    "p06": "## Ton ve anahtarlar",
+    "p07": "%100'ü Sıcak, Dramatik, Romantik, Komik ve Yetişkin arasında paylaştır; hepsi %0'dan başlar. Yetişkin için **Romantizm ne kadar ileri gider** ayarı **Sonuna kadar** olmalıdır ve **Romantizm ve drama** ayarları yapay zekânın hangi anları planlayabileceğini belirler.",
+    "p08": "**Misafirleri dahil et** misafirleri kadroya ekler. **Hane Zoi'leri de hareket eder** yalnızca uşakların değil hane üyelerinin de hareket etmesini sağlar. **Oynanan Zoi de hareket eder** oynadığın Zoi 5 saniye boşta durduktan sonra onun da an başlatmasını sağlar, **Oynanan Zoi'yi böl** ise sırası geldiğinde o Zoi'nin yaptığı işi durdurur.",
+    "p09": "**Yetişkin** %0'ın üstündeyken dört anahtar daha görünür, hepsi varsayılan olarak kapalıdır: **Küfür**, **Hane ölümleri**, **Uşak ölümleri** ve **Hikâye felaketleri**.",
+    "p10": "## Başlatma ve durdurma",
+    "p11": "**Taslağı yaz** düğmesine tıkla, girişi oku, sonra **Kabul et** ya da başka biri için **Yeniden oluştur** seç (oyun günü başına en fazla 6). Hikâye, Zoi'leri boş olduğunda adım adım, bölüm bölüm ilerler ve sen durdurana kadar kısım kısım sürer.",
+    "p12": "**Hikâyeye ekle** yapay zekâya sonra ne olmasını istediğini söyler ve bu, karakterler için bir hedef olur. **Duraklat**, **Devam et** ve **Hikâyeyi durdur** aynı sekmededir. Bir hikâyeyi durdurmak **Günlük > Hikâyeler** bölümünü temizler, sonra yenisini yazabilirsin.",
+    "p13": "## Hikâyeyi yönlendirmek",
+    "p14": "**Hikâye kuralları**: yapay zekânın fikirden ayrı olarak hikâyenin her bölümünde ve her repliğinde uyduğu kurallar, örneğin “Kimse kameralardan ya da sözleşmelerden bahsetmez.” Fikirle birlikte yazabilir ya da hikâye sürerken değiştirebilirsin.",
+    "p15": "**Hikâyeye ekle** iki düğmeye sahip: **Şimdi olsun** bir sonraki adımda hikâyeye bir şey ekler, **Oraya yönlendir** hikâyenin sonraki anlarda ilerleyeceği bir hedef koyar. Hedefler kutunun altında listelenir ve sen **Kaldır**ana kadar kalır.",
+    "p16": "**Karakterler**: hikâyedeki her Zoi için kim olduğunu ve ne istediğini anlatan kısa bir not. Senin notun yazdığın gibi kalır; hikâye ilerledikçe yapay zekâ altına şu anki durumu anlatan bir **Şimdi** satırı ekler.",
+    "p17": "Bir şov, yarışma ya da ada üzerine kurulu bir fikir karakterlerin kendi hayatı olarak oynanır: hikâye kuralların istemedikçe kimse kameralardan, ekipten ya da sözleşmelerden bahsetmez.",
+    "p18": "## Hikâyeyi takip etmek",
+    "p19": "**Anlatıcı** balonu birazdan ne olacağını anlatır, hikâyede söylenen replikler **Hikâye** etiketi taşır. **Günlük > Hikâyeler** girişi, şu ana kadarki hikâyeyi ve her günü kısa bir öykü olarak gösterir; kendi **Hikâyeye ekle** kutusu da vardır. Balonlar için **Tüm kayıtlar > Bildirimler** içinde **Bildirimleri göster** açık olmalıdır.",
+    "p20": "## Bir hikâye neler yapabilir, neler yapamaz",
+    "p21": "Bir hikâye anı Zoi'ler arasında bir sohbet ya da eylem olabilir, ya da diğer modların nesneleri dahil, oyunun bir nesnede sunduğu herhangi bir şey. Birine yiyecek, içecek ya da bir eşya getirebilir, bir Zoi'ye bir şey aldırabilir ya da attırabilir, bir nesneyi bozabilir ya da yangın çıkarabilir, elektrik çarpması ya da yağmurda dışarıda yıldırım gibi bir kaza yaratabilir, havayı değiştirebilir ya da bir Zoi'nin arkadaşlarını veya düşmanlarını getirebilir; parti, Noel ya da doğum gününde hediyeyle gelirler.",
+    "p22": "**Şimdi olsun** ile birkaç Zoi'yi ya da herkesi bir Zoi'nin yanına toplayabilirsin; örneğin \"herkes Kyle'ın etrafında toplanır\". Birlikte yürürler; meşgul bir uşak önce işini bitirir. Adını yazdığın ve hikâyede olmayan bir uşak ya da Zoi hikâyeye katılır ve sonraki sahnelerde de görünebilir.",
+    "p23": "Bir ölüm anahtarı açıksa bir kaza ölümle bitebilir, **Hikâye felaketleri** açıksa **Şimdi olsun** tüm şehre sıcak hava dalgası, şiddetli yağmur veya toz fırtınası getirebilir. Hikâyeler kıyafet değiştiremez, taşınamaz ve uşak işe alamaz.",
+    "p24": "Bir hikâyede asla kanlı şiddet, cinayet, nefret, kendine zarar verme ya da bir çocuk veya gençle romantik bir şey olmaz.",
+    "p25": "## Hangi yapay zekâ en iyisi?",
+    "p26": "Hikâyeler için çevrimiçi bir hizmet ya da 12B veya daha büyük bir yerel model gerekir; daha küçük yerel modeller günlük replikleri yazmaya devam eder. Ücretsiz bir planda meşgul bir model hikâyeyi biraz bekletebilir, Majordomo bir süre sonra yeniden dener."
   },
   "looks_and_outfits": {
     "title": "Görünüm ve kıyafetler",
@@ -140,12 +184,15 @@
   "settings": {
     "title": "Ayarlar",
     "p01": "**Ayarlar** (Rehber'in yanındaki düğme) tüm uşaklar için seçenekleri içerir.",
-    "p02": "**İşe alım**: uşak selamlaşması.",
-    "p03": "**Nesne Kullanımı**: uşakların televizyon izleyebileceği veya radyo açabileceği yerler (varsayılan olarak yalnızca uşak masası ya da uşak yatağı olan odalar).",
-    "p04": "**Yiyecek ve İçecek**: uşakların Zoi'leri hangi içeceklere çağırdığı.",
-    "p05": "**Etkileşimler**: uşakların ne sıklıkla sosyalleştiği; misafirler ve diğer uşaklarla konuşup konuşmadıkları, ruh hallerini önemseyip önemsemedikleri ve kötü ilişkileri düzeltip düzeltmedikleri.",
-    "p06": "**Romantizm ve drama** (varsayılan olarak hepsi kapalı): romantizm ve ne kadar ileri gittiği, aldatma, ayrılıklar, kaba uşaklar, kin tutma, kötü davranılınca işi bırakma, uşak hamileliği ve drama.",
-    "p07": "**Kısayol tuşu**: uygulamayı açıp kapatan tuş."
+    "p02": "**Bu kayıt**, **Tüm kayıtlar**, **YZ** sekmeleri, yapay zekâ hizmeti açıkken de **Hikâye** sekmesi vardır. Aşağıdaki gruplar **Bu kayıt** sekmesindedir.",
+    "p03": "**İşe alım**: uşak selamlaşması.",
+    "p04": "**Nesne Kullanımı**: uşakların televizyon izleyebileceği veya radyo açabileceği yerler (varsayılan olarak yalnızca uşak masası ya da uşak yatağı olan odalar).",
+    "p05": "**Yiyecek ve İçecek**: uşakların Zoi'leri hangi içeceklere çağırdığı, **İkramların tadını hemen çıkar** ve uşakların ne sıklıkla ikram getirdiği (Kapalı, Nadiren, Bazen, Sık sık).",
+    "p06": "**Etkileşimler**: uşakların ne sıklıkla sosyalleştiği; misafirler ve diğer uşaklarla konuşup konuşmadıkları, ruh hallerini önemseyip önemsemedikleri ve kötü ilişkileri düzeltip düzeltmedikleri.",
+    "p07": "**Romantizm ve drama** (varsayılan olarak hepsi kapalı): romantizm ve ne kadar ileri gittiği, aldatma, ayrılıklar, kaba uşaklar, kin tutma, kötü davranılınca işi bırakma, uşak hamileliği ve drama.",
+    "p08": "**Tüm kayıtlar**: kısayol tuşu, duyguların ne kadar sürdüğü ve **Bildirimler**: konuşma balonları, renkleri (Anlatıcı rengi de) ve ne kadar kaldıkları (5 ile 20 saniye arası).",
+    "p09": "**Bildirimleri göster** altında **Günlük sohbet** ve **Hikâye replikleri** günlük balonları ya da hikâyenin repliklerini kapatır. Bir hikâye sürerken Anlatıcı her zaman görünür.",
+    "p10": "**YZ**: bir yapay zekâ hizmeti bağla (Gemini, OpenAI, Claude, OpenRouter ya da Ollama veya LM Studio ile yerel bir model), **Bağlantı testi** ile dene ve yapay zekânın uşak sahneleri için yeni replikler yazdığı **Yapay zekâ sahneleri** seçeneğini aç. Gemini ve OpenRouter'da **Ücretsiz (önerilen)** seçilince Majordomo her iş için en uygun ücretsiz modeli seçer."
   },
   "inventory_skills_and_relationships": {
     "title": "Envanter, beceriler ve ilişkiler",
@@ -164,8 +211,10 @@
     "p06": "Oyun bir uşağı bir etkinlik için (örneğin okulun mezuniyet balosu) tutabilir. Etkinlik bitince uşak geri döner. Maaşı ödenmeyen uşak işi bırakır.",
     "p07": "## Oyun çok mu hızlı?",
     "p08": "Uşaklar x6 hıza kadar yetişir. Daha yüksek hızlarda biraz geç tepki verebilirler.",
-    "p09": "## Başka bir şey mi?",
-    "p10": "**Yenilikler** sayfasında anlatıldığı gibi bildir."
+    "p09": "## Hikâye başlamıyor ya da durdu mu?",
+    "p10": "Yapay zekâ hizmetinin ve **Yapay zekâ sahneleri** seçeneğinin açık olduğunu ve **Bağlantı testi** denemesinin çalıştığını kontrol et. Her adım, Zoi'leri evde ve boş olana kadar bekler; 12B'den küçük yerel bir model hikâye yazamaz.",
+    "p11": "## Başka bir şey mi?",
+    "p12": "**Yenilikler** sayfasında anlatıldığı gibi bildir."
   },
   "checklist_hire": {
     "title": "Bir uşak işe al",

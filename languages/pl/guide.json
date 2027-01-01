@@ -2,8 +2,9 @@
   "what_is_majordomo": {
     "title": "Czym jest Majordomo?",
     "p01": "Majordomo pozwala zatrudniać kamerdynerów, którzy mieszkają na twojej działce i prowadzą dom: gotowanie, napoje, sprzątanie, pranie, naprawy, ogrodnictwo, opieka nad dziećmi i rozrywka.",
-    "p02": "Kamerdynerzy to personel, a nie członkowie rodziny. Mają potrzeby jak każdy Zoi, zostają na działce, na której ich zatrudniono, i dostają wypłatę codziennie.",
-    "p03": "Pierwszy raz tutaj? Otwórz **Pierwsze kroki** i postępuj według listy."
+    "p02": "Z usługą SI kamerdynerzy mogą też mówić własne, nowe kwestie i odgrywać historię, którą napiszesz dla domowników (zobacz **Historie**).",
+    "p03": "Kamerdynerzy to personel, a nie członkowie rodziny. Mają potrzeby jak każdy Zoi, zostają na działce, na której ich zatrudniono, i dostają wypłatę codziennie.",
+    "p04": "Pierwszy raz tutaj? Otwórz **Pierwsze kroki** i postępuj według listy."
   },
   "first_steps": {
     "title": "Pierwsze kroki",
@@ -41,8 +42,9 @@
     "p02": "Kamerdyner pomija każdy wyłączony obowiązek. Domyślnie włączone jest wszystko.",
     "p03": "**Interakcje**: wolny kamerdyner rozmawia z domownikami, gośćmi i innymi kamerdynerami oraz pociesza smutnych Zoi. Dostosujesz to w **Ustawienia > Interakcje**.",
     "p04": "Interakcje obejmują też poranne i wieczorne wizyty oraz napoje i smakołyki bez proszenia: coś ciepłego w zimno, coś zimnego w upał, sezonowe przekąski i świąteczne smakołyki.",
-    "p05": "## Obowiązki są szare?",
-    "p06": "Zwykłe obowiązki są wyłączone, gdy kamerdyner ma stałe stanowisko."
+    "p05": "Pojawiają się losowo po przerwie. **Ustawienia > Jedzenie i napoje > Jak często kamerdynerzy przynoszą poczęstunek** ustawia, jak często, albo je wyłącza.",
+    "p06": "## Obowiązki są szare?",
+    "p07": "Zwykłe obowiązki są wyłączone, gdy kamerdyner ma stałe stanowisko."
   },
   "fixed_assignments": {
     "title": "Stałe stanowiska",
@@ -73,28 +75,38 @@
     "title": "Posiłki i gotowanie",
     "p01": "Na stronie **Harmonogram** ustaw godziny: **Śniadanie**, **Obiad** i **Kolacja**, oraz włącz lub wyłącz każdy posiłek.",
     "p02": "Na stronie **Przepisy** zaznacz rodzinne dania, które kamerdynerzy mogą gotować. Na każdy posiłek jedno z nich jest losowane.",
-    "p03": "Gotowanie zaczyna się 2 godziny przed śniadaniem i 1 godzinę przed obiadem i kolacją. W tym czasie kamerdynerzy nie gotują dla pojedynczych głodnych Zoi, a zamówień nie da się złożyć.",
-    "p04": "Domownik z głodem na poziomie 60% lub niżej dostaje porcję czegoś, co lubi.",
-    "p05": "Wszystko, co robią kamerdynerzy, ma jakość Superb.",
-    "p06": "## Nic się nie gotuje?",
-    "p07": "Sprawdź obowiązek **Gotowanie** kamerdynera, czy na stole domowników jest miejsce i czy w kuchni są kuchenka, lodówka i zlew."
+    "p03": "Gdy nic nie jest zaznaczone, kamerdynerzy gotują rodzinne danie pasujące do posiłku; dania, których ktoś przy stole nie lubi, są pomijane.",
+    "p04": "Gotowanie zaczyna się 2 godziny przed śniadaniem i 1 godzinę przed obiadem i kolacją. W tym czasie kamerdynerzy nie gotują dla pojedynczych głodnych Zoi, a zamówień nie da się złożyć.",
+    "p05": "Domownik z głodem na poziomie 60% lub niżej dostaje porcję czegoś, co lubi.",
+    "p06": "Kamerdynerzy wybierają dania pasujące do pory dnia, zarówno na posiłki, jak i dla głodnych Zoi, więc na śniadanie jest jedzenie śniadaniowe.",
+    "p07": "Rodzinne danie trafia na stół domowników, a każdy Zoi dostaje porcję przy swoim miejscu. Gdy stół jest pełny, używane są inne stoły domowników albo stół z krzesłami w tym samym pokoju.",
+    "p08": "Wszystko, co robią kamerdynerzy, ma jakość Superb.",
+    "p09": "## Nowe przepisy",
+    "p10": "Gdy gra lub twoje mody mają przepisy, których Majordomo jeszcze nie gotuje, kilka minut po wczytaniu zapisu na stronie **Przepisy** pojawia się przycisk **Nowe przepisy**.",
+    "p11": "Włącz przepis kropką. Opcje są już wypełnione: **Rodzaj**, **Posiłki**, **Smakołyk**, **Pora roku** smakołyku i **Dla** (wszyscy, tylko dorośli lub tylko dzieci). Podświetlone przyciski są włączone; dotknij, aby wyłączyć, albo dotknij przycisku z +, aby wybrać z listy.",
+    "p12": "Włączone przepisy trafiają do posiłków, menu **Zamówień** i smakołyków. Na razie kamerdynerzy stawiają gotowe danie zamiast je gotować.",
+    "p13": "## Nic się nie gotuje?",
+    "p14": "Sprawdź obowiązek **Gotowanie** kamerdynera, czy na stole domowników jest miejsce i czy w kuchni są kuchenka, lodówka i zlew."
   },
   "drinks": {
     "title": "Napoje",
-    "p01": "Do posiłków są napoje: kawa dla miłośników kawy, sok dla wegetarian i woda dla pozostałych. W menu na stronie **Przepisy** wybierz, jakie napoje można robić.",
-    "p02": "**Podawaj napoje** na stronie **Harmonogram** to osobna runda: drinki dla młodych dorosłych i starszych, woda dla młodszych Zoi. Jest pomijana, gdy kamerdyner obsługuje bar.",
-    "p03": "Gdy **Wołaj na posiłek** jest włączone, kamerdyner woła Zoi do przygotowanego jedzenia i do napojów włączonych w **Ustawienia > Jedzenie i napoje**.",
-    "p04": "Woda pochodzi z najbliższego Dozownika napojów, potem z lodówek, potem ze zlewów."
+    "p01": "Do posiłków jest napój dobrany dla każdego Zoi i pory dnia: kawa, sok lub mleko owsiane na śniadanie, lemoniada lub napój gazowany na obiad, wino lub kawa bezkofeinowa na kolację, a od czasu do czasu także wypiek lub deser. Dzieci dostają sok lub napój czekoladowy, nigdy kawę. Pomijane jest tylko to, czego dany Zoi nie lubi. W menu na stronie **Przepisy** wybierz, jakie napoje można robić.",
+    "p02": "Wypiek lub deser do posiłku podaje kamerdyner: pojawia się na blacie obok kuchenki najbliższej stołu, a kamerdyner zanosi go do stołu.",
+    "p03": "Napoje i smakołyki bez proszenia pojawiają się losowo po przerwie i są przynoszone nawet wtedy, gdy na działce nie ma odpowiedniego urządzenia. Zoi, który będzie jeszcze chwilę zajęty, znajdzie je na najbliższej powierzchni. Gdy **Od razu ciesz się poczęstunkiem** jest wł., Zoi od razu jedzą lub piją to, co dostali.",
+    "p04": "**Podawaj napoje** na stronie **Harmonogram** to osobna runda: drinki dla młodych dorosłych i starszych, woda dla młodszych Zoi. Jest pomijana, gdy kamerdyner obsługuje bar.",
+    "p05": "Gdy **Wołaj na posiłek** jest włączone, kamerdyner woła Zoi do przygotowanego jedzenia i do napojów włączonych w **Ustawienia > Jedzenie i napoje**.",
+    "p06": "Woda pochodzi z najbliższego Dozownika napojów, potem z lodówek, potem ze zlewów."
   },
   "cleaning_laundry_and_repairs": {
     "title": "Sprzątanie, pranie i naprawy",
     "p01": "Kamerdynerzy, którzy mają włączone **Sprzątanie**, sprzątają działkę w środku i na zewnątrz: kurz, podłogi, naczynia, śmieci i zepsute jedzenie, zaczynając od najbliższych.",
     "p02": "**Pranie** i **Naprawy** to osobne obowiązki. Zepsute i zużyte obiekty są naprawiane od najbliższych.",
-    "p03": "Talerze i napoje zostawione na 2 godziny trafiają do lodówki albo są sprzątane.",
-    "p04": "## Twoi kamerdynerzy nie sprzątają?",
-    "p05": "Sprzątanie może nie działać, jeśli brakuje przedmiotów **Mop płaski** i **Miotła**. Postaw przynajmniej po jednym w trybie budowania.",
-    "p06": "## Śmieci się piętrzą?",
-    "p07": "Postaw na zewnątrz duży **kosz na śmieci**, do którego kamerdynerzy mogą wrzucać worki."
+    "p03": "Niektóre obiekty, jak część toalet, mogą się zepsuć, ale gra nie ma dla nich akcji naprawy. Kamerdynerzy naprawiają też je: podchodzą i przywracają je do działania.",
+    "p04": "Talerze i napoje zostawione na 2 godziny trafiają do lodówki albo są sprzątane.",
+    "p05": "## Twoi kamerdynerzy nie sprzątają?",
+    "p06": "Sprzątanie może nie działać, jeśli brakuje przedmiotów **Mop płaski** i **Miotła**. Postaw przynajmniej po jednym w trybie budowania.",
+    "p07": "## Śmieci się piętrzą?",
+    "p08": "Postaw na zewnątrz duży **kosz na śmieci**, do którego kamerdynerzy mogą wrzucać worki."
   },
   "gardening": {
     "title": "Ogrodnictwo",
@@ -128,8 +140,40 @@
     "p05": "## Uczucia i dramaty",
     "p06": "Kamerdynerzy pamiętają, co czują do każdego Zoi (zob. **Zarządzaj > Relacje**). Uczucia zmieniają ich rozmowy i w ciągu kilku dni mogą zamienić się w małe historie.",
     "p07": "Gdy **Romans** jest wł., kamerdynerzy mogą flirtować, zakochiwać się i odczuwać zazdrość. **Złośliwi kamerdynerzy** pozwalają na kłótnie i obelgi, a przy **Do końca** scena może skończyć się policzkiem. Gdy **Odejście przy złym traktowaniu** jest wł., kamerdyner może odejść po trudnej scenie, a wiadomość powie ci dlaczego. Sceny dzieją się tylko wtedy, gdy wszyscy uczestnicy są w tym samym pokoju.",
-    "p08": "Przycisk **Dziennik** na stronie głównej pokazuje te chwile dzień po dniu. Kamerdynerzy plotkują o nich, gdy są sami, a nowiny mogą obudzić nowe uczucia.",
-    "p09": "Cecha i charakter każdej osoby z personelu w grze kształtują zachowanie i sposób mówienia. Karta **O mnie** na stronie pokazuje osobowość, a **Osobowość** w ustawieniach to wyłącza."
+    "p08": "Z włączonym **Lokaje mogą brać ślub** głęboko zakochany lokaj może wziąć ślub z tym Zoi i dołączyć do tego domu jako rodzina. Przestaje wtedy być lokajem, a jeśli pracował dla ciebie, zatrudniany jest nowy.",
+    "p09": "Przycisk **Dziennik** na stronie głównej pokazuje te chwile dzień po dniu. Kamerdynerzy plotkują o nich, gdy są sami, a nowiny mogą obudzić nowe uczucia.",
+    "p10": "Jego karta **Historie** śledzi historię domowników, gdy jakaś trwa (zobacz **Historie**).",
+    "p11": "Cecha i charakter każdej osoby z personelu w grze kształtują zachowanie i sposób mówienia. Karta **O mnie** na stronie pokazuje osobowość, a **Osobowość** w ustawieniach to wyłącza.",
+    "p12": "Niektórzy kamerdynerzy biegają: ci w szybkim tempie, gdy mają dużo energii albo właśnie wypili kawę, a wszyscy podczas pożaru lub gdy ktoś się zrani. Leniwi kamerdynerzy nigdy nie biegają."
+  },
+  "storytelling": {
+    "title": "Historie",
+    "p01": "**Historie** pozwala SI wyreżyserować historię dla twoich domowników, która rozgrywa się w grze przez kilka dni, z kamerdynerami, domownikami i, jeśli chcesz, gośćmi.",
+    "p02": "Potrzebna jest usługa SI i włączone **Sceny z AI** w **Ustawienia > SI**. Karta **Historie** pojawia się, gdy usługa SI jest wł.",
+    "p03": "## Twój pomysł na historię",
+    "p04": "Potraktuj to jak krótkie zlecenie dla SI: podaj imiona Zoi, napisz, czego chce jeden z nich albo co idzie nie tak, i jaki ma być nastrój. Na przykład: „Kyle chce poślubić Westona, ale rodzina się nie zgadza.” albo „Ktoś ciągle zjada ciasto z lodówki, a kamerdynerzy chcą się dowiedzieć, kto.”",
+    "p05": "Pomysły fantasy też działają, na przykład duchy albo gnomy w domu. Gra nie pokaże magii, więc Zoi w nią wierzą, szukają jej albo robią sobie nawzajem psikusy.",
+    "p06": "## Ton i przełączniki",
+    "p07": "Rozdziel 100% między Ciepły, Dramatyczny, Romantyczny, Zabawny i Dla dorosłych; wszystkie zaczynają od 0%. Ton Dla dorosłych wymaga ustawienia **Jak daleko sięga romans** na **Do końca**, a ustawienia **Romans i dramaty** decydują, jakie chwile SI może zaplanować.",
+    "p08": "**Uwzględnij gości** dodaje gości do obsady. **Domownicy działają** pozwala działać domownikom, nie tylko kamerdynerom. **Grany Zoi działa** pozwala Zoi, którym grasz, zaczynać sceny po 5 sekundach bezczynności, a **Przerywaj granego Zoi** przerywa to, co ten Zoi robi, gdy nadejdzie kolej tego Zoi.",
+    "p09": "Gdy **Dla dorosłych** jest powyżej 0%, pojawiają się cztery kolejne przełączniki, domyślnie wyłączone: **Przekleństwa**, **Śmierć domowników**, **Śmierć kamerdynerów** i **Katastrofy w historii**.",
+    "p10": "## Start i zatrzymanie",
+    "p11": "Kliknij **Napisz zarys**, przeczytaj prolog, a potem wybierz **Akceptuj** albo **Wygeneruj inny**, by dostać inny (do 6 na dzień gry). Historia toczy się krok po kroku, gdy jej Zoi są wolni, rozdział po rozdziale, i trwa część po części, dopóki jej nie zatrzymasz.",
+    "p12": "**Dodaj do historii** mówi SI, co chcesz, żeby wydarzyło się dalej, i staje się to celem postaci. **Wstrzymaj**, **Wznów** i **Zatrzymaj historię** są na tej samej karcie. Zatrzymanie historii czyści **Dziennik > Historie**, a potem możesz napisać nową.",
+    "p13": "## Kierowanie historią",
+    "p14": "**Zasady historii**: zasady, których SI przestrzega w każdej części historii i każdej kwestii, oddzielnie od pomysłu, np. „Nikt nie mówi o kamerach ani kontraktach.” Wpisz je razem z pomysłem albo zmieniaj w trakcie historii.",
+    "p15": "**Dodaj do historii** ma dwa przyciski: **Teraz** wprowadza coś do historii w następnym kroku, a **Prowadź do tego** ustala cel, do którego historia zmierza w kolejnych scenach. Cele zostają na liście pod polem, dopóki ich nie **Usuniesz**.",
+    "p16": "**Postacie**: krótka notatka o każdym Zoi w historii, kim jest i czego chce. Twoja notatka zostaje tak, jak ją napisałeś, a SI w miarę rozwoju historii dopisuje pod nią linię **Teraz** o tym, jak jest.",
+    "p17": "Pomysł o programie, konkursie albo wyspie jest odgrywany jako prawdziwe życie postaci: nikt nie mówi o kamerach, ekipie ani kontraktach, chyba że twoje zasady o to proszą.",
+    "p18": "## Śledzenie historii",
+    "p19": "Dymek z napisem **Narrator** mówi, co zaraz się wydarzy, a kwestie z historii mają oznaczenie **Fabuła**. **Dziennik > Historie** pokazuje prolog, dotychczasową historię i każdy dzień opowiedziany jako krótkie opowiadanie, z własnym polem **Dodaj do historii**. Dymki wymagają włączonego **Pokazuj powiadomienia** w **Wszystkie zapisy > Powiadomienia**.",
+    "p20": "## Co historia może, a czego nie",
+    "p21": "Chwila w historii może być rozmową lub działaniem między Zoi albo czymkolwiek, co gra oferuje na obiekcie, także na obiektach z innych modów. Może też przynieść komuś jedzenie, napój lub przedmiot, sprawić, że Zoi coś weźmie albo rzuci, zepsuć obiekt lub wywołać pożar, spowodować wypadek, jak porażenie prądem czy piorun na dworze w deszczu, zmienić pogodę albo sprowadzić przyjaciół lub wrogów Zoi, z prezentami na przyjęcie, święta lub urodziny.",
+    "p22": "W **Teraz** możesz zebrać kilku Zoi albo wszystkich przy jednym Zoi, na przykład „wszyscy zbierają się wokół Kyle'a”. Podchodzą razem, a zajęty kamerdyner najpierw kończy swoje zajęcie. Kamerdyner lub Zoi, których nazwiesz, a nie było ich w historii, dołączają do niej i mogą pojawić się w kolejnych scenach.",
+    "p23": "Gdy przełącznik śmierci jest włączony, wypadek może skończyć się śmiercią, a z włączonymi **Katastrofy w historii** przycisk **Teraz** może wywołać upał, ulewę lub burzę pyłową w całym mieście. Historie nie mogą zmieniać strojów, przeprowadzać się ani zatrudniać kamerdynerów.",
+    "p24": "Historia nigdy nie zawiera krwawej przemocy, morderstw, nienawiści, samookaleczeń ani niczego romantycznego z dzieckiem lub nastolatkiem.",
+    "p25": "## Która SI sprawdza się najlepiej?",
+    "p26": "Historie wymagają usługi online albo modelu lokalnego 12B lub większego; mniejsze modele lokalne nadal piszą codzienne kwestie. W darmowym planie zajęty model może sprawić, że historia chwilę poczeka, a Majordomo spróbuje ponownie po jakimś czasie."
   },
   "looks_and_outfits": {
     "title": "Wygląd i stroje",
@@ -140,12 +184,15 @@
   "settings": {
     "title": "Ustawienia",
     "p01": "**Ustawienia** (przycisk obok przycisku Poradnik) zawierają opcje dla wszystkich kamerdynerów.",
-    "p02": "**Zatrudnianie**: powitania kamerdynera.",
-    "p03": "**Używanie przedmiotów**: gdzie kamerdynerzy mogą oglądać telewizję lub słuchać radia (domyślnie tylko w pokojach ze stołem lub łóżkiem kamerdynera).",
-    "p04": "**Jedzenie i napoje**: do jakich napojów kamerdynerzy wołają Zoi.",
-    "p05": "**Interakcje**: jak często kamerdynerzy się udzielają, czy rozmawiają z gośćmi i innymi kamerdynerami, czy dbają o nastroje i czy naprawiają złe relacje.",
-    "p06": "**Romans i dramaty** (domyślnie wszystko wyłączone): romanse i jak daleko sięgają, zdrady, rozstania, złośliwi kamerdynerzy, urazy, odejście przy złym traktowaniu oraz ciąża kamerdynerów i dramaty.",
-    "p07": "**Skrót klawiszowy**: klawisz, który otwiera i zamyka aplikację."
+    "p02": "Mają karty **Ten zapis**, **Wszystkie zapisy**, **SI**, a gdy usługa SI jest wł., także **Historie**. Grupy poniżej są na karcie **Ten zapis**.",
+    "p03": "**Zatrudnianie**: powitania kamerdynera.",
+    "p04": "**Używanie przedmiotów**: gdzie kamerdynerzy mogą oglądać telewizję lub słuchać radia (domyślnie tylko w pokojach ze stołem lub łóżkiem kamerdynera).",
+    "p05": "**Jedzenie i napoje**: do jakich napojów kamerdynerzy wołają Zoi, **Od razu ciesz się poczęstunkiem** oraz jak często przynoszą smakołyki (Wył., Rzadko, Czasem, Często).",
+    "p06": "**Interakcje**: jak często kamerdynerzy się udzielają, czy rozmawiają z gośćmi i innymi kamerdynerami, czy dbają o nastroje i czy naprawiają złe relacje.",
+    "p07": "**Romans i dramaty** (domyślnie wszystko wyłączone): romanse i jak daleko sięgają, zdrady, rozstania, złośliwi kamerdynerzy, urazy, odejście przy złym traktowaniu oraz ciąża kamerdynerów i dramaty.",
+    "p08": "**Wszystkie zapisy**: skrót klawiszowy, jak długo trwają uczucia oraz **Powiadomienia**: dymki z rozmowami, ich kolory (także kolor narratora) i jak długo są widoczne (od 5 do 20 sekund).",
+    "p09": "W **Pokazuj powiadomienia** przełączniki **Codzienne rozmowy** i **Kwestie z historii** wyłączają codzienne dymki albo kwestie z historii. Narrator zawsze się pokazuje, gdy trwa historia.",
+    "p10": "**SI**: połącz usługę SI (Gemini, OpenAI, Claude, OpenRouter albo model lokalny przez Ollamę lub LM Studio), sprawdź ją przyciskiem **Sprawdź połączenie** i włącz **Sceny z AI**, gdzie SI pisze nowe kwestie do scen kamerdynerów. W Gemini i OpenRouter opcja **Darmowe (zalecane)** pozwala Majordomo wybrać najlepszy darmowy model do każdego zadania."
   },
   "inventory_skills_and_relationships": {
     "title": "Ekwipunek, umiejętności i relacje",
@@ -164,8 +211,10 @@
     "p06": "Gra może zatrzymać kamerdynera na wydarzeniu (np. na balu maturalnym). Po zakończeniu wydarzenia kamerdyner wraca. Kamerdyner bez wypłaty odchodzi.",
     "p07": "## Gra działa bardzo szybko?",
     "p08": "Kamerdynerzy nadążają do prędkości x6. Powyżej mogą reagować z lekkim opóźnieniem.",
-    "p09": "## Coś innego?",
-    "p10": "Zgłoś to tak, jak opisano na stronie **Co nowego**."
+    "p09": "## Historia się nie zaczyna albo stanęła?",
+    "p10": "Sprawdź, czy usługa SI i **Sceny z AI** są wł. i czy **Sprawdź połączenie** się udaje. Każdy krok czeka, aż jego Zoi będą w domu i wolni, a model lokalny poniżej 12B nie napisze historii.",
+    "p11": "## Coś innego?",
+    "p12": "Zgłoś to tak, jak opisano na stronie **Co nowego**."
   },
   "checklist_hire": {
     "title": "Zatrudnij kamerdynera",

@@ -2,8 +2,9 @@
   "what_is_majordomo": {
     "title": "Qu'est-ce que Majordomo ?",
     "p01": "Majordomo vous permet d'embaucher des majordomes qui vivent sur votre terrain et s'occupent de la maison : cuisine, boissons, ménage, lessive, réparations, jardinage, garde d'enfants et animation.",
-    "p02": "Les majordomes font partie du personnel, pas de la famille. Comme tout Zoi, les majordomes ont des besoins, restent sur le terrain de leur embauche et reçoivent un salaire chaque jour.",
-    "p03": "Vous débutez ? Ouvrez **Premiers pas** et suivez la liste des étapes."
+    "p02": "Avec un service d'IA, les majordomes peuvent aussi dire des répliques nouvelles bien à eux et jouer une histoire que vous écrivez pour le foyer (voir **Histoires**).",
+    "p03": "Les majordomes font partie du personnel, pas de la famille. Comme tout Zoi, les majordomes ont des besoins, restent sur le terrain de leur embauche et reçoivent un salaire chaque jour.",
+    "p04": "Vous débutez ? Ouvrez **Premiers pas** et suivez la liste des étapes."
   },
   "first_steps": {
     "title": "Premiers pas",
@@ -41,8 +42,9 @@
     "p02": "Un majordome ignore toute tâche désactivée. Toutes les tâches sont activées par défaut.",
     "p03": "**Interactions** : un majordome sans occupation discute avec le foyer, les invités et les autres majordomes, et réconforte les Zois tristes. Réglez les détails dans **Paramètres > Interactions**.",
     "p04": "Interactions couvre aussi les visites du matin et du coucher, et les boissons et attentions sans demande : quelque chose de chaud par le froid, de frais par la chaleur, des goûters de saison et des attentions pour les fêtes.",
-    "p05": "## Tâches grisées ?",
-    "p06": "Les tâches habituelles sont désactivées tant que le majordome a un poste fixe."
+    "p05": "Ils arrivent au hasard après un temps de pause. **Paramètres > Repas et boissons > Fréquence des douceurs apportées par les majordomes** règle leur fréquence ou les désactive.",
+    "p06": "## Tâches grisées ?",
+    "p07": "Les tâches habituelles sont désactivées tant que le majordome a un poste fixe."
   },
   "fixed_assignments": {
     "title": "Postes fixes",
@@ -73,28 +75,38 @@
     "title": "Repas et cuisine",
     "p01": "Sur la page **Horaires**, réglez les heures du **Petit-déjeuner**, du **Déjeuner** et du **Dîner**, et activez ou désactivez chaque repas.",
     "p02": "Sur la page **Recettes**, cochez les plats familiaux que les majordomes peuvent cuisiner. L'un d'eux est choisi au hasard pour chaque repas.",
-    "p03": "La cuisine commence 2 heures avant le petit-déjeuner et 1 heure avant le déjeuner et le dîner. Pendant ce temps, les majordomes ne préparent pas de portion pour un Zoi qui a faim, et aucune commande n'est possible.",
-    "p04": "Un membre du foyer à 60% de faim ou moins reçoit une portion individuelle d'un plat à son goût.",
-    "p05": "Tout ce que préparent les majordomes est de qualité Superb.",
-    "p06": "## Rien n'est cuisiné ?",
-    "p07": "Vérifiez la tâche **Cuisine** du majordome, qu'il reste de la place sur la table du foyer et que la cuisine a une cuisinière, un réfrigérateur et un évier."
+    "p03": "Si rien n'est coché, les majordomes cuisinent un plat familial adapté au repas et que personne à table ne déteste.",
+    "p04": "La cuisine commence 2 heures avant le petit-déjeuner et 1 heure avant le déjeuner et le dîner. Pendant ce temps, les majordomes ne préparent pas de portion pour un Zoi qui a faim, et aucune commande n'est possible.",
+    "p05": "Un membre du foyer à 60% de faim ou moins reçoit une portion individuelle d'un plat à son goût.",
+    "p06": "Les majordomes choisissent des plats adaptés à l'heure, pour les repas comme pour les Zois affamés : le petit-déjeuner reste un petit-déjeuner.",
+    "p07": "Le plat familial va sur la table du foyer et chaque Zoi reçoit une portion à une place. Si la table est pleine, les autres tables du foyer ou une table avec des chaises dans la même pièce sont utilisées.",
+    "p08": "Tout ce que préparent les majordomes est de qualité Superb.",
+    "p09": "## Nouvelles recettes",
+    "p10": "Quand le jeu ou vos mods ont des recettes que Majordomo ne cuisine pas encore, la pastille **Nouvelles recettes** apparaît sur la page **Recettes** quelques minutes après le chargement d'une sauvegarde.",
+    "p11": "Activez une recette avec son point. Les choix sont déjà remplis : **Type**, les **Repas**, **Gâterie**, la **Saison** d'une gâterie et **Pour** (tout le monde, adultes seulement ou enfants seulement). Les pastilles allumées sont activées ; touchez-en une pour la désactiver, ou touchez une pastille avec + pour choisir dans une liste.",
+    "p12": "Les recettes activées rejoignent les repas, les menus de **Commandes** et les gâteries. Pour l'instant, les majordomes posent le plat terminé au lieu de le cuisiner.",
+    "p13": "## Rien n'est cuisiné ?",
+    "p14": "Vérifiez la tâche **Cuisine** du majordome, qu'il reste de la place sur la table du foyer et que la cuisine a une cuisinière, un réfrigérateur et un évier."
   },
   "drinks": {
     "title": "Boissons",
-    "p01": "Les repas sont accompagnés de boissons : café pour les Zois qui aiment le café, jus pour les Zois au régime végétarien et eau pour le reste. Choisissez les boissons autorisées dans les cartes de la page **Recettes**.",
-    "p02": "**Servir les boissons**, sur la page **Horaires**, est une tournée à part : boissons mixtes pour les jeunes adultes et plus, eau pour les Zois plus jeunes. Elle est sautée tant qu'un majordome tient le bar.",
-    "p03": "Avec **Appeler à table** activé, le majordome appelle les Zois vers la nourriture préparée et vers les boissons activées dans **Paramètres > Repas et boissons**.",
-    "p04": "L'eau vient du Distributeur de boissons le plus proche, puis des réfrigérateurs, puis des éviers."
+    "p01": "Les repas sont accompagnés d'une boisson choisie pour chaque Zoi et selon l'heure : café, jus ou lait d'avoine au petit-déjeuner, limonade ou soda au déjeuner, vin ou déca au dîner, et de temps en temps une viennoiserie ou un dessert. Les enfants ont du jus ou une boisson au chocolat, jamais de café. Seul ce qu'un Zoi n'aime pas est écarté. Choisissez les boissons autorisées dans les cartes de la page **Recettes**.",
+    "p02": "La viennoiserie ou le dessert d'un repas est servi par un majordome : il apparaît sur un plan de travail près de la cuisinière la plus proche de la table, et le majordome l'apporte à table.",
+    "p03": "Les boissons et gourmandises apportées sans demande arrivent au hasard après un temps de pause, même quand le terrain n'a pas la machine. Un Zoi occupé pour un moment les trouve sur la surface la plus proche. Avec **Profiter des douceurs tout de suite** activé, les Zois mangent ou boivent tout de suite ce qu'on leur donne.",
+    "p04": "**Servir les boissons**, sur la page **Horaires**, est une tournée à part : boissons mixtes pour les jeunes adultes et plus, eau pour les Zois plus jeunes. Elle est sautée tant qu'un majordome tient le bar.",
+    "p05": "Avec **Appeler à table** activé, le majordome appelle les Zois vers la nourriture préparée et vers les boissons activées dans **Paramètres > Repas et boissons**.",
+    "p06": "L'eau vient du Distributeur de boissons le plus proche, puis des réfrigérateurs, puis des éviers."
   },
   "cleaning_laundry_and_repairs": {
     "title": "Ménage, lessive et réparations",
     "p01": "Les majordomes avec **Ménage** activé nettoient le terrain, dedans comme dehors : poussière, sols, vaisselle, déchets et nourriture avariée, le plus proche d'abord.",
     "p02": "**Lessive** et **Réparations** sont des tâches distinctes. Les objets cassés et usés sont réparés, le plus proche d'abord.",
-    "p03": "Les assiettes et boissons laissées 2 heures sont rangées au réfrigérateur ou débarrassées.",
-    "p04": "## Vos majordomes ne font pas le ménage ?",
-    "p05": "Il manque peut-être des **Serpillières plates** et des **Balais**. Placez-en au moins un de chaque en mode Construction.",
-    "p06": "## Les déchets s'accumulent ?",
-    "p07": "Placez une grande **Poubelle** dehors, où les majordomes peuvent déposer les sacs-poubelle."
+    "p03": "Certains objets, comme certaines toilettes, peuvent tomber en panne sans avoir d'action de réparation dans le jeu. Les majordomes les réparent aussi : ils s'en approchent et les remettent en état.",
+    "p04": "Les assiettes et boissons laissées 2 heures sont rangées au réfrigérateur ou débarrassées.",
+    "p05": "## Vos majordomes ne font pas le ménage ?",
+    "p06": "Il manque peut-être des **Serpillières plates** et des **Balais**. Placez-en au moins un de chaque en mode Construction.",
+    "p07": "## Les déchets s'accumulent ?",
+    "p08": "Placez une grande **Poubelle** dehors, où les majordomes peuvent déposer les sacs-poubelle."
   },
   "gardening": {
     "title": "Jardinage",
@@ -128,8 +140,40 @@
     "p05": "## Sentiments et drames",
     "p06": "Les majordomes se souviennent de ce qu'ils ressentent pour chaque Zoi (voir **Gérer > Relations**). Les sentiments changent leurs discussions et peuvent devenir de petites histoires sur quelques jours.",
     "p07": "Avec **Romance** activé, les majordomes peuvent flirter, tomber sous le charme et ressentir de la jalousie. **Majordomes méchants** permet disputes et insultes, et avec **Jusqu'au bout** une scène peut finir par une gifle. Avec **Démissionner si maltraités** activé, un majordome peut partir après une scène difficile, et un message t'en donne la raison. Les scènes n'ont lieu que si tout le monde est dans la même pièce.",
-    "p08": "Le bouton **Journal** de la page principale liste ces moments jour par jour. Les majordomes en font aussi des commérages quand ils sont entre eux, et les nouvelles peuvent éveiller de nouveaux sentiments.",
-    "p09": "Le trait et les caractéristiques de chaque majordome dans le jeu façonnent sa façon d'agir et de parler. L'onglet **À propos** de sa page montre sa personnalité, et **Personnalité** dans les réglages le désactive."
+    "p08": "Avec **Les majordomes peuvent se marier** activé, un majordome très amoureux peut épouser ce Zoi et rejoindre ce foyer en tant que famille. Il n'est alors plus majordome et, s'il travaillait pour vous, un nouveau est engagé à sa place.",
+    "p09": "Le bouton **Journal** de la page principale liste ces moments jour par jour. Les majordomes en font aussi des commérages quand ils sont entre eux, et les nouvelles peuvent éveiller de nouveaux sentiments.",
+    "p10": "Son onglet **Histoires** suit l'histoire du foyer quand une histoire est en cours (voir **Histoires**).",
+    "p11": "Le trait et les caractéristiques de chaque majordome dans le jeu façonnent sa façon d'agir et de parler. L'onglet **À propos** de sa page montre sa personnalité, et **Personnalité** dans les réglages le désactive.",
+    "p12": "Certains majordomes courent : les plus rapides quand ils sont pleins d'énergie ou viennent de boire leur café, et tous pendant un incendie ou quand quelqu'un se blesse. Les majordomes paresseux ne courent jamais."
+  },
+  "storytelling": {
+    "title": "Histoires",
+    "p01": "Avec **Histoires**, l'IA met en scène une histoire pour votre foyer, qui se déroule dans votre partie sur plusieurs jours, avec les majordomes, le foyer et, si vous le souhaitez, les invités.",
+    "p02": "Il faut un service d'IA et **Scènes IA** activé dans **Paramètres > IA**. L'onglet **Histoires** apparaît dès que le service d'IA est activé.",
+    "p03": "## Ton idée d'histoire",
+    "p04": "Voyez-la comme une courte consigne pour l'IA : nommez les Zois, dites ce que l'un d'eux veut ou ce qui tourne mal, et l'ambiance recherchée. Par exemple : « Kyle veut épouser Weston, mais la famille n'est pas d'accord. » ou « Quelqu'un mange sans arrêt le gâteau du frigo, et les majordomes veulent découvrir qui. »",
+    "p05": "Les idées fantastiques marchent aussi, comme des fantômes ou des gnomes dans la maison. Le jeu ne peut pas montrer la magie, alors les Zois y croient, la cherchent ou s'en servent pour se faire des farces.",
+    "p06": "## Ton et options",
+    "p07": "Répartissez 100 % entre Tendre, Dramatique, Romantique, Drôle et Adulte ; tous commencent à 0 %. Adulte demande **Jusqu'où va la romance** sur **Jusqu'au bout**, et les réglages **Romance et drames** décident des moments que l'IA peut prévoir.",
+    "p08": "**Inclure les invités** ajoute les invités à la distribution. **Les Zois du foyer agissent** fait aussi agir les membres du foyer, pas seulement les majordomes. **Le Zoi joué agit** permet au Zoi que vous jouez de lancer des moments après 5 secondes sans rien faire, et **Interrompre le Zoi joué** interrompt ce que ce Zoi fait quand vient son tour.",
+    "p09": "Avec **Adulte** au-dessus de 0 %, quatre interrupteurs de plus apparaissent, tous désactivés par défaut : **Jurons**, **Décès dans le foyer**, **Décès de majordomes** et **Catastrophes de l'histoire**.",
+    "p10": "## Lancer et arrêter",
+    "p11": "Cliquez sur **Écrire le synopsis**, lisez le prologue, puis choisissez **Accepter** ou **En créer un autre** pour en avoir un autre (jusqu'à 6 par jour de jeu). L'histoire avance pas à pas quand ses Zois sont libres, un chapitre à la fois, et continue partie après partie jusqu'à ce que vous l'arrêtiez.",
+    "p12": "**Ajouter à l'histoire** indique à l'IA ce que vous aimeriez voir arriver ensuite, et cela devient un objectif pour les personnages. **Pause**, **Reprendre** et **Arrêter l'histoire** se trouvent dans le même onglet. Arrêter une histoire vide **Journal > Histoires**, et vous pouvez ensuite en écrire une nouvelle.",
+    "p13": "## Guider l'histoire",
+    "p14": "**Règles de l'histoire** : des règles que l'IA suit dans chaque partie de l'histoire et chaque réplique, à part de l'idée, comme « Personne ne parle de caméras ni de contrats. » Écrivez-les avec l'idée ou changez-les pendant que l'histoire se joue.",
+    "p15": "**Ajouter à l'histoire** a deux boutons : **Maintenant** fait entrer quelque chose dans l'histoire à l'étape suivante, et **Mener vers** fixe un objectif vers lequel l'histoire avance dans les moments suivants. Les objectifs restent listés sous le champ jusqu'à ce que vous les **Retiriez**.",
+    "p16": "**Personnages** : une courte note pour chaque Zoi de l'histoire, qui il est et ce qu'il veut. Votre note reste telle que vous l'avez écrite, et l'IA ajoute dessous une ligne **Maintenant** sur où il en est au fil de l'histoire.",
+    "p17": "Une idée sur une émission, un concours ou une île est jouée comme la vraie vie des personnages : personne ne parle de caméras, d'équipe ou de contrats, sauf si vos règles le demandent.",
+    "p18": "## Suivre l'histoire",
+    "p19": "La bulle du **Conteur** annonce ce qui va se passer, et les répliques dites dans une histoire portent l'étiquette **Histoire**. **Journal > Histoires** montre le prologue, l'histoire jusqu'ici et chaque journée racontée comme un court récit, avec sa propre case **Ajouter à l'histoire**. Les bulles demandent **Afficher les notifications** activé dans **Toutes les sauvegardes > Notifications**.",
+    "p20": "## Ce qu'une histoire peut faire ou non",
+    "p21": "Un moment de l'histoire peut être une discussion ou une action entre Zois, ou tout ce que le jeu propose sur un objet, y compris les objets d'autres mods. Il peut aussi apporter à manger, une boisson ou un objet à quelqu'un, faire prendre ou lancer quelque chose à un Zoi, casser un objet ou déclencher un incendie, provoquer un accident comme un choc électrique ou la foudre dehors sous la pluie, changer la météo, ou faire venir les amis ou les ennemis d'un Zoi, avec des cadeaux pour une fête, Noël ou un anniversaire.",
+    "p22": "Dans **Maintenant**, vous pouvez réunir plusieurs Zois, ou tout le monde, auprès d'un Zoi, par exemple « tout le monde se réunit autour de Kyle ». Ils y vont ensemble ; un majordome occupé finit d'abord sa tâche. Un majordome ou un Zoi que vous nommez et qui n'était pas dans l'histoire la rejoint et peut revenir dans les scènes suivantes.",
+    "p23": "Avec un interrupteur de décès activé, un accident peut finir par une mort, et avec **Catastrophes de l'histoire** activé, **Maintenant** peut déclencher une canicule, de fortes pluies ou une tempête de poussière sur toute la ville. Les histoires ne peuvent pas changer de tenue, déménager ou engager des majordomes.",
+    "p24": "Une histoire ne contient jamais de scènes sanglantes, de meurtre, de haine, d'automutilation ni rien de romantique avec un enfant ou un ado.",
+    "p25": "## Quelle IA convient le mieux ?",
+    "p26": "Les histoires ont besoin d'un service en ligne ou d'un modèle local de 12B ou plus ; les modèles locaux plus petits écrivent toujours les répliques du quotidien. Avec une offre gratuite, un modèle saturé peut faire patienter l'histoire un peu, et Majordomo réessaie après un moment."
   },
   "looks_and_outfits": {
     "title": "Apparence et tenues",
@@ -140,12 +184,15 @@
   "settings": {
     "title": "Paramètres",
     "p01": "**Paramètres** (le bouton à côté de Guide) regroupe les options de tous les majordomes.",
-    "p02": "**Embauche** : salutations du majordome.",
-    "p03": "**Utilisation des objets** : où les majordomes peuvent regarder la télé ou écouter la radio (par défaut seulement dans les pièces avec une table ou un lit de majordome).",
-    "p04": "**Repas et boissons** : les boissons vers lesquelles les majordomes appellent les Zois.",
-    "p05": "**Interactions** : la fréquence des échanges, et si les majordomes parlent aux invités et aux autres majordomes, tiennent compte de l'humeur et réparent les relations.",
-    "p06": "**Romance et drames** (tout désactivé par défaut) : la romance et jusqu'où elle va, l'infidélité, les ruptures, les majordomes méchants, les rancunes, la démission en cas de maltraitance, ainsi que la grossesse des majordomes et les drames.",
-    "p07": "**Raccourci clavier** : la touche qui ouvre et ferme l'application."
+    "p02": "Ils ont les onglets **Cette sauvegarde**, **Toutes les sauvegardes**, **IA** et, tant que le service d'IA est activé, **Histoires**. Les groupes ci-dessous sont dans **Cette sauvegarde**.",
+    "p03": "**Embauche** : salutations du majordome.",
+    "p04": "**Utilisation des objets** : où les majordomes peuvent regarder la télé ou écouter la radio (par défaut seulement dans les pièces avec une table ou un lit de majordome).",
+    "p05": "**Repas et boissons** : les boissons auxquelles les majordomes appellent les Zois, **Profiter des douceurs tout de suite**, et la fréquence des gourmandises (Désactivé, Rarement, Parfois, Souvent).",
+    "p06": "**Interactions** : la fréquence des échanges, et si les majordomes parlent aux invités et aux autres majordomes, tiennent compte de l'humeur et réparent les relations.",
+    "p07": "**Romance et drames** (tout désactivé par défaut) : la romance et jusqu'où elle va, l'infidélité, les ruptures, les majordomes méchants, les rancunes, la démission en cas de maltraitance, ainsi que la grossesse des majordomes et les drames.",
+    "p08": "**Toutes les sauvegardes** : le raccourci clavier, la durée des sentiments et **Notifications** : les bulles, leurs couleurs (celle du Conteur aussi) et leur durée d'affichage (de 5 à 20 secondes).",
+    "p09": "Sous **Afficher les notifications**, **Conversation courante** et **Répliques de l'histoire** désactivent les bulles du quotidien ou les répliques de l'histoire. Le Conteur s'affiche toujours pendant une histoire.",
+    "p10": "**IA** : connectez un service d'IA (Gemini, OpenAI, Claude, OpenRouter, ou un modèle local via Ollama ou LM Studio), vérifiez-le avec **Tester la connexion** et activez **Scènes IA**, où l'IA écrit de nouvelles répliques pour les scènes des majordomes. Pour Gemini et OpenRouter, **Gratuit (recommandé)** laisse Majordomo choisir le meilleur modèle gratuit pour chaque tâche."
   },
   "inventory_skills_and_relationships": {
     "title": "Inventaire, compétences et relations",
@@ -164,8 +211,10 @@
     "p06": "Le jeu peut retenir un majordome pour un événement (comme un bal de fin d'année). Le retour se fait à la fin de l'événement. Sans salaire, un majordome démissionne.",
     "p07": "## Le jeu va très vite ?",
     "p08": "Les majordomes suivent le rythme jusqu'à la vitesse x6. Au-delà, leurs réactions peuvent avoir un léger retard.",
-    "p09": "## Autre chose ?",
-    "p10": "Signalez-le comme indiqué sur la page **Nouveautés**."
+    "p09": "## Une histoire ne démarre pas ou n'avance plus ?",
+    "p10": "Vérifiez que le service d'IA et **Scènes IA** sont activés et que **Tester la connexion** réussit. Chaque étape attend que ses Zois soient à la maison et libres, et un modèle local de moins de 12B ne peut pas écrire d'histoires.",
+    "p11": "## Autre chose ?",
+    "p12": "Signalez-le comme indiqué sur la page **Nouveautés**."
   },
   "checklist_hire": {
     "title": "Embaucher un majordome",

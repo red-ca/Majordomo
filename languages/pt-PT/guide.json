@@ -2,8 +2,9 @@
   "what_is_majordomo": {
     "title": "O que é o Majordomo?",
     "p01": "O Majordomo permite contratar mordomos que vivem no seu lote e tratam da casa: cozinha, bebidas, limpeza, roupa, reparações, jardinagem, cuidado de bebés e entretenimento.",
-    "p02": "Os mordomos são pessoal, não membros da família. Têm necessidades como qualquer Zoi, ficam no lote onde começaram a trabalhar e recebem todos os dias.",
-    "p03": "É a primeira vez? Abra **Primeiros passos** e siga a lista."
+    "p02": "Com um serviço de IA, os mordomos também podem dizer falas novas à sua maneira e encenar uma história que escreva para a família (veja **Histórias**).",
+    "p03": "Os mordomos são pessoal, não membros da família. Têm necessidades como qualquer Zoi, ficam no lote onde começaram a trabalhar e recebem todos os dias.",
+    "p04": "É a primeira vez? Abra **Primeiros passos** e siga a lista."
   },
   "first_steps": {
     "title": "Primeiros passos",
@@ -41,8 +42,9 @@
     "p02": "Um mordomo ignora todas as tarefas desligadas. Vêm todas ligadas por predefinição.",
     "p03": "**Interações**: um mordomo livre conversa com o agregado, as visitas e outros mordomos, e anima os Zois tristes. Ajuste em **Definições > Interações**.",
     "p04": "Interações também inclui as visitas de manhã e à hora de deitar, e bebidas e mimos sem pedir: algo quente com frio, algo fresco com calor, lanches da época e mimos de feriado.",
-    "p05": "## Tarefas a cinzento?",
-    "p06": "As tarefas normais ficam desligadas enquanto o mordomo tiver um posto fixo."
+    "p05": "Chegam ao acaso depois de um intervalo. **Definições > Comida e bebidas > Com que frequência os mordomos trazem mimos** define a frequência ou desliga-os.",
+    "p06": "## Tarefas a cinzento?",
+    "p07": "As tarefas normais ficam desligadas enquanto o mordomo tiver um posto fixo."
   },
   "fixed_assignments": {
     "title": "Postos fixos",
@@ -73,28 +75,38 @@
     "title": "Refeições e cozinha",
     "p01": "Defina as horas do **Pequeno-almoço**, **Almoço** e **Jantar**, e ligue ou desligue cada refeição, na página **Horário**.",
     "p02": "Assinale na página **Receitas** os pratos para a família que os mordomos podem cozinhar. Em cada refeição, um deles é escolhido ao acaso.",
-    "p03": "A preparação começa 2 horas antes do pequeno-almoço e 1 hora antes do almoço e do jantar. Durante esse tempo, os mordomos não fazem porções individuais para Zois com fome e não é possível fazer pedidos.",
-    "p04": "Um membro do agregado com a fome a 60% ou menos recebe uma porção individual de algo de que goste.",
-    "p05": "Tudo o que os mordomos fazem tem qualidade Superb.",
-    "p06": "## Não se cozinha nada?",
-    "p07": "Verifique a tarefa **Cozinhar** do mordomo, se a mesa da casa tem espaço e se a cozinha tem fogão, frigorífico e lava-loiça."
+    "p03": "Sem nada assinalado, os mordomos cozinham um prato para a família que combine com a refeição e de que ninguém à mesa desgoste.",
+    "p04": "A preparação começa 2 horas antes do pequeno-almoço e 1 hora antes do almoço e do jantar. Durante esse tempo, os mordomos não fazem porções individuais para Zois com fome e não é possível fazer pedidos.",
+    "p05": "Um membro do agregado com a fome a 60% ou menos recebe uma porção individual de algo de que goste.",
+    "p06": "Os mordomos escolhem pratos que combinam com a hora do dia, tanto nas refeições como para Zois com fome, por isso o pequeno-almoço traz comida de pequeno-almoço.",
+    "p07": "O prato da família vai para a mesa da família e cada Zoi recebe uma porção num lugar. Quando a mesa está cheia, são usadas as outras mesas da família ou uma mesa com cadeiras na mesma divisão.",
+    "p08": "Tudo o que os mordomos fazem tem qualidade Superb.",
+    "p09": "## Receitas novas",
+    "p10": "Quando o jogo ou os teus mods têm receitas que o Majordomo ainda não cozinha, a ficha **Receitas novas** aparece na página **Receitas** alguns minutos depois de carregares um jogo guardado.",
+    "p11": "Ativa uma receita pelo ponto. As opções já vêm preenchidas: **Tipo**, as **Refeições**, **Miminho**, a **Estação** de um miminho e **Para** (todos, só adultos ou só crianças). As fichas acesas estão ativadas; toca numa para desativar, ou toca numa ficha com + para escolher numa lista.",
+    "p12": "As receitas que ativares entram nas refeições, nos menus de **Pedidos** e nos miminhos. Por agora os mordomos colocam o prato pronto em vez de o cozinharem.",
+    "p13": "## Não se cozinha nada?",
+    "p14": "Verifique a tarefa **Cozinhar** do mordomo, se a mesa da casa tem espaço e se a cozinha tem fogão, frigorífico e lava-loiça."
   },
   "drinks": {
     "title": "Bebidas",
-    "p01": "As refeições vêm com bebidas: café para quem adora café, sumo para quem faz uma dieta vegetariana e água para os restantes. Escolha que bebidas podem ser feitas nos menus da página **Receitas**.",
-    "p02": "**Servir bebidas**, na página **Horário**, é uma ronda à parte: bebidas mistas para Jovens adultos e mais velhos, água para os Zois mais novos. É ignorada enquanto um mordomo cuida do bar.",
-    "p03": "Com **Chamar para comer** ligado, o mordomo chama os Zois para a comida que cozinhou e para as bebidas ligadas em **Definições > Comida e bebidas**.",
-    "p04": "A água vem do Dispensador de bebidas mais próximo, depois dos frigoríficos e depois dos lava-loiças."
+    "p01": "As refeições vêm com uma bebida escolhida para cada Zoi e a hora do dia: café, sumo ou leite de aveia ao pequeno-almoço, limonada ou refrigerante ao almoço, vinho ou descafeinado ao jantar e, de vez em quando, um bolo de pastelaria ou uma sobremesa. As crianças recebem sumo ou uma bebida de chocolate, nunca café. Só fica de fora o que um Zoi não gosta. Escolha que bebidas podem ser feitas nos menus da página **Receitas**.",
+    "p02": "O bolo ou a sobremesa de uma refeição é servido por um mordomo: aparece numa bancada junto ao fogão mais próximo da mesa de jantar, e o mordomo leva-o para a mesa.",
+    "p03": "Bebidas e mimos trazidos sem pedir chegam ao acaso depois de um intervalo, e vêm mesmo quando o lote não tem a máquina. Um Zoi que vá estar ocupado durante algum tempo encontra-o na superfície mais próxima. Com **Aproveitar os mimos logo** ligado, os Zois comem ou bebem logo o que recebem.",
+    "p04": "**Servir bebidas**, na página **Horário**, é uma ronda à parte: bebidas mistas para Jovens adultos e mais velhos, água para os Zois mais novos. É ignorada enquanto um mordomo cuida do bar.",
+    "p05": "Com **Chamar para comer** ligado, o mordomo chama os Zois para a comida que cozinhou e para as bebidas ligadas em **Definições > Comida e bebidas**.",
+    "p06": "A água vem do Dispensador de bebidas mais próximo, depois dos frigoríficos e depois dos lava-loiças."
   },
   "cleaning_laundry_and_repairs": {
     "title": "Limpeza, roupa e reparações",
     "p01": "Os mordomos com **Limpeza** ligada limpam o lote por dentro e por fora: pó, chão, loiça, lixo e comida estragada, a começar pelo mais próximo.",
     "p02": "**Roupa** e **Reparações** são tarefas à parte. Os objetos avariados e gastos são reparados a começar pelo mais próximo.",
-    "p03": "Os pratos e bebidas deixados fora há 2 horas vão para o frigorífico ou são arrumados.",
-    "p04": "## Os seus mordomos não limpam?",
-    "p05": "Podem não limpar se não houver **Esfregonas planas** e **Vassouras** suficientes. Coloque pelo menos uma de cada no modo de construção.",
-    "p06": "## Lixo a acumular?",
-    "p07": "Tenha no exterior um **Caixote do lixo** grande, onde os mordomos possam deixar os sacos do lixo."
+    "p03": "Alguns objetos, como algumas sanitas, podem avariar mas não têm ação de reparar no jogo. Os mordomos também os reparam: vão até eles e põem-nos a funcionar outra vez.",
+    "p04": "Os pratos e bebidas deixados fora há 2 horas vão para o frigorífico ou são arrumados.",
+    "p05": "## Os seus mordomos não limpam?",
+    "p06": "Podem não limpar se não houver **Esfregonas planas** e **Vassouras** suficientes. Coloque pelo menos uma de cada no modo de construção.",
+    "p07": "## Lixo a acumular?",
+    "p08": "Tenha no exterior um **Caixote do lixo** grande, onde os mordomos possam deixar os sacos do lixo."
   },
   "gardening": {
     "title": "Jardinagem",
@@ -128,8 +140,40 @@
     "p05": "## Sentimentos e drama",
     "p06": "Os mordomos lembram-se do que sentem por cada Zoi (ver **Gerir > Relações**). Os sentimentos mudam as conversas e podem tornar-se pequenas histórias de alguns dias.",
     "p07": "Com **Romance** ligado, os mordomos podem namoriscar, apaixonar-se e ter ciúmes. **Mordomos maldosos** permite discussões e insultos, e em **Até ao fim** uma cena pode acabar numa bofetada. Com **Despedir-se se maltratados** ligado, um mordomo pode ir embora depois de uma cena difícil, e uma mensagem diz porquê. As cenas só acontecem quando todas as pessoas envolvidas estão na mesma divisão.",
-    "p08": "O botão **Diário** na página principal mostra estes momentos dia a dia. Os mordomos também fazem mexericos sobre eles quando estão a sós, e as novidades podem despertar novos sentimentos.",
-    "p09": "O traço e as características de cada mordomo no jogo definem como age e fala. O separador **Sobre mim** na página mostra a personalidade, e **Personalidade** nas Definições desliga isso."
+    "p08": "Com **Mordomos podem casar** ligado, um mordomo muito apaixonado pode casar com esse Zoi e juntar-se a esse agregado como família. Deixa de ser mordomo e, se trabalhava para si, é contratado um novo no seu lugar.",
+    "p09": "O botão **Diário** na página principal mostra estes momentos dia a dia. Os mordomos também fazem mexericos sobre eles quando estão a sós, e as novidades podem despertar novos sentimentos.",
+    "p10": "O separador **Histórias** acompanha a história da família quando há uma a decorrer (veja **Histórias**).",
+    "p11": "O traço e as características de cada mordomo no jogo definem como age e fala. O separador **Sobre mim** na página mostra a personalidade, e **Personalidade** nas Definições desliga isso.",
+    "p12": "Alguns mordomos correm: os de ritmo rápido quando estão cheios de energia ou acabaram de beber o café, e todos durante um incêndio ou quando alguém se magoa. Os mordomos preguiçosos nunca correm."
+  },
+  "storytelling": {
+    "title": "Histórias",
+    "p01": "**Histórias** deixa a IA dirigir uma história para a sua família, que decorre no jogo ao longo de vários dias, com os mordomos, a família e, se quiser, os convidados.",
+    "p02": "É preciso um serviço de IA e **Cenas com IA** ligado em **Definições > IA**. O separador **Histórias** aparece quando o serviço de IA está ligado.",
+    "p03": "## A tua ideia de história",
+    "p04": "Pense nela como um pedido curto para a IA: indique os nomes dos Zois, o que um deles quer ou o que corre mal, e o ambiente que procura. Por exemplo: “O Kyle quer casar com o Weston, mas a família não concorda.” ou “Alguém anda sempre a comer o bolo do frigorífico, e os mordomos querem descobrir quem é.”",
+    "p05": "Ideias de fantasia também resultam, como fantasmas ou gnomos na casa. O jogo não consegue mostrar a magia, por isso os Zois acreditam nela, procuram-na ou pregam partidas uns aos outros.",
+    "p06": "## Tom e opções",
+    "p07": "Divida 100% entre Ternurento, Dramático, Romântico, Divertido e Adulto; todos começam em 0%. Adulto precisa de **Até onde vai o romance** em **Até ao fim**, e as definições de **Romance e drama** decidem que momentos a IA pode planear.",
+    "p08": "**Incluir visitas** junta convidados ao elenco. **Os Zois do agregado agem** deixa agir os membros da família, não só os mordomos. **O Zoi jogado age** deixa o Zoi que controla começar momentos depois de estar 5 segundos parado, e **Interromper o Zoi jogado** interrompe o que está a fazer quando chega a sua vez.",
+    "p09": "Com **Adulto** acima de 0%, aparecem mais quatro opções, todas desligadas por predefinição: **Palavrões**, **Mortes na família**, **Mortes de mordomos** e **Desastres da história**.",
+    "p10": "## Começar e parar",
+    "p11": "Clique em **Escrever o guião**, leia o prólogo e escolha **Aceitar** ou **Gerar outro** para outro (até 6 por dia de jogo). A história avança passo a passo quando os seus Zois estão livres, um capítulo de cada vez, e continua parte após parte até a parar.",
+    "p12": "**Acrescentar à história** diz à IA algo que gostaria que acontecesse a seguir, e isso passa a ser um objetivo das personagens. **Pausar**, **Continuar** e **Parar a história** estão no mesmo separador. Parar uma história limpa **Diário > Histórias**, e depois pode escrever outra.",
+    "p13": "## Conduzir a história",
+    "p14": "**Regras da história**: regras que a IA segue em cada parte da história e em cada fala, separadas da ideia, como “Ninguém fala de câmaras ou contratos.” Escreve-as com a ideia ou muda-as enquanto a história decorre.",
+    "p15": "**Acrescentar à história** tem dois botões: **Acontecer já** põe algo na história no passo seguinte, e **Levar para** define um objetivo para onde a história vai nos próximos momentos. Os objetivos ficam na lista por baixo da caixa até os **Removeres**.",
+    "p16": "**Personagens**: uma nota curta de cada Zoi da história, quem é e o que quer. A tua nota fica tal como a escreveste, e a IA acrescenta por baixo uma linha **Agora** com como está à medida que a história avança.",
+    "p17": "Uma ideia sobre um programa, um concurso ou uma ilha é encenada como a vida real das personagens: ninguém fala de câmaras, equipa ou contratos, a não ser que as tuas regras o peçam.",
+    "p18": "## Acompanhar a história",
+    "p19": "O balão do **Narrador** conta o que está prestes a acontecer, e as falas ditas numa história têm a etiqueta **História**. **Diário > Histórias** mostra o prólogo, a história até agora e cada dia contado como um conto curto, com uma caixa própria de **Acrescentar à história**. Os balões precisam de **Mostrar notificações** ligado em **Todos os jogos guardados > Notificações**.",
+    "p20": "## O que uma história pode e não pode fazer",
+    "p21": "Um momento da história pode ser uma conversa ou uma ação entre Zois, ou qualquer coisa que o jogo ofereça num objeto, incluindo objetos de outros mods. Também pode levar comida, uma bebida ou um objeto a alguém, fazer um Zoi pegar ou atirar algo, partir um objeto ou começar um incêndio, causar um acidente como um choque ou um raio ao ar livre à chuva, mudar o tempo ou trazer amigos ou inimigos de um Zoi, com presentes para uma festa, o Natal ou um aniversário.",
+    "p22": "Em **Acontecer já** podes reunir vários Zois, ou todos, junto de um Zoi, como \"todos se juntam à volta do Kyle\". Vão juntos; um mordomo ocupado termina primeiro o que está a fazer. Um mordomo ou Zoi que nomeies e que não estava na história entra nela e pode aparecer em cenas seguintes.",
+    "p23": "Com uma opção de mortes ligada, um acidente pode acabar em morte, e com **Desastres da história** ligado, **Acontecer já** pode provocar uma onda de calor, chuva forte ou uma tempestade de poeira na cidade inteira. As histórias não podem mudar a roupa, mudar de casa nem contratar mordomos.",
+    "p24": "Uma história nunca inclui violência explícita, homicídio, ódio, automutilação nem nada romântico com uma criança ou adolescente.",
+    "p25": "## Que IA funciona melhor?",
+    "p26": "As histórias precisam de um serviço online ou de um modelo local de 12B ou mais; modelos locais mais pequenos continuam a escrever as falas do dia a dia. Num plano gratuito, um modelo ocupado pode fazer a história esperar um pouco, e o Majordomo tenta de novo passado algum tempo."
   },
   "looks_and_outfits": {
     "title": "Aspeto e trajes",
@@ -140,12 +184,15 @@
   "settings": {
     "title": "Definições",
     "p01": "**Definições** (o botão ao lado de Guia) reúne opções para todos os mordomos.",
-    "p02": "**Contratação**: saudações do mordomo.",
-    "p03": "**Utilização de objetos**: onde os mordomos podem ver televisão ou ligar o rádio (por predefinição só em divisões com mesa ou cama de mordomo).",
-    "p04": "**Comida e bebidas**: para que bebidas os mordomos chamam os Zois.",
-    "p05": "**Interações**: com que frequência os mordomos socializam e se conversam com visitas e outros mordomos, têm em conta o humor e reparam más relações.",
-    "p06": "**Romance e drama** (tudo desligado por predefinição): romance e até onde vai, traição, separações, mordomos maldosos, rancores, despedir-se por maus-tratos, e gravidez de mordomos e drama.",
-    "p07": "**Atalho de teclado**: a tecla que abre e fecha a aplicação."
+    "p02": "Tem os separadores **Este jogo guardado**, **Todos os jogos guardados**, **IA** e, enquanto o serviço de IA está ligado, **Histórias**. Os grupos abaixo estão em **Este jogo guardado**.",
+    "p03": "**Contratação**: saudações do mordomo.",
+    "p04": "**Utilização de objetos**: onde os mordomos podem ver televisão ou ligar o rádio (por predefinição só em divisões com mesa ou cama de mordomo).",
+    "p05": "**Comida e bebidas**: para que bebidas os mordomos chamam os Zois, **Aproveitar os mimos logo** e com que frequência trazem mimos (Desligado, Raramente, Às vezes, Frequentemente).",
+    "p06": "**Interações**: com que frequência os mordomos socializam e se conversam com visitas e outros mordomos, têm em conta o humor e reparam más relações.",
+    "p07": "**Romance e drama** (tudo desligado por predefinição): romance e até onde vai, traição, separações, mordomos maldosos, rancores, despedir-se por maus-tratos, e gravidez de mordomos e drama.",
+    "p08": "**Todos os jogos guardados**: a tecla de atalho, quanto tempo duram os sentimentos e **Notificações**: os balões de fala, as suas cores (a do Narrador também) e quanto tempo ficam (de 5 a 20 segundos).",
+    "p09": "Em **Mostrar notificações**, **Conversa do dia a dia** e **Falas da história** desligam os balões do dia a dia ou as falas da história. O Narrador aparece sempre enquanto decorre uma história.",
+    "p10": "**IA**: ligue um serviço de IA (Gemini, OpenAI, Claude, OpenRouter ou um modelo local através do Ollama ou do LM Studio), confirme com **Testar a ligação** e ligue **Cenas com IA**, em que a IA escreve falas novas para as cenas dos mordomos. No Gemini e no OpenRouter, **Grátis (recomendado)** deixa o Majordomo escolher o melhor modelo gratuito para cada tarefa."
   },
   "inventory_skills_and_relationships": {
     "title": "Inventário, competências e relações",
@@ -164,8 +211,10 @@
     "p06": "O jogo pode reter um mordomo num evento (como um baile de finalistas). O mordomo volta quando o evento termina. Um mordomo que não recebeu despede-se.",
     "p07": "## O jogo está muito rápido?",
     "p08": "Os mordomos acompanham até à velocidade x6. Acima disso, podem reagir um pouco tarde.",
-    "p09": "## Outro problema?",
-    "p10": "Comunique-o como descrito na página **Novidades**."
+    "p09": "## A história não começa ou parou?",
+    "p10": "Confirme que o serviço de IA e **Cenas com IA** estão ligados e que **Testar a ligação** funciona. Cada passo espera que os seus Zois estejam em casa e livres, e um modelo local com menos de 12B não escreve histórias.",
+    "p11": "## Outro problema?",
+    "p12": "Comunique-o como descrito na página **Novidades**."
   },
   "checklist_hire": {
     "title": "Contrate um mordomo",
