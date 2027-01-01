@@ -6213,3 +6213,123 @@ msgstr "Bugün uçabilecekmiş gibi hissediyorum!"
 msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_energy_gogetter_MessageTextId"
 msgid "Full speed! Nothing slows me down today."
 msgstr "Tam hız! Bugün hiçbir şey beni yavaşlatamaz."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_chat_MessageTextId"
+msgid "You have a lovely home. Thank you for having me."
+msgstr "Çok güzel bir eviniz var. Beni ağırladığınız için teşekkürler."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_chat_v2_MessageTextId"
+msgid "I could get used to a place like this."
+msgstr "Böyle bir yere alışabilirim."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_chat_v3_MessageTextId"
+msgid "Everything here looks so well kept."
+msgstr "Buradaki her şey çok bakımlı görünüyor."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_chat_v4_MessageTextId"
+msgid "Thanks again for the invite, it's nice to get out."
+msgstr "Davet için tekrar teşekkürler, biraz dışarı çıkmak iyi geldi."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_chat_v5_MessageTextId"
+msgid "I hope I'm not keeping you from anything."
+msgstr "Umarım sizi bir işten alıkoymuyorumdur."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_chat_v6_MessageTextId"
+msgid "This room feels so cozy."
+msgstr "Bu oda çok sıcak ve rahat."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_chat_v7_MessageTextId"
+msgid "I always enjoy coming over here."
+msgstr "Buraya gelmeyi hep seviyorum."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_chat_v8_MessageTextId"
+msgid "Is it okay if I sit here for a bit?"
+msgstr "Burada biraz oturmamın sakıncası var mı?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_join_MessageTextId"
+msgid "Mind if I join you?"
+msgstr "Size katılabilir miyim?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_join_v2_MessageTextId"
+msgid "That looks fun. Can I jump in?"
+msgstr "Çok eğlenceli görünüyor. Ben de katılabilir miyim?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_join_v3_MessageTextId"
+msgid "Room for one more?"
+msgstr "Bir kişilik daha yer var mı?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_join_v4_MessageTextId"
+msgid "Would it be alright if I joined?"
+msgstr "Katılsam olur mu?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_join_v5_MessageTextId"
+msgid "Oh, I love this. May I join?"
+msgstr "Ah, buna bayılırım. Katılabilir miyim?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_fire_MessageTextId"
+msgid "Is that a fire?! Should I call someone?"
+msgstr "Bu yangın mı?! Birini çağırayım mı?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_fire_v2_MessageTextId"
+msgid "Oh no, is everyone alright?"
+msgstr "Eyvah, herkes iyi mi?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_fire_v3_MessageTextId"
+msgid "Tell me if I can help with anything!"
+msgstr "Yardım edebileceğim bir şey olursa söyleyin!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_fire_v4_MessageTextId"
+msgid "Careful, everyone, that fire is real!"
+msgstr "Dikkat edin, bu ateş gerçek!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_drama_MessageTextId"
+msgid "Maybe I should give you all a moment."
+msgstr "Belki size biraz zaman vermeliyim."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_drama_v2_MessageTextId"
+msgid "I didn't mean to walk in on this."
+msgstr "Böyle bir ana denk gelmek istemezdim."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_drama_v3_MessageTextId"
+msgid "Is everything okay here?"
+msgstr "Burada her şey yolunda mı?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_drama_v4_MessageTextId"
+msgid "Should I come back another time?"
+msgstr "Başka bir zaman mı gelsem?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_drama_v5_MessageTextId"
+msgid "Well, this is a little awkward."
+msgstr "Şey, bu biraz garip oldu."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_meal_MessageTextId"
+msgid "Thank you for the meal, it smells wonderful."
+msgstr "Yemek için teşekkürler, harika kokuyor."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_meal_v2_MessageTextId"
+msgid "This is delicious. My compliments to the cook."
+msgstr "Çok lezzetli. Aşçının eline sağlık."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_meal_v3_MessageTextId"
+msgid "You really didn't have to, but thank you."
+msgstr "Gerçekten gerek yoktu ama teşekkür ederim."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_meal_v4_MessageTextId"
+msgid "What a treat, I wasn't expecting a meal."
+msgstr "Ne güzel sürpriz, yemek beklemiyordum."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_meal_v5_MessageTextId"
+msgid "Everything tastes amazing, thank you."
+msgstr "Her şey harika olmuş, teşekkürler."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_hurt_MessageTextId"
+msgid "Oh no! Someone help!"
+msgstr "Eyvah! Biri yardım etsin!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_hurt_v2_MessageTextId"
+msgid "Is that person okay?! Someone do something!"
+msgstr "O kişi iyi mi?! Biri bir şey yapsın!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_hurt_v3_MessageTextId"
+msgid "I can't believe what just happened..."
+msgstr "Az önce olanlara inanamıyorum..."

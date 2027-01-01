@@ -6213,3 +6213,123 @@ msgstr "Heute fühlt es sich an, als könnte ich fliegen!"
 msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_energy_gogetter_MessageTextId"
 msgid "Full speed! Nothing slows me down today."
 msgstr "Volle Geschwindigkeit! Heute bremst mich nichts."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_chat_MessageTextId"
+msgid "You have a lovely home. Thank you for having me."
+msgstr "Ihr habt ein wunderschönes Zuhause. Danke, dass ich hier sein darf."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_chat_v2_MessageTextId"
+msgid "I could get used to a place like this."
+msgstr "An so einen Ort könnte ich mich gewöhnen."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_chat_v3_MessageTextId"
+msgid "Everything here looks so well kept."
+msgstr "Hier sieht alles so gepflegt aus."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_chat_v4_MessageTextId"
+msgid "Thanks again for the invite, it's nice to get out."
+msgstr "Nochmals danke für die Einladung, es tut gut, mal rauszukommen."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_chat_v5_MessageTextId"
+msgid "I hope I'm not keeping you from anything."
+msgstr "Ich hoffe, ich halte euch nicht von etwas ab."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_chat_v6_MessageTextId"
+msgid "This room feels so cozy."
+msgstr "Dieser Raum ist so gemütlich."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_chat_v7_MessageTextId"
+msgid "I always enjoy coming over here."
+msgstr "Ich komme immer gern hierher."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_chat_v8_MessageTextId"
+msgid "Is it okay if I sit here for a bit?"
+msgstr "Ist es in Ordnung, wenn ich mich kurz hierhin setze?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_join_MessageTextId"
+msgid "Mind if I join you?"
+msgstr "Darf ich mitmachen?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_join_v2_MessageTextId"
+msgid "That looks fun. Can I jump in?"
+msgstr "Das sieht lustig aus. Kann ich einsteigen?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_join_v3_MessageTextId"
+msgid "Room for one more?"
+msgstr "Ist noch Platz für eine Person mehr?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_join_v4_MessageTextId"
+msgid "Would it be alright if I joined?"
+msgstr "Wäre es in Ordnung, wenn ich mitmache?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_join_v5_MessageTextId"
+msgid "Oh, I love this. May I join?"
+msgstr "Oh, das liebe ich. Darf ich mitmachen?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_fire_MessageTextId"
+msgid "Is that a fire?! Should I call someone?"
+msgstr "Brennt es da etwa?! Soll ich jemanden rufen?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_fire_v2_MessageTextId"
+msgid "Oh no, is everyone alright?"
+msgstr "Oh nein, geht es allen gut?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_fire_v3_MessageTextId"
+msgid "Tell me if I can help with anything!"
+msgstr "Sagt Bescheid, wenn ich irgendwie helfen kann!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_fire_v4_MessageTextId"
+msgid "Careful, everyone, that fire is real!"
+msgstr "Vorsicht, alle, das Feuer ist echt!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_drama_MessageTextId"
+msgid "Maybe I should give you all a moment."
+msgstr "Vielleicht sollte ich euch kurz allein lassen."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_drama_v2_MessageTextId"
+msgid "I didn't mean to walk in on this."
+msgstr "Ich wollte hier nicht einfach hereinplatzen."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_drama_v3_MessageTextId"
+msgid "Is everything okay here?"
+msgstr "Ist hier alles in Ordnung?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_drama_v4_MessageTextId"
+msgid "Should I come back another time?"
+msgstr "Soll ich lieber ein andermal wiederkommen?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_drama_v5_MessageTextId"
+msgid "Well, this is a little awkward."
+msgstr "Na, das ist jetzt etwas unangenehm."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_meal_MessageTextId"
+msgid "Thank you for the meal, it smells wonderful."
+msgstr "Danke für das Essen, es riecht wunderbar."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_meal_v2_MessageTextId"
+msgid "This is delicious. My compliments to the cook."
+msgstr "Das ist köstlich. Mein Kompliment an die Küche."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_meal_v3_MessageTextId"
+msgid "You really didn't have to, but thank you."
+msgstr "Das wäre wirklich nicht nötig gewesen, aber danke."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_meal_v4_MessageTextId"
+msgid "What a treat, I wasn't expecting a meal."
+msgstr "Was für ein Genuss, mit einem Essen hatte ich gar nicht gerechnet."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_meal_v5_MessageTextId"
+msgid "Everything tastes amazing, thank you."
+msgstr "Alles schmeckt fantastisch, danke."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_hurt_MessageTextId"
+msgid "Oh no! Someone help!"
+msgstr "Oh nein! Hilfe, schnell!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_hurt_v2_MessageTextId"
+msgid "Is that person okay?! Someone do something!"
+msgstr "Geht es der Person gut?! Tut doch jemand was!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_hurt_v3_MessageTextId"
+msgid "I can't believe what just happened..."
+msgstr "Ich kann nicht glauben, was gerade passiert ist..."

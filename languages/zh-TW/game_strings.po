@@ -6213,3 +6213,123 @@ msgstr "今天感覺自己能飛起來!"
 msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_energy_gogetter_MessageTextId"
 msgid "Full speed! Nothing slows me down today."
 msgstr "全速前進!今天什麼都攔不住我。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_chat_MessageTextId"
+msgid "You have a lovely home. Thank you for having me."
+msgstr "你們的家真漂亮。謝謝邀請我來。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_chat_v2_MessageTextId"
+msgid "I could get used to a place like this."
+msgstr "這樣的地方我可能會住習慣呢。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_chat_v3_MessageTextId"
+msgid "Everything here looks so well kept."
+msgstr "這裡的一切都打理得真好。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_chat_v4_MessageTextId"
+msgid "Thanks again for the invite, it's nice to get out."
+msgstr "再次謝謝邀請,能出來走走真好。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_chat_v5_MessageTextId"
+msgid "I hope I'm not keeping you from anything."
+msgstr "希望我沒有耽誤你們做別的事。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_chat_v6_MessageTextId"
+msgid "This room feels so cozy."
+msgstr "這個房間感覺好溫馨。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_chat_v7_MessageTextId"
+msgid "I always enjoy coming over here."
+msgstr "我一直很喜歡來這裡。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_chat_v8_MessageTextId"
+msgid "Is it okay if I sit here for a bit?"
+msgstr "我在這裡坐一下可以嗎?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_join_MessageTextId"
+msgid "Mind if I join you?"
+msgstr "我可以加入嗎?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_join_v2_MessageTextId"
+msgid "That looks fun. Can I jump in?"
+msgstr "看起來好好玩。我也能來嗎?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_join_v3_MessageTextId"
+msgid "Room for one more?"
+msgstr "還能再加一個人嗎?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_join_v4_MessageTextId"
+msgid "Would it be alright if I joined?"
+msgstr "我加入的話方便嗎?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_join_v5_MessageTextId"
+msgid "Oh, I love this. May I join?"
+msgstr "哇,我超喜歡這個。可以一起嗎?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_fire_MessageTextId"
+msgid "Is that a fire?! Should I call someone?"
+msgstr "那是著火了嗎?!要不要叫人?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_fire_v2_MessageTextId"
+msgid "Oh no, is everyone alright?"
+msgstr "天哪,大家都沒事吧?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_fire_v3_MessageTextId"
+msgid "Tell me if I can help with anything!"
+msgstr "有什麼需要幫忙的儘管說!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_fire_v4_MessageTextId"
+msgid "Careful, everyone, that fire is real!"
+msgstr "大家小心,那是真的火!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_drama_MessageTextId"
+msgid "Maybe I should give you all a moment."
+msgstr "也許我該讓你們單獨待一會兒。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_drama_v2_MessageTextId"
+msgid "I didn't mean to walk in on this."
+msgstr "我不是故意撞見這一幕的。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_drama_v3_MessageTextId"
+msgid "Is everything okay here?"
+msgstr "這裡一切都還好嗎?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_drama_v4_MessageTextId"
+msgid "Should I come back another time?"
+msgstr "要不我改天再來?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_drama_v5_MessageTextId"
+msgid "Well, this is a little awkward."
+msgstr "嗯,這有點尷尬。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_meal_MessageTextId"
+msgid "Thank you for the meal, it smells wonderful."
+msgstr "謝謝這頓飯,聞起來好香。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_meal_v2_MessageTextId"
+msgid "This is delicious. My compliments to the cook."
+msgstr "真好吃。替我謝謝掌廚的人。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_meal_v3_MessageTextId"
+msgid "You really didn't have to, but thank you."
+msgstr "真的不用這麼客氣,不過謝謝。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_meal_v4_MessageTextId"
+msgid "What a treat, I wasn't expecting a meal."
+msgstr "還有飯吃,真是個驚喜。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_meal_v5_MessageTextId"
+msgid "Everything tastes amazing, thank you."
+msgstr "每樣都好好吃,謝謝。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_hurt_MessageTextId"
+msgid "Oh no! Someone help!"
+msgstr "天哪!快來人幫忙!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_hurt_v2_MessageTextId"
+msgid "Is that person okay?! Someone do something!"
+msgstr "那個人沒事吧?!誰快想想辦法!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_hurt_v3_MessageTextId"
+msgid "I can't believe what just happened..."
+msgstr "真不敢相信剛才發生的事……"
