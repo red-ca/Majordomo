@@ -170,10 +170,11 @@
     "p20": "## Co historia może, a czego nie",
     "p21": "Chwila w historii może być rozmową lub działaniem między Zoi albo czymkolwiek, co gra oferuje na obiekcie, także na obiektach z innych modów. Może też przynieść komuś jedzenie, napój lub przedmiot, sprawić, że Zoi coś weźmie albo rzuci, zepsuć obiekt lub wywołać pożar, spowodować wypadek, jak porażenie prądem czy piorun na dworze w deszczu, zmienić pogodę albo sprowadzić przyjaciół lub wrogów Zoi, z prezentami na przyjęcie, święta lub urodziny.",
     "p22": "W **Teraz** możesz zebrać kilku Zoi albo wszystkich przy jednym Zoi, na przykład „wszyscy zbierają się wokół Kyle'a”. Podchodzą razem, a zajęty kamerdyner najpierw kończy swoje zajęcie. Kamerdyner lub Zoi, których nazwiesz, a nie było ich w historii, dołączają do niej i mogą pojawić się w kolejnych scenach.",
-    "p23": "Gdy przełącznik śmierci jest włączony, wypadek może skończyć się śmiercią, a z włączonymi **Katastrofy w historii** przycisk **Teraz** może wywołać upał, ulewę lub burzę pyłową w całym mieście. Historie nie mogą zmieniać strojów, przeprowadzać się ani zatrudniać kamerdynerów.",
-    "p24": "Historia nigdy nie zawiera krwawej przemocy, morderstw, nienawiści, samookaleczeń ani niczego romantycznego z dzieckiem lub nastolatkiem.",
-    "p25": "## Która SI sprawdza się najlepiej?",
-    "p26": "Historie wymagają usługi online albo modelu lokalnego 12B lub większego; mniejsze modele lokalne nadal piszą codzienne kwestie. W darmowym planie zajęty model może sprawić, że historia chwilę poczeka, a Majordomo spróbuje ponownie po jakimś czasie."
+    "p23": "Kilku Zoi może też zrobić coś razem: „Kyle zaprasza znajomych na obiad”, „rodzina ogląda film”, „Elle i Winston dzielą się kieliszkiem wina”, „wszyscy idą popływać”. Jedzenie i napoje każdemu podaje kamerdyner. Przy rozmowie zbierają się razem i gawędzą. Zajęcie zaczyna pierwszy Zoi, a reszta dołącza przy tym samym lub podobnym przedmiocie; grupowe akcje samej gry (pływanie, ławki, stoły piknikowe, herbata, sauna, opalanie, hamaki) też ich wciągają. Znajomi, którzy przyszli w odwiedziny, są w historii na czas wizyty i wychodzą z niej, gdy wracają do domu. Liczba mnoga też się liczy: „psują się toalety” psuje kilka, a „wszystkie lampy” oznacza wszystkie.",
+    "p24": "Gdy przełącznik śmierci jest włączony, wypadek może skończyć się śmiercią, a z włączonymi **Katastrofy w historii** przycisk **Teraz** może wywołać upał, ulewę lub burzę pyłową w całym mieście. Historie nie mogą zmieniać strojów, przeprowadzać się ani zatrudniać kamerdynerów.",
+    "p25": "Historia nigdy nie zawiera krwawej przemocy, morderstw, nienawiści, samookaleczeń ani niczego romantycznego z dzieckiem lub nastolatkiem.",
+    "p26": "## Która SI sprawdza się najlepiej?",
+    "p27": "Historie wymagają usługi online albo modelu lokalnego 12B lub większego; mniejsze modele lokalne nadal piszą codzienne kwestie. W darmowym planie zajęty model może sprawić, że historia chwilę poczeka, a Majordomo spróbuje ponownie po jakimś czasie."
   },
   "looks_and_outfits": {
     "title": "Wygląd i stroje",

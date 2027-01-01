@@ -170,10 +170,11 @@
     "p20": "## What a story can and can't do",
     "p21": "A story moment can be a talk or an action between Zois, or anything the game offers on an object, objects from other mods included. It can also bring food, a drink or an item to someone, have a Zoi grab or throw something, break an object or start a fire, cause an accident like a shock or a lightning strike outdoors in the rain, change the weather, or bring a Zoi's friends or foes over, with gifts for a party, Christmas or a birthday.",
     "p22": "In **Happen now** you can bring several Zois, or everyone, over to one Zoi, like \"everyone gathers around Kyle\". They walk over together; a busy butler finishes their job first. A butler or Zoi you name who wasn't in the story joins it and can show up in later scenes.",
-    "p23": "With a deaths switch on, an accident can end in a death, and with **Story disasters** on, **Happen now** can start a heat wave, heavy rain or a dust storm for the whole city. Stories can't change outfits, move house or hire butlers.",
-    "p24": "A story never includes gore, murder, hate, self-harm, or anything romantic with a child or teen.",
-    "p25": "## Which AI works best?",
-    "p26": "Stories need an online service or a local model of 12B or more; smaller local models still write everyday lines. On a free plan a busy model can make the story wait a little, and Majordomo tries again after a while."
+    "p23": "Several Zois can also do something together: \"Kyle invites friends over for lunch\", \"the family watches a movie\", \"Elle and Winston share a glass of wine\", \"everyone goes for a swim\". Food and drinks are served to each of them by a butler. A talk has them gather around and chat. For an activity, the first Zoi starts it and the others join on the same object or one like it; the game's own group actions (swimming, benches, picnic tables, tea, sauna, tanning, hammocks) pull them in too. Friends who come over join the story while they visit and leave it when they go home. Plural words count too: \"toilets break\" breaks several, and \"all the lamps\" means all of them.",
+    "p24": "With a deaths switch on, an accident can end in a death, and with **Story disasters** on, **Happen now** can start a heat wave, heavy rain or a dust storm for the whole city. Stories can't change outfits, move house or hire butlers.",
+    "p25": "A story never includes gore, murder, hate, self-harm, or anything romantic with a child or teen.",
+    "p26": "## Which AI works best?",
+    "p27": "Stories need an online service or a local model of 12B or more; smaller local models still write everyday lines. On a free plan a busy model can make the story wait a little, and Majordomo tries again after a while."
   },
   "looks_and_outfits": {
     "title": "Looks and outfits",
