@@ -6213,3 +6213,123 @@ msgstr "Vandaag voelt het alsof ik kan vliegen!"
 msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_energy_gogetter_MessageTextId"
 msgid "Full speed! Nothing slows me down today."
 msgstr "Volle snelheid! Vandaag houdt niets me tegen."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_chat_MessageTextId"
+msgid "You have a lovely home. Thank you for having me."
+msgstr "Jullie hebben een prachtig huis. Bedankt dat ik er mag zijn."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_chat_v2_MessageTextId"
+msgid "I could get used to a place like this."
+msgstr "Aan zo'n plek zou ik kunnen wennen."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_chat_v3_MessageTextId"
+msgid "Everything here looks so well kept."
+msgstr "Alles ziet er hier zo verzorgd uit."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_chat_v4_MessageTextId"
+msgid "Thanks again for the invite, it's nice to get out."
+msgstr "Nogmaals bedankt voor de uitnodiging, het is fijn om er even uit te zijn."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_chat_v5_MessageTextId"
+msgid "I hope I'm not keeping you from anything."
+msgstr "Ik hoop dat ik jullie nergens van afhoud."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_chat_v6_MessageTextId"
+msgid "This room feels so cozy."
+msgstr "Deze kamer voelt zo gezellig."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_chat_v7_MessageTextId"
+msgid "I always enjoy coming over here."
+msgstr "Ik kom hier altijd graag."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_chat_v8_MessageTextId"
+msgid "Is it okay if I sit here for a bit?"
+msgstr "Is het goed als ik hier even ga zitten?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_join_MessageTextId"
+msgid "Mind if I join you?"
+msgstr "Mag ik meedoen?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_join_v2_MessageTextId"
+msgid "That looks fun. Can I jump in?"
+msgstr "Dat ziet er leuk uit. Kan ik ook meedoen?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_join_v3_MessageTextId"
+msgid "Room for one more?"
+msgstr "Is er plek voor nog iemand?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_join_v4_MessageTextId"
+msgid "Would it be alright if I joined?"
+msgstr "Zou het goed zijn als ik meedoe?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_join_v5_MessageTextId"
+msgid "Oh, I love this. May I join?"
+msgstr "O, dit vind ik geweldig. Mag ik meedoen?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_fire_MessageTextId"
+msgid "Is that a fire?! Should I call someone?"
+msgstr "Is dat brand?! Moet ik iemand bellen?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_fire_v2_MessageTextId"
+msgid "Oh no, is everyone alright?"
+msgstr "O nee, is iedereen in orde?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_fire_v3_MessageTextId"
+msgid "Tell me if I can help with anything!"
+msgstr "Zeg het als ik ergens mee kan helpen!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_fire_v4_MessageTextId"
+msgid "Careful, everyone, that fire is real!"
+msgstr "Voorzichtig allemaal, dat vuur is echt!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_drama_MessageTextId"
+msgid "Maybe I should give you all a moment."
+msgstr "Misschien moet ik jullie even alleen laten."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_drama_v2_MessageTextId"
+msgid "I didn't mean to walk in on this."
+msgstr "Het was niet mijn bedoeling om hier zomaar binnen te vallen."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_drama_v3_MessageTextId"
+msgid "Is everything okay here?"
+msgstr "Is alles goed hier?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_drama_v4_MessageTextId"
+msgid "Should I come back another time?"
+msgstr "Zal ik een andere keer terugkomen?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_drama_v5_MessageTextId"
+msgid "Well, this is a little awkward."
+msgstr "Nou, dit is een beetje ongemakkelijk."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_meal_MessageTextId"
+msgid "Thank you for the meal, it smells wonderful."
+msgstr "Bedankt voor het eten, het ruikt heerlijk."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_meal_v2_MessageTextId"
+msgid "This is delicious. My compliments to the cook."
+msgstr "Dit is verrukkelijk. Complimenten aan de kok."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_meal_v3_MessageTextId"
+msgid "You really didn't have to, but thank you."
+msgstr "Dat was echt niet nodig, maar bedankt."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_meal_v4_MessageTextId"
+msgid "What a treat, I wasn't expecting a meal."
+msgstr "Wat een traktatie, ik had geen maaltijd verwacht."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_meal_v5_MessageTextId"
+msgid "Everything tastes amazing, thank you."
+msgstr "Alles smaakt geweldig, bedankt."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_hurt_MessageTextId"
+msgid "Oh no! Someone help!"
+msgstr "O nee! Help, iemand!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_hurt_v2_MessageTextId"
+msgid "Is that person okay?! Someone do something!"
+msgstr "Is die persoon oké?! Doe iemand iets!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_hurt_v3_MessageTextId"
+msgid "I can't believe what just happened..."
+msgstr "Ik kan niet geloven wat er net gebeurde..."
