@@ -6105,3 +6105,111 @@ msgstr "やば、もうこんな時間。親にめっちゃ怒られる。バイ
 msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_young_v3_MessageTextId"
 msgid "Gotta go, I still have homework. Ugh."
 msgstr "宿題がまだ残ってるから帰るね。はぁ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_fire_MessageTextId"
+msgid "Fire! Out of the way, I'm coming through!"
+msgstr "火事だ!どいて、通ります!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_fire_caretaker_MessageTextId"
+msgid "Fire! Is everyone safe? Stay back!"
+msgstr "火事だ!みんな無事?下がって!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_fire_charmer_MessageTextId"
+msgid "A fire? Not in this house, not today!"
+msgstr "火事?この家では許さない、今日はだめ!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_fire_social_MessageTextId"
+msgid "Fire! Everyone out, I'm on it!"
+msgstr "火事だ!みんな外へ、任せて!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_fire_strict_MessageTextId"
+msgid "Fire. Stay calm and clear the way."
+msgstr "火事だ。落ち着いて、道を空けて。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_fire_schemer_MessageTextId"
+msgid "A fire? This house needs me more than ever."
+msgstr "火事?この家にはいつも以上にわたしが必要だ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_fire_loner_MessageTextId"
+msgid "Fire. Fine, I'll deal with it."
+msgstr "火事か。わかった、なんとかする。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_fire_dreamer_MessageTextId"
+msgid "Is that smoke? Oh no, oh no, fire!"
+msgstr "あれ煙?どうしよう、どうしよう、火事だ!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_fire_gogetter_MessageTextId"
+msgid "Fire! Moving, moving, I've got this!"
+msgstr "火事だ!どいて、どいて、任せて!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_story_MessageTextId"
+msgid "Coming, coming!"
+msgstr "今行く、今行く!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_story_caretaker_MessageTextId"
+msgid "Hold on, I'm coming to help!"
+msgstr "待って、手伝いに行くから!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_story_charmer_MessageTextId"
+msgid "Coming! Don't start without me."
+msgstr "今行く!わたし抜きで始めないで。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_story_social_MessageTextId"
+msgid "Wait for me, I'm on my way!"
+msgstr "待ってて、すぐ行くから!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_story_strict_MessageTextId"
+msgid "On my way. No time to waste."
+msgstr "向かってます。一刻も無駄にできない。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_story_schemer_MessageTextId"
+msgid "Hurrying, as always. Someone has to."
+msgstr "いつも通り急ぎ足。誰かがやらないとね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_story_loner_MessageTextId"
+msgid "Fine, I'm hurrying."
+msgstr "わかった、急ぐよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_story_dreamer_MessageTextId"
+msgid "Oh! I'm late, I'm late!"
+msgstr "あっ!遅れちゃう、遅れちゃう!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_story_gogetter_MessageTextId"
+msgid "Step aside, I'm on the clock!"
+msgstr "どいて、急いでるんだ!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_energy_MessageTextId"
+msgid "I have so much energy today!"
+msgstr "今日は元気がありあまってる!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_energy_caretaker_MessageTextId"
+msgid "What a good day. Let me get everything done for everyone."
+msgstr "いい日だね。みんなのために全部片づけちゃおう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_energy_charmer_MessageTextId"
+msgid "Watch me work. I'm at my best today!"
+msgstr "わたしの仕事ぶりを見てて。今日は絶好調!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_energy_social_MessageTextId"
+msgid "What a day! I could run laps around this house."
+msgstr "すごい日!家のまわりを何周でも走れそう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_energy_strict_MessageTextId"
+msgid "Full energy. Time to pick up the pace."
+msgstr "元気いっぱい。ペースを上げる時間だ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_energy_schemer_MessageTextId"
+msgid "All this energy. Time to get ahead."
+msgstr "この元気。一歩先に出る時だ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_energy_loner_MessageTextId"
+msgid "Lots of energy. Good, less time around people."
+msgstr "元気いっぱい。よかった、人といる時間が減る。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_energy_dreamer_MessageTextId"
+msgid "I feel like I could fly today!"
+msgstr "今日は空も飛べそうな気分!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_energy_gogetter_MessageTextId"
+msgid "Full speed! Nothing slows me down today."
+msgstr "全速力!今日は何もわたしを止められない。"

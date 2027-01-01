@@ -6105,3 +6105,111 @@ msgstr "Oh no, è tardi. I miei daranno di matto. Ciao!"
 msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gbye_young_v3_MessageTextId"
 msgid "Gotta go, I still have homework. Ugh."
 msgstr "Devo andare, ho ancora i compiti. Uffa."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_fire_MessageTextId"
+msgid "Fire! Out of the way, I'm coming through!"
+msgstr "Fuoco! Fate largo, sto arrivando!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_fire_caretaker_MessageTextId"
+msgid "Fire! Is everyone safe? Stay back!"
+msgstr "Fuoco! State tutti bene? Indietro!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_fire_charmer_MessageTextId"
+msgid "A fire? Not in this house, not today!"
+msgstr "Un incendio? Non in questa casa, non oggi!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_fire_social_MessageTextId"
+msgid "Fire! Everyone out, I'm on it!"
+msgstr "Fuoco! Tutti fuori, ci penso io!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_fire_strict_MessageTextId"
+msgid "Fire. Stay calm and clear the way."
+msgstr "Fuoco. Calma e liberate il passaggio."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_fire_schemer_MessageTextId"
+msgid "A fire? This house needs me more than ever."
+msgstr "Un incendio? Questa casa ha bisogno di me più che mai."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_fire_loner_MessageTextId"
+msgid "Fire. Fine, I'll deal with it."
+msgstr "Fuoco. Va bene, ci penso io."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_fire_dreamer_MessageTextId"
+msgid "Is that smoke? Oh no, oh no, fire!"
+msgstr "È fumo quello? Oh no, oh no, fuoco!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_fire_gogetter_MessageTextId"
+msgid "Fire! Moving, moving, I've got this!"
+msgstr "Fuoco! Permesso, permesso, ci penso io!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_story_MessageTextId"
+msgid "Coming, coming!"
+msgstr "Arrivo, arrivo!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_story_caretaker_MessageTextId"
+msgid "Hold on, I'm coming to help!"
+msgstr "Un attimo, vengo ad aiutare!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_story_charmer_MessageTextId"
+msgid "Coming! Don't start without me."
+msgstr "Arrivo! Non cominciate senza di me."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_story_social_MessageTextId"
+msgid "Wait for me, I'm on my way!"
+msgstr "Aspettatemi, arrivo!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_story_strict_MessageTextId"
+msgid "On my way. No time to waste."
+msgstr "Sto arrivando. Non c'è tempo da perdere."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_story_schemer_MessageTextId"
+msgid "Hurrying, as always. Someone has to."
+msgstr "Sempre di corsa. Qualcuno deve pur farlo."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_story_loner_MessageTextId"
+msgid "Fine, I'm hurrying."
+msgstr "Va bene, mi sbrigo."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_story_dreamer_MessageTextId"
+msgid "Oh! I'm late, I'm late!"
+msgstr "Oh! Che ritardo, che ritardo!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_story_gogetter_MessageTextId"
+msgid "Step aside, I'm on the clock!"
+msgstr "Largo, vado di fretta!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_energy_MessageTextId"
+msgid "I have so much energy today!"
+msgstr "Oggi ho così tanta energia!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_energy_caretaker_MessageTextId"
+msgid "What a good day. Let me get everything done for everyone."
+msgstr "Che bella giornata. Sistemo tutto per tutti."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_energy_charmer_MessageTextId"
+msgid "Watch me work. I'm at my best today!"
+msgstr "Guardatemi lavorare. Oggi do il meglio di me!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_energy_social_MessageTextId"
+msgid "What a day! I could run laps around this house."
+msgstr "Che giornata! Potrei fare il giro della casa di corsa."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_energy_strict_MessageTextId"
+msgid "Full energy. Time to pick up the pace."
+msgstr "Energia al massimo. È ora di accelerare."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_energy_schemer_MessageTextId"
+msgid "All this energy. Time to get ahead."
+msgstr "Quanta energia. È ora di passare in vantaggio."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_energy_loner_MessageTextId"
+msgid "Lots of energy. Good, less time around people."
+msgstr "Tanta energia. Bene, meno tempo con la gente."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_energy_dreamer_MessageTextId"
+msgid "I feel like I could fly today!"
+msgstr "Oggi mi sembra di poter volare!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_rush_energy_gogetter_MessageTextId"
+msgid "Full speed! Nothing slows me down today."
+msgstr "A tutta velocità! Oggi niente mi ferma."
