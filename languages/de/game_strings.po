@@ -126,6 +126,10 @@ msgctxt "ST_Timeline_031DBC17,mod_Timeline_Majordomo_Stay_Butler_NameTextId"
 msgid "Butler"
 msgstr "Butler"
 
+msgctxt "ST_Timeline_031DBC17,mod_Timeline_Majordomo_Stay_Guest_NameTextId"
+msgid "Visiting"
+msgstr "Zu Besuch"
+
 msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_intro_1_MessageTextId"
 msgid "It's a pleasure to meet you."
 msgstr "Es freut mich, Sie kennenzulernen."
