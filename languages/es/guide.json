@@ -190,9 +190,10 @@
     "p05": "**Comida y bebidas**: a qué bebidas llaman los mayordomos a los Zois, **Disfrutar los caprichos enseguida** y con qué frecuencia traen caprichos (Inactivo, Rara vez, A veces, A menudo).",
     "p06": "**Interacciones**: con qué frecuencia socializan los mayordomos, y si hablan con invitados y otros mayordomos, tienen en cuenta el ánimo y arreglan las malas relaciones.",
     "p07": "**Romance y drama** (todo desactivado por defecto): el romance y hasta dónde llega, infidelidades, rupturas, mayordomos groseros, rencores, renuncias por malos tratos, y embarazo de mayordomos y drama.",
-    "p08": "**Todas las partidas**: la tecla de acceso rápido, cuánto duran los sentimientos y **Notificaciones**: los bocadillos, sus colores (también el del Narrador) y cuánto tiempo se ven (de 5 a 20 segundos).",
-    "p09": "Dentro de **Mostrar notificaciones**, **Conversación diaria** y **Frases de la historia** desactivan los bocadillos de cada día o las frases de la historia. El Narrador siempre se muestra mientras hay una historia.",
-    "p10": "**IA**: conecta un servicio de IA (Gemini, OpenAI, Claude, OpenRouter o un modelo local con Ollama o LM Studio), compruébalo con **Probar la conexión** y activa **Escenas con IA**, donde la IA escribe frases nuevas para las escenas de los mayordomos. En Gemini y OpenRouter, **Gratis (recomendado)** deja que Majordomo elija el mejor modelo gratuito para cada tarea."
+    "p08": "Con **Rupturas** activado, una ruptura en la historia termina de verdad el romance, y un matrimonio se divorcia. **Las rupturas pueden mudar a un Zoi** además muda a quien la termina a un hogar propio, con hasta el 20% del dinero: más tras una ruptura fea, poco o nada tras una tranquila.",
+    "p09": "**Todas las partidas**: la tecla de acceso rápido, cuánto duran los sentimientos y **Notificaciones**: los bocadillos, sus colores (también el del Narrador) y cuánto tiempo se ven (de 5 a 20 segundos).",
+    "p10": "Dentro de **Mostrar notificaciones**, **Conversación diaria** y **Frases de la historia** desactivan los bocadillos de cada día o las frases de la historia. El Narrador siempre se muestra mientras hay una historia.",
+    "p11": "**IA**: conecta un servicio de IA (Gemini, OpenAI, Claude, OpenRouter o un modelo local con Ollama o LM Studio), compruébalo con **Probar la conexión** y activa **Escenas con IA**, donde la IA escribe frases nuevas para las escenas de los mayordomos. En Gemini y OpenRouter, **Gratis (recomendado)** deja que Majordomo elija el mejor modelo gratuito para cada tarea."
   },
   "inventory_skills_and_relationships": {
     "title": "Inventario, habilidades y relaciones",

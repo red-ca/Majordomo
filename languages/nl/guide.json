@@ -190,9 +190,10 @@
     "p05": "**Eten & drinken**: naar welke drankjes butlers Zois roepen, **Meteen van traktaties genieten** en hoe vaak butlers lekkers brengen (Uit, Zelden, Soms, Vaak).",
     "p06": "**Interacties**: hoe vaak butlers socializen, en of ze praten met gasten en andere butlers, op stemmingen letten en slechte relaties herstellen.",
     "p07": "**Romantiek en drama** (standaard allemaal uit): romantiek en hoe ver die gaat, vreemdgaan, breuken, gemene butlers, wrok, ontslag nemen bij slechte behandeling, en butlerzwangerschap en drama.",
-    "p08": "**Alle opslagen**: de sneltoets, hoe lang gevoelens duren, en **Meldingen**: de tekstballonnen, hun kleuren (ook die van de Verteller) en hoe lang ze blijven staan (5 tot 20 seconden).",
-    "p09": "Onder **Meldingen tonen** zetten **Dagelijkse gesprekken** en **Verhaalzinnen** de gewone tekstballonnen of de zinnen van het verhaal uit. De Verteller is altijd te zien zolang er een verhaal loopt.",
-    "p10": "**AI**: koppel een AI-dienst (Gemini, OpenAI, Claude, OpenRouter of een lokaal model via Ollama of LM Studio), controleer hem met **Verbinding testen** en zet **AI-scènes** aan, waarbij de AI nieuwe zinnen schrijft voor de scènes van de butlers. Bij Gemini en OpenRouter laat **Gratis (aanbevolen)** Majordomo voor elke taak het beste gratis model kiezen."
+    "p08": "Met **Breuken** aan maakt een breuk in het verhaal echt een einde aan de romance, en een getrouwd stel scheidt. **Bij een breuk kan een Zoi verhuizen** laat degene die het uitmaakt ook naar een eigen huishouden verhuizen, met hoogstens 20% van het geld: meer na een nare breuk, weinig of niets na een rustige.",
+    "p09": "**Alle opslagen**: de sneltoets, hoe lang gevoelens duren, en **Meldingen**: de tekstballonnen, hun kleuren (ook die van de Verteller) en hoe lang ze blijven staan (5 tot 20 seconden).",
+    "p10": "Onder **Meldingen tonen** zetten **Dagelijkse gesprekken** en **Verhaalzinnen** de gewone tekstballonnen of de zinnen van het verhaal uit. De Verteller is altijd te zien zolang er een verhaal loopt.",
+    "p11": "**AI**: koppel een AI-dienst (Gemini, OpenAI, Claude, OpenRouter of een lokaal model via Ollama of LM Studio), controleer hem met **Verbinding testen** en zet **AI-scènes** aan, waarbij de AI nieuwe zinnen schrijft voor de scènes van de butlers. Bij Gemini en OpenRouter laat **Gratis (aanbevolen)** Majordomo voor elke taak het beste gratis model kiezen."
   },
   "inventory_skills_and_relationships": {
     "title": "Inventaris, vaardigheden en relaties",

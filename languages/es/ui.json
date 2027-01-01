@@ -414,6 +414,8 @@
   "s_cheat_sub": "Pueden coquetear con Zois que ya tienen pareja.",
   "s_brk": "Rupturas",
   "s_brk_sub": "Un romance que se agria puede terminar.",
+  "s_bmove": "Las rupturas pueden mudar a un Zoi",
+  "s_bmove_sub": "En una ruptura de la historia, quien la termina se muda a un hogar propio y se lleva parte del dinero (como mucho el 20%). Nunca el Zoi que controlas, un niño o adolescente, ni el último adulto.",
   "s_mean": "Mayordomos groseros",
   "s_mean_sub": "Si se llevan mal con un Zoi, a veces responden con malos modos.",
   "s_grudge": "Rencores",

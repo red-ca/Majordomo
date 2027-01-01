@@ -190,9 +190,10 @@
     "p05": "**Cibo e bevande**: a quali bevande i maggiordomi chiamano gli Zoi, **Gustare subito le leccornie** e quanto spesso portano dolcetti (Spento, Raramente, A volte, Spesso).",
     "p06": "**Interazioni**: quanto spesso i maggiordomi chiacchierano e se parlano con ospiti e altri maggiordomi, badano all'umore e ricuciono i rapporti difficili.",
     "p07": "**Romanticismo e drammi** (tutto disattivato di base): romanticismo e fin dove arriva, tradimenti, rotture, maggiordomi cattivi, rancori, dimissioni in caso di maltrattamenti, gravidanza dei maggiordomi e drammi.",
-    "p08": "**Tutti i salvataggi**: il tasto rapido, quanto durano i sentimenti e **Notifiche**: i fumetti, i loro colori (anche quello del Narratore) e quanto restano (da 5 a 20 secondi).",
-    "p09": "Sotto **Mostra le notifiche**, **Conversazione quotidiana** e **Battute della storia** spengono i fumetti di tutti i giorni o le battute della storia. Il Narratore compare sempre mentre una storia è in corso.",
-    "p10": "**IA**: collega un servizio di IA (Gemini, OpenAI, Claude, OpenRouter o un modello locale tramite Ollama o LM Studio), controllalo con **Prova la connessione** e attiva **Scene con IA**, dove l'IA scrive battute nuove per le scene dei maggiordomi. Per Gemini e OpenRouter, **Gratis (consigliato)** lascia che Majordomo scelga il miglior modello gratuito per ogni compito."
+    "p08": "Con **Rotture** attivo, una rottura nella storia chiude davvero la relazione, e una coppia sposata divorzia. **Le rotture possono far trasferire uno Zoi** fa anche trasferire chi la chiude in un nucleo tutto suo, con fino al 20% del denaro: di più dopo una rottura brutta, poco o niente dopo una tranquilla.",
+    "p09": "**Tutti i salvataggi**: il tasto rapido, quanto durano i sentimenti e **Notifiche**: i fumetti, i loro colori (anche quello del Narratore) e quanto restano (da 5 a 20 secondi).",
+    "p10": "Sotto **Mostra le notifiche**, **Conversazione quotidiana** e **Battute della storia** spengono i fumetti di tutti i giorni o le battute della storia. Il Narratore compare sempre mentre una storia è in corso.",
+    "p11": "**IA**: collega un servizio di IA (Gemini, OpenAI, Claude, OpenRouter o un modello locale tramite Ollama o LM Studio), controllalo con **Prova la connessione** e attiva **Scene con IA**, dove l'IA scrive battute nuove per le scene dei maggiordomi. Per Gemini e OpenRouter, **Gratis (consigliato)** lascia che Majordomo scelga il miglior modello gratuito per ogni compito."
   },
   "inventory_skills_and_relationships": {
     "title": "Inventario, abilità e relazioni",

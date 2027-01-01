@@ -414,6 +414,8 @@
   "s_cheat_sub": "Mogą flirtować z Zoi, którzy są już w związku.",
   "s_brk": "Rozstania",
   "s_brk_sub": "Romans, który się psuje, może się skończyć.",
+  "s_bmove": "Rozstanie może wyprowadzić Zoi",
+  "s_bmove_sub": "Przy rozstaniu w historii ten, kto je kończy, przeprowadza się do własnego gospodarstwa i zabiera część pieniędzy (najwyżej 20%). Nigdy Twój Zoi, dziecko ani nastolatek, ani ostatni dorosły.",
   "s_mean": "Złośliwi kamerdynerzy",
   "s_mean_sub": "Skłóceni z Zoi czasem odpowiadają niegrzecznie.",
   "s_grudge": "Urazy",

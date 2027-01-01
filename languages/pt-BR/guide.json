@@ -190,9 +190,10 @@
     "p05": "**Comida e bebidas**: para quais bebidas os mordomos chamam os Zois, **Aproveitar os mimos na hora** e com que frequência eles trazem mimos (Desligado, Raramente, Às vezes, Frequentemente).",
     "p06": "**Interações**: com que frequência os mordomos socializam e se conversam com visitantes e outros mordomos, levam o humor em conta e consertam relacionamentos ruins.",
     "p07": "**Romance e drama** (tudo desligado por padrão): romance e até onde vai, traição, términos, mordomos maldosos, rancores, pedir demissão por maus-tratos, e gravidez de mordomos e drama.",
-    "p08": "**Todos os saves**: a tecla de atalho, quanto tempo duram os sentimentos e **Notificações**: os balões de fala, suas cores (a do Narrador também) e quanto tempo ficam (de 5 a 20 segundos).",
-    "p09": "Em **Mostrar notificações**, **Conversa do dia a dia** e **Falas da história** desligam os balões do dia a dia ou as falas da história. O Narrador sempre aparece enquanto uma história acontece.",
-    "p10": "**IA**: conecte um serviço de IA (Gemini, OpenAI, Claude, OpenRouter ou um modelo local pelo Ollama ou LM Studio), confira com **Testar a conexão** e ligue **Cenas com IA**, em que a IA escreve falas novas para as cenas dos mordomos. No Gemini e no OpenRouter, **Grátis (recomendado)** deixa o Majordomo escolher o melhor modelo gratuito para cada tarefa."
+    "p08": "Com **Términos** ligado, um término na história acaba de verdade com o romance, e um casal casado se divorcia. **Términos podem mudar um Zoi de casa** também muda quem terminou para uma família própria, levando até 20% do dinheiro: mais depois de um término feio, pouco ou nada depois de um tranquilo.",
+    "p09": "**Todos os saves**: a tecla de atalho, quanto tempo duram os sentimentos e **Notificações**: os balões de fala, suas cores (a do Narrador também) e quanto tempo ficam (de 5 a 20 segundos).",
+    "p10": "Em **Mostrar notificações**, **Conversa do dia a dia** e **Falas da história** desligam os balões do dia a dia ou as falas da história. O Narrador sempre aparece enquanto uma história acontece.",
+    "p11": "**IA**: conecte um serviço de IA (Gemini, OpenAI, Claude, OpenRouter ou um modelo local pelo Ollama ou LM Studio), confira com **Testar a conexão** e ligue **Cenas com IA**, em que a IA escreve falas novas para as cenas dos mordomos. No Gemini e no OpenRouter, **Grátis (recomendado)** deixa o Majordomo escolher o melhor modelo gratuito para cada tarefa."
   },
   "inventory_skills_and_relationships": {
     "title": "Inventário, habilidades e relacionamentos",
