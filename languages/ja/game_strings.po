@@ -58,6 +58,70 @@ msgctxt "ST_Buff_031DBC17,mod_Buff_BuffDisplayInfo_Majordomo_Scared_ReasonTextId
 msgid "Something at home gave this Zoi a scare."
 msgstr "家での出来事で怖い思いをしました。"
 
+msgctxt "ST_Buff_031DBC17,mod_Buff_BuffDisplayInfo_Majordomo_Story_Smitten_DisplayTextId"
+msgid "Smitten"
+msgstr "ときめき"
+
+msgctxt "ST_Buff_031DBC17,mod_Buff_BuffDisplayInfo_Majordomo_Story_Smitten_ReasonTextId"
+msgid "Someone at home has caught this Zoi's eye."
+msgstr "家の誰かに心を奪われました。"
+
+msgctxt "ST_Buff_031DBC17,mod_Buff_BuffDisplayInfo_Majordomo_Story_Heartbroken_DisplayTextId"
+msgid "Heartbroken"
+msgstr "失恋"
+
+msgctxt "ST_Buff_031DBC17,mod_Buff_BuffDisplayInfo_Majordomo_Story_Heartbroken_ReasonTextId"
+msgid "Something at home broke this Zoi's heart."
+msgstr "家での出来事で心が傷つきました。"
+
+msgctxt "ST_Buff_031DBC17,mod_Buff_BuffDisplayInfo_Majordomo_Story_Proud_DisplayTextId"
+msgid "Proud"
+msgstr "誇らしい"
+
+msgctxt "ST_Buff_031DBC17,mod_Buff_BuffDisplayInfo_Majordomo_Story_Proud_ReasonTextId"
+msgid "Something at home made this Zoi proud."
+msgstr "家での出来事で誇らしい気持ちになりました。"
+
+msgctxt "ST_Buff_031DBC17,mod_Buff_BuffDisplayInfo_Majordomo_Story_Embarrassed_DisplayTextId"
+msgid "Embarrassed"
+msgstr "赤面"
+
+msgctxt "ST_Buff_031DBC17,mod_Buff_BuffDisplayInfo_Majordomo_Story_Embarrassed_ReasonTextId"
+msgid "Something at home left this Zoi red-faced."
+msgstr "家での出来事で恥ずかしい思いをしました。"
+
+msgctxt "ST_Buff_031DBC17,mod_Buff_BuffDisplayInfo_Majordomo_Story_Suspicious_DisplayTextId"
+msgid "Suspicious"
+msgstr "疑念"
+
+msgctxt "ST_Buff_031DBC17,mod_Buff_BuffDisplayInfo_Majordomo_Story_Suspicious_ReasonTextId"
+msgid "Something at home doesn't add up for this Zoi."
+msgstr "家で何かがおかしいと感じています。"
+
+msgctxt "ST_Buff_031DBC17,mod_Buff_BuffDisplayInfo_Majordomo_Story_Overjoyed_DisplayTextId"
+msgid "Overjoyed"
+msgstr "大喜び"
+
+msgctxt "ST_Buff_031DBC17,mod_Buff_BuffDisplayInfo_Majordomo_Story_Overjoyed_ReasonTextId"
+msgid "Something at home made this Zoi very happy."
+msgstr "家での出来事でとても幸せな気持ちになりました。"
+
+msgctxt "ST_Buff_031DBC17,mod_Buff_BuffDisplayInfo_Majordomo_Story_Moved_DisplayTextId"
+msgid "Moved"
+msgstr "感動"
+
+msgctxt "ST_Buff_031DBC17,mod_Buff_BuffDisplayInfo_Majordomo_Story_Moved_ReasonTextId"
+msgid "Something at home touched this Zoi's heart."
+msgstr "家での出来事に心を打たれました。"
+
+msgctxt "ST_Buff_031DBC17,mod_Buff_BuffDisplayInfo_Majordomo_Story_Intrigued_DisplayTextId"
+msgid "Intrigued"
+msgstr "興味津々"
+
+msgctxt "ST_Buff_031DBC17,mod_Buff_BuffDisplayInfo_Majordomo_Story_Intrigued_ReasonTextId"
+msgid "Something at home has this Zoi curious."
+msgstr "家での出来事に興味を引かれています。"
+
 msgctxt "ST_Timeline_031DBC17,mod_Timeline_Majordomo_Stay_Butler_NameTextId"
 msgid "Butler"
 msgstr "執事"
@@ -3429,3 +3493,2495 @@ msgstr "ちいさなお客さま、お加減が悪いのですね。冷たいお
 msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_sad_formal_n_hot_MessageTextId"
 msgid "Something troubles you, little one. Let me bring you a cold drink."
 msgstr "ちいさなお客さま、何かお悩みですか。冷たいお飲み物をお持ちしましょう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_coffee_MessageTextId"
+msgid "Here, a coffee for you."
+msgstr "はい、コーヒーをどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_hotchoc_MessageTextId"
+msgid "Here, a hot chocolate for you."
+msgstr "はい、ホットチョコレートをどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_icedchoc_MessageTextId"
+msgid "Here, an iced chocolate for you."
+msgstr "はい、アイスチョコレートをどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_juice_MessageTextId"
+msgid "Here, a juice for you."
+msgstr "はい、ジュースをどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_mixed_MessageTextId"
+msgid "Here, a mixed drink for you."
+msgstr "はい、カクテルをどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_water_MessageTextId"
+msgid "Here, a glass of water for you."
+msgstr "はい、お水をどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_soda_MessageTextId"
+msgid "Here, a soda for you."
+msgstr "はい、ソーダをどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_lemonade_MessageTextId"
+msgid "Here, a lemonade for you."
+msgstr "はい、レモネードをどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_cherryade_MessageTextId"
+msgid "Here, a cherry blossom ade for you."
+msgstr "はい、桜エードをどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_oatmilk_MessageTextId"
+msgid "Here, some oat milk for you."
+msgstr "はい、オーツミルクをどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_beer_MessageTextId"
+msgid "Here, a cold beer for you."
+msgstr "はい、冷えたビールをどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_wine_MessageTextId"
+msgid "Here, a glass of wine for you."
+msgstr "はい、ワインをどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_bubbly_MessageTextId"
+msgid "Here, a glass of bubbly for you."
+msgstr "はい、スパークリングワインをどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_soup_MessageTextId"
+msgid "Here, a bowl of warm soup for you."
+msgstr "はい、温かいスープをどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_cookie_MessageTextId"
+msgid "Here, some cookies for you."
+msgstr "はい、クッキーをどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_icedcoffee_MessageTextId"
+msgid "Here, an iced coffee for you."
+msgstr "はい、アイスコーヒーをどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_greentea_MessageTextId"
+msgid "Here, a green tea latte for you."
+msgstr "はい、抹茶ラテをどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_icedgreentea_MessageTextId"
+msgid "Here, an iced green tea latte for you."
+msgstr "はい、アイス抹茶ラテをどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_shake_MessageTextId"
+msgid "Here, a coffee chip shake for you."
+msgstr "はい、コーヒーチップシェイクをどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_tropical_MessageTextId"
+msgid "Here, a tropical cocktail for you."
+msgstr "はい、トロピカルカクテルをどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_greentea_MessageTextId"
+msgid "A green tea latte, please?"
+msgstr "抹茶ラテをお願いできますか？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gw_ans_greentea_v2_MessageTextId"
+msgid "Something with matcha would be lovely."
+msgstr "抹茶の何かがあれば嬉しいです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_greet_m_v2_MessageTextId"
+msgid "Good morning. I made sure the house is warm and cozy for you."
+msgstr "おはようございます。お部屋を暖かく、居心地よくしておきましたよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_greet_m_v3_MessageTextId"
+msgid "Morning! Did you sleep all right? I hope so."
+msgstr "おはよう！よく眠れた？そうだといいな。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_greet_m_v4_MessageTextId"
+msgid "Good morning. Take it slow, I have the house covered."
+msgstr "おはようございます。ゆっくりでいいですよ、家のことは任せてください。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_greet_n_v2_MessageTextId"
+msgid "Good night. Rest easy, the house is in good hands."
+msgstr "おやすみなさい。安心して休んでね、家は大丈夫だから。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_greet_n_v3_MessageTextId"
+msgid "Sleep tight. I'm right here if you need me."
+msgstr "ぐっすりおやすみ。何かあったらすぐそばにいるからね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_greet_n_v4_MessageTextId"
+msgid "Good night. Don't worry about tomorrow, we'll take it one step at a time."
+msgstr "おやすみなさい。明日のことは心配しないで、一歩ずつ進めばいいから。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_treat_v2_MessageTextId"
+msgid "I thought you could use something nice."
+msgstr "何かいいものがあったらと思って。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_treat_v3_MessageTextId"
+msgid "Here, take a moment for yourself."
+msgstr "はい、少し自分のための時間をとってね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_treat_v4_MessageTextId"
+msgid "A little comfort, just for you."
+msgstr "ちょっとした癒やしを、あなたのために。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_kind_v2_MessageTextId"
+msgid "You take care of everyone. Let someone take care of you too."
+msgstr "いつもみんなのお世話をしてるよね。たまには甘えていいんだよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_kind_v3_MessageTextId"
+msgid "I'm proud of you, you know."
+msgstr "あなたのこと、誇りに思ってるよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_kind_v4_MessageTextId"
+msgid "You matter a lot to this house."
+msgstr "あなたはこの家にとって、とても大切な人です。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_job_v2_MessageTextId"
+msgid "Leave this to me. I'll make it nice for everyone."
+msgstr "ここは任せて。みんなが気持ちよく過ごせるようにするね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_job_v3_MessageTextId"
+msgid "A little care goes a long way."
+msgstr "ちょっとした気配りで、ずいぶん変わるものです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_job_v4_MessageTextId"
+msgid "I like keeping things just right for all of you."
+msgstr "みなさんのために、いつもちょうどいい状態にしておきたいんです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_greet_m_v2_MessageTextId"
+msgid "Morning! The house looks better already with you in it."
+msgstr "おはよう！あなたがいるだけで、この家が素敵に見えるよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_greet_m_v3_MessageTextId"
+msgid "Good morning! A lovely day, and even lovelier company."
+msgstr "おはよう！素敵な一日に、もっと素敵な相手。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_greet_m_v4_MessageTextId"
+msgid "Rise and shine. You make mornings look easy."
+msgstr "さあ起きて。あなたは朝さえ軽やかに見せちゃうね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_greet_n_v2_MessageTextId"
+msgid "Good night. I'll miss that smile until morning."
+msgstr "おやすみ。朝までその笑顔が恋しくなりそう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_greet_n_v3_MessageTextId"
+msgid "Sleep well. Beautiful dreams for a beautiful person."
+msgstr "おやすみなさい。素敵な人に素敵な夢を。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_greet_n_v4_MessageTextId"
+msgid "Good night. Rest up, you have hearts to win tomorrow."
+msgstr "おやすみ。しっかり休んで、明日も誰かの心をつかまなきゃね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_treat_v2_MessageTextId"
+msgid "For you. Only the best."
+msgstr "あなたに。最高のものだけを。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_treat_v3_MessageTextId"
+msgid "I picked this out with you in mind."
+msgstr "あなたのことを考えて選んだんだ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_treat_v4_MessageTextId"
+msgid "Something lovely for someone lovely."
+msgstr "素敵な人に、素敵なものを。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_kind_v2_MessageTextId"
+msgid "Has anyone told you how charming you are today?"
+msgstr "今日、どれだけ魅力的か誰かに言われた？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_kind_v3_MessageTextId"
+msgid "You have the best laugh in this house."
+msgstr "この家で一番素敵な笑い声はあなたのだよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_kind_v4_MessageTextId"
+msgid "Honestly, you make this job a pleasure."
+msgstr "正直、あなたのおかげでこの仕事が楽しいんだ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_job_v2_MessageTextId"
+msgid "Watch and learn. Style matters, even with chores."
+msgstr "見て覚えてね。家事にだってスタイルは大事。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_job_v3_MessageTextId"
+msgid "Even chores look good when I do them."
+msgstr "私がやれば、家事だって絵になるでしょ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_job_v4_MessageTextId"
+msgid "A well-kept home suits you."
+msgstr "手入れの行き届いた家があなたにはよく似合う。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_greet_m_v2_MessageTextId"
+msgid "Good morning! Sleep well? Tell me all about your dreams later!"
+msgstr "おはよう！よく眠れた？あとで夢の話、全部聞かせてね！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_greet_m_v3_MessageTextId"
+msgid "Morning! I have so much to tell you today."
+msgstr "おはよう！今日は話したいことがいっぱいあるんだ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_greet_m_v4_MessageTextId"
+msgid "Hey, good morning! The house feels livelier already."
+msgstr "ねえ、おはよう！家の中がもうにぎやかになってきたね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_greet_n_v2_MessageTextId"
+msgid "Night! Let's talk more tomorrow, I want to hear everything."
+msgstr "おやすみ！続きはまた明日ね、全部聞きたいから。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_greet_n_v3_MessageTextId"
+msgid "Good night! Today was fun, wasn't it?"
+msgstr "おやすみ！今日は楽しかったね？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_greet_n_v4_MessageTextId"
+msgid "Sleep well! I'll save all the news for the morning."
+msgstr "ぐっすりね！ニュースは全部、朝までとっておくから。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_treat_v2_MessageTextId"
+msgid "Here you go! Let's sit and chat for a minute."
+msgstr "はい、どうぞ！ちょっと座っておしゃべりしよう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_treat_v3_MessageTextId"
+msgid "A treat for you! So, how's your day going?"
+msgstr "あなたにご褒美！で、今日はどんな一日？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_treat_v4_MessageTextId"
+msgid "This one's for you. How have you been?"
+msgstr "これはあなたの分。最近どう？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_kind_v2_MessageTextId"
+msgid "I love our little chats."
+msgstr "私たちのちょっとしたおしゃべり、大好きなんだ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_kind_v3_MessageTextId"
+msgid "You're so easy to talk to."
+msgstr "あなたとは本当に話しやすいよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_kind_v4_MessageTextId"
+msgid "Everyone's happier when you're around."
+msgstr "あなたがいると、みんなが楽しそうだよね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_job_v2_MessageTextId"
+msgid "Chores go faster with good conversation!"
+msgstr "楽しくおしゃべりしてれば、家事もあっという間！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_job_v3_MessageTextId"
+msgid "Anyone want to keep me company while I work?"
+msgstr "作業中、誰か話し相手になってくれない？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_job_v4_MessageTextId"
+msgid "On it! Talk to me while I work, okay?"
+msgstr "任せて！作業してる間、話しかけてね？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_greet_m_v2_MessageTextId"
+msgid "Good morning. Let's keep today on schedule."
+msgstr "おはようございます。今日も予定どおりに進めましょう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_greet_m_v3_MessageTextId"
+msgid "Morning. Up and ready, please. The day won't wait."
+msgstr "おはようございます。起きて支度をしてください。一日は待ってくれませんよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_greet_m_v4_MessageTextId"
+msgid "Good morning. Everything is in its place."
+msgstr "おはようございます。すべてあるべき場所にあります。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_greet_n_v2_MessageTextId"
+msgid "Good night. Rest well, tomorrow starts early."
+msgstr "おやすみなさい。しっかり休んでください、明日は早いですよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_greet_n_v3_MessageTextId"
+msgid "Good night. Screens off, please."
+msgstr "おやすみなさい。画面は消してくださいね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_greet_n_v4_MessageTextId"
+msgid "Good night. The house is locked and in order."
+msgstr "おやすみなさい。戸締まりも片付けも完了しています。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_treat_v2_MessageTextId"
+msgid "Made to standard. Enjoy it."
+msgstr "基準どおりに仕上げました。どうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_treat_v3_MessageTextId"
+msgid "Here. Balanced and properly made."
+msgstr "どうぞ。バランスよく、きちんと作りました。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_treat_v4_MessageTextId"
+msgid "A treat, in moderation."
+msgstr "おやつは、ほどほどに。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_kind_v2_MessageTextId"
+msgid "That was handled well."
+msgstr "よく対処できましたね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_kind_v3_MessageTextId"
+msgid "I'm impressed. Don't let it go to your head."
+msgstr "感心しました。調子に乗らないように。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_kind_v4_MessageTextId"
+msgid "Good. Very good, in fact."
+msgstr "よろしい。むしろ、とてもよろしい。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_job_v2_MessageTextId"
+msgid "Proper work takes proper care."
+msgstr "きちんとした仕事には、きちんとした手間が必要です。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_job_v3_MessageTextId"
+msgid "Every corner, done right."
+msgstr "隅々まで、正しく。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_job_v4_MessageTextId"
+msgid "If a job is worth doing, it's worth doing well."
+msgstr "やる価値のあることは、きちんとやる価値があります。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_greet_m_v2_MessageTextId"
+msgid "Good morning. I know something you don't."
+msgstr "おはよう。あなたの知らないことを知ってるんだ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_greet_m_v3_MessageTextId"
+msgid "Morning. Sleep well? I barely needed to."
+msgstr "おはよう。よく眠れた？私はほとんど寝なくても平気でね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_greet_m_v4_MessageTextId"
+msgid "Good morning. Let's see what secrets today brings."
+msgstr "おはよう。今日はどんな秘密が出てくるかな。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_greet_n_v2_MessageTextId"
+msgid "Good night. Sleep tight. I'll handle things."
+msgstr "おやすみ。ぐっすりね。あとは私がうまくやっておくから。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_greet_n_v3_MessageTextId"
+msgid "Sweet dreams. I'll be up a little longer."
+msgstr "いい夢を。私はもう少し起きてるよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_greet_n_v4_MessageTextId"
+msgid "Good night. Keep your secrets locked away."
+msgstr "おやすみ。秘密はしっかりしまっておいてね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_treat_v2_MessageTextId"
+msgid "A gift. Think of it as an investment."
+msgstr "プレゼント。投資だと思って。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_treat_v3_MessageTextId"
+msgid "For you. We'll call it a favor."
+msgstr "あなたに。貸しってことにしておこう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_treat_v4_MessageTextId"
+msgid "Enjoy. Just remember who brought it."
+msgstr "どうぞ。誰が持ってきたか、覚えておいてね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_kind_v2_MessageTextId"
+msgid "You're clever. I like that."
+msgstr "あなた、頭がいいね。気に入ったよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_kind_v3_MessageTextId"
+msgid "Stick with me, and you'll go far."
+msgstr "私についてくれば、遠くまで行けるよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_kind_v4_MessageTextId"
+msgid "I trust you. That doesn't happen often."
+msgstr "あなたを信じてる。めったにないことだよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_job_v2_MessageTextId"
+msgid "Done my way, as always."
+msgstr "いつもどおり、私のやり方で。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_job_v3_MessageTextId"
+msgid "Chores are a great way to overhear things."
+msgstr "家事をしてると、いろんな話が耳に入るんだよね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_job_v4_MessageTextId"
+msgid "I'll do it. Just remember that I did."
+msgstr "やっておくよ。私がやったってこと、覚えておいてね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_greet_m_v2_MessageTextId"
+msgid "Morning. Hope you slept well."
+msgstr "おはよう。よく眠れたならいいけど。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_greet_m_v3_MessageTextId"
+msgid "Good morning. Let's keep it quiet."
+msgstr "おはよう。静かにいこう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_greet_m_v4_MessageTextId"
+msgid "Morning. Peaceful, isn't it?"
+msgstr "おはよう。穏やかだね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_greet_n_v2_MessageTextId"
+msgid "Night. Rest well."
+msgstr "おやすみ。ゆっくり休んで。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_greet_n_v3_MessageTextId"
+msgid "Good night. The house is calm."
+msgstr "おやすみ。家の中は静かだよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_greet_n_v4_MessageTextId"
+msgid "Good night. Finally, some peace."
+msgstr "おやすみ。やっと静かになった。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_treat_v2_MessageTextId"
+msgid "For you. No need to say anything."
+msgstr "あなたに。何も言わなくていいよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_treat_v3_MessageTextId"
+msgid "Here. Enjoy it in peace."
+msgstr "はい。静かに味わって。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_treat_v4_MessageTextId"
+msgid "Thought you'd like this."
+msgstr "これ、好きかと思って。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_kind_v2_MessageTextId"
+msgid "You're good company. Quiet company."
+msgstr "あなたといると落ち着く。静かでいい。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_kind_v3_MessageTextId"
+msgid "I like having you around."
+msgstr "あなたがそばにいるのは好きだよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_kind_v4_MessageTextId"
+msgid "You get it. Not everyone does."
+msgstr "あなたはわかってくれる。みんながそうじゃない。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_job_v2_MessageTextId"
+msgid "I'll handle it. No help needed."
+msgstr "私がやる。手伝いはいらない。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_job_v3_MessageTextId"
+msgid "Work is better in silence."
+msgstr "仕事は静かなほうがはかどる。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_job_v4_MessageTextId"
+msgid "Just me and the chores. Perfect."
+msgstr "私と家事だけ。完璧。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_greet_m_v2_MessageTextId"
+msgid "Good morning! I dreamed the house was full of flowers."
+msgstr "おはよう！この家がお花でいっぱいになる夢を見たんだ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_greet_m_v3_MessageTextId"
+msgid "Morning! Today feels like the start of something."
+msgstr "おはよう！今日は何かが始まる気がする。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_greet_m_v4_MessageTextId"
+msgid "Good morning. Did you see the sky? It's magic."
+msgstr "おはよう。空、見た？魔法みたいだよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_greet_n_v2_MessageTextId"
+msgid "Good night. Dream of somewhere far away."
+msgstr "おやすみ。どこか遠い場所の夢を見てね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_greet_n_v3_MessageTextId"
+msgid "Sleep well. The moon is keeping watch tonight."
+msgstr "ぐっすりね。今夜はお月さまが見守ってくれてるよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_greet_n_v4_MessageTextId"
+msgid "Good night. Let's see where your dreams take you."
+msgstr "おやすみ。夢がどこへ連れていってくれるかな。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_treat_v2_MessageTextId"
+msgid "A little wonder, just for you."
+msgstr "小さな奇跡を、あなただけに。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_treat_v3_MessageTextId"
+msgid "Here. Enjoy it slowly, like a good story."
+msgstr "はい。素敵な物語みたいに、ゆっくり味わってね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_treat_v4_MessageTextId"
+msgid "I imagined you smiling when I made this."
+msgstr "これを作りながら、あなたの笑顔を思い浮かべてたんだ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_kind_v2_MessageTextId"
+msgid "You have the kindest heart."
+msgstr "あなたは誰よりも優しい心を持ってるね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_kind_v3_MessageTextId"
+msgid "You make ordinary days feel special."
+msgstr "あなたがいると、普通の日が特別になる。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_kind_v4_MessageTextId"
+msgid "If this house were a story, you'd be the hero."
+msgstr "この家が物語なら、あなたが主人公だね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_job_v2_MessageTextId"
+msgid "I think a house is happier when it's cared for."
+msgstr "大事にされた家は、きっと幸せなんだと思う。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_job_v3_MessageTextId"
+msgid "Chores are just little adventures."
+msgstr "家事って、小さな冒険みたいなもの。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_job_v4_MessageTextId"
+msgid "Every bit of work makes the house a little brighter."
+msgstr "ちょっとずつの手入れで、家が少しずつ明るくなるの。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_greet_m_v2_MessageTextId"
+msgid "Good morning! Let's make today a win."
+msgstr "おはよう！今日も勝ちにいこう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_greet_m_v3_MessageTextId"
+msgid "Morning! I've already planned the whole day."
+msgstr "おはよう！一日の計画はもう立ててあるよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_greet_m_v4_MessageTextId"
+msgid "Up and at it! Big goals today."
+msgstr "さあ、行こう！今日は大きな目標があるよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_greet_n_v2_MessageTextId"
+msgid "Good night. Recharge, we've got goals."
+msgstr "おやすみ。充電しておいて、目標が待ってるから。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_greet_n_v3_MessageTextId"
+msgid "Good night. Great work today, everyone."
+msgstr "おやすみ。今日はみんなよく頑張ったね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_greet_n_v4_MessageTextId"
+msgid "Sleep well. Tomorrow's list is already done."
+msgstr "ぐっすりね。明日のリストはもうできてるよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_treat_v2_MessageTextId"
+msgid "Fuel for your next win."
+msgstr "次の勝利のための燃料。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_treat_v3_MessageTextId"
+msgid "Quick and perfect. Enjoy!"
+msgstr "速くて完璧。どうぞ！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_treat_v4_MessageTextId"
+msgid "A treat for a job well done."
+msgstr "よく頑張ったご褒美。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_kind_v2_MessageTextId"
+msgid "You're making real progress. I can see it."
+msgstr "本当に成長してるね。ちゃんと見てるよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_kind_v3_MessageTextId"
+msgid "Nobody works harder than you."
+msgstr "あなたより頑張ってる人はいないよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_kind_v4_MessageTextId"
+msgid "You're on a roll. Don't stop now."
+msgstr "絶好調だね。今は止まらないで。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_job_v2_MessageTextId"
+msgid "On it. This will take no time."
+msgstr "任せて。すぐ終わるよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_job_v3_MessageTextId"
+msgid "Efficiency is everything."
+msgstr "効率がすべて。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_job_v4_MessageTextId"
+msgid "One more task, and I'm ahead again."
+msgstr "もうひとつ片付ければ、また先取りだ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_greet_m_v2_MessageTextId"
+msgid "Morning... five more minutes would have been nice."
+msgstr "おはよう…あと五分寝たかったな。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_greet_m_v3_MessageTextId"
+msgid "Morning. Let's take it easy today, yeah?"
+msgstr "おはよう。今日はのんびりいこうよ、ね？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_greet_m_v4_MessageTextId"
+msgid "Good morning. I'm awake. Mostly."
+msgstr "おはよう。起きてるよ。だいたいね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_greet_n_v2_MessageTextId"
+msgid "Night! I've been waiting for this all day."
+msgstr "おやすみ！一日中この時間を待ってたんだ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_greet_n_v3_MessageTextId"
+msgid "Good night. Sleeping is my favorite hobby."
+msgstr "おやすみ。寝ることが一番の趣味なんだ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_greet_n_v4_MessageTextId"
+msgid "Night. Sleep in tomorrow, you've earned it."
+msgstr "おやすみ。明日は朝寝坊していいよ、頑張ったんだから。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_treat_v2_MessageTextId"
+msgid "Here. It took a while, but it's worth it."
+msgstr "はい。ちょっと時間かかったけど、その価値はあるよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_treat_v3_MessageTextId"
+msgid "Enjoy. I'm taking a break now."
+msgstr "どうぞ。私はちょっと休憩。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_treat_v4_MessageTextId"
+msgid "Here you go. Don't ask how long it took."
+msgstr "はい、どうぞ。どれくらいかかったかは聞かないで。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_kind_v2_MessageTextId"
+msgid "You're cool. Like, really cool."
+msgstr "あなたってかっこいいね。いや、ほんとに。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_kind_v3_MessageTextId"
+msgid "You never rush me. I appreciate that."
+msgstr "あなたは絶対せかさないよね。ありがたいよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_kind_v4_MessageTextId"
+msgid "Life's better with you around. Easier, too."
+msgstr "あなたがいると人生がいい感じ。楽にもなるし。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_job_v2_MessageTextId"
+msgid "Fine, fine, I'm doing it."
+msgstr "はいはい、やってるってば。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_job_v3_MessageTextId"
+msgid "Can this wait? No? Okay."
+msgstr "これ、あとじゃだめ？だめ？わかった。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_job_v4_MessageTextId"
+msgid "Slow and steady gets it done. Eventually."
+msgstr "ゆっくりでも、いつかは終わるよ。たぶん。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_served_b_v2_MessageTextId"
+msgid "Good morning! Breakfast is on the table."
+msgstr "おはようございます！朝食がテーブルに並びました。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_served_b_v3_MessageTextId"
+msgid "Breakfast is ready. Come and eat while it's warm."
+msgstr "朝食の準備ができました。温かいうちにどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_served_b_v4_MessageTextId"
+msgid "Time for breakfast, everyone!"
+msgstr "皆さん、朝ごはんの時間ですよ！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_served_b_v5_MessageTextId"
+msgid "Breakfast is ready. A good start to the day."
+msgstr "朝食の準備ができました。よい一日の始まりに。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_served_l_v2_MessageTextId"
+msgid "Lunch is on the table!"
+msgstr "昼食がテーブルに並びました！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_served_l_v3_MessageTextId"
+msgid "Lunch is ready. Time for a break."
+msgstr "昼食の準備ができました。ひと休みしましょう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_served_l_v4_MessageTextId"
+msgid "Lunchtime, everyone! Come and eat."
+msgstr "皆さん、お昼ごはんですよ！どうぞ召し上がれ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_served_l_v5_MessageTextId"
+msgid "Lunch is ready. Come and sit down."
+msgstr "昼食の準備ができました。どうぞお座りください。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_served_d_v2_MessageTextId"
+msgid "Dinner is on the table!"
+msgstr "夕食がテーブルに並びました！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_served_d_v3_MessageTextId"
+msgid "Dinner is ready. Come and eat while it's hot."
+msgstr "夕食の準備ができました。温かいうちにどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_served_d_v4_MessageTextId"
+msgid "Dinnertime, everyone!"
+msgstr "皆さん、晩ごはんの時間ですよ！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_served_d_v5_MessageTextId"
+msgid "Dinner is ready. Let's all eat together."
+msgstr "夕食の準備ができました。みんなで一緒にいただきましょう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_served_reply_1_v2_MessageTextId"
+msgid "Mmm, I'm starving!"
+msgstr "うーん、おなかぺこぺこ！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_served_reply_2_v2_MessageTextId"
+msgid "You spoil us. Thank you!"
+msgstr "甘やかしすぎだよ。ありがとう！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_served_reply_3_v2_MessageTextId"
+msgid "Just what I needed. Thanks!"
+msgstr "ちょうどこれが欲しかったんだ。ありがとう！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_b_warm_v2_MessageTextId"
+msgid "Breakfast time, sweetheart! Come and eat."
+msgstr "朝ごはんの時間だよ、かわいい子！食べにおいで。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_b_warm_v3_MessageTextId"
+msgid "Good morning, sweetie, breakfast is waiting!"
+msgstr "おはよう、いい子。朝ごはんが待ってるよ！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_b_cheer_v2_MessageTextId"
+msgid "Breakfast is ready, kiddo! Fuel up!"
+msgstr "朝ごはんできたよ、ちびっこさん！元気をチャージしよう！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_b_cheer_v3_MessageTextId"
+msgid "Rise and shine, buddy! Breakfast time!"
+msgstr "起きて起きて、ちびっこさん！朝ごはんだよ！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_b_strict_v2_MessageTextId"
+msgid "Breakfast is ready. Sit up straight, please."
+msgstr "朝ごはんですよ。背筋を伸ばして座ってね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_b_strict_v3_MessageTextId"
+msgid "Breakfast time. Napkin on your lap, please."
+msgstr "朝ごはんの時間です。ナプキンはひざの上にね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_b_formal_m_v2_MessageTextId"
+msgid "Your breakfast is ready, young master."
+msgstr "坊ちゃま、朝食が整いました。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_b_formal_m_v3_MessageTextId"
+msgid "Young master, breakfast awaits."
+msgstr "坊ちゃま、朝食がお待ちしております。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_b_formal_f_v2_MessageTextId"
+msgid "Your breakfast is ready, young miss."
+msgstr "お嬢さま、朝食が整いました。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_b_formal_f_v3_MessageTextId"
+msgid "Young miss, breakfast awaits."
+msgstr "お嬢さま、朝食がお待ちしております。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_b_formal_n_v2_MessageTextId"
+msgid "Your breakfast is ready, little one."
+msgstr "ちいさなお客さま、朝食が整いました。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_b_formal_n_v3_MessageTextId"
+msgid "Little one, breakfast awaits."
+msgstr "ちいさなお客さま、朝食がお待ちしております。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_l_warm_v2_MessageTextId"
+msgid "Lunchtime, sweetheart! Come and eat with us."
+msgstr "お昼ごはんの時間だよ、かわいい子！一緒に食べよう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_l_warm_v3_MessageTextId"
+msgid "Lunch is waiting for you, sweetie!"
+msgstr "お昼ごはんが待ってるよ、いい子！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_l_cheer_v2_MessageTextId"
+msgid "Lunch is ready, kiddo! Come and get it!"
+msgstr "お昼ごはんできたよ、ちびっこさん！取りにおいで！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_l_cheer_v3_MessageTextId"
+msgid "Hungry, champ? Lunch is on!"
+msgstr "おなかすいた、ちびっこさん？お昼ごはんだよ！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_l_strict_v2_MessageTextId"
+msgid "Lunch is ready. Hands washed, please."
+msgstr "お昼ごはんですよ。手を洗ってきてね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_l_strict_v3_MessageTextId"
+msgid "Lunchtime. Come to the table, please."
+msgstr "お昼ごはんの時間です。テーブルに来てね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_l_formal_m_v2_MessageTextId"
+msgid "Your lunch is ready, young master."
+msgstr "坊ちゃま、昼食が整いました。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_l_formal_m_v3_MessageTextId"
+msgid "Young master, lunch awaits."
+msgstr "坊ちゃま、昼食がお待ちしております。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_l_formal_f_v2_MessageTextId"
+msgid "Your lunch is ready, young miss."
+msgstr "お嬢さま、昼食が整いました。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_l_formal_f_v3_MessageTextId"
+msgid "Young miss, lunch awaits."
+msgstr "お嬢さま、昼食がお待ちしております。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_l_formal_n_v2_MessageTextId"
+msgid "Your lunch is ready, little one."
+msgstr "ちいさなお客さま、昼食が整いました。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_l_formal_n_v3_MessageTextId"
+msgid "Little one, lunch awaits."
+msgstr "ちいさなお客さま、昼食がお待ちしております。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_d_warm_v2_MessageTextId"
+msgid "Dinnertime, sweetheart! Come and eat."
+msgstr "晩ごはんの時間だよ、かわいい子！食べにおいで。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_d_warm_v3_MessageTextId"
+msgid "Dinner is waiting for you, sweetie!"
+msgstr "晩ごはんが待ってるよ、いい子！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_d_cheer_v2_MessageTextId"
+msgid "Dinner's up, kiddo! Let's eat!"
+msgstr "晩ごはんできたよ、ちびっこさん！いただきます！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_d_cheer_v3_MessageTextId"
+msgid "Come on, champ, dinner's ready!"
+msgstr "ほら、ちびっこさん、晩ごはんできたよ！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_d_strict_v2_MessageTextId"
+msgid "Dinner is ready. Come and sit down, no fussing, please."
+msgstr "晩ごはんですよ。座って、わがままは言わないでね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_d_strict_v3_MessageTextId"
+msgid "Dinnertime. Elbows off the table, please."
+msgstr "晩ごはんの時間です。ひじはテーブルにつかないでね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_d_formal_m_v2_MessageTextId"
+msgid "Your dinner is ready, young master."
+msgstr "坊ちゃま、夕食が整いました。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_d_formal_m_v3_MessageTextId"
+msgid "Young master, dinner awaits."
+msgstr "坊ちゃま、夕食がお待ちしております。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_d_formal_f_v2_MessageTextId"
+msgid "Your dinner is ready, young miss."
+msgstr "お嬢さま、夕食が整いました。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_d_formal_f_v3_MessageTextId"
+msgid "Young miss, dinner awaits."
+msgstr "お嬢さま、夕食がお待ちしております。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_d_formal_n_v2_MessageTextId"
+msgid "Your dinner is ready, little one."
+msgstr "ちいさなお客さま、夕食が整いました。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_meal_d_formal_n_v3_MessageTextId"
+msgid "Little one, dinner awaits."
+msgstr "ちいさなお客さま、夕食がお待ちしております。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_coffee_v2_MessageTextId"
+msgid "One coffee, made the way you like it."
+msgstr "お好みどおりに淹れたコーヒーです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_coffee_v3_MessageTextId"
+msgid "Fresh coffee, still steaming. Enjoy."
+msgstr "淹れたてのコーヒー、まだ湯気が立っています。どうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_coffee_v4_MessageTextId"
+msgid "A coffee to keep you going."
+msgstr "元気が出るように、コーヒーをどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_coffee_v5_MessageTextId"
+msgid "I brewed this coffee just for you."
+msgstr "あなたのためだけに淹れたコーヒーです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_hotchoc_v2_MessageTextId"
+msgid "A hot chocolate, extra creamy."
+msgstr "ホットチョコレートです、とびきりクリーミーに。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_hotchoc_v3_MessageTextId"
+msgid "Hot chocolate. Careful, it's warm."
+msgstr "ホットチョコレートです。熱いので気をつけて。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_hotchoc_v4_MessageTextId"
+msgid "A cup of hot chocolate to cozy up with."
+msgstr "ほっとひと息つけるホットチョコレートです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_hotchoc_v5_MessageTextId"
+msgid "I made you a hot chocolate. Enjoy every sip."
+msgstr "ホットチョコレートを作りました。ゆっくり味わってください。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_icedchoc_v2_MessageTextId"
+msgid "An iced chocolate, nice and cold."
+msgstr "アイスチョコレートです、よく冷えていますよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_icedchoc_v3_MessageTextId"
+msgid "Iced chocolate, just how you like it."
+msgstr "アイスチョコレート、お好みどおりです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_icedchoc_v4_MessageTextId"
+msgid "A cold chocolate to cool you down."
+msgstr "涼しくなれるアイスチョコレートです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_icedchoc_v5_MessageTextId"
+msgid "I made you an iced chocolate. Enjoy."
+msgstr "アイスチョコレートを作りました。どうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_juice_v2_MessageTextId"
+msgid "Freshly poured juice. Cheers!"
+msgstr "注ぎたてのジュースです。乾杯！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_juice_v3_MessageTextId"
+msgid "A little juice to keep you going."
+msgstr "元気が出るように、ジュースをどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_juice_v4_MessageTextId"
+msgid "Some juice, nice and fresh."
+msgstr "新鮮なジュースをどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_juice_v5_MessageTextId"
+msgid "Here's a juice, full of vitamins."
+msgstr "ビタミンたっぷりのジュースです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_mixed_v2_MessageTextId"
+msgid "A mixed drink, made with care."
+msgstr "心を込めて作ったミックスドリンクです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_mixed_v3_MessageTextId"
+msgid "One mixed drink, shaken just right."
+msgstr "ちょうどよくシェイクしたミックスドリンクです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_mixed_v4_MessageTextId"
+msgid "I mixed this drink just for you."
+msgstr "あなたのために作ったミックスドリンクです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_mixed_v5_MessageTextId"
+msgid "A mixed drink to brighten your day."
+msgstr "一日が明るくなるミックスドリンクです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_water_v2_MessageTextId"
+msgid "A cold glass of water. Stay hydrated."
+msgstr "冷たいお水です。水分補給を忘れずに。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_water_v3_MessageTextId"
+msgid "Some water for you. It's important."
+msgstr "お水をどうぞ。大事ですからね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_water_v4_MessageTextId"
+msgid "A glass of water, fresh and cool."
+msgstr "冷たくて新鮮なお水です。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_water_v5_MessageTextId"
+msgid "Drink up, a little water does wonders."
+msgstr "どうぞ飲んで。お水は体にいいですよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_soda_v2_MessageTextId"
+msgid "A soda, nice and fizzy."
+msgstr "シュワシュワのソーダです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_soda_v3_MessageTextId"
+msgid "One cold soda, just for you."
+msgstr "冷たいソーダ、あなたのためにどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_soda_v4_MessageTextId"
+msgid "Here's a soda to perk you up."
+msgstr "元気が出るソーダをどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_soda_v5_MessageTextId"
+msgid "A fizzy soda, straight from the fridge."
+msgstr "冷蔵庫から出したてのソーダです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_lemonade_v2_MessageTextId"
+msgid "A lemonade, sweet and tangy."
+msgstr "甘酸っぱいレモネードです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_lemonade_v3_MessageTextId"
+msgid "Fresh lemonade, just squeezed."
+msgstr "搾りたてのレモネードです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_lemonade_v4_MessageTextId"
+msgid "One cold lemonade for you."
+msgstr "冷たいレモネードをどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_lemonade_v5_MessageTextId"
+msgid "A lemonade to brighten your day."
+msgstr "一日が明るくなるレモネードです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_cherryade_v2_MessageTextId"
+msgid "A cherry blossom ade, pretty as spring."
+msgstr "春のようにきれいな桜エイドです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_cherryade_v3_MessageTextId"
+msgid "One cherry blossom ade, nice and fresh."
+msgstr "さわやかな桜エイドをどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_cherryade_v4_MessageTextId"
+msgid "A cherry blossom ade, just for you."
+msgstr "あなたのための桜エイドです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_cherryade_v5_MessageTextId"
+msgid "Try this cherry blossom ade. It's lovely."
+msgstr "この桜エイド、飲んでみてください。素敵な味ですよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_oatmilk_v2_MessageTextId"
+msgid "Some oat milk, nice and smooth."
+msgstr "なめらかなオーツミルクです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_oatmilk_v3_MessageTextId"
+msgid "A glass of oat milk for you."
+msgstr "オーツミルクを一杯どうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_oatmilk_v4_MessageTextId"
+msgid "Fresh oat milk, just how you like it."
+msgstr "新鮮なオーツミルク、お好みどおりです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_oatmilk_v5_MessageTextId"
+msgid "I poured you some oat milk."
+msgstr "オーツミルクを注いできました。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_beer_v2_MessageTextId"
+msgid "A cold beer. You've earned it."
+msgstr "冷たいビールです。今日もお疲れさまでした。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_beer_v3_MessageTextId"
+msgid "One beer, straight from the fridge."
+msgstr "冷蔵庫から出したてのビールです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_beer_v4_MessageTextId"
+msgid "Here's a beer to unwind with."
+msgstr "くつろぎのビールをどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_beer_v5_MessageTextId"
+msgid "A nice cold beer for you. Cheers."
+msgstr "よく冷えたビールです。乾杯。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_wine_v2_MessageTextId"
+msgid "A glass of wine. You've earned it."
+msgstr "ワインを一杯どうぞ。今日もお疲れさまでした。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_wine_v3_MessageTextId"
+msgid "Some wine, something nice to sip on."
+msgstr "ゆっくり味わえるワインです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_wine_v4_MessageTextId"
+msgid "A glass of wine to relax with."
+msgstr "リラックスできるワインを一杯どうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_wine_v5_MessageTextId"
+msgid "I poured you a glass of wine. Cheers."
+msgstr "ワインを注いできました。乾杯。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_bubbly_v2_MessageTextId"
+msgid "A glass of bubbly. Let's celebrate."
+msgstr "スパークリングワインです。お祝いしましょう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_bubbly_v3_MessageTextId"
+msgid "Some bubbly, just for you."
+msgstr "あなたのためのスパークリングワインです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_bubbly_v4_MessageTextId"
+msgid "A little bubbly to make the day special."
+msgstr "特別な日にするスパークリングワインです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_bubbly_v5_MessageTextId"
+msgid "Bubbly for you. Cheers!"
+msgstr "スパークリングワインをどうぞ。乾杯！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_soup_v2_MessageTextId"
+msgid "Careful, it's hot. Soup always helps."
+msgstr "熱いので気をつけて。スープはいつでも元気をくれます。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_soup_v3_MessageTextId"
+msgid "I made you some soup. Take it slow."
+msgstr "スープを作りました。ゆっくりどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_soup_v4_MessageTextId"
+msgid "A warm bowl of soup, just for you."
+msgstr "あなたのための温かいスープです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_soup_v5_MessageTextId"
+msgid "Some soup to warm you up."
+msgstr "体が温まるスープをどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_cookie_v2_MessageTextId"
+msgid "Cookies, still warm. Don't tell the others."
+msgstr "焼きたてのクッキーです。みんなには内緒ですよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_cookie_v3_MessageTextId"
+msgid "I couldn't resist baking a few cookies."
+msgstr "つい、クッキーを焼いてしまいました。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_cookie_v4_MessageTextId"
+msgid "Some cookies for you, fresh from the oven."
+msgstr "オーブンから出したてのクッキーです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_cookie_v5_MessageTextId"
+msgid "A few cookies to sweeten your day."
+msgstr "一日を甘くするクッキーをどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_icedcoffee_v2_MessageTextId"
+msgid "An iced coffee, nice and cold."
+msgstr "よく冷えたアイスコーヒーです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_icedcoffee_v3_MessageTextId"
+msgid "Iced coffee, just how you like it."
+msgstr "アイスコーヒー、お好みどおりです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_icedcoffee_v4_MessageTextId"
+msgid "One iced coffee to cool you down."
+msgstr "涼しくなれるアイスコーヒーです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_icedcoffee_v5_MessageTextId"
+msgid "I made you an iced coffee. Enjoy."
+msgstr "アイスコーヒーを作りました。どうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_greentea_v2_MessageTextId"
+msgid "A green tea latte, warm and smooth."
+msgstr "温かくてなめらかな抹茶ラテです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_greentea_v3_MessageTextId"
+msgid "One green tea latte, just for you."
+msgstr "あなたのための抹茶ラテです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_greentea_v4_MessageTextId"
+msgid "A green tea latte to slow down with."
+msgstr "ひと息つける抹茶ラテです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_greentea_v5_MessageTextId"
+msgid "I made you a green tea latte. Enjoy."
+msgstr "抹茶ラテを作りました。どうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_icedgreentea_v2_MessageTextId"
+msgid "An iced green tea latte, nice and cool."
+msgstr "ひんやりおいしいアイス抹茶ラテです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_icedgreentea_v3_MessageTextId"
+msgid "One iced green tea latte for you."
+msgstr "アイス抹茶ラテをどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_icedgreentea_v4_MessageTextId"
+msgid "An iced green tea latte to beat the heat."
+msgstr "暑さを吹き飛ばすアイス抹茶ラテです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_icedgreentea_v5_MessageTextId"
+msgid "I made you an iced green tea latte."
+msgstr "アイス抹茶ラテを作りました。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_shake_v2_MessageTextId"
+msgid "A coffee chip shake, extra thick."
+msgstr "濃厚なコーヒーチップシェイクです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_shake_v3_MessageTextId"
+msgid "One coffee chip shake, just for you."
+msgstr "あなたのためのコーヒーチップシェイクです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_shake_v4_MessageTextId"
+msgid "A coffee chip shake for a little treat."
+msgstr "ちょっとしたご褒美のコーヒーチップシェイクです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_shake_v5_MessageTextId"
+msgid "I blended you a coffee chip shake."
+msgstr "コーヒーチップシェイクを作りました。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_tropical_v2_MessageTextId"
+msgid "A tropical cocktail. A vacation in a glass."
+msgstr "トロピカルカクテルです。グラスの中のバカンスですね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_tropical_v3_MessageTextId"
+msgid "One tropical cocktail, just for you."
+msgstr "あなたのためのトロピカルカクテルです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_tropical_v4_MessageTextId"
+msgid "A tropical cocktail to brighten your day."
+msgstr "一日が明るくなるトロピカルカクテルです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hand_tropical_v5_MessageTextId"
+msgid "Taste the islands with this tropical cocktail."
+msgstr "このトロピカルカクテルで南の島を味わってください。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_hand_MessageTextId"
+msgid "Made with love. Take your time with it."
+msgstr "愛情を込めて作りました。ゆっくりどうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_hand_v2_MessageTextId"
+msgid "I made sure it's just right for you."
+msgstr "あなたにぴったりになるよう作りました。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_hand_v3_MessageTextId"
+msgid "Here, take a moment for yourself."
+msgstr "さあ、少しひと休みしてください。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_caretaker_hand_v4_MessageTextId"
+msgid "Enjoy it. You deserve to be looked after."
+msgstr "召し上がれ。たまには甘えていいんですよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_hand_MessageTextId"
+msgid "Only the best for you."
+msgstr "あなたには最高のものを。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_hand_v2_MessageTextId"
+msgid "Something lovely, just for you."
+msgstr "素敵なものを、あなただけに。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_hand_v3_MessageTextId"
+msgid "I picked this out with you in mind."
+msgstr "あなたを思って選びました。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_charmer_hand_v4_MessageTextId"
+msgid "A little something to make you smile."
+msgstr "笑顔になれるちょっとした贈り物です。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_hand_MessageTextId"
+msgid "Here you go! Now, tell me everything about your day."
+msgstr "どうぞ！さあ、今日のこと全部聞かせてください。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_hand_v2_MessageTextId"
+msgid "Enjoy! And I want to hear all the news."
+msgstr "召し上がれ！最近の話、全部聞きたいです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_hand_v3_MessageTextId"
+msgid "For you! Did you hear what happened today?"
+msgstr "どうぞ！今日あったこと、聞きました？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_social_hand_v4_MessageTextId"
+msgid "Here! Let's catch up while you enjoy it."
+msgstr "はい！味わいながらおしゃべりしましょう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_hand_MessageTextId"
+msgid "As requested. Enjoy it while it's fresh."
+msgstr "ご要望どおりです。新鮮なうちにお召し上がりください。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_hand_v2_MessageTextId"
+msgid "Served properly, as it should be."
+msgstr "あるべき形で、きちんとお出しします。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_hand_v3_MessageTextId"
+msgid "Here. Please don't let it go to waste."
+msgstr "どうぞ。無駄にしないでくださいね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_strict_hand_v4_MessageTextId"
+msgid "Prepared exactly right. Enjoy."
+msgstr "完璧に用意しました。どうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_hand_MessageTextId"
+msgid "Consider this a favor. I'll remember it."
+msgstr "貸しにしておきます。覚えておきますね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_hand_v2_MessageTextId"
+msgid "Enjoy. You owe me one."
+msgstr "どうぞ。これで一つ貸しですよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_hand_v3_MessageTextId"
+msgid "A little gift. Keep it between us."
+msgstr "ちょっとした贈り物です。二人だけの秘密で。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_schemer_hand_v4_MessageTextId"
+msgid "Here. I always take care of my friends."
+msgstr "どうぞ。友達のことはいつも大事にしますから。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_hand_MessageTextId"
+msgid "Here. I'll leave you to it."
+msgstr "どうぞ。では、ごゆっくり。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_hand_v2_MessageTextId"
+msgid "For you. Enjoy it in peace."
+msgstr "どうぞ。静かに楽しんでください。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_hand_v3_MessageTextId"
+msgid "Here you go. I'll be over there."
+msgstr "どうぞ。私はあちらにいます。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_loner_hand_v4_MessageTextId"
+msgid "This is for you. No need to say anything."
+msgstr "あなたにです。何も言わなくていいですよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_hand_MessageTextId"
+msgid "I picture you smiling with this. Here."
+msgstr "これで笑顔になるあなたが目に浮かびます。どうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_hand_v2_MessageTextId"
+msgid "A little something to make the day feel softer."
+msgstr "一日が少しやさしくなる贈り物です。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_hand_v3_MessageTextId"
+msgid "Here. I hope it tastes like a good dream."
+msgstr "どうぞ。いい夢のような味だといいんですが。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_dreamer_hand_v4_MessageTextId"
+msgid "For you, like a tiny bit of magic."
+msgstr "あなたに、小さな魔法みたいに。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_hand_MessageTextId"
+msgid "Done and delivered, right on time."
+msgstr "完了、時間どおりにお届けしました。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_hand_v2_MessageTextId"
+msgid "Here you go. On to the next task."
+msgstr "どうぞ。次の仕事に移ります。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_hand_v3_MessageTextId"
+msgid "Delivered fast, just like I promised."
+msgstr "約束どおり、素早くお届けしました。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_gogetter_hand_v4_MessageTextId"
+msgid "Here. Fuel for a great day."
+msgstr "どうぞ。最高の一日の燃料です。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_hand_MessageTextId"
+msgid "Brought it all the way here. You're welcome."
+msgstr "ここまで運んできましたよ。感謝してくれていいですよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_hand_v2_MessageTextId"
+msgid "Here. That was a lot of walking."
+msgstr "どうぞ。けっこう歩きました。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_hand_v3_MessageTextId"
+msgid "Enjoy it. I'm taking a little break now."
+msgstr "どうぞ。私はちょっと休憩します。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_fam_slacker_hand_v4_MessageTextId"
+msgid "Ta-da. Took me ages, but here it is."
+msgstr "じゃーん。時間かかったけど、どうぞ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gsad_warm_MessageTextId"
+msgid "Hey, sweetie. You look a little sad. I'm right here."
+msgstr "いい子、ちょっと悲しそうだね。すぐそばにいるよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gsad_warm_v2_MessageTextId"
+msgid "Come here, sweetie. Want to tell me what's wrong?"
+msgstr "おいで、いい子。どうしたのか話してくれる？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gsad_cheer_MessageTextId"
+msgid "Hey, champ, rough day? I've got your back."
+msgstr "ねえチャンピオン、大変な日だった？いつでも味方だよ！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gsad_cheer_v2_MessageTextId"
+msgid "No need to be sad, champ. I'm right here."
+msgstr "落ち込まないで、チャンピオン！ここにいるからね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gsad_strict_MessageTextId"
+msgid "You seem upset. Tell me what happened, and we'll fix it."
+msgstr "元気がないようですね。何があったか話してください。一緒に解決しましょう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gsad_strict_v2_MessageTextId"
+msgid "Chin up. Whatever it is, we'll sort it out together."
+msgstr "顔を上げて。何があっても、一緒に片づけましょう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gsad_formal_m_MessageTextId"
+msgid "Is something wrong, young master? I'm here if you need me."
+msgstr "坊ちゃま、どうかなさいましたか。必要なときはいつでもおそばにおります。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gsad_formal_m_v2_MessageTextId"
+msgid "You seem troubled, young master. I'm right by your side."
+msgstr "坊ちゃま、お悩みのご様子ですね。ずっとおそばにおりますよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gsad_formal_f_MessageTextId"
+msgid "Is something wrong, young miss? I'm here if you need me."
+msgstr "お嬢さま、どうかなさいましたか。必要なときはいつでもおそばにおります。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gsad_formal_f_v2_MessageTextId"
+msgid "You seem troubled, young miss. I'm right by your side."
+msgstr "お嬢さま、お悩みのご様子ですね。ずっとおそばにおりますよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gsad_formal_n_MessageTextId"
+msgid "Is something wrong, little one? I'm here if you need me."
+msgstr "小さなご主人さま、どうかなさいましたか。必要なときはいつでもおそばにおります。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kt_gsad_formal_n_v2_MessageTextId"
+msgid "You seem troubled, little one. I'm right by your side."
+msgstr "小さなご主人さま、お悩みのご様子ですね。ずっとおそばにおりますよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_gm_MessageTextId"
+msgid "Morning! I dreamed about dinosaurs!"
+msgstr "おはよう！恐竜の夢見たよ！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_gm_v2_MessageTextId"
+msgid "Morning! Is it pancake day?"
+msgstr "おはよう！今日ってパンケーキの日？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_gm_v3_MessageTextId"
+msgid "Five more minutes..."
+msgstr "あと五分だけ……"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_gm_v4_MessageTextId"
+msgid "Good morning! I'm already awake!"
+msgstr "おはよう！もう起きてるもん！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_gn_MessageTextId"
+msgid "Night night!"
+msgstr "おやすみなさーい！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_gn_v2_MessageTextId"
+msgid "Can you leave the light on?"
+msgstr "電気つけたままにしてくれる？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_gn_v3_MessageTextId"
+msgid "Good night! Don't let the bugs bite!"
+msgstr "おやすみ！虫さんにかまれないでね！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_gn_v4_MessageTextId"
+msgid "I'm not even sleepy... okay, maybe a little."
+msgstr "全然眠くないもん……うーん、ちょっとだけ眠いかも。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_sad_MessageTextId"
+msgid "I'm okay... can you stay a bit?"
+msgstr "大丈夫……もうちょっといてくれる？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_sad_v2_MessageTextId"
+msgid "My tummy feels all sad."
+msgstr "おなかまでしょんぼりしてる。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_sad_v3_MessageTextId"
+msgid "Can I have a hug?"
+msgstr "ぎゅってしてくれる？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_sad_v4_MessageTextId"
+msgid "Okay. Thanks for checking on me."
+msgstr "うん。見に来てくれてありがとう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_meal_MessageTextId"
+msgid "Yay, food! I'm super hungry!"
+msgstr "やったー、ごはんだ！おなかペコペコ！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_meal_v2_MessageTextId"
+msgid "Is there dessert after?"
+msgstr "あとでデザートある？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_meal_v3_MessageTextId"
+msgid "Do I have to eat the green stuff?"
+msgstr "緑のやつも食べなきゃだめ？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_meal_v4_MessageTextId"
+msgid "Yummy! Thank you!"
+msgstr "おいしい！ありがとう！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_kind_MessageTextId"
+msgid "Really? Thanks!"
+msgstr "ほんと？ありがとう！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_kind_v2_MessageTextId"
+msgid "Hehe, you're nice too!"
+msgstr "えへへ、そっちも優しいね！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_kind_v3_MessageTextId"
+msgid "That makes me so happy!"
+msgstr "すっごくうれしい！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_kind_v4_MessageTextId"
+msgid "You're the best!"
+msgstr "いちばん大好き！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_treat_MessageTextId"
+msgid "Wow, for me? Thank you!"
+msgstr "わあ、くれるの？ありがとう！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_treat_v2_MessageTextId"
+msgid "Yay! This is the best!"
+msgstr "やったー！これ最高！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_treat_v3_MessageTextId"
+msgid "Can I have another one later?"
+msgstr "あとでもう一個もらえる？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_treat_v4_MessageTextId"
+msgid "Ooh, yummy! Thanks!"
+msgstr "わあ、おいしそう！ありがとう！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_sick_MessageTextId"
+msgid "My nose is all stuffy..."
+msgstr "お鼻がつまってる……"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_sick_v2_MessageTextId"
+msgid "Can I watch cartoons in bed?"
+msgstr "ベッドでアニメ見てもいい？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_sick_v3_MessageTextId"
+msgid "I feel yucky. Thank you."
+msgstr "なんか気持ち悪い。ありがとう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_sick_v4_MessageTextId"
+msgid "Will I be better tomorrow?"
+msgstr "明日には治る？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_gm_MessageTextId"
+msgid "Morning. I slept okay, thanks."
+msgstr "おはよう。まあまあ眠れたよ、ありがとう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_gm_v2_MessageTextId"
+msgid "Good morning to you too."
+msgstr "そちらこそ、おはよう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_gn_MessageTextId"
+msgid "Good night. See you tomorrow."
+msgstr "おやすみ。また明日。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_gn_v2_MessageTextId"
+msgid "Night. Thanks for today."
+msgstr "おやすみ。今日はありがとう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_sad_MessageTextId"
+msgid "Thanks for checking on me."
+msgstr "気にかけてくれてありがとう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_sad_v2_MessageTextId"
+msgid "I'll be alright. It helps that you asked."
+msgstr "大丈夫。聞いてくれただけで助かるよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_meal_MessageTextId"
+msgid "Looks great, thank you."
+msgstr "おいしそう、ありがとう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_meal_v2_MessageTextId"
+msgid "Perfect timing, I'm starving."
+msgstr "ちょうどよかった、おなかペコペコ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_kind_MessageTextId"
+msgid "That's nice of you to say."
+msgstr "そう言ってもらえるとうれしい。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_kind_v2_MessageTextId"
+msgid "Thanks, I needed to hear that."
+msgstr "ありがとう、その言葉が聞きたかった。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_treat_MessageTextId"
+msgid "Oh, thank you! That's lovely."
+msgstr "わあ、ありがとう！素敵。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_treat_v2_MessageTextId"
+msgid "You read my mind. Thanks."
+msgstr "さすが、よく分かってるね。ありがとう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_sick_MessageTextId"
+msgid "Thanks. I feel awful."
+msgstr "ありがとう。最悪の気分……"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_sick_v2_MessageTextId"
+msgid "I appreciate it. I'll get some rest."
+msgstr "助かるよ。少し休むね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_caretaker_gm_MessageTextId"
+msgid "Morning! Did you get some rest too?"
+msgstr "おはよう！そっちもちゃんと休めた？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_caretaker_gm_v2_MessageTextId"
+msgid "Good morning! Have you eaten yet?"
+msgstr "おはよう！朝ごはんは食べた？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_caretaker_gn_MessageTextId"
+msgid "Good night. Don't stay up too late."
+msgstr "おやすみ。夜更かししないでね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_caretaker_gn_v2_MessageTextId"
+msgid "Sleep well. You worked hard today."
+msgstr "ゆっくり休んでね。今日もお疲れさま。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_caretaker_meal_MessageTextId"
+msgid "This looks lovely. Will you eat too?"
+msgstr "おいしそう。一緒に食べない？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_caretaker_meal_v2_MessageTextId"
+msgid "Thank you. Save some for yourself."
+msgstr "ありがとう。自分の分もちゃんと取っておいてね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_caretaker_kind_MessageTextId"
+msgid "Aw, that's sweet. You're kind too."
+msgstr "うれしいこと言うね。そっちこそ優しいよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_caretaker_treat_MessageTextId"
+msgid "For me? You shouldn't have. Thank you."
+msgstr "いいの？気をつかわなくていいのに。ありがとう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_caretaker_sick_MessageTextId"
+msgid "Thank you. Don't catch it yourself."
+msgstr "ありがとう。うつらないように気をつけてね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_caretaker_sad_MessageTextId"
+msgid "Thank you for noticing. I'll be okay."
+msgstr "気づいてくれてありがとう。大丈夫だよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_charmer_gm_MessageTextId"
+msgid "Morning! Seeing you already made it a good one."
+msgstr "おはよう！顔を見ただけで、もういい朝だ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_charmer_gm_v2_MessageTextId"
+msgid "Good morning. Gorgeous day, isn't it?"
+msgstr "おはよう。最高の日だと思わない？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_charmer_gn_MessageTextId"
+msgid "Good night. Dream of me."
+msgstr "おやすみ。夢で会おうね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_charmer_gn_v2_MessageTextId"
+msgid "Night. I'll miss our chats."
+msgstr "おやすみ。おしゃべりできなくて寂しくなるな。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_charmer_meal_MessageTextId"
+msgid "Looks delicious, just like the company."
+msgstr "おいしそう。一緒にいる人と同じくらいね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_charmer_meal_v2_MessageTextId"
+msgid "You spoil me. Thank you."
+msgstr "そんなに甘やかしてくれるなんて。ありがとう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_charmer_kind_MessageTextId"
+msgid "Flattery will get you everywhere."
+msgstr "お世辞がうまいね。なんでも聞いちゃいそう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_charmer_treat_MessageTextId"
+msgid "You really know how to treat someone."
+msgstr "人を喜ばせるのが本当に上手だね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_charmer_sick_MessageTextId"
+msgid "At least I have a lovely nurse."
+msgstr "素敵な看病係がいるから、まあいいか。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_charmer_sad_MessageTextId"
+msgid "You always know how to cheer me up."
+msgstr "いつも元気にしてくれるね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_social_gm_MessageTextId"
+msgid "Morning! Wait till you hear about my dream!"
+msgstr "おはよう！聞いて聞いて、すごい夢見たんだ！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_social_gm_v2_MessageTextId"
+msgid "Good morning! Any news today?"
+msgstr "おはよう！今日は何かニュースある？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_social_gn_MessageTextId"
+msgid "Night! We'll catch up tomorrow, okay?"
+msgstr "おやすみ！また明日いっぱい話そうね！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_social_gn_v2_MessageTextId"
+msgid "Good night! Tell me everything tomorrow."
+msgstr "おやすみ！明日全部聞かせてね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_social_meal_MessageTextId"
+msgid "Ooh, smells amazing! Who's joining?"
+msgstr "わあ、いい匂い！誰が一緒に食べる？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_social_meal_v2_MessageTextId"
+msgid "Thanks! Let's all eat together."
+msgstr "ありがとう！みんなで食べよう！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_social_kind_MessageTextId"
+msgid "Aw, thanks! I'm telling everyone you said that."
+msgstr "わあ、ありがとう！みんなに言いふらしちゃおう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_social_treat_MessageTextId"
+msgid "Oh nice, thanks! Want to share?"
+msgstr "やった、ありがとう！一緒に食べる？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_social_sick_MessageTextId"
+msgid "Thanks. Ugh, I hate missing out on things."
+msgstr "ありがとう。あーあ、楽しいことに乗り遅れるのやだなあ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_social_sad_MessageTextId"
+msgid "Thanks. Talking really helps."
+msgstr "ありがとう。話すと本当に楽になる。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_strict_gm_MessageTextId"
+msgid "Morning. Right on schedule."
+msgstr "おはようございます。予定どおりですね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_strict_gm_v2_MessageTextId"
+msgid "Good morning. Let's keep today organized."
+msgstr "おはようございます。今日もきちんと進めましょう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_strict_gn_MessageTextId"
+msgid "Good night. Lights out on time."
+msgstr "おやすみなさい。消灯は時間どおりに。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_strict_gn_v2_MessageTextId"
+msgid "Night. Tomorrow starts early."
+msgstr "おやすみなさい。明日は朝が早いですから。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_strict_meal_MessageTextId"
+msgid "Thank you. Served on time, as it should be."
+msgstr "ありがとうございます。時間どおりですね。当然のことです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_strict_meal_v2_MessageTextId"
+msgid "Good. Let's eat before it gets cold."
+msgstr "結構です。冷めないうちにいただきましょう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_strict_kind_MessageTextId"
+msgid "Thank you. That's appreciated."
+msgstr "ありがとうございます。痛み入ります。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_strict_treat_MessageTextId"
+msgid "Thank you. A rare indulgence."
+msgstr "ありがとうございます。たまの贅沢ですね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_strict_sick_MessageTextId"
+msgid "Thank you. I'll be back on my feet soon."
+msgstr "ありがとうございます。すぐに復帰します。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_strict_sad_MessageTextId"
+msgid "I'll manage. But thank you."
+msgstr "なんとかします。でも、ありがとうございます。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_schemer_gm_MessageTextId"
+msgid "Morning. You're up early. Interesting."
+msgstr "おはよう。ずいぶん早起きだね。興味深い。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_schemer_gm_v2_MessageTextId"
+msgid "Good morning. What are you up to?"
+msgstr "おはよう。何をたくらんでるの？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_schemer_gn_MessageTextId"
+msgid "Good night. Sleep with one eye open."
+msgstr "おやすみ。片目は開けて寝ることだね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_schemer_gn_v2_MessageTextId"
+msgid "Night. I'll be thinking."
+msgstr "おやすみ。少し考えごとをするよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_schemer_meal_MessageTextId"
+msgid "Thank you. What's the catch?"
+msgstr "ありがとう。で、何が狙い？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_schemer_meal_v2_MessageTextId"
+msgid "Smells good. I'll remember this."
+msgstr "いい匂い。これは覚えておくよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_schemer_kind_MessageTextId"
+msgid "Nice words. What do you want?"
+msgstr "口がうまいね。何が望み？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_schemer_treat_MessageTextId"
+msgid "A gift? I'll owe you one, then."
+msgstr "贈り物？じゃあ、借りひとつってことで。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_schemer_sick_MessageTextId"
+msgid "Thanks. Don't tell anyone I'm weak."
+msgstr "ありがとう。弱ってるって誰にも言わないでよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_schemer_sad_MessageTextId"
+msgid "Thanks. Keep this between us."
+msgstr "ありがとう。このことは二人だけの秘密ね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_loner_gm_MessageTextId"
+msgid "Morning."
+msgstr "おはよう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_loner_gm_v2_MessageTextId"
+msgid "Mm. Morning."
+msgstr "ん。おはよう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_loner_gn_MessageTextId"
+msgid "Night."
+msgstr "おやすみ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_loner_gn_v2_MessageTextId"
+msgid "Good night. Thanks."
+msgstr "おやすみ。どうも。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_loner_meal_MessageTextId"
+msgid "Thanks. I'll eat quietly."
+msgstr "どうも。静かに食べるよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_loner_meal_v2_MessageTextId"
+msgid "Mm. Thank you."
+msgstr "ん。ありがとう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_loner_kind_MessageTextId"
+msgid "Oh. Thanks."
+msgstr "あ。どうも。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_loner_treat_MessageTextId"
+msgid "Thanks. Very kind."
+msgstr "どうも。ご親切に。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_loner_sick_MessageTextId"
+msgid "Thanks. I'll just rest."
+msgstr "どうも。ちょっと休む。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_loner_sad_MessageTextId"
+msgid "I'm fine. Thanks for asking."
+msgstr "平気。気にしてくれてどうも。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_dreamer_gm_MessageTextId"
+msgid "Morning! I was flying in my dream."
+msgstr "おはよう！夢の中で空を飛んでたんだ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_dreamer_gm_v2_MessageTextId"
+msgid "Good morning. The light looks magical today."
+msgstr "おはよう。今日の光、魔法みたい。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_dreamer_gn_MessageTextId"
+msgid "Good night. Off to dreamland."
+msgstr "おやすみ。夢の国へ出発。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_dreamer_gn_v2_MessageTextId"
+msgid "Night. Maybe I'll dream of the sea."
+msgstr "おやすみ。海の夢を見られるかな。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_dreamer_meal_MessageTextId"
+msgid "This looks like a little work of art."
+msgstr "小さな芸術作品みたい。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_dreamer_meal_v2_MessageTextId"
+msgid "Thank you. It smells like a happy memory."
+msgstr "ありがとう。幸せな思い出みたいな匂いがする。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_dreamer_kind_MessageTextId"
+msgid "That's the loveliest thing I've heard all day."
+msgstr "今日聞いた中で、いちばんすてきな言葉。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_dreamer_treat_MessageTextId"
+msgid "Oh, it's like a little surprise from the stars."
+msgstr "わあ、星からの小さなサプライズみたい。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_dreamer_sick_MessageTextId"
+msgid "Thanks. Even my thoughts feel foggy."
+msgstr "ありがとう。頭の中までもやもやしてる。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_dreamer_sad_MessageTextId"
+msgid "Thank you. Today felt a little grey."
+msgstr "ありがとう。今日はちょっと灰色だったんだ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_gogetter_gm_MessageTextId"
+msgid "Morning! Big plans today."
+msgstr "おはよう！今日は大きな予定があるんだ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_gogetter_gm_v2_MessageTextId"
+msgid "Good morning. Already making my list."
+msgstr "おはよう。もうやることリストを作ってる。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_gogetter_gn_MessageTextId"
+msgid "Good night. Big day tomorrow."
+msgstr "おやすみ。明日は大事な日だ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_gogetter_gn_v2_MessageTextId"
+msgid "Night. Today was productive."
+msgstr "おやすみ。今日は充実してた。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_gogetter_meal_MessageTextId"
+msgid "Thanks. Fuel for the afternoon."
+msgstr "ありがとう。午後に向けてエネルギー補給だ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_gogetter_meal_v2_MessageTextId"
+msgid "Perfect. I'll eat fast and get back to it."
+msgstr "完璧。さっと食べて仕事に戻る。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_gogetter_kind_MessageTextId"
+msgid "Thanks. I've been working hard on it."
+msgstr "ありがとう。ずっと頑張ってきたからね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_gogetter_treat_MessageTextId"
+msgid "Thanks! A reward for a good day."
+msgstr "ありがとう！今日のご褒美だね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_gogetter_sick_MessageTextId"
+msgid "Thanks. I can't afford to be sick."
+msgstr "ありがとう。寝込んでる暇なんてないのに。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_gogetter_sad_MessageTextId"
+msgid "Thanks. I'll bounce back, I always do."
+msgstr "ありがとう。すぐ立ち直るよ、いつもそうだから。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_slacker_gm_MessageTextId"
+msgid "Morning already? Ugh."
+msgstr "もう朝？うぇー。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_slacker_gm_v2_MessageTextId"
+msgid "Five more minutes would've been nice."
+msgstr "あと五分寝たかったなあ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_slacker_gn_MessageTextId"
+msgid "Night. Finally, bed."
+msgstr "おやすみ。やっとベッドだ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_slacker_gn_v2_MessageTextId"
+msgid "Good night. Best part of the day."
+msgstr "おやすみ。一日でいちばんいい時間。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_slacker_meal_MessageTextId"
+msgid "Food I didn't have to make? The best."
+msgstr "自分で作らなくていいごはん？最高。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_slacker_meal_v2_MessageTextId"
+msgid "Thanks. I'll eat on the couch."
+msgstr "ありがとう。ソファで食べよっと。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_slacker_kind_MessageTextId"
+msgid "Cool. Thanks, I guess."
+msgstr "へえ。まあ、ありがと。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_slacker_treat_MessageTextId"
+msgid "Ooh, snacks. You're the best."
+msgstr "おっ、おやつ。最高じゃん。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_slacker_sick_MessageTextId"
+msgid "Thanks. Guess I get a day off now."
+msgstr "ありがと。これで一日休めるね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hr_slacker_sad_MessageTextId"
+msgid "Eh, I'll be fine. Thanks."
+msgstr "まあ、なんとかなるって。ありがと。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_extrovert_greet_m_MessageTextId"
+msgid "Good morning! Who's ready for a big day? I already said hi to everyone."
+msgstr "おはようございます！素敵な一日の準備はできましたか？もう皆さんにご挨拶してきました。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_extrovert_greet_n_MessageTextId"
+msgid "Good night! Today was fun. Let's do it all again tomorrow."
+msgstr "おやすみなさい！今日は楽しかったですね。明日もまたやりましょう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_extrovert_kind_MessageTextId"
+msgid "I love talking with you. You make this house feel lively."
+msgstr "あなたとお話しするのが大好きです。おかげで家がにぎやかです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_extrovert_job_MessageTextId"
+msgid "I'll be right here if anyone wants to chat while I work!"
+msgstr "仕事中でも、おしゃべりしたい人はいつでもどうぞ！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_introvert_greet_m_MessageTextId"
+msgid "Morning. Quiet day today, I hope."
+msgstr "おはようございます。今日は静かな一日だといいですね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_introvert_greet_n_MessageTextId"
+msgid "Good night. Sleep well."
+msgstr "おやすみなさい。ゆっくり休んでください。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_introvert_kind_MessageTextId"
+msgid "I don't say it often, but I'm glad you're here."
+msgstr "あまり口にはしませんが、あなたがいてくれてよかったです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_introvert_job_MessageTextId"
+msgid "I'll take care of it. Quietly."
+msgstr "私がやります。静かに。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_cheerful_greet_m_MessageTextId"
+msgid "Good morning, sunshine! It's going to be a great day."
+msgstr "おはようございます、お日様さん！今日は最高の一日になりますよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_cheerful_greet_n_MessageTextId"
+msgid "Good night! Tomorrow will be even better, I just know it."
+msgstr "おやすみなさい！明日はもっといい日になります、きっとです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_cheerful_kind_MessageTextId"
+msgid "You always make me smile. Thank you for that."
+msgstr "あなたはいつも私を笑顔にしてくれます。ありがとうございます。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_cheerful_job_MessageTextId"
+msgid "Another job, another chance to make it shine!"
+msgstr "また仕事ですね。またピカピカにするチャンスです！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_gloomy_greet_m_MessageTextId"
+msgid "Morning. Another day, I suppose."
+msgstr "おはようございます。また一日が始まるんですね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_gloomy_greet_n_MessageTextId"
+msgid "Good night. At least the day is over."
+msgstr "おやすみなさい。少なくとも今日は終わりました。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_gloomy_kind_MessageTextId"
+msgid "You're one of the few things that makes the day lighter."
+msgstr "あなたは一日を少し軽くしてくれる、数少ない存在です。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_gloomy_job_MessageTextId"
+msgid "I'll do it. Not like anything else is going on."
+msgstr "やりますよ。どうせ他にすることもありませんし。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_clumsy_greet_m_MessageTextId"
+msgid "Good morning! I only tripped twice on the way here."
+msgstr "おはようございます！ここに来るまでに二回しか転びませんでした。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_clumsy_greet_n_MessageTextId"
+msgid "Good night. I'll try not to knock anything over."
+msgstr "おやすみなさい。何も倒さないように気をつけます。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_clumsy_kind_MessageTextId"
+msgid "Thanks for putting up with my clumsiness."
+msgstr "私のドジに付き合ってくれてありがとうございます。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_clumsy_job_MessageTextId"
+msgid "I'll be careful this time. Really careful."
+msgstr "今度こそ気をつけます。本当に気をつけます。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_bookworm_greet_m_MessageTextId"
+msgid "Good morning. I stayed up reading again."
+msgstr "おはようございます。また夜更かしして本を読んでしまいました。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_bookworm_greet_n_MessageTextId"
+msgid "Good night. I have a chapter left, then bed."
+msgstr "おやすみなさい。あと一章だけ読んだら寝ます。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_bookworm_kind_MessageTextId"
+msgid "If you were a book, I'd read you twice."
+msgstr "あなたが本なら、二回は読みますね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_bookworm_job_MessageTextId"
+msgid "Done in a moment. Then back to my book."
+msgstr "すぐ終わります。そのあとは本に戻ります。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_needy_greet_m_MessageTextId"
+msgid "Good morning! Did you miss me? Even a little?"
+msgstr "おはようございます！私に会いたかったですか？少しでも？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_needy_greet_n_MessageTextId"
+msgid "Good night. You'll still need me tomorrow, right?"
+msgstr "おやすみなさい。明日も私が必要ですよね？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_needy_kind_MessageTextId"
+msgid "Do you like having me here? I hope you do."
+msgstr "私がここにいるの、嬉しいですか？そうだといいな。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_needy_job_MessageTextId"
+msgid "Tell me if I'm doing it right, okay?"
+msgstr "ちゃんとできているか教えてくださいね？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_fitness_greet_m_MessageTextId"
+msgid "Morning! I already went for a run. Join me tomorrow?"
+msgstr "おはようございます！もう走ってきました。明日一緒にどうですか？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_fitness_greet_n_MessageTextId"
+msgid "Good night. Rest those muscles."
+msgstr "おやすみなさい。筋肉もしっかり休ませてくださいね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_fitness_kind_MessageTextId"
+msgid "You've got real strength in you, and I don't mean only your arms."
+msgstr "あなたには本当の強さがあります。腕の力だけの話じゃありませんよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_fitness_job_MessageTextId"
+msgid "Good. This counts as a workout."
+msgstr "よし。これも筋トレのうちです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_energetic_greet_m_MessageTextId"
+msgid "Good morning! I've been up for hours, let's go!"
+msgstr "おはようございます！何時間も前から起きてます、行きましょう！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_energetic_greet_n_MessageTextId"
+msgid "Good night! I could keep going, but fine, rest."
+msgstr "おやすみなさい！まだまだいけますけど、はい、休みます。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_energetic_kind_MessageTextId"
+msgid "You give me even more energy, if that's possible."
+msgstr "あなたのおかげで、もっと元気が出ます。これ以上出るならですけど。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_energetic_job_MessageTextId"
+msgid "On it! Fast as I can!"
+msgstr "すぐやります！全速力で！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_neat_greet_m_MessageTextId"
+msgid "Good morning. Let's keep the house spotless today, shall we?"
+msgstr "おはようございます。今日もお家をピカピカに保ちましょうね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_neat_greet_n_MessageTextId"
+msgid "Good night. I'll tidy up one last time."
+msgstr "おやすみなさい。最後にもう一度片付けておきます。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_neat_kind_MessageTextId"
+msgid "You put your things away. I really appreciate that."
+msgstr "物をちゃんと片付けてくれるんですね。本当に助かります。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_neat_job_MessageTextId"
+msgid "Finally, something to clean. Every speck goes."
+msgstr "やっと掃除するものが。ちり一つ残しません。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_childish_greet_m_MessageTextId"
+msgid "Good morning! Can we play a game later? Please?"
+msgstr "おはようございます！あとでゲームしませんか？お願い！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_childish_greet_n_MessageTextId"
+msgid "Good night! Don't let the monsters under the bed bite!"
+msgstr "おやすみなさい！ベッドの下のおばけにかまれないでね！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_childish_kind_MessageTextId"
+msgid "You're my favorite. Don't tell the others."
+msgstr "あなたが一番好きです。みんなには内緒ですよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_childish_job_MessageTextId"
+msgid "I'll race the clock on this one. Ready, set, go!"
+msgstr "これは時間と勝負です。よーい、スタート！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_genius_greet_m_MessageTextId"
+msgid "Good morning. By my count, you slept 7.4 hours."
+msgstr "おはようございます。私の計算では、7.4時間お休みになりました。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_genius_greet_n_MessageTextId"
+msgid "Good night. Sleep improves memory, so it's practically studying."
+msgstr "おやすみなさい。睡眠は記憶力を高めるので、ほぼ勉強ですね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_genius_kind_MessageTextId"
+msgid "You're smarter than you give yourself credit for."
+msgstr "あなたは自分で思っているよりずっと賢いですよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_genius_job_MessageTextId"
+msgid "There's a more efficient way to do this. Watch."
+msgstr "もっと効率のいいやり方があります。見ていてください。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_lazy_greet_m_MessageTextId"
+msgid "Morning. Why are we awake already?"
+msgstr "おはようございます。なんでもう起きてるんでしょうね？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_lazy_greet_n_MessageTextId"
+msgid "Good night. Finally, my favorite part of the day."
+msgstr "おやすみなさい。やっと一日で一番好きな時間です。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_lazy_kind_MessageTextId"
+msgid "You're great. I'd say more, but that sounds like effort."
+msgstr "あなたは最高です。もっと言いたいけど、それは大変そうで。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_lazy_job_MessageTextId"
+msgid "Fine, fine. I'll do it. Slowly."
+msgstr "はいはい、やりますよ。ゆっくりね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_snob_greet_m_MessageTextId"
+msgid "Good morning. I've taken the liberty of hiding the cheap mugs."
+msgstr "おはようございます。安物のマグカップは勝手にしまっておきました。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_snob_greet_n_MessageTextId"
+msgid "Good night. Do try the good sheets, they're wasted otherwise."
+msgstr "おやすみなさい。いいシーツを使ってください、使わないともったいないですよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_snob_kind_MessageTextId"
+msgid "You have taste. That's rarer than you think."
+msgstr "あなたはセンスがありますね。思っているより珍しいことですよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_snob_job_MessageTextId"
+msgid "I'll do it properly, since nobody else will."
+msgstr "ちゃんとやります。他に誰もやらないでしょうから。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_mean_greet_m_MessageTextId"
+msgid "Morning. You look terrible. Coffee might help."
+msgstr "おはようございます。ひどい顔ですね。コーヒーで少しはましになるかも。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_mean_greet_n_MessageTextId"
+msgid "Good night. Try not to snore this time."
+msgstr "おやすみなさい。今夜こそいびきをかかないでくださいね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_mean_kind_MessageTextId"
+msgid "You're not completely hopeless. That's a compliment, by the way."
+msgstr "完全に見込みがないわけじゃないですね。ちなみに褒めてます。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_mean_job_MessageTextId"
+msgid "Somebody has to fix this mess. Clearly not you."
+msgstr "誰かがこの散らかりを片付けないと。あなたじゃないのは確かですね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_workaholic_greet_m_MessageTextId"
+msgid "Good morning. I've already planned the whole day."
+msgstr "おはようございます。もう一日の予定は全部立ててあります。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_workaholic_greet_n_MessageTextId"
+msgid "Good night. I'll just finish one more thing."
+msgstr "おやすみなさい。私はあと一つだけ片付けます。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_workaholic_kind_MessageTextId"
+msgid "You work hard. I notice, even if nobody says it."
+msgstr "あなたは頑張り屋ですね。誰も言わなくても、私は見ています。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_workaholic_job_MessageTextId"
+msgid "Good, more work. I was getting bored."
+msgstr "よし、仕事が増えた。ちょうど退屈していたところです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_faithful_greet_m_MessageTextId"
+msgid "Good morning. I'm here for you, like always."
+msgstr "おはようございます。いつものように、あなたのそばにいます。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_faithful_greet_n_MessageTextId"
+msgid "Good night. You can count on me, today and every day."
+msgstr "おやすみなさい。今日も、これからも、私を頼ってください。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_faithful_kind_MessageTextId"
+msgid "When I care about someone, it's for good. You know that, right?"
+msgstr "私は誰かを大切に思ったら、ずっとです。わかっていますよね？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_faithful_job_MessageTextId"
+msgid "I'll get this done. You can always rely on me."
+msgstr "これは私がやっておきます。いつでも頼ってください。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_flirt_greet_m_MessageTextId"
+msgid "Good morning, gorgeous. Yes, I say that to everyone. I mean it every time."
+msgstr "おはよう、素敵な人。ええ、誰にでもそう言います。毎回本気ですけど。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_flirt_greet_n_MessageTextId"
+msgid "Good night. Dream of me, if you like."
+msgstr "おやすみなさい。よかったら私の夢を見てください。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_flirt_kind_MessageTextId"
+msgid "Has anyone told you how good you look today? Let me be the first."
+msgstr "今日のあなたがどれだけ素敵か、誰かに言われました？私が最初になりますね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_flirt_job_MessageTextId"
+msgid "Watch and learn. I make even chores look good."
+msgstr "見ていてください。家事でさえ格好よくこなしますから。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_hurt_greet_MessageTextId"
+msgid "Morning. Sorry, I'm not really myself today."
+msgstr "おはようございます。すみません、今日はちょっと調子が出なくて。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_hurt_greet_v2_MessageTextId"
+msgid "Good night. I just need some time, that's all."
+msgstr "おやすみなさい。少し時間が必要なだけです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_clumsy_oops_MessageTextId"
+msgid "Oops! Don't worry, I'll clean that up."
+msgstr "おっと！心配しないで、私が片付けます。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_clumsy_oops_v2_MessageTextId"
+msgid "Whoa! I'm fine, I'm fine. Nothing broken."
+msgstr "わっ！大丈夫、大丈夫。何も壊れてません。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_ch_clumsy_oops_v3_MessageTextId"
+msgid "Not again... Give me a second."
+msgstr "またか……ちょっと待ってください。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_cb_charmer_faithful_MessageTextId"
+msgid "Every day I fall for you a little more. I can't help it."
+msgstr "毎日、少しずつあなたに惹かれていきます。どうしようもないんです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_cb_charmer_flirt_MessageTextId"
+msgid "You're special. Truly. Out of everyone I've flirted with today."
+msgstr "あなたは特別です。本当に。今日私が口説いた人の中ではね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_cb_social_extrovert_MessageTextId"
+msgid "I've made three new friends since breakfast. Want to be the fourth?"
+msgstr "朝ごはんのあとで三人も友達ができました。四人目になりませんか？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_cb_social_gloomy_MessageTextId"
+msgid "I'd love some company. I just don't have much to say today."
+msgstr "誰かといたいんです。ただ今日は、あまり話すことがなくて。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_cb_social_introvert_MessageTextId"
+msgid "It's nice to see you. Let's talk later, when it's quieter."
+msgstr "会えて嬉しいです。静かになったら、ゆっくり話しましょう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_cb_strict_neat_MessageTextId"
+msgid "There's a crumb on the counter. I've already dealt with it."
+msgstr "カウンターにパンくずが一つありました。もう処理済みです。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_cb_slacker_neat_MessageTextId"
+msgid "This mess is unbearable. I'll clean it. After a nap."
+msgstr "この散らかりは耐えられません。片付けます。昼寝のあとで。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_cb_caretaker_childish_MessageTextId"
+msgid "I'm building a pillow fort later. You're invited, if you know the password."
+msgstr "あとで枕の秘密基地を作ります。合言葉を知っていたら招待しますよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_cb_schemer_mean_MessageTextId"
+msgid "I remember everything. Keep that in mind."
+msgstr "私は全部覚えています。お忘れなく。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_cb_loner_extrovert_MessageTextId"
+msgid "I keep to myself, but I don't mind talking to you."
+msgstr "一人が好きですが、あなたと話すのは嫌じゃありません。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_cb_gogetter_lazy_MessageTextId"
+msgid "I have big plans for today. Starting tomorrow."
+msgstr "今日は大きな計画があります。明日から始めます。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_cb_dreamer_gloomy_MessageTextId"
+msgid "Some days the sky looks heavier than others. Today is one of them."
+msgstr "空がいつもより重く見える日があります。今日はそんな日です。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_extrovert_greet_MessageTextId"
+msgid "Hi! Come on, tell me everything."
+msgstr "やあ！ねえ、全部聞かせて。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_extrovert_meal_MessageTextId"
+msgid "Thanks! Everyone, come eat together!"
+msgstr "ありがとう！みんな、一緒に食べよう！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_extrovert_kind_MessageTextId"
+msgid "Aw, you're the best. Let's hang out later!"
+msgstr "わあ、最高。あとで一緒に遊ぼう！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_introvert_greet_MessageTextId"
+msgid "Hi. Thanks."
+msgstr "やあ。ありがとう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_introvert_meal_MessageTextId"
+msgid "Thank you. I'll eat in my room, if that's okay."
+msgstr "ありがとう。よかったら部屋で食べるね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_introvert_kind_MessageTextId"
+msgid "Oh. Thanks. That means a lot, actually."
+msgstr "あ。ありがとう。実はすごく嬉しい。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_cheerful_greet_MessageTextId"
+msgid "Good to see you! What a lovely day!"
+msgstr "会えて嬉しい！なんて素敵な日！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_cheerful_meal_MessageTextId"
+msgid "This looks wonderful, thank you!"
+msgstr "すごくおいしそう、ありがとう！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_cheerful_kind_MessageTextId"
+msgid "You just made my day even better!"
+msgstr "おかげで今日がもっといい日になった！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_gloomy_greet_MessageTextId"
+msgid "Hey. Thanks for asking, I guess."
+msgstr "ああ。聞いてくれてありがとう、たぶん。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_gloomy_meal_MessageTextId"
+msgid "Thanks. I'm not very hungry, but I'll try."
+msgstr "ありがとう。あまりお腹はすいてないけど、食べてみる。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_gloomy_kind_MessageTextId"
+msgid "I needed that. Thank you."
+msgstr "その言葉が聞きたかった。ありがとう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_clumsy_greet_MessageTextId"
+msgid "Hi! Oh, sorry, I almost walked into you."
+msgstr "やあ！あ、ごめん、ぶつかりそうになった。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_clumsy_meal_MessageTextId"
+msgid "Thanks! I'll try not to spill it."
+msgstr "ありがとう！こぼさないようにするね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_clumsy_kind_MessageTextId"
+msgid "That's sweet. Even after I broke the vase?"
+msgstr "優しいね。花瓶を割ったあとなのに？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_bookworm_greet_MessageTextId"
+msgid "Hi. Just one more page, then I'm all yours."
+msgstr "やあ。あと一ページだけ、そしたら聞くよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_bookworm_meal_MessageTextId"
+msgid "Thanks. Is it okay if I read while I eat?"
+msgstr "ありがとう。食べながら本を読んでもいい？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_bookworm_kind_MessageTextId"
+msgid "That's lovely. Like something out of a novel."
+msgstr "素敵。小説のワンシーンみたい。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_needy_greet_MessageTextId"
+msgid "Hi! I'm so glad you came to see me."
+msgstr "やあ！会いに来てくれて、すごく嬉しい。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_needy_meal_MessageTextId"
+msgid "Thank you. Will you sit with me while I eat?"
+msgstr "ありがとう。食べてる間、そばにいてくれる？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_needy_kind_MessageTextId"
+msgid "Really? You mean it? Thank you."
+msgstr "本当？本気で言ってる？ありがとう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_fitness_greet_MessageTextId"
+msgid "Morning! I already did my stretches."
+msgstr "おはよう！もうストレッチは済ませたよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_fitness_meal_MessageTextId"
+msgid "Thanks! Is there enough protein in this?"
+msgstr "ありがとう！これ、タンパク質は足りてる？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_fitness_kind_MessageTextId"
+msgid "Thanks. Want to work out together sometime?"
+msgstr "ありがとう。今度一緒にトレーニングしない？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_energetic_greet_MessageTextId"
+msgid "Hi! I'm up, I'm ready, let's go!"
+msgstr "やあ！起きた、準備できた、行こう！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_energetic_meal_MessageTextId"
+msgid "Thanks! I'm starving, I've been running around all day."
+msgstr "ありがとう！お腹ぺこぺこ、一日中走り回ってたから。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_energetic_kind_MessageTextId"
+msgid "Yes! That gives me even more energy!"
+msgstr "やった！もっと元気が出てきた！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_neat_greet_MessageTextId"
+msgid "Hi. Did you see the floor? It's finally clean."
+msgstr "やあ。床見た？やっときれいになったの。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_neat_meal_MessageTextId"
+msgid "Thank you. Could we use coasters, please?"
+msgstr "ありがとう。コースターを使ってくれる？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_neat_kind_MessageTextId"
+msgid "Thanks. You always keep things so tidy."
+msgstr "ありがとう。いつもきちんと片付けてるね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_childish_greet_MessageTextId"
+msgid "Hi hi hi! What are we playing today?"
+msgstr "やあやあやあ！今日は何して遊ぶ？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_childish_meal_MessageTextId"
+msgid "Yay! Can I have dessert first?"
+msgstr "やった！デザートから食べていい？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_childish_kind_MessageTextId"
+msgid "You're the best! Let's build a pillow fort!"
+msgstr "最高！枕の秘密基地を作ろう！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_genius_greet_MessageTextId"
+msgid "Hi. Did you know sunrise was two minutes earlier today?"
+msgstr "やあ。今日の日の出、二分早かったって知ってた？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_genius_meal_MessageTextId"
+msgid "Thanks. Nicely balanced, nutritionally speaking."
+msgstr "ありがとう。栄養的にバランスがいいね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_genius_kind_MessageTextId"
+msgid "That's kind. Statistically, you're very pleasant."
+msgstr "優しいね。統計的に見て、君はとても感じがいい。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_lazy_greet_MessageTextId"
+msgid "Mm, hi. Is it morning already?"
+msgstr "んー、やあ。もう朝？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_lazy_meal_MessageTextId"
+msgid "Thanks. Can you bring it to the couch?"
+msgstr "ありがとう。ソファまで持ってきてくれる？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_lazy_kind_MessageTextId"
+msgid "Thanks. I'd hug you, but I'm comfy."
+msgstr "ありがとう。ハグしたいけど、今すごく楽なんだ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_snob_greet_MessageTextId"
+msgid "Good morning. I hope the coffee is the good one."
+msgstr "おはよう。コーヒーはいいやつだといいけど。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_snob_meal_MessageTextId"
+msgid "Thank you. It's... acceptable. Better than acceptable."
+msgstr "ありがとう。まあ……悪くない。悪くない以上ね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_snob_kind_MessageTextId"
+msgid "How kind. You do have manners."
+msgstr "親切ね。礼儀はあるのね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_mean_greet_MessageTextId"
+msgid "What do you want? Fine, good morning."
+msgstr "何の用？わかったよ、おはよう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_mean_meal_MessageTextId"
+msgid "It's edible. Thanks, I suppose."
+msgstr "食べられなくはない。ありがとう、たぶん。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_mean_kind_MessageTextId"
+msgid "Don't get used to me being nice. Thanks."
+msgstr "私が優しいのに慣れないでよ。ありがとう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_workaholic_greet_MessageTextId"
+msgid "Morning. I've been up working for an hour."
+msgstr "おはよう。もう一時間仕事してた。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_workaholic_meal_MessageTextId"
+msgid "Thanks. I'll eat at my desk."
+msgstr "ありがとう。机で食べるよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_workaholic_kind_MessageTextId"
+msgid "Thanks. Now back to work, both of us."
+msgstr "ありがとう。さあ、二人とも仕事に戻ろう。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_faithful_greet_MessageTextId"
+msgid "Morning. I hope everyone I love is doing well today."
+msgstr "おはよう。大切な人たちが、今日もみんな元気だといいな。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_faithful_meal_MessageTextId"
+msgid "Thank you. Food is always better shared with someone you love."
+msgstr "ありがとう。ご飯は好きな人と分け合うと、もっとおいしいね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_faithful_kind_MessageTextId"
+msgid "Thank you. I don't give my heart easily, you know."
+msgstr "ありがとう。私、簡単には心をあげないんだからね。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_flirt_greet_MessageTextId"
+msgid "Well, good morning, gorgeous."
+msgstr "あら、おはよう、素敵な人。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_flirt_meal_MessageTextId"
+msgid "Thanks. You cook for me, I might fall for you."
+msgstr "ありがとう。こんなに料理してくれたら、好きになっちゃうかも。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_hc_flirt_kind_MessageTextId"
+msgid "Careful, keep that up and I'll get ideas."
+msgstr "気をつけて、そんなこと続けたら、その気になっちゃうよ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kc_btrouble_greet_MessageTextId"
+msgid "Hehe! I hid your shoe!"
+msgstr "へへ！くつ、かくしたよ！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kc_btrouble_meal_MessageTextId"
+msgid "Yay! Can I throw it?"
+msgstr "わーい！なげていい？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kc_btrouble_kind_MessageTextId"
+msgid "Hehehe! Again!"
+msgstr "へへへ！もういっかい！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kc_bsoft_greet_MessageTextId"
+msgid "Hug?"
+msgstr "ぎゅー？"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kc_bsoft_meal_MessageTextId"
+msgid "Thank you. Yummy."
+msgstr "ありがと。おいしい。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kc_bsoft_kind_MessageTextId"
+msgid "Love you!"
+msgstr "だいすき！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kc_bcute_greet_MessageTextId"
+msgid "Hi hi!"
+msgstr "やあやあ！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kc_bcute_meal_MessageTextId"
+msgid "Mmm! Yummy!"
+msgstr "んー！おいしい！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kc_bcute_kind_MessageTextId"
+msgid "Yay! Happy!"
+msgstr "わーい！うれしい！"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kc_bprickly_greet_MessageTextId"
+msgid "Hmph. No."
+msgstr "ふん。やだ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kc_bprickly_meal_MessageTextId"
+msgid "Don't want it. Okay, maybe a little."
+msgstr "いらない。いいよ、ちょっとだけ。"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kc_bprickly_kind_MessageTextId"
+msgid "Hmph. Okay. Thanks."
+msgstr "ふん。いいよ。ありがと。"

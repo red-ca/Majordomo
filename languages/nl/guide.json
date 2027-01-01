@@ -2,8 +2,9 @@
   "what_is_majordomo": {
     "title": "Wat is Majordomo?",
     "p01": "Met Majordomo huur je butlers in die op je kavel wonen en het huishouden runnen: koken, drankjes, schoonmaken, de was, reparaties, tuinieren, babysitten en entertainment.",
-    "p02": "Butlers zijn personeel, geen gezinsleden. Ze hebben behoeften zoals elke Zoi, blijven op de kavel waar ze zijn ingehuurd en worden elke dag betaald.",
-    "p03": "Nieuw hier? Open **Eerste stappen** en volg de checklist."
+    "p02": "Met een AI-dienst zeggen butlers ook nieuwe zinnen van zichzelf en spelen ze een verhaal dat je voor het huishouden schrijft (zie **Verhalen**).",
+    "p03": "Butlers zijn personeel, geen gezinsleden. Ze hebben behoeften zoals elke Zoi, blijven op de kavel waar ze zijn ingehuurd en worden elke dag betaald.",
+    "p04": "Nieuw hier? Open **Eerste stappen** en volg de checklist."
   },
   "first_steps": {
     "title": "Eerste stappen",
@@ -41,8 +42,9 @@
     "p02": "Een butler slaat elke taak over die uit staat. Alle taken staan standaard aan.",
     "p03": "**Interacties**: een butler zonder werk kletst met het huishouden, gasten en andere butlers en vrolijkt verdrietige Zois op. Stel het verder af in **Instellingen > Interacties**.",
     "p04": "Interacties omvat ook bezoekjes 's ochtends en voor het slapen, en drankjes en lekkers zonder te vragen: iets warms bij kou, iets kouds bij hitte, seizoenssnacks en feestdaglekkernijen.",
-    "p05": "## Taken grijs?",
-    "p06": "Gewone taken staan uit zolang de butler een vaste taak heeft."
+    "p05": "Ze komen willekeurig na een pauze. **Instellingen > Eten & drinken > Hoe vaak butlers traktaties brengen** bepaalt hoe vaak, of zet ze uit.",
+    "p06": "## Taken grijs?",
+    "p07": "Gewone taken staan uit zolang de butler een vaste taak heeft."
   },
   "fixed_assignments": {
     "title": "Vaste taken",
@@ -73,28 +75,38 @@
     "title": "Maaltijden en koken",
     "p01": "Stel op de pagina **Schema** de tijden voor **Ontbijt**, **Lunch** en **Diner** in en zet elke maaltijd aan of uit.",
     "p02": "Vink op de pagina **Recepten** de gezinsgerechten aan die butlers mogen koken. Voor elke maaltijd wordt er willekeurig één gekozen.",
-    "p03": "Het koken begint 2 uur voor het ontbijt en 1 uur voor lunch en diner. In die tijd koken butlers niet voor losse hongerige Zois en kun je niets bestellen.",
-    "p04": "Een gezinslid met 60% honger of minder krijgt één portie van iets wat in de smaak valt.",
-    "p05": "Alles wat butlers maken heeft Superb-kwaliteit.",
-    "p06": "## Wordt er niets gekookt?",
-    "p07": "Controleer de taak **Koken** van de butler, of de huishoudtafel ruimte heeft en of de keuken een fornuis, een koelkast en een gootsteen heeft."
+    "p03": "Is er niets aangevinkt, dan koken butlers een gezinsgerecht dat bij de maaltijd past en dat niemand aan tafel vies vindt.",
+    "p04": "Het koken begint 2 uur voor het ontbijt en 1 uur voor lunch en diner. In die tijd koken butlers niet voor losse hongerige Zois en kun je niets bestellen.",
+    "p05": "Een gezinslid met 60% honger of minder krijgt één portie van iets wat in de smaak valt.",
+    "p06": "Butlers kiezen gerechten die bij het tijdstip passen, voor maaltijden en voor hongerige Zois, dus bij het ontbijt komt er ontbijt.",
+    "p07": "Het gezinsgerecht gaat op de huishoudtafel en elke Zoi krijgt een portie op een plek. Is de tafel vol, dan worden de andere huishoudtafels of een tafel met stoelen in dezelfde kamer gebruikt.",
+    "p08": "Alles wat butlers maken heeft Superb-kwaliteit.",
+    "p09": "## Nieuwe recepten",
+    "p10": "Als het spel of je mods recepten hebben die Majordomo nog niet kookt, verschijnt een paar minuten na het laden van een opgeslagen spel de knop **Nieuwe recepten** op de pagina **Recepten**.",
+    "p11": "Zet een recept aan met het bolletje. De keuzes zijn al ingevuld: **Soort**, de **Maaltijden**, **Traktatie**, het **Seizoen** van een traktatie en **Voor** (iedereen, alleen volwassenen of alleen kinderen). Oplichtende knoppen staan aan; tik erop om ze uit te zetten, of tik op een knop met + om uit een lijst te kiezen.",
+    "p12": "Recepten die je aanzet horen bij maaltijden, de **bestelmenu's** en traktaties. Voorlopig zetten de butlers het kant-en-klare gerecht neer in plaats van het te koken.",
+    "p13": "## Wordt er niets gekookt?",
+    "p14": "Controleer de taak **Koken** van de butler, of de huishoudtafel ruimte heeft en of de keuken een fornuis, een koelkast en een gootsteen heeft."
   },
   "drinks": {
     "title": "Drankjes",
-    "p01": "Bij maaltijden horen drankjes: koffie voor koffieliefhebbers, sap voor vegetariërs en water voor de rest. Kies in de menu's op de pagina **Recepten** welke drankjes gemaakt mogen worden.",
-    "p02": "**Drankjes serveren** op de pagina **Schema** is een aparte ronde: mixdrankjes voor jongvolwassenen en ouder, water voor jongere Zois. Die ronde wordt overgeslagen zolang een butler de bar bedient.",
-    "p03": "Met **Roepen om te eten** aan roept de butler Zois naar het gekookte eten en naar de drankjes die aan staan in **Instellingen > Eten & drinken**.",
-    "p04": "Water komt van de dichtstbijzijnde Drankautomaat, dan van koelkasten en dan van gootstenen."
+    "p01": "Bij maaltijden hoort een drankje dat per Zoi en per tijdstip gekozen wordt: koffie, sap of havermelk bij het ontbijt, limonade of frisdrank bij de lunch, wijn of cafeïnevrije koffie bij het avondeten, en af en toe een gebakje of een toetje. Kinderen krijgen sap of een chocoladedrankje, nooit koffie. Alleen wat een Zoi niet lust, valt af. Kies in de menu's op de pagina **Recepten** welke drankjes gemaakt mogen worden.",
+    "p02": "Gebak of een toetje bij een maaltijd zet een butler neer: het verschijnt op een aanrecht bij het fornuis dat het dichtst bij de eettafel staat, en de butler brengt het naar tafel.",
+    "p03": "Drankjes en lekkers zonder te vragen komen willekeurig na een pauze, ook als het perceel er geen apparaat voor heeft. Een Zoi die nog even bezig is, vindt het op het dichtstbijzijnde oppervlak. Met **Meteen van traktaties genieten** aan eten of drinken Zois meteen wat ze krijgen.",
+    "p04": "**Drankjes serveren** op de pagina **Schema** is een aparte ronde: mixdrankjes voor jongvolwassenen en ouder, water voor jongere Zois. Die ronde wordt overgeslagen zolang een butler de bar bedient.",
+    "p05": "Met **Roepen om te eten** aan roept de butler Zois naar het gekookte eten en naar de drankjes die aan staan in **Instellingen > Eten & drinken**.",
+    "p06": "Water komt van de dichtstbijzijnde Drankautomaat, dan van koelkasten en dan van gootstenen."
   },
   "cleaning_laundry_and_repairs": {
     "title": "Schoonmaken, de was en reparaties",
     "p01": "Butlers met **Schoonmaken** aan maken de kavel binnen en buiten schoon: stof, vloeren, afwas, afval en bedorven eten, het dichtstbijzijnde eerst.",
     "p02": "**Wassen** en **Reparaties** zijn aparte taken. Kapotte en versleten objecten worden gerepareerd, de dichtstbijzijnde eerst.",
-    "p03": "Borden en drankjes die 2 uur blijven staan, gaan de koelkast in of worden opgeruimd.",
-    "p04": "## Maken je butlers niet schoon?",
-    "p05": "Dat kan gebeuren als er niet genoeg **Vlakke mops** en **Bezems** zijn. Plaats in de bouwmodus minstens één van elk.",
-    "p06": "## Stapelt het afval zich op?",
-    "p07": "Zet buiten een grote **vuilnisbak** waar butlers de vuilniszakken in kunnen gooien."
+    "p03": "Sommige objecten, zoals sommige toiletten, kunnen kapotgaan maar hebben in het spel geen reparatie. Butlers maken die ook: ze lopen erheen en zorgen dat ze weer werken.",
+    "p04": "Borden en drankjes die 2 uur blijven staan, gaan de koelkast in of worden opgeruimd.",
+    "p05": "## Maken je butlers niet schoon?",
+    "p06": "Dat kan gebeuren als er niet genoeg **Vlakke mops** en **Bezems** zijn. Plaats in de bouwmodus minstens één van elk.",
+    "p07": "## Stapelt het afval zich op?",
+    "p08": "Zet buiten een grote **vuilnisbak** waar butlers de vuilniszakken in kunnen gooien."
   },
   "gardening": {
     "title": "Tuinieren",
@@ -128,8 +140,40 @@
     "p05": "## Gevoelens en drama",
     "p06": "Butlers onthouden wat ze voor elke Zoi voelen (zie **Beheren > Relaties**). Gevoelens veranderen hun gesprekken en kunnen in een paar dagen uitgroeien tot kleine verhalen.",
     "p07": "Met **Romantiek** aan kunnen butlers flirten, verliefd worden en jaloers zijn. **Gemene butlers** staat ruzie en beledigingen toe, en bij **Helemaal** kan een scène eindigen met een klap. Met **Ontslag bij slechte behandeling** aan kan een butler vertrekken na een zware scène, en een bericht vertelt je waarom. Scènes gebeuren alleen als iedereen erin in dezelfde kamer is.",
-    "p08": "De knop **Dagboek** op de hoofdpagina toont deze momenten per dag. Butlers roddelen er ook over als ze onder elkaar zijn, en het nieuws kan nieuwe gevoelens oproepen.",
-    "p09": "De trek en eigenschappen van elke butler in het spel bepalen gedrag en manier van praten. Het tabblad **Over mij** op de pagina toont de persoonlijkheid, en **Persoonlijkheid** in de instellingen zet het uit."
+    "p08": "Met **Butlers mogen trouwen** aan kan een diep verliefde butler met die Zoi trouwen en als familie bij dat huishouden gaan horen. Die is dan geen butler meer, en als die voor jou werkte, wordt er een nieuwe aangenomen.",
+    "p09": "De knop **Dagboek** op de hoofdpagina toont deze momenten per dag. Butlers roddelen er ook over als ze onder elkaar zijn, en het nieuws kan nieuwe gevoelens oproepen.",
+    "p10": "Het tabblad **Verhalen** volgt het verhaal van het huishouden als er een loopt (zie **Verhalen**).",
+    "p11": "De trek en eigenschappen van elke butler in het spel bepalen gedrag en manier van praten. Het tabblad **Over mij** op de pagina toont de persoonlijkheid, en **Persoonlijkheid** in de instellingen zet het uit.",
+    "p12": "Sommige butlers rennen: snelle als ze vol energie zitten of net hun koffie op hebben, en alle butlers bij brand of als iemand gewond raakt. Luie butlers rennen nooit."
+  },
+  "storytelling": {
+    "title": "Verhalen",
+    "p01": "Met **Verhalen** regisseert de AI een verhaal voor je huishouden dat zich over een paar dagen in je spel afspeelt, met de butlers, het huishouden en, als je wilt, gasten.",
+    "p02": "Daarvoor heb je een AI-dienst nodig en **AI-scènes** aan in **Instellingen > AI**. Het tabblad **Verhalen** verschijnt zodra de AI-dienst aan staat.",
+    "p03": "## Je verhaalidee",
+    "p04": "Zie het als een korte opdracht voor de AI: noem de Zois, zeg wat een van hen wil of wat er misgaat, en welk gevoel je zoekt. Bijvoorbeeld: “Kyle wil met Weston trouwen, maar de familie is het er niet mee eens.” of “Iemand eet steeds de taart uit de koelkast op, en de butlers willen weten wie.”",
+    "p05": "Fantasie-ideeën werken ook, zoals geesten of kabouters in huis. Het spel kan de magie niet laten zien, dus de Zois geloven erin, zoeken ernaar of halen er grappen mee uit.",
+    "p06": "## Toon en schakelaars",
+    "p07": "Verdeel 100% over Hartelijk, Dramatisch, Romantisch, Grappig en Volwassen; ze beginnen allemaal op 0%. Volwassen vraagt **Hoe ver romantiek gaat** op **Helemaal**, en de instellingen bij **Romantiek en drama** bepalen welke momenten de AI mag plannen.",
+    "p08": "**Gasten meenemen** voegt gasten aan de cast toe. **Zois uit het huishouden handelen** laat ook leden van het huishouden handelen, niet alleen de butlers. **Gespeelde Zoi handelt** laat de Zoi die je speelt momenten beginnen na 5 seconden niets doen, en **Gespeelde Zoi onderbreken** onderbreekt wat die Zoi doet als die aan de beurt is.",
+    "p09": "Met **Volwassen** boven 0% verschijnen nog vier schakelaars, standaard allemaal uit: **Vloeken**, **Doden in het huishouden**, **Doden onder butlers** en **Rampen in het verhaal**.",
+    "p10": "## Starten en stoppen",
+    "p11": "Klik op **Schrijf de opzet**, lees de proloog en kies dan **Accepteren** of **Opnieuw maken** voor een andere (tot 6 per speldag). Het verhaal speelt stap voor stap als de Zois vrij zijn, hoofdstuk voor hoofdstuk, en gaat deel na deel door tot je het stopt.",
+    "p12": "Met **Toevoegen aan het verhaal** vertel je de AI wat je hierna graag ziet gebeuren, en dat wordt een doel voor de personages. **Pauzeren**, **Hervatten** en **Verhaal stoppen** staan op hetzelfde tabblad. Een verhaal stoppen maakt **Dagboek > Verhalen** leeg, en daarna kun je een nieuw verhaal schrijven.",
+    "p13": "## Het verhaal sturen",
+    "p14": "**Verhaalregels**: regels die de AI in elk deel van het verhaal en elke zin volgt, los van het idee, zoals “Niemand praat over camera's of contracten.” Schrijf ze bij het idee of pas ze aan terwijl het verhaal loopt.",
+    "p15": "**Toevoegen aan het verhaal** heeft twee knoppen: **Nu laten gebeuren** brengt iets bij de volgende stap in het verhaal, en **Daarheen sturen** zet een doel waar het verhaal de komende momenten naartoe gaat. Doelen blijven onder het vak staan tot je ze **Weghaalt**.",
+    "p16": "**Personages**: een korte notitie per Zoi in het verhaal, wie ze zijn en wat ze willen. Je notitie blijft zoals je hem schreef, en de AI zet er tijdens het verhaal een regel **Nu** onder met hoe het er voor ze voor staat.",
+    "p17": "Een idee over een show, een wedstrijd of een eiland wordt gespeeld als het eigen leven van de personages: niemand praat over camera's, crew of contracten, tenzij je verhaalregels erom vragen.",
+    "p18": "## Het verhaal volgen",
+    "p19": "De ballon van de **Verteller** vertelt wat er zo gaat gebeuren, en zinnen uit een verhaal hebben het label **Verhaal**. **Dagboek > Verhalen** toont de proloog, het verhaal tot nu toe en elke dag verteld als een kort verhaal, met een eigen vak **Toevoegen aan het verhaal**. Voor de ballonnen moet **Meldingen tonen** aan staan in **Alle opslagen > Meldingen**.",
+    "p20": "## Wat een verhaal wel en niet kan",
+    "p21": "Een moment in het verhaal kan een gesprek of een handeling tussen Zois zijn, of alles wat het spel bij een object aanbiedt, ook bij objecten uit andere mods. Het kan ook iemand eten, een drankje of een voorwerp brengen, een Zoi iets laten pakken of gooien, een object kapotmaken of brand stichten, een ongeluk veroorzaken zoals een schok of blikseminslag buiten in de regen, het weer veranderen, of vrienden of vijanden van een Zoi laten langskomen, met cadeaus voor een feest, Kerstmis of een verjaardag.",
+    "p22": "Met **Nu laten gebeuren** kun je een paar Zois, of iedereen, bij één Zoi laten komen, zoals \"iedereen verzamelt zich rond Kyle\". Ze lopen samen; een drukke butler maakt eerst zijn taak af. Een butler of Zoi die je noemt en die niet in het verhaal zat, doet mee en kan in latere scènes terugkomen.",
+    "p23": "Met een doden-schakelaar aan kan een ongeluk met de dood eindigen, en met **Rampen in het verhaal** aan kan **Nu laten gebeuren** een hittegolf, zware regen of een stofstorm voor de hele stad starten. Verhalen kunnen geen outfits wisselen, niet verhuizen en geen butlers aannemen.",
+    "p24": "Een verhaal bevat nooit bloederig geweld, moord, haat, zelfbeschadiging of iets romantisch met een kind of tiener.",
+    "p25": "## Welke AI werkt het best?",
+    "p26": "Verhalen hebben een online dienst nodig of een lokaal model van 12B of meer; kleinere lokale modellen schrijven nog steeds de dagelijkse zinnen. Met een gratis abonnement kan een druk model het verhaal even laten wachten, en Majordomo probeert het na een tijdje opnieuw."
   },
   "looks_and_outfits": {
     "title": "Uiterlijk en outfits",
@@ -140,12 +184,15 @@
   "settings": {
     "title": "Instellingen",
     "p01": "**Instellingen** (de knop naast Gids) bevat opties voor alle butlers.",
-    "p02": "**Aanname**: begroeting door butlers.",
-    "p03": "**Objectgebruik**: waar butlers tv mogen kijken of de radio aanzetten (standaard alleen in kamers met een butlertafel of butlerbed).",
-    "p04": "**Eten & drinken**: naar welke drankjes butlers Zois roepen.",
-    "p05": "**Interacties**: hoe vaak butlers socializen, en of ze praten met gasten en andere butlers, op stemmingen letten en slechte relaties herstellen.",
-    "p06": "**Romantiek en drama** (standaard allemaal uit): romantiek en hoe ver die gaat, vreemdgaan, breuken, gemene butlers, wrok, ontslag nemen bij slechte behandeling, en butlerzwangerschap en drama.",
-    "p07": "**Sneltoets**: de toets die de app opent en sluit."
+    "p02": "Er zijn de tabbladen **Deze opslag**, **Alle opslagen**, **AI** en, zolang de AI-dienst aan staat, **Verhalen**. De groepen hieronder staan onder **Deze opslag**.",
+    "p03": "**Aanname**: begroeting door butlers.",
+    "p04": "**Objectgebruik**: waar butlers tv mogen kijken of de radio aanzetten (standaard alleen in kamers met een butlertafel of butlerbed).",
+    "p05": "**Eten & drinken**: naar welke drankjes butlers Zois roepen, **Meteen van traktaties genieten** en hoe vaak butlers lekkers brengen (Uit, Zelden, Soms, Vaak).",
+    "p06": "**Interacties**: hoe vaak butlers socializen, en of ze praten met gasten en andere butlers, op stemmingen letten en slechte relaties herstellen.",
+    "p07": "**Romantiek en drama** (standaard allemaal uit): romantiek en hoe ver die gaat, vreemdgaan, breuken, gemene butlers, wrok, ontslag nemen bij slechte behandeling, en butlerzwangerschap en drama.",
+    "p08": "**Alle opslagen**: de sneltoets, hoe lang gevoelens duren, en **Meldingen**: de tekstballonnen, hun kleuren (ook die van de Verteller) en hoe lang ze blijven staan (5 tot 20 seconden).",
+    "p09": "Onder **Meldingen tonen** zetten **Dagelijkse gesprekken** en **Verhaalzinnen** de gewone tekstballonnen of de zinnen van het verhaal uit. De Verteller is altijd te zien zolang er een verhaal loopt.",
+    "p10": "**AI**: koppel een AI-dienst (Gemini, OpenAI, Claude, OpenRouter of een lokaal model via Ollama of LM Studio), controleer hem met **Verbinding testen** en zet **AI-scènes** aan, waarbij de AI nieuwe zinnen schrijft voor de scènes van de butlers. Bij Gemini en OpenRouter laat **Gratis (aanbevolen)** Majordomo voor elke taak het beste gratis model kiezen."
   },
   "inventory_skills_and_relationships": {
     "title": "Inventaris, vaardigheden en relaties",
@@ -164,8 +211,10 @@
     "p06": "Het spel kan een butler vasthouden voor een evenement (zoals een eindfeest op school). Na afloop komt de butler terug. Een butler die niet is betaald, neemt ontslag.",
     "p07": "## Loopt het spel heel snel?",
     "p08": "Butlers houden het tempo bij tot snelheid x6. Daarboven reageren ze soms iets te laat.",
-    "p09": "## Iets anders?",
-    "p10": "Meld het zoals beschreven op de pagina **Nieuw**."
+    "p09": "## Start een verhaal niet of staat het stil?",
+    "p10": "Controleer of de AI-dienst en **AI-scènes** aan staan en of **Verbinding testen** lukt. Een stap wacht tot de Zois thuis en vrij zijn, en een lokaal model onder 12B kan geen verhalen schrijven.",
+    "p11": "## Iets anders?",
+    "p12": "Meld het zoals beschreven op de pagina **Nieuw**."
   },
   "checklist_hire": {
     "title": "Huur een butler in",

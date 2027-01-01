@@ -2,8 +2,9 @@
   "what_is_majordomo": {
     "title": "What is Majordomo?",
     "p01": "Majordomo lets you hire butlers who live on your lot and run the household: cooking, drinks, cleaning, laundry, repairs, gardening, babysitting and entertainment.",
-    "p02": "Butlers are staff, not family members. They have needs like any Zoi, stay on the lot where they were hired and are paid every day.",
-    "p03": "New here? Open **First steps** and follow the checklist."
+    "p02": "With an AI service, butlers can also say fresh lines of their own and act out a story you write for the household (see **Storytelling**).",
+    "p03": "Butlers are staff, not family members. They have needs like any Zoi, stay on the lot where they were hired and are paid every day.",
+    "p04": "New here? Open **First steps** and follow the checklist."
   },
   "first_steps": {
     "title": "First steps",
@@ -41,8 +42,9 @@
     "p02": "A butler skips every duty that's off. All duties are on by default.",
     "p03": "**Interactions**: an idle butler chats with the household, guests and other butlers, and cheers up sad Zois. Fine-tune it in **Settings > Interactions**.",
     "p04": "Interactions also covers morning and bedtime visits, and drinks and treats brought unasked: something warm in the cold, something cold in the heat, seasonal snacks and holiday treats.",
-    "p05": "## Duties greyed out?",
-    "p06": "Regular duties are off while the butler has a fixed assignment."
+    "p05": "These come at random after a cooldown. **Settings > Food & Drinks > How often butlers bring treats** sets how often, or turns them off.",
+    "p06": "## Duties greyed out?",
+    "p07": "Regular duties are off while the butler has a fixed assignment."
   },
   "fixed_assignments": {
     "title": "Fixed assignments",
@@ -73,28 +75,38 @@
     "title": "Meals and cooking",
     "p01": "Set the **Breakfast**, **Lunch** and **Dinner** times, and switch each meal on or off, on the **Schedule** page.",
     "p02": "Tick the family dishes butlers may cook on the **Recipes** page. One of them is picked at random for each meal.",
-    "p03": "Cooking starts 2 hours before breakfast and 1 hour before lunch and dinner. During that time butlers don't cook for single hungry Zois, and orders can't be placed.",
-    "p04": "A household member at 60% hunger or less gets a single portion of something they like.",
-    "p05": "Everything butlers make is Superb quality.",
-    "p06": "## Nothing gets cooked?",
-    "p07": "Check the butler's **Cooking** duty, that the household table has room, and that the kitchen has a stove, a fridge and a sink."
+    "p03": "With nothing ticked, butlers cook a family dish that fits the meal and that nobody at the table dislikes.",
+    "p04": "Cooking starts 2 hours before breakfast and 1 hour before lunch and dinner. During that time butlers don't cook for single hungry Zois, and orders can't be placed.",
+    "p05": "A household member at 60% hunger or less gets a single portion of something they like.",
+    "p06": "Butlers pick dishes that fit the time of day, for meals and for hungry Zois alike, so breakfast brings breakfast food.",
+    "p07": "The family dish goes on the household table and every Zoi gets a serving at a seat. When the table is full, the other household tables, or a table with chairs in the same room, are used.",
+    "p08": "Everything butlers make is Superb quality.",
+    "p09": "## New recipes",
+    "p10": "When the game or your mods have recipes Majordomo doesn't cook yet, a **New recipes** pill shows on the **Recipes** page a few minutes after a save loads.",
+    "p11": "Turn a recipe on with its dot. Its choices are filled in for you: **Kind**, the **Meals** it's for, **Treat**, the **Season** of a treat, and **For** (everyone, adults only or kids only). Lit chips are on; tap one to turn it off, or tap a chip with + to pick from a list.",
+    "p12": "Recipes you turn on join meals, the **Orders** menus and treats. For now butlers place the finished dish instead of cooking it.",
+    "p13": "## Nothing gets cooked?",
+    "p14": "Check the butler's **Cooking** duty, that the household table has room, and that the kitchen has a stove, a fridge and a sink."
   },
   "drinks": {
     "title": "Drinks",
-    "p01": "Meals come with drinks: coffee for coffee lovers, juice for vegetarians and water for everyone else. Choose which drinks may be made in the menus on the **Recipes** page.",
-    "p02": "**Serve Drinks** on the **Schedule** page is a separate round: mixed drinks for Young Adults and older, water for younger Zois. It's skipped while a butler tends the bar.",
-    "p03": "With **Call to meal** on, the butler calls Zois to the food they cooked, and to the drinks switched on in **Settings > Food & Drinks**.",
-    "p04": "Water comes from the nearest Beverage Dispenser, then fridges, then sinks."
+    "p01": "Meals come with a drink picked for each Zoi and the time of day: coffee, juice or oat milk at breakfast, lemonade or soda at lunch, wine or decaf at dinner, and now and then a pastry or a dessert. Kids get juice or a chocolate drink, never coffee. Only what a Zoi dislikes is left out. Choose which drinks may be made in the menus on the **Recipes** page.",
+    "p02": "A meal's pastry or dessert is set out by a butler: it appears on a counter by the stove nearest the dining table, and the butler carries it to the table.",
+    "p03": "Drinks and treats brought unasked come at random after a cooldown, and one the lot has no machine for is brought anyway. A Zoi who will be busy for a while finds it on the closest surface. With **Enjoy treats right away** on, Zois eat or drink what they're handed at once.",
+    "p04": "**Serve Drinks** on the **Schedule** page is a separate round: mixed drinks for Young Adults and older, water for younger Zois. It's skipped while a butler tends the bar.",
+    "p05": "With **Call to meal** on, the butler calls Zois to the food they cooked, and to the drinks switched on in **Settings > Food & Drinks**.",
+    "p06": "Water comes from the nearest Beverage Dispenser, then fridges, then sinks."
   },
   "cleaning_laundry_and_repairs": {
     "title": "Cleaning, laundry and repairs",
     "p01": "Butlers with **Cleaning** on clean the lot inside and out: dust, floors, dishes, trash and spoiled food, nearest first.",
     "p02": "**Laundry** and **Repairs** are separate duties. Broken and worn objects are fixed nearest first.",
-    "p03": "Plates and drinks left out for 2 hours are put in the fridge or cleaned up.",
-    "p04": "## Your butlers are not cleaning?",
-    "p05": "They may not clean if not enough **Flat Mops** and **Brooms** are available. Place at least one of each in Build mode.",
-    "p06": "## Trash piling up?",
-    "p07": "Keep a large **Trash Can** outside, where butlers can drop the trash bags."
+    "p03": "Some objects, like some toilets, can break but have no repair action in the game. Butlers fix those too: they walk over and set them back to working.",
+    "p04": "Plates and drinks left out for 2 hours are put in the fridge or cleaned up.",
+    "p05": "## Your butlers are not cleaning?",
+    "p06": "They may not clean if not enough **Flat Mops** and **Brooms** are available. Place at least one of each in Build mode.",
+    "p07": "## Trash piling up?",
+    "p08": "Keep a large **Trash Can** outside, where butlers can drop the trash bags."
   },
   "gardening": {
     "title": "Gardening",
@@ -128,8 +140,40 @@
     "p05": "## Feelings and drama",
     "p06": "Butlers remember how they feel about each Zoi (see **Manage > Relationships**). Feelings shape their chats and can grow into small stories over a few days.",
     "p07": "With **Romance** on, butlers can flirt, fall in love and get jealous. **Mean butlers** lets them argue and insult, and at **All the way** a scene can end in a slap. With **Quit when treated badly** on, a butler may walk out after a hard scene, and a message tells you why. Scenes only happen when everyone in them is in the same room.",
-    "p08": "The **Journal** button on the main page lists these moments day by day. Butlers also gossip about them when they're alone together, and the news can stir up new feelings.",
-    "p09": "Each butler's own game trait and characteristics shape how they act and talk. The **About Me** tab on their page shows who they are, and **Personality** in Settings turns it off."
+    "p08": "With **Butlers may marry** on, a butler deeply in love may marry that Zoi and join that household as family. They stop being a butler, and if they worked for you, a new butler is hired in their place.",
+    "p09": "The **Journal** button on the main page lists these moments day by day. Butlers also gossip about them when they're alone together, and the news can stir up new feelings.",
+    "p10": "Its **Stories** tab follows the household's story, when one is playing (see **Storytelling**).",
+    "p11": "Each butler's own game trait and characteristics shape how they act and talk. The **About Me** tab on their page shows who they are, and **Personality** in Settings turns it off.",
+    "p12": "Some butlers run: fast-paced ones when they're full of energy or just had their coffee, and every butler during a fire or when someone gets hurt. Lazy butlers never run."
+  },
+  "storytelling": {
+    "title": "Storytelling",
+    "p01": "**Storytelling** lets the AI direct a story for your household that plays out in your game over several days, with the butlers, the household and, if you like, guests.",
+    "p02": "It needs an AI service and **AI scenes** on in **Settings > AI**. The **Storytelling** tab shows up once the AI service is on.",
+    "p03": "## Your story idea",
+    "p04": "Think of it as a short brief for the AI: name the Zois, say what one of them wants or what goes wrong, and the feeling you're after. For example: “Kyle wants to marry Weston, but the family doesn't agree.” or “Someone keeps eating the cake in the fridge, and the butlers want to find out who.”",
+    "p05": "Fantasy ideas work too, like ghosts or gnomes in the house. The game can't show the magic, so the Zois believe in it, search for it or play pranks with it.",
+    "p06": "## Tone and switches",
+    "p07": "Share 100% between Wholesome, Dramatic, Romantic, Funny and Mature; they all start at 0%. Mature needs **How far romance goes** at **All the way**, and the **Romance and drama** settings decide which moments the AI may plan.",
+    "p08": "**Include guests** adds guests to the cast. **Household Zois act** lets household members act, not only the butlers. **Played Zoi acts** lets the Zoi you play start moments once they've stood idle for 5 seconds, and **Interrupt the played Zoi** stops what they're doing when it's their turn.",
+    "p09": "With **Mature** above 0%, four more switches appear, all off by default: **Swearing**, **Household deaths**, **Butler deaths** and **Story disasters**.",
+    "p10": "## Starting and stopping",
+    "p11": "Click **Write the outline**, read the prologue, then **Accept** it or **Regenerate** for another one (up to 6 a game day). The story plays beat by beat when its Zois are free, a chapter at a time, and goes on part after part until you stop it.",
+    "p12": "**Add to the story** tells the AI something you'd like to happen next, and it becomes a goal for the characters. **Pause**, **Resume** and **Stop story** are on the same tab. Stopping a story clears **Journal > Stories**, and you can then write a new one.",
+    "p13": "## Steering the story",
+    "p14": "**Story rules**: rules the AI follows in every part of the story and every line, kept apart from the idea, like “Nobody talks about cameras or contracts.” Write them with the idea or change them while the story plays.",
+    "p15": "**Add to the story** has two buttons: **Happen now** puts something into the story at its next step, and **Steer toward** sets a goal the story heads for over the next moments. Goals stay, listed under the box, until you **Remove** them.",
+    "p16": "**Characters**: a short note for each Zoi in the story, who they are and what they want. Your note stays as you wrote it, and the AI adds a **Now** line under it with where they stand as the story goes.",
+    "p17": "A story idea about a show, a contest or an island is played as the characters' own life: nobody mentions cameras, crews or contracts unless your story rules ask for them.",
+    "p18": "## Following the story",
+    "p19": "The **Storyteller** bubble tells what's about to happen, and lines said in a story carry a **Story** pill. **Journal > Stories** shows the prologue, the story so far and each day told as a short story, with its own **Add to the story** box. The bubbles need **Show notifications** in **All saves > Notifications**.",
+    "p20": "## What a story can and can't do",
+    "p21": "A story moment can be a talk or an action between Zois, or anything the game offers on an object, objects from other mods included. It can also bring food, a drink or an item to someone, have a Zoi grab or throw something, break an object or start a fire, cause an accident like a shock or a lightning strike outdoors in the rain, change the weather, or bring a Zoi's friends or foes over, with gifts for a party, Christmas or a birthday.",
+    "p22": "In **Happen now** you can bring several Zois, or everyone, over to one Zoi, like \"everyone gathers around Kyle\". They walk over together; a busy butler finishes their job first. A butler or Zoi you name who wasn't in the story joins it and can show up in later scenes.",
+    "p23": "With a deaths switch on, an accident can end in a death, and with **Story disasters** on, **Happen now** can start a heat wave, heavy rain or a dust storm for the whole city. Stories can't change outfits, move house or hire butlers.",
+    "p24": "A story never includes gore, murder, hate, self-harm, or anything romantic with a child or teen.",
+    "p25": "## Which AI works best?",
+    "p26": "Stories need an online service or a local model of 12B or more; smaller local models still write everyday lines. On a free plan a busy model can make the story wait a little, and Majordomo tries again after a while."
   },
   "looks_and_outfits": {
     "title": "Looks and outfits",
@@ -140,12 +184,15 @@
   "settings": {
     "title": "Settings",
     "p01": "**Settings** (the button beside Guide) holds options for all butlers.",
-    "p02": "**Hiring**: butler greetings.",
-    "p03": "**Object Usage**: where butlers may watch TV or play the radio (by default only in rooms with a butler table or butler bed).",
-    "p04": "**Food & Drinks**: which drinks butlers call Zois to.",
-    "p05": "**Interactions**: how often butlers socialize, and whether they talk with guests and other butlers, care about moods and mend bad relationships.",
-    "p06": "**Romance and drama** (all off by default): romance and how far it goes, cheating, breakups, mean butlers, grudges, quitting when treated badly, and butler pregnancy and drama.",
-    "p07": "**Hotkey**: the key that opens and closes the app."
+    "p02": "It has the tabs **This save**, **All saves**, **AI** and, while the AI service is on, **Storytelling**. The groups below are on **This save**.",
+    "p03": "**Hiring**: butler greetings.",
+    "p04": "**Object Usage**: where butlers may watch TV or play the radio (by default only in rooms with a butler table or butler bed).",
+    "p05": "**Food & Drinks**: which drinks butlers call Zois to, **Enjoy treats right away**, and how often butlers bring treats (Off, Rarely, Sometimes, Often).",
+    "p06": "**Interactions**: how often butlers socialize, and whether they talk with guests and other butlers, care about moods and mend bad relationships.",
+    "p07": "**Romance and drama** (all off by default): romance and how far it goes, cheating, breakups, mean butlers, grudges, quitting when treated badly, and butler pregnancy and drama.",
+    "p08": "**All saves**: the hotkey, how long feelings last, and **Notifications**: the chat bubbles, their colors (the Storyteller's too) and how long they stay (5 to 20 seconds).",
+    "p09": "Under **Show notifications**, **General conversation** and **Story lines** turn the everyday bubbles or the story's lines off. The Storyteller always shows while a story plays.",
+    "p10": "**AI**: connect an AI service (Gemini, OpenAI, Claude, OpenRouter, or a local model through Ollama or LM Studio), check it with **Test connection**, and turn on **AI scenes**, where the AI writes fresh lines for the butlers' scenes. For Gemini and OpenRouter, **Free (recommended)** lets Majordomo pick the best free model for each job."
   },
   "inventory_skills_and_relationships": {
     "title": "Inventory, skills and relationships",
@@ -164,8 +211,10 @@
     "p06": "The game can hold a butler for an event (like a school Prom). They come back when it ends. A butler who wasn't paid quits.",
     "p07": "## The game runs very fast?",
     "p08": "Butlers keep pace up to speed x6. Above that, they may react a little late.",
-    "p09": "## Something else?",
-    "p10": "Report it as described on the **What's New** page."
+    "p09": "## A story doesn't start or stops moving?",
+    "p10": "Check that the AI service and **AI scenes** are on and that **Test connection** works. A beat waits until its Zois are home and free, and a local model under 12B can't write stories.",
+    "p11": "## Something else?",
+    "p12": "Report it as described on the **What's New** page."
   },
   "checklist_hire": {
     "title": "Hire a butler",

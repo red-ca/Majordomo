@@ -48,7 +48,9 @@
     "am_": "Butler page > About Me tab (personality, characteristics, recent moments)",
     "j_": "Journal page (the household story; {a} and {b} are Zoi names)",
     "dn_": "Orders page > Personal Performance: dances",
-    "ai_": "Settings > AI service: test connection messages"
+    "ai_": "Settings > AI service: test connection messages",
+    "st_": "Settings page > Storytelling, the Storyteller bubble, and Journal > Stories",
+    "rec_": "Recipes page (including the New recipes tab)"
   },
   "keys": {
     "fo_st_wait": "Label that ends with a colon. Keep the colon (or the colon of your language).",

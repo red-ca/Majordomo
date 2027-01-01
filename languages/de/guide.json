@@ -2,8 +2,9 @@
   "what_is_majordomo": {
     "title": "Was ist Majordomo?",
     "p01": "Mit Majordomo stellst du Butler ein, die auf deinem Grundstück wohnen und den Haushalt führen: Kochen, Getränke, Putzen, Wäsche, Reparaturen, Gartenarbeit, Babysitting und Unterhaltung.",
-    "p02": "Butler sind Personal, keine Familienmitglieder. Sie haben Bedürfnisse wie jeder Zoi, bleiben auf dem Grundstück, auf dem sie eingestellt wurden, und bekommen jeden Tag Gehalt.",
-    "p03": "Neu hier? Öffne **Erste Schritte** und folge der Checkliste."
+    "p02": "Mit einem KI-Dienst sagen Butler auch eigene, neue Sätze und spielen eine Geschichte, die du für den Haushalt schreibst (siehe **Geschichten**).",
+    "p03": "Butler sind Personal, keine Familienmitglieder. Sie haben Bedürfnisse wie jeder Zoi, bleiben auf dem Grundstück, auf dem sie eingestellt wurden, und bekommen jeden Tag Gehalt.",
+    "p04": "Neu hier? Öffne **Erste Schritte** und folge der Checkliste."
   },
   "first_steps": {
     "title": "Erste Schritte",
@@ -41,8 +42,9 @@
     "p02": "Ein Butler überspringt jede ausgeschaltete Aufgabe. Standardmäßig sind alle Aufgaben an.",
     "p03": "**Interaktionen**: Ein Butler ohne Beschäftigung plaudert mit dem Haushalt, mit Gästen und anderen Butlern und muntert traurige Zois auf. Feineinstellungen findest du unter **Einstellungen > Interaktionen**.",
     "p04": "Interaktionen umfasst auch Besuche am Morgen und vor dem Schlafen sowie ungefragte Getränke und Leckereien: etwas Warmes bei Kälte, etwas Kaltes bei Hitze, Snacks der Saison und Feiertagsleckereien.",
-    "p05": "## Aufgaben ausgegraut?",
-    "p06": "Die normalen Aufgaben sind aus, solange der Butler eine feste Zuweisung hat."
+    "p05": "Sie kommen zufällig nach einer Pause. Unter **Einstellungen > Essen & Getränke > Wie oft Butler Leckereien bringen** stellst du ein, wie oft, oder schaltest sie aus.",
+    "p06": "## Aufgaben ausgegraut?",
+    "p07": "Die normalen Aufgaben sind aus, solange der Butler eine feste Zuweisung hat."
   },
   "fixed_assignments": {
     "title": "Feste Zuweisungen",
@@ -73,28 +75,38 @@
     "title": "Mahlzeiten und Kochen",
     "p01": "Stelle auf der Seite **Zeitplan** die Zeiten für **Frühstück**, **Mittagessen** und **Abendessen** ein und schalte jede Mahlzeit ein oder aus.",
     "p02": "Hake auf der Seite **Rezepte** die Familiengerichte an, die Butler kochen dürfen. Für jede Mahlzeit wird eines davon zufällig gewählt.",
-    "p03": "Gekocht wird ab 2 Stunden vor dem Frühstück und ab 1 Stunde vor Mittag- und Abendessen. In dieser Zeit kochen Butler nicht für einzelne hungrige Zois, und es können keine Aufträge erteilt werden.",
-    "p04": "Ein Haushaltsmitglied mit 60% Hunger oder weniger bekommt eine Einzelportion von etwas, das es mag.",
-    "p05": "Alles, was Butler zubereiten, hat Superb-Qualität.",
-    "p06": "## Es wird nichts gekocht?",
-    "p07": "Prüfe die Aufgabe **Kochen** des Butlers, ob am Haushaltstisch Platz ist und ob die Küche Herd, Kühlschrank und Spüle hat."
+    "p03": "Ist nichts angehakt, kochen die Butler ein Familiengericht, das zur Mahlzeit passt und das keiner am Tisch ablehnt.",
+    "p04": "Gekocht wird ab 2 Stunden vor dem Frühstück und ab 1 Stunde vor Mittag- und Abendessen. In dieser Zeit kochen Butler nicht für einzelne hungrige Zois, und es können keine Aufträge erteilt werden.",
+    "p05": "Ein Haushaltsmitglied mit 60% Hunger oder weniger bekommt eine Einzelportion von etwas, das es mag.",
+    "p06": "Butler wählen Gerichte, die zur Tageszeit passen, für Mahlzeiten wie für hungrige Zois, also gibt es zum Frühstück auch Frühstück.",
+    "p07": "Das Familiengericht kommt auf den Haushaltstisch, und jeder Zoi bekommt eine Portion an einem Platz. Ist der Tisch voll, werden die anderen Haushaltstische oder ein Tisch mit Stühlen im selben Raum genutzt.",
+    "p08": "Alles, was Butler zubereiten, hat Superb-Qualität.",
+    "p09": "## Neue Rezepte",
+    "p10": "Wenn das Spiel oder deine Mods Rezepte haben, die Majordomo noch nicht kocht, erscheint ein paar Minuten nach dem Laden eines Spielstands auf der Seite **Rezepte** der Chip **Neue Rezepte**.",
+    "p11": "Schalte ein Rezept mit seinem Punkt ein. Die Auswahl ist schon ausgefüllt: **Art**, die **Mahlzeiten**, **Leckerei**, die **Jahreszeit** einer Leckerei und **Für** (alle, nur Erwachsene oder nur Kinder). Leuchtende Chips sind an; tippe darauf, um sie auszuschalten, oder tippe auf einen Chip mit +, um aus einer Liste zu wählen.",
+    "p12": "Eingeschaltete Rezepte gehören zu Mahlzeiten, den **Bestellmenüs** und Leckereien. Vorerst stellen die Butler das fertige Gericht hin, statt es zu kochen.",
+    "p13": "## Es wird nichts gekocht?",
+    "p14": "Prüfe die Aufgabe **Kochen** des Butlers, ob am Haushaltstisch Platz ist und ob die Küche Herd, Kühlschrank und Spüle hat."
   },
   "drinks": {
     "title": "Getränke",
-    "p01": "Zu den Mahlzeiten gibt es Getränke: Kaffee für Kaffeefans, Saft für vegetarisch lebende Zois und Wasser für alle anderen. In den Karten auf der Seite **Rezepte** wählst du, welche Getränke zubereitet werden dürfen.",
-    "p02": "**Getränke servieren** auf der Seite **Zeitplan** ist eine eigene Runde: Mixgetränke für junge Erwachsene und Ältere, Wasser für jüngere Zois. Sie entfällt, solange ein Butler die Bar betreibt.",
-    "p03": "Ist **Zum Essen rufen** an, ruft der Butler die Zois zum selbst gekochten Essen und zu den Getränken, die unter **Einstellungen > Essen & Getränke** eingeschaltet sind.",
-    "p04": "Wasser kommt vom nächsten Getränkespender, dann aus Kühlschränken, dann aus Spülen."
+    "p01": "Zu den Mahlzeiten gibt es ein Getränk, das für jeden Zoi und die Tageszeit gewählt wird: Kaffee, Saft oder Hafermilch zum Frühstück, Limonade oder Softdrink zum Mittagessen, Wein oder entkoffeinierten Kaffee zum Abendessen und ab und zu ein Gebäck oder ein Dessert. Kinder bekommen Saft oder ein Schokoladengetränk, nie Kaffee. Weggelassen wird nur, was ein Zoi nicht mag. In den Karten auf der Seite **Rezepte** wählst du, welche Getränke zubereitet werden dürfen.",
+    "p02": "Gebäck oder Dessert zu einer Mahlzeit stellt ein Butler hin: Es erscheint auf einer Arbeitsfläche neben dem Herd, der dem Esstisch am nächsten ist, und der Butler trägt es zum Tisch.",
+    "p03": "Ungefragte Getränke und Leckereien kommen zufällig nach einer Pause und werden auch gebracht, wenn das Grundstück kein Gerät dafür hat. Ein Zoi, der noch eine Weile beschäftigt ist, findet sie auf der nächsten Fläche. Mit **Leckereien sofort genießen** an essen oder trinken Zois sofort, was sie bekommen.",
+    "p04": "**Getränke servieren** auf der Seite **Zeitplan** ist eine eigene Runde: Mixgetränke für junge Erwachsene und Ältere, Wasser für jüngere Zois. Sie entfällt, solange ein Butler die Bar betreibt.",
+    "p05": "Ist **Zum Essen rufen** an, ruft der Butler die Zois zum selbst gekochten Essen und zu den Getränken, die unter **Einstellungen > Essen & Getränke** eingeschaltet sind.",
+    "p06": "Wasser kommt vom nächsten Getränkespender, dann aus Kühlschränken, dann aus Spülen."
   },
   "cleaning_laundry_and_repairs": {
     "title": "Putzen, Wäsche und Reparaturen",
     "p01": "Butler mit eingeschaltetem **Putzen** reinigen das Grundstück drinnen und draußen: Staub, Böden, Geschirr, Müll und verdorbenes Essen, das Nächste zuerst.",
     "p02": "**Wäsche** und **Reparaturen** sind eigene Aufgaben. Kaputte und abgenutzte Objekte werden repariert, das nächste zuerst.",
-    "p03": "Teller und Getränke, die 2 Stunden herumstehen, kommen in den Kühlschrank oder werden weggeräumt.",
-    "p04": "## Deine Butler putzen nicht?",
-    "p05": "Vielleicht gibt es nicht genug **Flachmopps** und **Besen**. Platziere im Baumodus jeweils mindestens einen.",
-    "p06": "## Der Müll stapelt sich?",
-    "p07": "Stelle draußen eine große **Mülltonne** auf, in die Butler die Müllsäcke werfen können."
+    "p03": "Manche Objekte, wie manche Toiletten, können kaputtgehen, haben im Spiel aber keine Reparatur. Butler reparieren sie trotzdem: Sie gehen hin und machen sie wieder funktionsfähig.",
+    "p04": "Teller und Getränke, die 2 Stunden herumstehen, kommen in den Kühlschrank oder werden weggeräumt.",
+    "p05": "## Deine Butler putzen nicht?",
+    "p06": "Vielleicht gibt es nicht genug **Flachmopps** und **Besen**. Platziere im Baumodus jeweils mindestens einen.",
+    "p07": "## Der Müll stapelt sich?",
+    "p08": "Stelle draußen eine große **Mülltonne** auf, in die Butler die Müllsäcke werfen können."
   },
   "gardening": {
     "title": "Gartenarbeit",
@@ -128,8 +140,40 @@
     "p05": "## Gefühle und Drama",
     "p06": "Butler merken sich, was sie für jeden Zoi empfinden (siehe **Verwalten > Beziehungen**). Gefühle prägen ihre Gespräche und können über ein paar Tage zu kleinen Geschichten werden.",
     "p07": "Mit **Romantik** an können Butler flirten, sich verlieben und eifersüchtig werden. **Gemeine Butler** erlaubt Streit und Beleidigungen, und bei **Ganz** kann eine Szene mit einer Ohrfeige enden. Mit **Kündigen bei schlechter Behandlung** an kann ein Butler nach einer harten Szene gehen, und eine Nachricht sagt dir, warum. Szenen finden nur statt, wenn alle Beteiligten im selben Raum sind.",
-    "p08": "Die Schaltfläche **Tagebuch** auf der Hauptseite zeigt diese Momente Tag für Tag. Butler tratschen auch darüber, wenn sie unter sich sind, und die Neuigkeiten können neue Gefühle wecken.",
-    "p09": "Merkmal und Eigenschaften jedes Butlers aus dem Spiel prägen Verhalten und Sprache. Der Tab **Über mich** auf der Seite zeigt die Persönlichkeit, und **Persönlichkeit** in den Einstellungen schaltet das aus."
+    "p08": "Mit **Butler dürfen heiraten** an kann ein tief verliebter Butler diesen Zoi heiraten und als Familie in diesen Haushalt ziehen. Dann ist er kein Butler mehr, und wenn er für dich gearbeitet hat, wird ein neuer eingestellt.",
+    "p09": "Die Schaltfläche **Tagebuch** auf der Hauptseite zeigt diese Momente Tag für Tag. Butler tratschen auch darüber, wenn sie unter sich sind, und die Neuigkeiten können neue Gefühle wecken.",
+    "p10": "Sein Reiter **Geschichten** begleitet die Geschichte des Haushalts, wenn eine läuft (siehe **Geschichten**).",
+    "p11": "Merkmal und Eigenschaften jedes Butlers aus dem Spiel prägen Verhalten und Sprache. Der Tab **Über mich** auf der Seite zeigt die Persönlichkeit, und **Persönlichkeit** in den Einstellungen schaltet das aus.",
+    "p12": "Manche Butler rennen: flotte, wenn sie voller Energie sind oder gerade ihren Kaffee hatten, und alle bei einem Feuer oder wenn sich jemand verletzt. Faule Butler rennen nie."
+  },
+  "storytelling": {
+    "title": "Geschichten",
+    "p01": "Mit **Geschichten** inszeniert die KI eine Geschichte für deinen Haushalt, die sich über mehrere Tage in deinem Spiel entfaltet, mit den Butlern, dem Haushalt und auf Wunsch den Gästen.",
+    "p02": "Dafür brauchst du einen KI-Dienst und **KI-Szenen** an unter **Einstellungen > KI**. Der Reiter **Geschichten** erscheint, sobald der KI-Dienst an ist.",
+    "p03": "## Deine Story-Idee",
+    "p04": "Sieh sie als kurzen Auftrag an die KI: Nenne die Zois, sag, was einer von ihnen will oder was schiefgeht, und welche Stimmung du dir wünschst. Zum Beispiel: „Kyle will Weston heiraten, aber die Familie ist dagegen.“ oder „Jemand isst immer wieder den Kuchen im Kühlschrank, und die Butler wollen herausfinden, wer.“",
+    "p05": "Fantasy-Ideen gehen auch, etwa Geister oder Gnome im Haus. Das Spiel kann die Magie nicht zeigen, also glauben die Zois daran, suchen danach oder spielen einander Streiche damit.",
+    "p06": "## Ton und Schalter",
+    "p07": "Verteile 100 % auf Herzlich, Dramatisch, Romantisch, Lustig und Erwachsen; alle beginnen bei 0 %. Erwachsen braucht **Wie weit Romantik geht** auf **Ganz**, und die Einstellungen unter **Romantik und Drama** bestimmen, welche Momente die KI planen darf.",
+    "p08": "**Gäste einbeziehen** nimmt Gäste in die Besetzung auf. **Haushalts-Zois handeln** lässt auch Haushaltsmitglieder handeln, nicht nur die Butler. **Gespielter Zoi handelt** lässt den Zoi, den du spielst, Momente beginnen, wenn der Zoi 5 Sekunden untätig war, und **Gespielten Zoi unterbrechen** unterbricht dessen aktuelle Handlung, wenn der Zoi an der Reihe ist.",
+    "p09": "Mit **Erwachsen** über 0% erscheinen vier weitere Schalter, alle standardmäßig aus: **Fluchen**, **Tode im Haushalt**, **Tode von Butlern** und **Katastrophen in Geschichten**.",
+    "p10": "## Starten und beenden",
+    "p11": "Klicke auf **Handlung schreiben**, lies den Prolog und wähle dann **Annehmen** oder **Neu erstellen** für einen neuen (bis zu 6 pro Spieltag). Die Geschichte läuft Schritt für Schritt, wenn ihre Zois frei sind, Kapitel für Kapitel, und geht Teil für Teil weiter, bis du sie beendest.",
+    "p12": "Mit **Zur Geschichte hinzufügen** sagst du der KI, was als Nächstes passieren soll, und es wird zu einem Ziel der Figuren. **Pausieren**, **Fortsetzen** und **Geschichte beenden** sind im selben Reiter. Wenn du eine Geschichte beendest, wird **Tagebuch > Geschichten** geleert, und du kannst eine neue schreiben.",
+    "p13": "## Die Geschichte lenken",
+    "p14": "**Regeln der Geschichte**: Regeln, die die KI in jedem Teil der Geschichte und jeder Zeile befolgt, getrennt von der Idee, etwa „Niemand spricht über Kameras oder Verträge.“ Schreib sie mit der Idee oder ändere sie, während die Geschichte läuft.",
+    "p15": "**Zur Geschichte hinzufügen** hat zwei Knöpfe: **Jetzt passieren** bringt etwas beim nächsten Schritt in die Geschichte, und **Dorthin lenken** setzt ein Ziel, auf das die Geschichte in den nächsten Momenten zusteuert. Ziele bleiben unter dem Feld aufgelistet, bis du sie **Entfernst**.",
+    "p16": "**Figuren**: eine kurze Notiz zu jedem Zoi der Geschichte, wer er ist und was er will. Deine Notiz bleibt, wie du sie geschrieben hast, und die KI ergänzt darunter im Lauf der Geschichte eine Zeile **Jetzt**, wie es um ihn steht.",
+    "p17": "Eine Idee über eine Show, einen Wettbewerb oder eine Insel wird als das eigene Leben der Figuren gespielt: Niemand spricht über Kameras, Crew oder Verträge, außer deine Regeln verlangen es.",
+    "p18": "## Der Geschichte folgen",
+    "p19": "Die Blase des **Erzählers** sagt, was gleich passiert, und Sätze aus einer Geschichte tragen das Etikett **Geschichte**. **Tagebuch > Geschichten** zeigt den Prolog, die Geschichte bisher und jeden Tag als kurze Erzählung, mit einem eigenen Feld **Zur Geschichte hinzufügen**. Für die Blasen muss **Benachrichtigungen zeigen** unter **Alle Spielstände > Benachrichtigungen** an sein.",
+    "p20": "## Was eine Geschichte kann und was nicht",
+    "p21": "Ein Moment der Geschichte kann ein Gespräch oder eine Handlung zwischen Zois sein, oder alles, was das Spiel an einem Objekt anbietet, auch an Objekten aus anderen Mods. Er kann auch jemandem Essen, ein Getränk oder einen Gegenstand bringen, einen Zoi etwas nehmen oder werfen lassen, ein Objekt kaputt machen oder ein Feuer legen, einen Unfall wie einen Stromschlag oder einen Blitz draußen im Regen auslösen, das Wetter ändern oder Freunde oder Feinde eines Zois vorbeibringen, mit Geschenken zu einer Party, zu Weihnachten oder zum Geburtstag.",
+    "p22": "Mit **Jetzt passieren** kannst du mehrere Zois oder alle zu einem Zoi holen, etwa „alle versammeln sich um Kyle“. Sie gehen gemeinsam hin; ein beschäftigter Butler macht erst seine Aufgabe fertig. Ein Butler oder Zoi, den du nennst und der nicht in der Geschichte war, kommt dazu und kann in späteren Szenen auftauchen.",
+    "p23": "Mit einem Tode-Schalter an kann ein Unfall tödlich enden, und mit **Katastrophen in Geschichten** an kann **Jetzt passieren** eine Hitzewelle, Starkregen oder einen Staubsturm für die ganze Stadt auslösen. Geschichten können keine Outfits wechseln, nicht umziehen und keine Butler einstellen.",
+    "p24": "Eine Geschichte enthält nie blutige Gewalt, Mord, Hass, Selbstverletzung oder Romantik mit einem Kind oder Teenager.",
+    "p25": "## Welche KI passt am besten?",
+    "p26": "Geschichten brauchen einen Online-Dienst oder ein lokales Modell ab 12B; kleinere lokale Modelle schreiben weiter die Alltagssätze. In einem kostenlosen Tarif kann ein ausgelastetes Modell die Geschichte kurz warten lassen, und Majordomo versucht es nach einer Weile erneut."
   },
   "looks_and_outfits": {
     "title": "Aussehen und Outfits",
@@ -140,12 +184,15 @@
   "settings": {
     "title": "Einstellungen",
     "p01": "**Einstellungen** (die Schaltfläche neben Anleitung) enthält Optionen für alle Butler.",
-    "p02": "**Einstellung**: Begrüßung durch Butler.",
-    "p03": "**Objektnutzung**: wo Butler fernsehen oder Radio hören dürfen (standardmäßig nur in Räumen mit Butler-Tisch oder Butler-Bett).",
-    "p04": "**Essen & Getränke**: zu welchen Getränken Butler die Zois rufen.",
-    "p05": "**Interaktionen**: wie oft Butler plaudern und ob sie mit Gästen und anderen Butlern reden, auf Stimmungen achten und schlechte Beziehungen kitten.",
-    "p06": "**Romantik und Drama** (standardmäßig alles aus): Romantik und wie weit sie geht, Fremdgehen, Trennungen, gemeine Butler, Groll, Kündigung bei schlechter Behandlung sowie Butler-Schwangerschaft und Drama.",
-    "p07": "**Tastenkürzel**: die Taste, die die App öffnet und schließt."
+    "p02": "Es gibt die Reiter **Dieser Spielstand**, **Alle Spielstände**, **KI** und, solange der KI-Dienst an ist, **Geschichten**. Die Gruppen unten stehen unter **Dieser Spielstand**.",
+    "p03": "**Einstellung**: Begrüßung durch Butler.",
+    "p04": "**Objektnutzung**: wo Butler fernsehen oder Radio hören dürfen (standardmäßig nur in Räumen mit Butler-Tisch oder Butler-Bett).",
+    "p05": "**Essen & Getränke**: zu welchen Getränken Butler die Zois rufen, **Leckereien sofort genießen** und wie oft Butler Leckereien bringen (Aus, Selten, Manchmal, Oft).",
+    "p06": "**Interaktionen**: wie oft Butler plaudern und ob sie mit Gästen und anderen Butlern reden, auf Stimmungen achten und schlechte Beziehungen kitten.",
+    "p07": "**Romantik und Drama** (standardmäßig alles aus): Romantik und wie weit sie geht, Fremdgehen, Trennungen, gemeine Butler, Groll, Kündigung bei schlechter Behandlung sowie Butler-Schwangerschaft und Drama.",
+    "p08": "**Alle Spielstände**: das Tastenkürzel, wie lange Gefühle anhalten, und **Benachrichtigungen**: die Sprechblasen, ihre Farben (auch die des Erzählers) und wie lange sie bleiben (5 bis 20 Sekunden).",
+    "p09": "Unter **Benachrichtigungen zeigen** schalten **Alltagsgespräche** und **Sätze der Geschichte** die alltäglichen Sprechblasen oder die Sätze der Geschichte aus. Der Erzähler erscheint immer, solange eine Geschichte läuft.",
+    "p10": "**KI**: Verbinde einen KI-Dienst (Gemini, OpenAI, Claude, OpenRouter oder ein lokales Modell über Ollama oder LM Studio), prüfe ihn mit **Verbindung testen** und schalte **KI-Szenen** ein, wo die KI neue Sätze für die Szenen der Butler schreibt. Bei Gemini und OpenRouter wählt Majordomo mit **Kostenlos (empfohlen)** für jede Aufgabe das beste kostenlose Modell."
   },
   "inventory_skills_and_relationships": {
     "title": "Inventar, Fähigkeiten und Beziehungen",
@@ -164,8 +211,10 @@
     "p06": "Das Spiel kann einen Butler für ein Ereignis festhalten (etwa einen Abschlussball). Danach kommt der Butler zurück. Ohne Gehalt kündigt ein Butler.",
     "p07": "## Das Spiel läuft sehr schnell?",
     "p08": "Butler halten bis Geschwindigkeit x6 Schritt. Darüber reagieren sie eventuell etwas verspätet.",
-    "p09": "## Etwas anderes?",
-    "p10": "Melde es wie auf der Seite **Neuigkeiten** beschrieben."
+    "p09": "## Eine Geschichte startet nicht oder steht still?",
+    "p10": "Prüfe, ob der KI-Dienst und **KI-Szenen** an sind und ob **Verbindung testen** klappt. Ein Schritt wartet, bis seine Zois zu Hause und frei sind, und ein lokales Modell unter 12B kann keine Geschichten schreiben.",
+    "p11": "## Etwas anderes?",
+    "p12": "Melde es wie auf der Seite **Neuigkeiten** beschrieben."
   },
   "checklist_hire": {
     "title": "Einen Butler einstellen",

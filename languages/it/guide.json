@@ -2,8 +2,9 @@
   "what_is_majordomo": {
     "title": "Cos'è Majordomo?",
     "p01": "Majordomo ti permette di assumere maggiordomi che vivono nel tuo lotto e gestiscono la casa: cucina, bevande, pulizie, bucato, riparazioni, giardinaggio, babysitting e intrattenimento.",
-    "p02": "I maggiordomi fanno parte del personale, non della famiglia. Hanno bisogni come ogni Zoi, restano nel lotto in cui è avvenuta l'assunzione e ricevono una paga ogni giorno.",
-    "p03": "Prima volta qui? Apri **Primi passi** e segui la lista."
+    "p02": "Con un servizio di IA, i maggiordomi possono anche dire battute nuove tutte loro e recitare una storia che scrivi per la famiglia (vedi **Storie**).",
+    "p03": "I maggiordomi fanno parte del personale, non della famiglia. Hanno bisogni come ogni Zoi, restano nel lotto in cui è avvenuta l'assunzione e ricevono una paga ogni giorno.",
+    "p04": "Prima volta qui? Apri **Primi passi** e segui la lista."
   },
   "first_steps": {
     "title": "Primi passi",
@@ -41,8 +42,9 @@
     "p02": "Un maggiordomo salta ogni compito disattivato. Tutti i compiti sono attivi di base.",
     "p03": "**Interazioni**: un maggiordomo senza nulla da fare chiacchiera con la famiglia, gli ospiti e gli altri maggiordomi, e tira su di morale gli Zoi tristi. Regola i dettagli in **Impostazioni > Interazioni**.",
     "p04": "Interazioni comprende anche le visite del mattino e della buonanotte, e bevande e coccole senza richiesta: qualcosa di caldo col freddo, di fresco col caldo, merende di stagione e coccole per le feste.",
-    "p05": "## Compiti in grigio?",
-    "p06": "I compiti normali sono disattivati mentre il maggiordomo ha un incarico fisso."
+    "p05": "Arrivano a caso dopo una pausa. **Impostazioni > Cibo e bevande > Quanto spesso i maggiordomi portano leccornie** ne imposta la frequenza o li disattiva.",
+    "p06": "## Compiti in grigio?",
+    "p07": "I compiti normali sono disattivati mentre il maggiordomo ha un incarico fisso."
   },
   "fixed_assignments": {
     "title": "Incarichi fissi",
@@ -73,28 +75,38 @@
     "title": "Pasti e cucina",
     "p01": "Nella pagina **Orari** imposta gli orari di **Colazione**, **Pranzo** e **Cena** e attiva o disattiva ogni pasto.",
     "p02": "Nella pagina **Ricette** spunta i piatti per la famiglia che i maggiordomi possono cucinare. Per ogni pasto ne viene scelto uno a caso.",
-    "p03": "La cucina inizia 2 ore prima della colazione e 1 ora prima di pranzo e cena. In quel periodo i maggiordomi non cucinano per i singoli Zoi con fame e non si possono fare ordini.",
-    "p04": "Un membro della famiglia con la fame al 60% o meno riceve una porzione singola di qualcosa di gradito.",
-    "p05": "Tutto ciò che preparano i maggiordomi è di qualità Superb.",
-    "p06": "## Non viene cucinato nulla?",
-    "p07": "Controlla il compito **Cucina** del maggiordomo, che il tavolo della famiglia abbia spazio e che la cucina abbia fornello, frigorifero e lavandino."
+    "p03": "Se non spunti nulla, i maggiordomi cucinano un piatto per la famiglia adatto al pasto e che non dispiace a nessuno a tavola.",
+    "p04": "La cucina inizia 2 ore prima della colazione e 1 ora prima di pranzo e cena. In quel periodo i maggiordomi non cucinano per i singoli Zoi con fame e non si possono fare ordini.",
+    "p05": "Un membro della famiglia con la fame al 60% o meno riceve una porzione singola di qualcosa di gradito.",
+    "p06": "I maggiordomi scelgono piatti adatti all'ora del giorno, sia per i pasti sia per gli Zoi affamati, quindi a colazione arriva cibo da colazione.",
+    "p07": "Il piatto per la famiglia va sul tavolo di casa e ogni Zoi riceve una porzione a un posto. Se il tavolo è pieno, si usano gli altri tavoli di casa o un tavolo con sedie nella stessa stanza.",
+    "p08": "Tutto ciò che preparano i maggiordomi è di qualità Superb.",
+    "p09": "## Nuove ricette",
+    "p10": "Quando il gioco o le tue mod hanno ricette che Majordomo non cucina ancora, qualche minuto dopo il caricamento di un salvataggio compare il pulsante **Nuove ricette** nella pagina **Ricette**.",
+    "p11": "Attiva una ricetta con il suo punto. Le scelte sono già compilate: **Tipo**, i **Pasti**, **Sfizio**, la **Stagione** di uno sfizio e **Per** (tutti, solo adulti o solo bambini). I pulsanti accesi sono attivi; toccane uno per spegnerlo, oppure tocca un pulsante con + per scegliere da un elenco.",
+    "p12": "Le ricette attivate si aggiungono a pasti, menu degli **Ordini** e sfizi. Per ora i maggiordomi servono il piatto già pronto invece di cucinarlo.",
+    "p13": "## Non viene cucinato nulla?",
+    "p14": "Controlla il compito **Cucina** del maggiordomo, che il tavolo della famiglia abbia spazio e che la cucina abbia fornello, frigorifero e lavandino."
   },
   "drinks": {
     "title": "Bevande",
-    "p01": "I pasti includono le bevande: caffè per chi ama il caffè, succo per chi segue una dieta vegetariana e acqua per il resto. Scegli quali bevande si possono preparare nei menu della pagina **Ricette**.",
-    "p02": "**Servi le bevande** nella pagina **Orari** è un giro a parte: drink misti dai Giovani adulti in su, acqua per gli Zoi più giovani. Viene saltato mentre un maggiordomo gestisce il bar.",
-    "p03": "Con **Chiamare a tavola** attivo, il maggiordomo chiama gli Zoi al cibo preparato e alle bevande attivate in **Impostazioni > Cibo e bevande**.",
-    "p04": "L'acqua viene dal Distributore di bevande più vicino, poi dai frigoriferi, poi dai lavandini."
+    "p01": "I pasti includono una bevanda scelta per ogni Zoi e per l'ora del giorno: caffè, succo o latte d'avena a colazione, limonata o bibita a pranzo, vino o decaffeinato a cena e, ogni tanto, un dolce da forno o un dessert. I bambini ricevono succo o una bevanda al cioccolato, mai caffè. Si lascia fuori solo ciò che a uno Zoi non piace. Scegli quali bevande si possono preparare nei menu della pagina **Ricette**.",
+    "p02": "Il dolce da forno o il dessert di un pasto lo serve un maggiordomo: compare su un piano di lavoro accanto ai fornelli più vicini al tavolo da pranzo e il maggiordomo lo porta in tavola.",
+    "p03": "Bevande e dolcetti portati senza chiedere arrivano a caso dopo una pausa, anche quando il lotto non ha la macchina. Uno Zoi che resterà occupato per un po' li trova sulla superficie più vicina. Con **Gustare subito le leccornie** attivo, gli Zoi mangiano o bevono subito ciò che ricevono.",
+    "p04": "**Servi le bevande** nella pagina **Orari** è un giro a parte: drink misti dai Giovani adulti in su, acqua per gli Zoi più giovani. Viene saltato mentre un maggiordomo gestisce il bar.",
+    "p05": "Con **Chiamare a tavola** attivo, il maggiordomo chiama gli Zoi al cibo preparato e alle bevande attivate in **Impostazioni > Cibo e bevande**.",
+    "p06": "L'acqua viene dal Distributore di bevande più vicino, poi dai frigoriferi, poi dai lavandini."
   },
   "cleaning_laundry_and_repairs": {
     "title": "Pulizie, bucato e riparazioni",
     "p01": "I maggiordomi con **Pulizie** attivo puliscono il lotto dentro e fuori: polvere, pavimenti, piatti, spazzatura e cibo avariato, partendo dal più vicino.",
     "p02": "**Bucato** e **Riparazioni** sono compiti separati. Gli oggetti rotti e usurati vengono riparati partendo dal più vicino.",
-    "p03": "Piatti e bevande lasciati fuori per 2 ore vengono messi in frigo o sparecchiati.",
-    "p04": "## I tuoi maggiordomi non puliscono?",
-    "p05": "Forse non ci sono abbastanza **Mocio piatti** e **Scope**. Posizionane almeno uno per tipo in modalità Costruzione.",
-    "p06": "## La spazzatura si accumula?",
-    "p07": "Tieni all'esterno un **Bidone della spazzatura** grande, dove i maggiordomi possono lasciare i sacchi."
+    "p03": "Alcuni oggetti, come certi WC, possono rompersi ma nel gioco non hanno un'azione per ripararli. I maggiordomi riparano anche quelli: si avvicinano e li rimettono in funzione.",
+    "p04": "Piatti e bevande lasciati fuori per 2 ore vengono messi in frigo o sparecchiati.",
+    "p05": "## I tuoi maggiordomi non puliscono?",
+    "p06": "Forse non ci sono abbastanza **Mocio piatti** e **Scope**. Posizionane almeno uno per tipo in modalità Costruzione.",
+    "p07": "## La spazzatura si accumula?",
+    "p08": "Tieni all'esterno un **Bidone della spazzatura** grande, dove i maggiordomi possono lasciare i sacchi."
   },
   "gardening": {
     "title": "Giardinaggio",
@@ -128,8 +140,40 @@
     "p05": "## Sentimenti e drammi",
     "p06": "I maggiordomi ricordano cosa provano per ogni Zoi (vedi **Gestisci > Relazioni**). I sentimenti cambiano le loro chiacchiere e possono diventare piccole storie di qualche giorno.",
     "p07": "Con **Romanticismo** attivo, i maggiordomi possono flirtare, perdere la testa per qualcuno e provare gelosia. **Maggiordomi cattivi** permette litigi e insulti, e con **Fino in fondo** una scena può finire con uno schiaffo. Con **Licenziarsi se maltrattati** attivo, un maggiordomo può andarsene dopo una scena dura, e un messaggio ti dice il motivo. Le scene avvengono solo quando tutte le persone coinvolte sono nella stessa stanza.",
-    "p08": "Il pulsante **Diario** nella pagina principale elenca questi momenti giorno per giorno. I maggiordomi ne spettegolano anche quando sono da soli, e le notizie possono far nascere nuovi sentimenti.",
-    "p09": "Il tratto e le caratteristiche di ogni maggiordomo nel gioco ne definiscono modi e parole. La scheda **Su di me** della pagina mostra la personalità, e **Personalità** nelle impostazioni la disattiva."
+    "p08": "Con **I maggiordomi possono sposarsi** attivo, un maggiordomo profondamente innamorato può sposare quello Zoi ed entrare in quella famiglia come familiare. Smette di essere un maggiordomo e, se lavorava per te, ne viene assunto uno nuovo.",
+    "p09": "Il pulsante **Diario** nella pagina principale elenca questi momenti giorno per giorno. I maggiordomi ne spettegolano anche quando sono da soli, e le notizie possono far nascere nuovi sentimenti.",
+    "p10": "La sua scheda **Storie** segue la storia della famiglia quando ce n'è una in corso (vedi **Storie**).",
+    "p11": "Il tratto e le caratteristiche di ogni maggiordomo nel gioco ne definiscono modi e parole. La scheda **Su di me** della pagina mostra la personalità, e **Personalità** nelle impostazioni la disattiva.",
+    "p12": "Alcuni maggiordomi corrono: quelli dal passo svelto quando sono pieni di energia o hanno appena bevuto il caffè, e tutti durante un incendio o quando qualcuno si fa male. I maggiordomi pigri non corrono mai."
+  },
+  "storytelling": {
+    "title": "Storie",
+    "p01": "Con **Storie**, l'IA dirige una storia per la tua famiglia che si svolge nella partita nell'arco di più giorni, con i maggiordomi, la famiglia e, se vuoi, gli ospiti.",
+    "p02": "Servono un servizio di IA e **Scene con IA** attivo in **Impostazioni > IA**. La scheda **Storie** compare quando il servizio di IA è attivo.",
+    "p03": "## La tua idea di storia",
+    "p04": "Pensala come una breve richiesta per l'IA: indica i nomi degli Zoi, cosa vuole uno di loro o cosa va storto, e l'atmosfera che cerchi. Per esempio: “Kyle vuole sposare Weston, ma la famiglia non è d'accordo.” oppure “Qualcuno continua a mangiare la torta in frigo e i maggiordomi vogliono scoprire chi è.”",
+    "p05": "Funzionano anche le idee fantasy, come fantasmi o gnomi in casa. Il gioco non può mostrare la magia, quindi gli Zoi ci credono, la cercano o ci fanno scherzi a vicenda.",
+    "p06": "## Tono e interruttori",
+    "p07": "Dividi il 100% tra Tenero, Drammatico, Romantico, Divertente e Adulto; partono tutti da 0%. Adulto richiede **Fin dove arriva il romanticismo** su **Fino in fondo**, e le impostazioni di **Romanticismo e drammi** decidono quali momenti l'IA può pianificare.",
+    "p08": "**Includi gli ospiti** aggiunge gli ospiti al cast. **Gli Zoi della famiglia agiscono** fa agire anche i membri della famiglia, non solo i maggiordomi. **Lo Zoi giocato agisce** permette allo Zoi che controlli di avviare momenti dopo 5 secondi senza fare nulla, e **Interrompi lo Zoi giocato** interrompe ciò che quello Zoi sta facendo quando arriva il suo turno.",
+    "p09": "Con **Adulto** sopra lo 0% compaiono altri quattro interruttori, tutti spenti di base: **Parolacce**, **Morti in famiglia**, **Morti dei maggiordomi** e **Disastri della storia**.",
+    "p10": "## Avviare e fermare",
+    "p11": "Clicca **Scrivi la trama**, leggi il prologo, poi scegli **Accetta** o **Creane un'altra** per averne un altro (fino a 6 per giorno di gioco). La storia avanza passo dopo passo quando i suoi Zoi sono liberi, un capitolo alla volta, e continua parte dopo parte finché non la fermi.",
+    "p12": "**Aggiungi alla storia** dice all'IA qualcosa che vorresti succedesse dopo, e diventa un obiettivo per i personaggi. **Pausa**, **Riprendi** e **Ferma la storia** sono nella stessa scheda. Fermare una storia svuota **Diario > Storie**, poi puoi scriverne una nuova.",
+    "p13": "## Guidare la storia",
+    "p14": "**Regole della storia**: regole che l'IA segue in ogni parte della storia e in ogni battuta, separate dall'idea, come “Nessuno parla di telecamere o contratti.” Scrivile con l'idea o cambiale mentre la storia va avanti.",
+    "p15": "**Aggiungi alla storia** ha due pulsanti: **Succede ora** inserisce qualcosa nella storia al passo successivo, e **Porta verso** fissa un obiettivo verso cui la storia va nei prossimi momenti. Gli obiettivi restano elencati sotto la casella finché non li **Rimuovi**.",
+    "p16": "**Personaggi**: una breve nota per ogni Zoi della storia, chi è e cosa vuole. La tua nota resta come l'hai scritta e l'IA aggiunge sotto una riga **Ora** con come stanno le cose man mano che la storia va avanti.",
+    "p17": "Un'idea su uno show, una gara o un'isola viene recitata come la vita vera dei personaggi: nessuno parla di telecamere, troupe o contratti, a meno che le tue regole non lo chiedano.",
+    "p18": "## Seguire la storia",
+    "p19": "Il fumetto del **Narratore** racconta cosa sta per succedere, e le battute dette in una storia portano l'etichetta **Storia**. **Diario > Storie** mostra il prologo, la storia finora e ogni giorno raccontato come un breve racconto, con una sua casella **Aggiungi alla storia**. I fumetti richiedono **Mostra le notifiche** attivo in **Tutti i salvataggi > Notifiche**.",
+    "p20": "## Cosa può e non può fare una storia",
+    "p21": "Un momento della storia può essere una chiacchierata o un'azione tra Zoi, o qualsiasi cosa il gioco offra su un oggetto, anche oggetti di altre mod. Può anche portare cibo, una bevanda o un oggetto a qualcuno, far prendere o lanciare qualcosa a uno Zoi, rompere un oggetto o appiccare un incendio, causare un incidente come una scossa o un fulmine all'aperto sotto la pioggia, cambiare il tempo o far venire gli amici o i nemici di uno Zoi, con regali per una festa, Natale o un compleanno.",
+    "p22": "In **Succede ora** puoi radunare più Zoi, o tutti, attorno a uno Zoi, come \"tutti si radunano attorno a Kyle\". Arrivano insieme; un maggiordomo occupato finisce prima quello che sta facendo. Un maggiordomo o uno Zoi che nomini e che non era nella storia entra a farne parte e può comparire nelle scene successive.",
+    "p23": "Con un interruttore delle morti acceso, un incidente può finire con una morte, e con **Disastri della storia** acceso, **Succede ora** può scatenare un'ondata di calore, piogge intense o una tempesta di sabbia su tutta la città. Le storie non possono cambiare abiti, traslocare o assumere maggiordomi.",
+    "p24": "Una storia non include mai violenza cruenta, omicidi, odio, autolesionismo né nulla di romantico con un bambino o un adolescente.",
+    "p25": "## Quale IA funziona meglio?",
+    "p26": "Le storie richiedono un servizio online o un modello locale da 12B in su; i modelli locali più piccoli continuano a scrivere le battute di tutti i giorni. Con un piano gratuito un modello occupato può far aspettare un po' la storia, e Majordomo riprova dopo un po'."
   },
   "looks_and_outfits": {
     "title": "Aspetto e abiti",
@@ -140,12 +184,15 @@
   "settings": {
     "title": "Impostazioni",
     "p01": "**Impostazioni** (il pulsante accanto a Guida) contiene opzioni per tutti i maggiordomi.",
-    "p02": "**Assunzione**: saluti del maggiordomo.",
-    "p03": "**Uso degli oggetti**: dove i maggiordomi possono guardare la TV o ascoltare la radio (di base solo nelle stanze con un tavolo o un letto da maggiordomo).",
-    "p04": "**Cibo e bevande**: a quali bevande i maggiordomi chiamano gli Zoi.",
-    "p05": "**Interazioni**: quanto spesso i maggiordomi chiacchierano e se parlano con ospiti e altri maggiordomi, badano all'umore e ricuciono i rapporti difficili.",
-    "p06": "**Romanticismo e drammi** (tutto disattivato di base): romanticismo e fin dove arriva, tradimenti, rotture, maggiordomi cattivi, rancori, dimissioni in caso di maltrattamenti, gravidanza dei maggiordomi e drammi.",
-    "p07": "**Tasto rapido**: il tasto che apre e chiude l'app."
+    "p02": "Ha le schede **Questo salvataggio**, **Tutti i salvataggi**, **IA** e, finché il servizio di IA è attivo, **Storie**. I gruppi qui sotto sono in **Questo salvataggio**.",
+    "p03": "**Assunzione**: saluti del maggiordomo.",
+    "p04": "**Uso degli oggetti**: dove i maggiordomi possono guardare la TV o ascoltare la radio (di base solo nelle stanze con un tavolo o un letto da maggiordomo).",
+    "p05": "**Cibo e bevande**: a quali bevande i maggiordomi chiamano gli Zoi, **Gustare subito le leccornie** e quanto spesso portano dolcetti (Spento, Raramente, A volte, Spesso).",
+    "p06": "**Interazioni**: quanto spesso i maggiordomi chiacchierano e se parlano con ospiti e altri maggiordomi, badano all'umore e ricuciono i rapporti difficili.",
+    "p07": "**Romanticismo e drammi** (tutto disattivato di base): romanticismo e fin dove arriva, tradimenti, rotture, maggiordomi cattivi, rancori, dimissioni in caso di maltrattamenti, gravidanza dei maggiordomi e drammi.",
+    "p08": "**Tutti i salvataggi**: il tasto rapido, quanto durano i sentimenti e **Notifiche**: i fumetti, i loro colori (anche quello del Narratore) e quanto restano (da 5 a 20 secondi).",
+    "p09": "Sotto **Mostra le notifiche**, **Conversazione quotidiana** e **Battute della storia** spengono i fumetti di tutti i giorni o le battute della storia. Il Narratore compare sempre mentre una storia è in corso.",
+    "p10": "**IA**: collega un servizio di IA (Gemini, OpenAI, Claude, OpenRouter o un modello locale tramite Ollama o LM Studio), controllalo con **Prova la connessione** e attiva **Scene con IA**, dove l'IA scrive battute nuove per le scene dei maggiordomi. Per Gemini e OpenRouter, **Gratis (consigliato)** lascia che Majordomo scelga il miglior modello gratuito per ogni compito."
   },
   "inventory_skills_and_relationships": {
     "title": "Inventario, abilità e relazioni",
@@ -164,8 +211,10 @@
     "p06": "Il gioco può trattenere un maggiordomo per un evento (come un ballo di fine anno). Al termine dell'evento, il maggiordomo torna. Senza paga, un maggiordomo si licenzia.",
     "p07": "## Il gioco va molto veloce?",
     "p08": "I maggiordomi tengono il passo fino alla velocità x6. Oltre, possono reagire con un leggero ritardo.",
-    "p09": "## Altro?",
-    "p10": "Segnalalo come descritto nella pagina **Novità**."
+    "p09": "## Una storia non parte o si è fermata?",
+    "p10": "Controlla che il servizio di IA e **Scene con IA** siano attivi e che **Prova la connessione** riesca. Ogni passo aspetta che i suoi Zoi siano a casa e liberi, e un modello locale sotto i 12B non può scrivere storie.",
+    "p11": "## Altro?",
+    "p12": "Segnalalo come descritto nella pagina **Novità**."
   },
   "checklist_hire": {
     "title": "Assumi un maggiordomo",
