@@ -6333,3 +6333,67 @@ msgstr "저 사람 괜찮은 거예요?! 누가 좀 어떻게 해 봐요!"
 msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_hurt_v3_MessageTextId"
 msgid "I can't believe what just happened..."
 msgstr "방금 일어난 일이 믿기지 않아요..."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_sad_v5_MessageTextId"
+msgid "Will you sit with me for a little while?"
+msgstr "나랑 잠깐만 같이 앉아 있어 줄래?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_sad_v6_MessageTextId"
+msgid "I don't wanna talk about it... but you can stay."
+msgstr "말하기 싫어... 그래도 옆에 있어 줘."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_sad_v7_MessageTextId"
+msgid "Can we read a story together?"
+msgstr "우리 같이 동화책 읽을래?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_sad_v8_MessageTextId"
+msgid "I was just feeling lonely."
+msgstr "그냥 좀 외로웠어."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_sad_v9_MessageTextId"
+msgid "Do you think tomorrow will be better?"
+msgstr "내일은 더 좋은 날일까?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_sad_v10_MessageTextId"
+msgid "Can I hold your hand for a bit?"
+msgstr "잠깐만 손 잡아도 돼?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_sad_v11_MessageTextId"
+msgid "I feel a little better now that you're here."
+msgstr "네가 와서 조금 나아졌어."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_sad_v12_MessageTextId"
+msgid "Can you make a funny face? Just one?"
+msgstr "웃긴 표정 한 번만 지어 줄래? 딱 한 번만!"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_ans_up_v3_MessageTextId"
+msgid "Thanks! I'm sick, but I'm still smiling."
+msgstr "고마워요! 아파도 기분은 좋아요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_ans_up_v4_MessageTextId"
+msgid "That's so kind. Being looked after isn't so bad."
+msgstr "정말 친절하네요. 이렇게 보살핌 받는 것도 나쁘지 않네요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_ans_up_v5_MessageTextId"
+msgid "I'm a bit under the weather, but in good spirits."
+msgstr "몸은 좀 안 좋아도 기분은 괜찮아요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_ans_up_v6_MessageTextId"
+msgid "You're sweet. I'll be back on my feet soon."
+msgstr "고마워요. 금방 털고 일어날게요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_ans_up_v7_MessageTextId"
+msgid "Aw, I feel better already just hearing that."
+msgstr "그 말만 들어도 벌써 나아지는 것 같아요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_ans_up_v8_MessageTextId"
+msgid "Thanks! A little cold won't ruin my mood today."
+msgstr "고마워요! 감기 좀 걸렸다고 기분 망치진 않아요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_ans_up_v9_MessageTextId"
+msgid "Thanks, I'm not letting this get me down."
+msgstr "고마워요, 이런 걸로 기죽지 않아요."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_ans_up_v10_MessageTextId"
+msgid "Lucky me, I get pampered today."
+msgstr "오늘은 제가 보살핌 받는 날이네요. 운이 좋아요."

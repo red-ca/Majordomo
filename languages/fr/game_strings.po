@@ -6333,3 +6333,67 @@ msgstr "Cette personne va bien ?! Quelqu'un, faites quelque chose !"
 msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_gst_hurt_v3_MessageTextId"
 msgid "I can't believe what just happened..."
 msgstr "Je n'arrive pas à croire ce qui vient de se passer..."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_sad_v5_MessageTextId"
+msgid "Will you sit with me for a little while?"
+msgstr "Tu restes un peu avec moi ?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_sad_v6_MessageTextId"
+msgid "I don't wanna talk about it... but you can stay."
+msgstr "J'ai pas envie d'en parler... mais tu peux rester."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_sad_v7_MessageTextId"
+msgid "Can we read a story together?"
+msgstr "Tu me lis une histoire ?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_sad_v8_MessageTextId"
+msgid "I was just feeling lonely."
+msgstr "J'avais juste besoin de compagnie."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_sad_v9_MessageTextId"
+msgid "Do you think tomorrow will be better?"
+msgstr "Tu crois que demain, ça ira mieux ?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_sad_v10_MessageTextId"
+msgid "Can I hold your hand for a bit?"
+msgstr "Je peux te tenir la main un petit peu ?"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_sad_v11_MessageTextId"
+msgid "I feel a little better now that you're here."
+msgstr "Ça va déjà un peu mieux, maintenant que t'es là."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_kr_sad_v12_MessageTextId"
+msgid "Can you make a funny face? Just one?"
+msgstr "Tu fais une grimace rigolote ? Juste une !"
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_ans_up_v3_MessageTextId"
+msgid "Thanks! I'm sick, but I'm still smiling."
+msgstr "Merci ! Je suis malade, mais j'ai toujours le sourire."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_ans_up_v4_MessageTextId"
+msgid "That's so kind. Being looked after isn't so bad."
+msgstr "C'est adorable. Se faire chouchouter, c'est pas si mal."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_ans_up_v5_MessageTextId"
+msgid "I'm a bit under the weather, but in good spirits."
+msgstr "Je suis un peu patraque, mais j'ai le moral."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_ans_up_v6_MessageTextId"
+msgid "You're sweet. I'll be back on my feet soon."
+msgstr "C'est gentil. Je serai vite sur pied."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_ans_up_v7_MessageTextId"
+msgid "Aw, I feel better already just hearing that."
+msgstr "Oh, rien que de t'entendre, ça va déjà mieux."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_ans_up_v8_MessageTextId"
+msgid "Thanks! A little cold won't ruin my mood today."
+msgstr "Merci ! Un petit rhume ne va pas gâcher ma bonne humeur."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_ans_up_v9_MessageTextId"
+msgid "Thanks, I'm not letting this get me down."
+msgstr "Merci, je ne vais pas me laisser abattre."
+
+msgctxt "ST_SpeechBubble_031DBC17,mod_SpeechBubble_SpeechBubbleData_1_Majordomo_Say_care_sick_ans_up_v10_MessageTextId"
+msgid "Lucky me, I get pampered today."
+msgstr "Quelle chance, aujourd'hui on me chouchoute."
